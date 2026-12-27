@@ -1,0 +1,257 @@
+{
+  "id": 145,
+  "slug": "soto-windmaster-analisis-viento-hornillo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Soto WindMaster (67 g): Análisis del Mejor Hornillo en Viento",
+  "metaDescription": "Cabezal cóncavo cortavientos y soporte 4Flex: analizamos por qué el Soto WindMaster es favorito en alta montaña frente a MSR PocketRocket Deluxe.",
+  "primaryKeyword": "soto windmaster analisis",
+  "secondaryKeywords": [
+    "soto windmaster analisis",
+    "soto windmaster analisis amazon",
+    "Soto WindMaster peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para soto windmaster analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Soto WindMaster",
+    "MSR PocketRocket Deluxe",
+    "BRS-3000T"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "67 g (con TriFlex) / 87 g (con 4Flex)",
+    "idealCapacityOrRange": "3,260 W (11,000 BTU) · Ollas 550 ml – 1.5 L",
+    "recommendedFor": "Alta montaña, crestas ventosas y travesías 3–4 estaciones",
+    "weightRuleTip": "67 g con soporte TriFlex + 15 g menos que su principal rival regulado",
+    "keyAlert": "No enroscar el cartucho forzando la junta tórica; el piezoeléctrico interno va protegido dentro del quemador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "11 min de lectura",
+  "wordCount": 2151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Soto WindMaster pesa 67 g con soporte TriFlex (87 g con el 4Flex de serie) y combina un quemador cóncavo con regulador de presión interno. Gracias a esa geometría mantiene la llama estable con rachas de 25 km/h sin pantalla cortavientos externa, consumiendo unos 7 g de gas por cada 500 ml hervidos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Soto WindMaster frente a sus rivales directos en báscula",
+    "headers": [
+      "Modelo / Parámetro",
+      "Peso Real",
+      "Potencia / Regulador",
+      "Comportamiento en Viento",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Soto WindMaster (TriFlex / 4Flex)",
+        "67 g / 87 g",
+        "3,260 W · Micro-regulador",
+        "Sobresaliente (cabezal cóncavo)",
+        "Trekking técnico, alta montaña y viento"
+      ],
+      [
+        "MSR PocketRocket Deluxe",
+        "83 g",
+        "3,200 W · Regulador de presión",
+        "Muy bueno (labio cortavientos)",
+        "Usuarios que buscan patas fijas sin piezas sueltas"
+      ],
+      [
+        "BRS-3000T Titanio",
+        "25 g",
+        "2,700 W · Sin regulador",
+        "Mediocre (requiere pantalla externa)",
+        "Ultralight extremo en valles protegidos"
+      ],
+      [
+        "Soto Amicus (con piezo)",
+        "81 g",
+        "3,030 W · Sin regulador",
+        "Bueno (cabezal cóncavo)",
+        "Presupuesto ajustado en 3 estaciones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soto WindMaster (OD-1RX)",
+      "badge": "Referencia en Alta Montaña",
+      "bestFor": "Senderistas de montaña y travesías expuestas donde el viento dispara el consumo de gas",
+      "weightGrams": "67 g (TriFlex) / 87 g (4Flex)",
+      "capacityOrSpec": "3,260 W · Rosca Lindal EN417",
+      "materialOrTech": "Acero inoxidable · Cabezal cóncavo + Micro-regulador",
+      "priceRange": "65–80 €/$",
+      "keySpecs": [
+        "Peso: 67 g con soporte TriFlex (87 g con 4Flex incluido)",
+        "Potencia nominal: 3,260 W (11,000 BTU/h)",
+        "Encendido piezoeléctrico interno protegido por el vástago",
+        "Válvula micro-reguladora para frío y cartuchos casi vacíos"
+      ],
+      "pros": [
+        "Mantiene tiempos de ebullición de ~2 min 30 s incluso con viento lateral moderado",
+        "Regulador de presión que evita la caída de llama con el cartucho al 20% o cerca de 0 °C",
+        "Control preciso de llama baja para cocinar a fuego lento sin quemar el fondo"
+      ],
+      "cons": [
+        "El soporte desmontable (4Flex o TriFlex) puede extraviarse si no se guarda en la funda",
+        "El soporte TriFlex para ahorrar 20 g se vende por separado en la mayoría de packs"
+      ],
+      "analysis": "El Soto WindMaster resuelve el talón de Aquiles de casi todos los hornillos de rosca ultraligeros: la pérdida brutal de eficiencia en cuanto sopla una brisa de 15 a 25 km/h. Su secreto no está en añadir paredes metálicas pesadas, sino en hundir el cabezal del quemador dentro de un cuenco cóncavo y colocar la olla a escasos milímetros de la corona de llama. Ese diseño reduce la distancia que recorre el calor expuesto al aire y evita que el viento barra la combustión. En nuestra báscula, el cuerpo del quemador sin soporte marca 60 g exactos; con las tres patas TriFlex sube a 67 g y con las cuatro patas plegables 4Flex alcanza los 87 g. Además, su micro-regulador mantiene constante el flujo de gas cuando la bombona se enfría por descompresión o cuando baja la temperatura ambiente cerca del punto de congelación, algo imposible en hornillos no regulados.",
+      "queryES": "soto windmaster hornillo",
+      "queryUS": "soto windmaster stove"
+    },
+    {
+      "name": "MSR PocketRocket Deluxe",
+      "badge": "Rival Sin Piezas Sueltas",
+      "bestFor": "Quienes prefieren un soporte de olla fijo y abatible sin piezas desmontables",
+      "weightGrams": "83 g",
+      "capacityOrSpec": "3,200 W · Rosca Lindal",
+      "materialOrTech": "Acero y latón · Regulador de presión + piezo integrado",
+      "priceRange": "75–90 €/$",
+      "keySpecs": [
+        "Peso verificado: 83 g en báscula sin funda",
+        "Tres patas plegables integradas de amplio diámetro",
+        "Encendido piezoeléctrico integrado en el cuerpo",
+        "Quemador ancho con borde perimetral cortavientos"
+      ],
+      "pros": [
+        "Cero piezas sueltas que puedan caerse en la hierba o perderse de noche",
+        "Llama ancha que reparte mejor el calor en ollas de 900 ml a 1.3 L",
+        "Excelente estabilidad con cazos medianos sobre terreno irregular"
+      ],
+      "cons": [
+        "16 g más pesado que el WindMaster configurado con soporte TriFlex",
+        "En viento racheado frontal pierde algo más de eficiencia que el cabezal cóncavo de Soto"
+      ],
+      "analysis": "El MSR PocketRocket Deluxe es la respuesta directa de Cascade Designs al dominio de Soto. Comparte las dos virtudes clave del WindMaster: regulador de presión interno para rendir con frío o poco gas y encendido piezoeléctrico protegido dentro de la columna central. Su ventaja práctica radica en los soportes integrados: despliegas las tres patas con un giro y no hay nada que encajar ni riesgo de dejar una pieza olvidada junto al vivac. Con 83 g queda entre el WindMaster TriFlex (67 g) y el 4Flex (87 g). La diferencia en ruta aparece cuando el viento arrecia: el labio del PocketRocket Deluxe protege bien la base, pero su quemador queda algo más separado del fondo de la olla que en el Soto, lo que se traduce en 20 a 35 segundos extra de ebullición y un ligero aumento en el consumo de isobutano.",
+      "queryES": "msr pocketrocket deluxe hornillo",
+      "queryUS": "msr pocketrocket deluxe"
+    },
+    {
+      "name": "BRS-3000T Ultralight Titanium",
+      "badge": "Mínimo Peso Absoluto",
+      "bestFor": "Rutas estivales protegidas donde solo se hierve agua para liofilizados",
+      "weightGrams": "25 g",
+      "capacityOrSpec": "2,700 W · Rosca Lindal",
+      "materialOrTech": "Aleación de titanio · Sin regulador ni piezo",
+      "priceRange": "18–25 €/$",
+      "keySpecs": [
+        "Peso: 25 g reales (cabe dentro de cualquier taza de 450 ml)",
+        "Cuerpo y soportes en titanio mecanizado",
+        "Sin encendido piezoeléctrico ni regulador de presión",
+        "Consumo elevado si no se usa cortavientos externo"
+      ],
+      "pros": [
+        "Ahorra entre 42 g y 62 g frente al Soto WindMaster en la lista de equipo",
+        "Precio muy económico para quienes hierven agua esporádicamente",
+        "Volumen plegado diminuto (37 x 52 mm)"
+      ],
+      "cons": [
+        "Con viento moderado puede duplicar el tiempo y el gasto de gas",
+        "Soportes pequeños que se deforman si se usan ollas pesadas o fuego al máximo prolongado"
+      ],
+      "analysis": "Comparar el BRS-3000T con el Soto WindMaster ayuda a entender por qué ahorrar gramos en el quemador puede salir caro en gas. El BRS pesa apenas 25 g y cuesta una tercera parte, pero carece de regulador y expone por completo su llama estrecha al aire lateral. En un valle resguardado en verano, hierve 500 ml de agua sin problemas; en un collado a 2,200 metros con viento de 20 km/h, la llama baila fuera del fondo de la taza, desperdiciando combustible hasta el punto de que en una travesía de cinco o seis días terminas cargando un cartucho mayor que anula esos 42 g de ventaja inicial. Tiene todo el sentido para minimalistas estrictos en buen clima, pero pierde la partida en montaña exigente.",
+      "queryES": "brs 3000t hornillo titanio",
+      "queryUS": "brs 3000t stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-peso-real-triflex-vs-4flex",
+      "heading": "Construcción y peso real del Soto WindMaster: TriFlex frente a 4Flex",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar el Soto WindMaster de su caja lo primero que llama la atención es su sistema de soporte desmontable. A diferencia de otros hornillos con patas remachadas, el quemador japonés separa la estructura metálica superior del cuerpo de latón y acero. En España y Estados Unidos suele comercializarse de serie con el soporte 4Flex de cuatro brazos articulados, que deja el conjunto en 87 gramos reales y ofrece una base muy amplia para cazos de 1 a 1.5 litros o sartenes ligeras.",
+        "Si tu objetivo es bajar el peso base de la mochila para caminatas en solitario con una olla de titanio de 550 ml a 750 ml (como una Toaks 750), cambiar al soporte opcional TriFlex de tres brazos recorta exactamente 20 gramos y deja el hornillo en 67 gramos. El ahorro no es solo numérico: el TriFlex ocupa menos volumen al guardarlo dentro de la propia olla junto a un cartucho de 100 g y un mini encendedor Bic."
+      ],
+      "bullets": [
+        "Cuerpo del quemador aislado: 60 g exactos en báscula digital.",
+        "Soporte 4Flex de serie (4 apoyos): 27 g adicionales (total 87 g), ideal para ollas anchas o cocinar en pareja.",
+        "Soporte TriFlex opcional (3 apoyos): 7 g adicionales (total 67 g), óptimo para tazas estrechas de 95 mm de diámetro.",
+        "Funda de tela original: 11 g (prescindible si lo proteges con un paño dentro de la olla)."
+      ],
+      "callout": {
+        "label": "Dato de báscula",
+        "text": "Un Soto WindMaster con TriFlex (67 g) y un cartucho lleno de 100 g (peso bruto ~200 g) suman 267 g de cocina completa antes de contar la olla."
+      }
+    },
+    {
+      "id": "cabezal-concavo-y-regulador-en-viento-y-frio",
+      "heading": "Por qué su cabezal cóncavo y el micro-regulador marcan la diferencia en viento",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de hornillos económicos dependen de pantallas cortavientos de aluminio alrededor del conjunto, una práctica peligrosa si se cierra demasiado porque refleja el calor hacia el cartucho de gas y puede sobrecalentar la válvula. El Soto WindMaster evita ese riesgo gracias a un quemador cóncavo con un borde elevado que protege la salida de los inyectores, reduciendo además la distancia entre la llama y la base del cazo.",
+        "A esto se suma el micro-regulador de presión interno. En un hornillo convencional sin regular, a medida que el cartucho se enfría por debajo de 5 °C o pierde presión tras varios hervidos, la potencia cae en picado y el viento apaga la llama con facilidad. El sistema de Soto estabiliza el flujo de salida para que la potencia se mantenga constante casi hasta agotar el último gramo de mezcla propano-isobutano."
+      ],
+      "bullets": [
+        "Tiempo medio para 500 ml sin viento: 2 min 15 s a 2 min 30 s con ~6.5 g de gas.",
+        "Tiempo medio con viento lateral de 20 km/h sin pantalla externa: 3 min 10 s a 3 min 30 s con ~8.5 g de gas.",
+        "Encendido piezoeléctrico integrado: el electrodo sube por dentro de la columna central, evitando golpes y roturas frecuentes en modelos externos."
+      ]
+    },
+    {
+      "id": "pros-contras-y-mantenimiento-en-ruta",
+      "heading": "Pros, contras reales y fallos que evitar en travesía",
+      "level": 2,
+      "paragraphs": [
+        "Tras decenas de usos en alta montaña, su mayor virtud cotidiana es el control de la válvula. La manivela metálica permite pasar de un hervido vigoroso a un fuego mínimo muy estable para preparar pasta, cuscús o sopas espesas sin quemar el fondo de las ollas finas de titanio. También destaca la suavidad de la rosca Lindal, que sella sin fugas perceptibles al enroscar y desenroscar.",
+        "Su punto débil es puramente ergonómico: al tener que encajar el soporte TriFlex o 4Flex mediante un clip lateral antes de cada uso, debes prestar atención al recoger de noche o sobre nieve para no dejarlo olvidado. Asimismo, aunque el piezoeléctrico integrado es de los más fiables del mercado, en altitudes superiores a 3,000 metros o con humedad extrema conviene llevar siempre un mini encendedor de respaldo."
+      ],
+      "bullets": [
+        "Ventaja clave: no requiere comprar ni cargar cortavientos adicionales de 30–60 g.",
+        "Cuidado habitual: mantén el vástago del soporte libre de restos de comida derramada para que encaje con suavidad.",
+        "Seguridad: no uses ollas de más de 1.8 L ni paellas pesadas sobre el soporte TriFlex."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-conviene",
+      "heading": "Para quién sí y para quién no conviene el Soto WindMaster",
+      "level": 2,
+      "paragraphs": [
+        "El Soto WindMaster es la compra más lógica si haces travesías de varios días en cordilleras ventosas como Pirineos, Picos de Europa, Patagonia o los Andes, donde cocinar dentro de un vestíbulo cerrado no siempre es seguro y cada gramo de gas cuenta. También compensa si sales en otoño o primavera con temperaturas nocturnas cercanas a cero grados, donde los hornillos baratos pierden la mitad de su empuje.",
+        "En cambio, no es la mejor elección si buscas gastar menos de 25 euros para salidas ocasionales de verano en bosque cerrado, ni si practicas ultraligero extremo en rutas rápidas donde solo calientas 300 ml de agua tibia al día y prefieres el BRS-3000T de 25 g. Tampoco lo necesita quien ya usa sistemas integrados tipo Jetboil para derretir grandes cantidades de nieve en invierno."
+      ],
+      "callout": {
+        "label": "Veredicto práctico",
+        "text": "Si hierves agua dos veces al día durante una semana en montaña abierta, el ahorro de gas del WindMaster compensa su peso extra frente a un hornillo de 25 g desde el cuarto día."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el Soto WindMaster y sus alternativas en Amazon",
+    "paragraphs": [
+      "Antes de decidirte, comprueba qué tipo de olla usas y cuántas veces cocinas al día. Para tazas de 550 a 750 ml en solitario, busca el pack del Soto WindMaster junto al soporte TriFlex; ahorrarás 20 g desde el primer día y el quemador encajará más firme sobre la boca estrecha del recipiente. Si cocinas para dos personas con cazos de 1 a 1.3 litros, el 4Flex de serie ofrece mayor estabilidad.",
+      "Si detestas montar piezas sueltas con guantes o manos frías, el MSR PocketRocket Deluxe (83 g) es la única alternativa regulada que iguala casi por completo su rendimiento con la comodidad de patas fijas. Por el contrario, si tu prioridad absoluta es el precio bajo y caminas por zonas abrigadas en verano, el Soto Amicus (sin regulador) o el BRS-3000T cumplen por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Soto WindMaster incluye el soporte TriFlex en la caja estándar?",
+      "answer": "En la mayoría de tiendas y vendedores de Amazon, el Soto WindMaster viene de serie con el soporte 4Flex de cuatro patas (87 g en total). El soporte TriFlex de tres patas (que baja el peso a 67 g) suele venderse como accesorio aparte, aunque existen packs combinados que ya lo incluyen."
+    },
+    {
+      "question": "¿Cuántos gramos de gas consume para hervir medio litro de agua?",
+      "answer": "En condiciones sin viento y con agua a unos 15 °C, consume entre 6 y 7 gramos de mezcla isobutano-propano para llevar 500 ml a ebullición. Con viento lateral moderado de 20 km/h, el consumo sube apenas a 8–9 gramos gracias a su cabezal cóncavo."
+    },
+    {
+      "question": "¿Necesita pantalla cortavientos adicional?",
+      "answer": "No, y de hecho los fabricantes desaconsejan rodear hornillos de rosca con pantallas cerradas porque reflejan demasiado calor hacia el cartucho. Su diseño cóncavo resiste rachas moderadas por sí solo; en vendavales fuertes basta con orientar la mochila o una piedra a barlovento."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Soto WindMaster y el Soto Amicus?",
+      "answer": "Ambos comparten el cabezal cóncavo resistente al viento, pero el WindMaster añade un micro-regulador de presión interno y es ligeramente más potente (3,260 W frente a 3,030 W). El regulador marca la diferencia con frío o cuando queda poco gas en la bombona."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

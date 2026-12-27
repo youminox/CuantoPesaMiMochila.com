@@ -1,0 +1,227 @@
+{
+  "id": 44,
+  "slug": "que-es-fill-power-cuin-saco-dormir-cuanto-peso-ahorra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Qué Es el Fill Power (600 a 900 cuin) y Cuánto Peso Ahorra",
+  "metaDescription": "Entiende la relación entre calidad del plumón, proporción 90/10 vs 80/20 y cómo un 800 cuin ahorra 300 gramos frente a un 600 cuin.",
+  "primaryKeyword": "que es fill power cuin saco dormir",
+  "secondaryKeywords": [
+    "que es fill power cuin saco dormir",
+    "que es fill power cuin saco dormir senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que es fill power cuin saco dormir\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike CW280",
+    "Sea to Summit Spark SpI"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "420 g – 1.15 kg",
+    "idealCapacityOrRange": "600 – 900+ cuin",
+    "recommendedFor": "Trekking de varios días y travesías ultraligeras",
+    "weightRuleTip": "Subir de 600 a 800 cuin recorta ~250–350 g a igual temperatura",
+    "keyAlert": "El cuin mide expansión por onza, no la cantidad total de relleno"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Fill Power (medido en cuin) indica cuántas pulgadas cúbicas ocupa una onza (28,35 gramos) de plumón al expandirse libremente. Cuanto mayor es el número (de 600 a 900 cuin), más aire atrapa cada gramo de pluma. Esto permite usar menos relleno para lograr la misma temperatura de confort, ahorrando entre 250 y 400 gramos en la mochila.",
+  "comparisonTable": {
+    "caption": "Relación entre Fill Power (cuin), relleno necesario y peso final para un saco de 0 °C confort",
+    "headers": [
+      "Nivel Fill Power",
+      "Expansión por 28,3 g",
+      "Relleno aprox. (0 °C)",
+      "Peso total estimado",
+      "Perfil de uso ideal"
+    ],
+    "rows": [
+      [
+        "600 cuin (Pato 80/20)",
+        "9.8 litros",
+        "580 – 650 g",
+        "1,050 – 1,250 g",
+        "Camping en coche y salidas esporádicas"
+      ],
+      [
+        "700 cuin (Pato 85/15)",
+        "11.5 litros",
+        "460 – 520 g",
+        "880 – 1,020 g",
+        "Senderismo 3 estaciones económico"
+      ],
+      [
+        "800 cuin (Ganso 90/10)",
+        "13.1 litros",
+        "360 – 410 g",
+        "720 – 840 g",
+        "Trekking largo, mejor relación peso-precio"
+      ],
+      [
+        "850 – 900+ cuin (Ganso 95/5)",
+        "14.7 litros",
+        "300 – 340 g",
+        "580 – 680 g",
+        "Travesías ultraligeras y alta montaña"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike CW280 Saco de Dormir Plumón 800 cuin",
+      "badge": "Referencia 800 cuin Calidad-Precio",
+      "bestFor": "Rutas de verano y refugios con mínimo volumen",
+      "weightGrams": "570 g",
+      "capacityOrSpec": "280 g plumón ganso · Confort 11 °C / Límite 6 °C",
+      "materialOrTech": "Nylon 20D · Plumón blanco 800 cuin (90/10)",
+      "priceRange": "105–135 €/$",
+      "keySpecs": [
+        "570 g totales verificados con bolsa de compresión",
+        "280 g de plumón de ganso de 800 cuin",
+        "Tamaño plegado de apenas 12 x 26 cm",
+        "Tejido exterior Nylon 20D con tratamiento DWR"
+      ],
+      "pros": [
+        "Compresión diminuta para mochilas de 30–40 litros",
+        "Excelente loft (esponjado) por debajo de los 140 €/$",
+        "Se puede abrir por completo como edredón en noches cálidas"
+      ],
+      "cons": [
+        "Cremallera fina que exige cuidado para no morder la tela",
+        "Insuficiente si vas a dormir por debajo de 5 °C"
+      ],
+      "analysis": "El Naturehike CW280 muestra en la práctica qué aporta un relleno de 800 cuin frente a sacos básicos de 600 cuin. Con 280 gramos de plumón de ganso alcanza un volumen equivalente al de sacos de 950 gramos totales, liberando casi medio kilo y la mitad de espacio en mochilas de 30–40 litros.",
+      "queryES": "Naturehike CW280 saco dormir plumon 800",
+      "queryUS": "Naturehike CW280 down sleeping bag 800FP"
+    },
+    {
+      "name": "Sea to Summit Spark SpI (850+ cuin)",
+      "badge": "Máxima Eficiencia 850+ cuin",
+      "bestFor": "Trekking ultraligero y carreras por etapas",
+      "weightGrams": "350 g",
+      "capacityOrSpec": "180 g plumón tratado · Confort 9 °C / Límite 5 °C",
+      "materialOrTech": "Nylon 10D/7D · Plumón Ultra-Dry Down 850+ cuin",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "350 g en talla regular",
+        "Plumón de ganso 850+ cuin con certificado RDS",
+        "Tratamiento hidrofóbico Ultra-Dry Down",
+        "Tejido ultraligero 10D exterior y 7D interior"
+      ],
+      "pros": [
+        "Cabe prácticamente en el bolsillo de una chaqueta",
+        "Recupera el volumen rápido tras horas comprimido",
+        "Tratamiento hidrofóbico útil frente a condensación leve"
+      ],
+      "cons": [
+        "Corte estrecho tipo momia poco cómodo para quien se mueve mucho",
+        "Precio elevado por cada gramo adicional ahorrado"
+      ],
+      "analysis": "El Sea to Summit Spark SpI exprime la ventaja del plumón de 850+ cuin con tejidos de 7 y 10 deniers. Pesa 350 gramos y rinde igual que modelos de 750 gramos con pluma inferior. Compensa especialmente en travesías largas donde recortar 100 gramos extra se nota al final del día.",
+      "queryES": "Sea to Summit Spark SpI saco dormir",
+      "queryUS": "Sea to Summit Spark SpI 850 down sleeping bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-real-cuin-y-como-se-mide",
+      "heading": "Qué significan exactamente los cuin y cómo se miden en laboratorio",
+      "level": 2,
+      "paragraphs": [
+        "El término cuin viene del inglés 'cubic inches per ounce' (pulgadas cúbicas por onza). En laboratorio se introduce una onza (28,35 g) de plumón en un cilindro graduado bajo un disco ligero para medir cuánto se expande.",
+        "Un 600 cuin ocupa unos 9,8 litros por onza, mientras que un 850 cuin alcanza casi 14 litros. Ese aire atrapado entre los filamentos es lo que realmente aísla tu cuerpo del frío: a igual peso de relleno, un 850 cuin crea una cámara un 41 % más gruesa."
+      ],
+      "bullets": [
+        "El número de cuin mide la calidad y capacidad de expansión, nunca la cantidad total de gramos de relleno.",
+        "Un saco de verano con 850 cuin y 180 g de pluma abriga menos que uno de invierno con 650 cuin y 700 g de relleno.",
+        "La norma europea EN 13537 / ISO 23537 y la estadounidense IDFB presentan ligeras variaciones de medición (alrededor de un 5 %)."
+      ],
+      "callout": {
+        "label": "Regla de báscula",
+        "text": "Para comparar dos sacos de dormir en tienda, multiplica los gramos de relleno por su valor en cuin. Ese producto te da una estimación mucho más fiel del aislamiento real que mirar solo el cuin."
+      }
+    },
+    {
+      "id": "proporcion-90-10-vs-80-20-pluma-plumon",
+      "heading": "Proporción 90/10 frente a 80/20: el detalle oculto en la etiqueta",
+      "level": 2,
+      "paragraphs": [
+        "Junto al Fill Power verás casi siempre proporciones como 90/10 u 80/20. El primer número es el porcentaje en peso de plumón puro (copos suaves sin cañón) y el segundo corresponde a pluma pequeña con raquis rígido.",
+        "La pluma con cañón apenas atrapa aire, pesa más y puede perforar telas de 10D o 15D. Por eso los sacos de 600 cuin suelen ser 80/20 de pato, mientras que los de 800–900 cuin usan mezclas 90/10 o 95/5 de ganso adulto."
+      ],
+      "bullets": [
+        "80/20: mayor peso muerto por plumas con cañón, menor compresibilidad y vida útil algo más corta.",
+        "90/10: equilibrio óptimo entre coste, durabilidad y capacidad de recuperar el volumen tras semanas en la mochila.",
+        "95/5: reservado a gamas alpinas y ultraligeras de 850–900+ cuin donde se elimina casi todo raquis."
+      ]
+    },
+    {
+      "id": "cuanto-peso-y-volumen-ahorras-en-mochila",
+      "heading": "Cuánto peso real ahorras al subir de 600 a 800 o 900 cuin",
+      "level": 2,
+      "paragraphs": [
+        "Para un saco con confort de 0 °C, un modelo de 600 cuin necesita unos 600 gramos de relleno (1,100–1,250 g totales). Al subir a 800 cuin, bastan unos 380 gramos de relleno para generar el mismo aislamiento.",
+        "Ese salto recorta entre 280 y 380 gramos sin perder calor y reduce el volumen comprimido de 8 a unos 4,5 litros, permitiéndote usar una mochila de 40 litros en vez de una de 55."
+      ],
+      "bullets": [
+        "De 600 a 700 cuin: ahorro habitual de 150 a 200 g en sacos de 3 estaciones.",
+        "De 700 a 800 cuin: ahorro adicional de 120 a 180 g y mejora notable en compresión.",
+        "De 800 a 900 cuin: ahorro más estrecho (60 a 100 g), con un incremento de precio mucho mayor por cada gramo."
+      ]
+    },
+    {
+      "id": "plumon-hidrofobico-y-cuidado-del-loft",
+      "heading": "Plumón hidrofóbico y pérdida de cuin por humedad o compresión",
+      "level": 2,
+      "paragraphs": [
+        "El plumón de 850 cuin se apelmaza rápido si absorbe condensación dentro de la tienda, perdiendo su capacidad de atrapar aire.",
+        "Los tratamientos hidrofóbicos DWR libres de PFC retrasan ese colapso en noches húmedas. En casa, guárdalo siempre suelto en su bolsa holgada de malla: dejarlo meses comprimido aplasta permanentemente los copos y destruye su cuin."
+      ],
+      "callout": {
+        "label": "Mantenimiento clave",
+        "text": "Nunca guardes un saco de plumón en su bolsa de compresión entre rutas. Usa la bolsa holgada de almacenamiento para que los copos de 800 o 900 cuin conserven su elasticidad durante más de diez años."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Fill Power elegir según tu presupuesto y tipo de ruta",
+    "paragraphs": [
+      "El punto dulce actual en relación peso-precio se encuentra exactamente en los 800 cuin con proporción 90/10. Ahorra alrededor de 300 gramos frente a un saco básico de 600 cuin, ocupa la mitad en la mochila y no exige pagar el sobreprecio extremo de los modelos de 900 cuin.",
+      "Solo merece la pena invertir en 850 o 900+ cuin si haces travesías de larga distancia, bikepacking con bolsas diminutas o alpinismo donde el ahorro de 80 gramos extra y dos litros de volumen marca la diferencia. Para acampadas de fin de semana en climas secos o húmedos moderados, un 700–800 cuin bien cuidado te dará años de rendimiento fiable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un saco de 800 cuin abriga siempre más que uno de 650 cuin?",
+      "answer": "No necesariamente. El cuin mide la eficiencia por gramo de plumón, no el calor total del saco. Un saco de verano con 200 g de 800 cuin será mucho más fresco que un saco de invierno con 700 g de 650 cuin. El 800 cuin solo abriga lo mismo pesando y ocupando bastante menos."
+    },
+    {
+      "question": "¿Es mejor plumón de ganso o de pato a igualdad de cuin?",
+      "answer": "Si ambos alcanzan realmente los mismos cuin certificados (por ejemplo, 750 cuin), su capacidad aislante inicial es prácticamente idéntica. Sin embargo, el plumón de ganso suele tener copos más grandes y resilientes, lo que le permite mantener mejor su elasticidad tras muchos ciclos de compresión y ofrecer mejor relación durabilidad-peso."
+    },
+    {
+      "question": "¿Por qué los sacos de 900 cuin son tanto más caros?",
+      "answer": "Solo un porcentaje muy pequeño del plumón recolectado mundialmente alcanza los 900 cuin, ya que procede de aves maduras y requiere una selección manual rigurosa para descartar plumas con cañón. Además, suelen coserse con tejidos ultraligeros de 7D o 10D más complejos de fabricar."
+    },
+    {
+      "question": "¿Cómo sé si un saco chino barato tiene realmente los 800 cuin que anuncia?",
+      "answer": "Comprueba la proporción declarada (debe ser al menos 90/10), el peso total del saco y los gramos de relleno. Si un fabricante anuncia 800 cuin pero el saco pesa 1.2 kg para 0 °C con tela gruesa, es probable que la cifra esté inflada o medida bajo estándares menos exigentes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

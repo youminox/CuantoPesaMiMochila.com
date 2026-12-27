@@ -1,0 +1,223 @@
+{
+  "id": 135,
+  "slug": "electrolitos-sales-minerales-trekking-peso-dosis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Electrolitos y Sales en Trekking: Dosificación y Peso Mínimo",
+  "metaDescription": "Evita hiponatremia y calambres en etapas calurosas llevando pastillas o sobres de 4 gramos que multiplican la eficacia de tu agua.",
+  "primaryKeyword": "electrolitos sales minerales senderismo calambres",
+  "secondaryKeywords": [
+    "electrolitos sales minerales senderismo calambres",
+    "electrolitos sales minerales senderismo calambres senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"electrolitos sales minerales senderismo calambres\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "SaltStick Caps",
+    "High5 Zero"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "0.9 g – 4.5 g por dosis",
+    "idealCapacityOrRange": "300 – 600 mg sodio / hora",
+    "recommendedFor": "Rutas calurosas y alta sudoración",
+    "weightRuleTip": "Cápsulas o polvo en bolsa zip: 50% menos peso que tubos efervescentes",
+    "keyAlert": "Beber solo agua en exceso sin reponer sodio diluye la sangre y provoca hiponatremia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1541,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar calambres e hiponatremia en trekking caluroso, repón entre 300 y 600 mg de sodio por cada litro de agua o por hora de esfuerzo intenso. El formato más ligero son las cápsulas de sales (0.9 g por unidad) o sobres individuales de polvo (4 g), que evitan cargar el tubo plástico de las pastillas efervescentes.",
+  "comparisonTable": {
+    "caption": "Comparativa de formatos de electrolitos por peso real en mochila y aporte de sodio",
+    "headers": [
+      "Formato",
+      "Peso por dosis (con envase)",
+      "Sodio típico por dosis",
+      "Ventaja principal",
+      "Inconveniente en ruta"
+    ],
+    "rows": [
+      [
+        "Cápsulas vegetales (ej. SaltStick)",
+        "1.0 g",
+        "215 mg",
+        "Peso mínimo, sin sabor en el filtro",
+        "Requiere tragar con agua aparte"
+      ],
+      [
+        "Pastillas efervescentes en tubo",
+        "5.2 g (incluye tubo)",
+        "250 – 320 mg",
+        "Fácil disolución y sabor agradable",
+        "El tubo ocupa volumen y añade 15 g fijos"
+      ],
+      [
+        "Sobres monodosis en polvo",
+        "4.5 g – 6.0 g",
+        "500 – 1000 mg",
+        "Alta concentración de sodio y potasio",
+        "Genera basura de envoltorios"
+      ],
+      [
+        "Polvo a granel en bolsa zip",
+        "3.5 g (dosificador mínimo)",
+        "400 – 800 mg",
+        "Cero plástico sobrante, dosis ajustable",
+        "Puede apelmazarse con la humedad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SaltStick Caps (Bote 100 cápsulas)",
+      "badge": "Más Ligero por Dosis",
+      "bestFor": "Senderistas ultraligeros y rutas de varios días",
+      "weightGrams": "0.9 g / cápsula",
+      "capacityOrSpec": "215 mg sodio · 63 mg potasio · 11 mg magnesio",
+      "materialOrTech": "Cápsula vegetal con vitamina D3",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "0.9 g por cápsula (10 cápsulas en zip = 11 g)",
+        "215 mg de sodio biodisponible",
+        "No ensucia la bolsa de hidratación ni el filtro",
+        "Incluye calcio y magnesio equilibrados"
+      ],
+      "pros": [
+        "Relación peso-sodio imbatible para travesías largas",
+        "No deja sabores residuales en botellas blandas",
+        "Permite ajustar la dosis exacta cada hora sin esperar a disolver"
+      ],
+      "cons": [
+        "No aporta hidratación extra por sabor (algunas personas beben menos)",
+        "Precio por unidad superior al formato efervescente"
+      ],
+      "analysis": "Las SaltStick Caps son el estándar entre corredores de montaña y senderistas de larga distancia que cuentan cada gramo. Al presentarse en cápsula vegetal neutra, puedes llevar las unidades exactas para tu travesía dentro de una pequeña bolsa zip de dos gramos, olvidándote de tubos rígidos que ocupan espacio en el bolsillo del cinturón. Su perfil mineral imita la composición real del sudor humano, aportando 215 mg de sodio junto a potasio, calcio y magnesio. Además, al tragarse directamente con un sorbo de agua, mantienes tus bidones blandos y filtros libres de azúcares o colorantes que favorecen la aparición de moho en rutas húmedas.",
+      "queryES": "SaltStick Caps electrolitos capsulas",
+      "queryUS": "SaltStick Caps electrolyte capsules"
+    },
+    {
+      "name": "High5 Zero Tubo 20 Tabletas",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Rutas de un día y Camino de Santiago",
+      "weightGrams": "4.0 g / tableta (+14 g tubo)",
+      "capacityOrSpec": "250 mg sodio · 70 mg potasio · 60 mg magnesio",
+      "materialOrTech": "Comprimido efervescente sin calorías",
+      "priceRange": "7–11 €/$",
+      "keySpecs": [
+        "4 g por pastilla efervescente",
+        "Cero azúcares añadidos",
+        "250 mg de sodio por cada 500–750 ml",
+        "Sabores suaves (cítricos, frutos rojos)"
+      ],
+      "pros": [
+        "Precio muy económico por dosis",
+        "El sabor cítrico estimula a beber más agua con calor",
+        "Fácil de encontrar en tiendas y Amazon"
+      ],
+      "cons": [
+        "El tubo plástico añade peso muerto si llevas pocas pastillas",
+        "La humedad rompe los comprimidos si se sacan del tubo"
+      ],
+      "analysis": "Si prefieres que el agua tenga un toque de sabor para obligarte a beber con regularidad bajo el sol, High5 Zero ofrece una fórmula sin azúcares muy equilibrada y económica. Cada tableta pesa 4 gramos y se disuelve rápido incluso en agua fría de fuente. Aunque su concentración de sodio (250 mg) es algo menor que la de los sobres específicos de alta sudoración, resulta más que suficiente para jornadas moderadas de senderismo o etapas del Camino de Santiago. Para ahorrar volumen en travesías de fin de semana, basta con envolver cuatro o cinco tabletas en papel de aluminio o una bolsa estanca pequeña.",
+      "queryES": "High5 Zero electrolitos tabletas",
+      "queryUS": "High5 Zero electrolyte tablets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-beber-solo-agua-provoca-calambres-hiponatremia",
+      "heading": "Por qué beber solo agua en exceso empeora los calambres",
+      "level": 2,
+      "paragraphs": [
+        "Cuando caminas durante horas con temperaturas superiores a 25 °C o en ascensos sostenidos, tu cuerpo pierde entre 500 ml y 1.2 litros de sudor por hora. Ese sudor no es agua pura: arrastra consigo entre 400 y 1,200 mg de sodio por litro, además de pequeñas cantidades de potasio y magnesio. Si repones únicamente agua limpia de arroyo o fuente, la concentración de sodio en tu plasma sanguíneo cae de forma progresiva.",
+        "Este desequilibrio, conocido en casos graves como hiponatremia asociada al ejercicio, impide que las células musculares y nerviosas transmitan impulsos correctamente. Los primeros síntomas suelen confundirse con falta de entrenamiento o deshidratación: pesadez en los cuádriceps, dolor de cabeza sordo, dedos hinchados en las manos y náuseas. Añadir más agua sin sales en ese punto agrava el cuadro."
+      ],
+      "bullets": [
+        "Pérdida media de sodio en sudor: 800 mg por litro en senderistas estándar.",
+        "El potasio y el magnesio ayudan, pero el sodio es el mineral crítico para retener el agua ingerida.",
+        "La orina completamente transparente tras horas de calor sin sales es señal de alerta, no de buena hidratación."
+      ],
+      "callout": {
+        "label": "Dato de campo",
+        "text": "Si al terminar la etapa notas costras blancas de sal en las cintas de la mochila o en la visera de la gorra, eres un sudador salado y necesitas apuntar hacia los 600 mg de sodio por hora."
+      }
+    },
+    {
+      "id": "dosis-exacta-electrolitos-segun-clima-esfuerzo",
+      "heading": "Dosificación exacta según temperatura, desnivel y sudoración",
+      "level": 2,
+      "paragraphs": [
+        "No todas las rutas exigen la misma carga mineral. En una marcha invernal a ritmo suave apenas necesitarás una dosis preventiva a mitad del día, mientras que en una cresta expuesta en julio la demanda se multiplica por tres. Ajustar la dosis evita tanto el déficit como las molestias gástricas por exceso de sal.",
+        "Como regla práctica, mezcla o ingiere una dosis de 250 a 350 mg de sodio por cada litro de agua en jornadas templadas. Si el termómetro supera los 28 °C o afrontas más de 1,000 metros de desnivel positivo continuo, sube la pauta a 450–600 mg por hora, acompañados siempre de al menos 500 ml de líquido para facilitar la absorción intestinal."
+      ],
+      "bullets": [
+        "Clima fresco (< 15 °C): 1 dosis cada 2–3 horas de marcha.",
+        "Clima templado (15–25 °C): 250–350 mg de sodio por litro bebido.",
+        "Calor intenso (> 25 °C) o humedad alta: 450–600 mg de sodio por hora."
+      ]
+    },
+    {
+      "id": "como-llevar-sales-en-mochila-ahorrando-gramos",
+      "heading": "Cómo transportar electrolitos con el mínimo peso y cero basura",
+      "level": 2,
+      "paragraphs": [
+        "Un tubo estándar de veinte tabletas efervescentes pesa cerca de 95 gramos lleno y abulta como una linterna frontal. Si tu salida dura dos días, cargar el tubo entero es peso muerto innecesario. La alternativa más eficiente consiste en calcular las tomas exactas (por ejemplo, cuatro por día) y empaquetarlas de forma compacta.",
+        "Las cápsulas de sales se guardan en una microbolsa zip de 4x6 cm dentro del bolsillo de la cadera, pesando menos de 10 gramos para todo un fin de semana. Si prefieres polvo isotónico con algo de carbohidrato, utiliza un frasco cuentagotas o una bolsa resistente al cierre con una mini cuchara dosificadora de plástico recortada."
+      ],
+      "bullets": [
+        "Nunca metas pastillas efervescentes dentro de bolsas de hidratación con manguera si no vas a lavarlas con lejía alimentaria al volver.",
+        "Lleva siempre el agua filtrada en un bidón aparte y mezcla los electrolitos en una botella de boca ancha dedicada.",
+        "Las cápsulas evitan tener que limpiar sabores residuales en travesías de varios días."
+      ]
+    },
+    {
+      "id": "sales-vs-isotónicas-con-azucar-cuando-usar-cada-una",
+      "heading": "Sales puras frente a bebidas isotónicas con carbohidratos",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir entre un suplemento de electrolitos sin calorías y una bebida isotónica clásica. Las pastillas efervescentes y cápsulas aportan minerales sin apenas aporte energético, ideales cuando ya obtienes tus calorías de barritas, frutos secos o comida real.",
+        "En cambio, los polvos isotónicos con glucosa y fructosa añaden entre 20 y 40 gramos de hidratos por toma. Pesan más en la mochila (unos 35 g por dosis), pero cuando el calor quita el apetito y cuesta masticar alimentos sólidos en subida, beber calorías y sodio a la vez mantiene el ritmo sin pájaras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el formato de electrolitos adecuado para tu mochila",
+    "paragraphs": [
+      "Elige cápsulas de sales si buscas el menor peso posible, realizas travesías de autosuficiencia de varios días o usas filtros de fibra hueca que no deben contaminarse con azúcares ni saborizantes. Son discretas, no caducan rápido y permiten dosificar con precisión.",
+      "Opta por tabletas efervescentes o sobres monodosis si sueles olvidarte de beber agua simple en rutas de un día. El sabor ligero ayuda a mantener la ingesta hídrica constante, aunque conviene recordar enjuagar bien las botellas al finalizar la jornada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas pastillas de electrolitos puedo tomar al día haciendo senderismo?",
+      "answer": "En condiciones normales de calor moderado, entre 2 y 4 dosis repartidas a lo largo de la jornada suelen ser suficientes (unos 600 a 1,200 mg de sodio extra). En etapas extremas de alta sudoración puedes llegar a 1 dosis por hora si bebes suficiente agua, vigilando no sufrir molestias estomacales."
+    },
+    {
+      "question": "¿Puedo echar pastillas efervescentes en una botella con filtro integrado?",
+      "answer": "No es recomendable. Los saborizantes, ácidos cítricos y posibles trazas de azúcar o colorantes aceleran la colmatación de las fibras huecas del filtro y favorecen el crecimiento de bacterias en su interior. Filtra siempre el agua primero y añade los electrolitos en otro recipiente."
+    },
+    {
+      "question": "¿Sirve la sal común de cocina como sustituto de emergencia?",
+      "answer": "Sí, en caso de emergencia una pizca de sal común (unos 0.5 g, equivalente a 200 mg de sodio) disuelta en medio litro de agua con un poco de zumo de limón o azúcar repone el sodio principal. Sin embargo, carece de potasio y magnesio y tiene un sabor menos agradable."
+    },
+    {
+      "question": "¿El magnesio solo en pastillas evita los calambres musculares?",
+      "answer": "No por sí solo. Aunque el magnesio participa en la relajación muscular, la causa más frecuente de calambres durante el trekking con calor es la pérdida combinada de agua, sodio y fatiga neuromuscular por ritmo excesivo. Prioriza siempre el sodio junto a una buena hidratación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

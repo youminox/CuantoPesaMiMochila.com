@@ -1,0 +1,229 @@
+{
+  "id": 222,
+  "slug": "lista-peso-equipo-vivac-ligero-primera-vez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Lista y Peso del Equipo para Hacer Vivac Ligero por Primera Vez",
+  "metaDescription": "Cómo dormir al raso con seguridad por debajo de 4.5 kg base: funda de vivac, esterilla, saco adecuado y elección de emplazamiento.",
+  "primaryKeyword": "equipo necesario para hacer vivac ligero peso",
+  "secondaryKeywords": [
+    "equipo necesario para hacer vivac ligero peso",
+    "equipo necesario para hacer vivac ligero peso senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"equipo necesario para hacer vivac ligero peso\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "3.8 kg – 4.5 kg (peso base)",
+    "idealCapacityOrRange": "Mochila 30L – 40L · 1 a 2 noches",
+    "recommendedFor": "Primer vivac en media montaña con tiempo estable",
+    "weightRuleTip": "Sin tienda de campaña ahorras entre 1.1 kg y 1.6 kg de golpe",
+    "keyAlert": "La humedad del suelo roba calor más rápido que el aire: no escatimes en valor R"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer tu primer vivac ligero con seguridad necesitas una mochila de 30–40 L (800 g), saco de dormir acorde a la mínima nocturna (650–850 g), esterilla aislante con valor R ≥ 2.5 (350–420 g), funda de vivac transpirable (240–450 g), ropa de abrigo, frontal y botiquín. Todo el peso base se mantiene por debajo de 4.2 kg.",
+  "comparisonTable": {
+    "caption": "Desglose realista de peso base para un primer vivac ligero (sin agua ni comida)",
+    "headers": [
+      "Categoría",
+      "Elemento Recomendado",
+      "Peso Objetivo",
+      "Función Crítica",
+      "Alternativa Económica"
+    ],
+    "rows": [
+      [
+        "Refugio",
+        "Funda de vivac impermeable/transpirable",
+        "240 – 450 g",
+        "Corta viento, rocío y condensación",
+        "Tarp ligero 2.5 × 1.5 m (350 g)"
+      ],
+      [
+        "Descanso",
+        "Saco de dormir plumón confort 0 °C a +5 °C",
+        "650 – 850 g",
+        "Retener calor corporal al raso",
+        "Saco sintético ligero (1,050 g)"
+      ],
+      [
+        "Aislamiento",
+        "Esterilla espuma acordeón o hinchable R ≥ 2.5",
+        "350 – 420 g",
+        "Frenar pérdida térmica contra el suelo",
+        "Esterilla espuma cerrada IXPE (380 g)"
+      ],
+      [
+        "Carga",
+        "Mochila 30–40 litros ligera",
+        "750 – 1,000 g",
+        "Transporte estable sin exceso de tara",
+        "Mochila trekking estándar (1,300 g)"
+      ],
+      [
+        "Abrigo y Seguridad",
+        "Plumas fino, gorro, frontal, botiquín y capa lluvia",
+        "950 – 1,200 g",
+        "Gestión de frío al anochecer y emergencias",
+        "Forro polar + chubasquero ligero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SOL Escape Bivvy",
+      "badge": "Funda Vivac Ligera",
+      "bestFor": "Primeros vivacs con previsión estable y presupuesto contenido",
+      "weightGrams": "241 g",
+      "capacityOrSpec": "213 × 78 cm · Tejido reflectante transpirable",
+      "materialOrTech": "Polietileno hilado transpirable con interior reflectante (70% calor)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Peso comprobado de 241 gramos con bolsa de transporte",
+        "Permite evacuar parte del vapor corporal reduciendo la condensación",
+        "Añade varios grados de retención térmica alrededor del saco",
+        "Color naranja o verde oliva discreto según versión"
+      ],
+      "pros": [
+        "Muy ligera y compacta para empezar sin gastar 200 euros",
+        "Protege eficazmente del rocío nocturno y de la brisa fría"
+      ],
+      "cons": [
+        "No está pensada para aguantar tormentas de lluvia intensa sin un toldo encima",
+        "Sensación algo ruidosa al moverse respecto a membranas textiles"
+      ],
+      "analysis": "La SOL Escape Bivvy es la puerta de entrada más sensata para probar el vivac ligero sin cargar con medio kilo de membrana ni hipotecar el presupuesto. Con 241 gramos protege tu saco de dormir frente al rocío de la madrugada y corta el viento frío que arruina el descanso en collados o praderas abiertas. A diferencia de los sacos de emergencia de plástico aluminizado, su tejido microperforado transpira lo suficiente para no empapar el plumón en noches secas, aunque ante lluvia real conviene combinarla con un pequeño tarp o elegir una noche despejada.",
+      "queryES": "SOL Escape Bivvy funda vivac",
+      "queryUS": "SOL Escape Bivvy"
+    },
+    {
+      "name": "Therm-a-Rest Z Lite Sol",
+      "badge": "Esterilla Antipinchazos",
+      "bestFor": "Dormir directo sobre hierba, grava o roca sin miedo a pinchazos",
+      "weightGrams": "410 g",
+      "capacityOrSpec": "183 × 51 × 2 cm · Valor R 2.0",
+      "materialOrTech": "Espuma de celda cerrada con recubrimiento reflectante ThermaCapture",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Peso de 410 gramos en talla regular (183 cm)",
+        "Plegado en acordeón instantáneo en 3 segundos",
+        "Inmune a espinas, piedras afiladas o chispas",
+        "Sirve también como asiento aislado durante la cena"
+      ],
+      "pros": [
+        "Cero riesgo de despertar sobre el suelo helado por un micro-pinchazo",
+        "No requiere hincharla ni deshincharla al amanecer"
+      ],
+      "cons": [
+        "Volumen exterior aparatoso que obliga a atarla fuera de la mochila",
+        "Valor R 2.0 justo para primavera-verano; en frío intenso pide refuerzo"
+      ],
+      "analysis": "En tu primer vivac al raso, una esterilla de espuma en acordeón como la Therm-a-Rest Z Lite Sol te quita una preocupación enorme: puedes extenderla directamente sobre tierra, pinocha o piedras pequeñas sin buscar un suelo de alfombra ni perder tiempo hinchando válvulas. Pesa 410 gramos y, aunque abulta más por fuera de la mochila, ofrece aislamiento inmediato desde el minuto uno y sirve de colchoneta para sentarte a preparar la cena mirando las estrellas.",
+      "queryES": "Therm-a-Rest Z Lite Sol esterilla",
+      "queryUS": "Therm-a-Rest Z Lite Sol"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-vivac-sin-tienda-en-la-bascula",
+      "heading": "Por qué el vivac rebaja más de un kilo tu mochila desde el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Una tienda de campaña convencional de dos plazas ronda entre 1.4 y 2.2 kilogramos incluyendo varillas y piquetas. Al sustituirla por una funda de vivac de 250 a 400 gramos en una salida de una noche con previsión meteorológica limpia, eliminas de golpe más de un kilo de peso base y simplificas el montaje a menos de dos minutos.",
+        "Esa reducción permite caminar con una mochila de 30 o 35 litros mucho más pegada a la espalda, cansar menos las rodillas en las bajadas y mantener el conjunto completo —sumando dos litros de agua y comida para 24 horas— por debajo de los 7 kilogramos totales."
+      ],
+      "bullets": [
+        "Ahorro directo: entre 1.0 y 1.6 kg menos en el sistema de refugio.",
+        "Montaje nulo: desenrollar esterilla, meter saco en la funda y dormir.",
+        "Menor huella visual y fácil cumplimiento de normativa en alta montaña."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Para tu primer vivac elige una noche con 0% de probabilidad de lluvia y viento por debajo de 20 km/h; la experiencia será memorable y sin estrés."
+      }
+    },
+    {
+      "id": "sistema-descanso-saco-esterilla-funda",
+      "heading": "El trío clave para no pasar frío: esterilla, saco y funda de vivac",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente del debutante es llevar un buen saco de dormir pero tumbarse sobre una esterilla de playa o demasiado fina. El peso de tu cuerpo aplasta el plumón de la espalda y, sin una barrera aislante con valor R de al menos 2.0–2.5 en verano, el suelo absorberá tu calor en cuestión de horas.",
+        "La funda de vivac cumple tres misiones: proteger el saco de la suciedad del terreno, frenar el viento que atraviesa las costuras y evitar que el rocío del amanecer humedezca el tejido exterior. Recuerda dejar la abertura de la cara ligeramente abierta para que tu respiración salga al exterior y no condense dentro."
+      ],
+      "bullets": [
+        "No respires dentro del saco ni cierres herméticamente la funda sobre la boca.",
+        "Si hace frío en la cabeza, ponte un gorro fino de lana o forro (35 g).",
+        "Usa un saco de dormir con al menos 5 °C de margen respecto a la mínima prevista."
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-elegir-emplazamiento-evitar-rocio",
+      "heading": "Cómo elegir el lugar exacto para dormir seco y sin viento",
+      "level": 2,
+      "paragraphs": [
+        "Elegir bien dónde extender la esterilla vale tanto como llevar buen material. Evita hondonadas y fondos de valle junto a ríos o lagos: el aire frío y la humedad se acumulan en las zonas bajas durante la madrugada, multiplicando la condensación sobre tu saco.",
+        "Busca pequeñas repisas o terrenos ligeramente elevados respecto al valle, a resguardo de una roca o matorral que corte el viento dominante, pero nunca justo debajo de ramas secas o en zonas de caída de piedras. Limpia el suelo de piñas y piedras antes de extender la esterilla."
+      ],
+      "bullets": [
+        "Terreno ligeramente inclinado o plano en cota media mejor que fondo de valle.",
+        "Comprueba la dirección del viento al atardecer para orientar los pies hacia él.",
+        "Asegura el calzado dentro de una bolsa o bajo el borde de la mochila por si cae rocío."
+      ],
+      "callout": null
+    },
+    {
+      "id": "normativa-y-seguridad-primer-vivac",
+      "heading": "Normativa básica, cena fría y seguridad en tu primera noche al raso",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de parques nacionales y montañas de España el vivac (dormir sin tienda montada, o montándola solo desde el anochecer hasta el amanecer) está permitido por encima de cierta altitud, aunque conviene revisar la normativa local del parque concreto antes de salir.",
+        "Para una sola noche, plantear una cena fría (bocadillo, frutos secos, embutido o ensalada preparada) te ahorra otros 350–450 gramos entre hornillo, cartucho de gas y cazo, permitiéndote disfrutar del atardecer sin bártulos ni limpieza."
+      ],
+      "bullets": [
+        "Avisa siempre a alguien de tu ruta exacta y hora estimada de regreso.",
+        "Lleva frontal con batería cargada y una powerbank pequeña si usas el móvil como GPS.",
+        "Deja el lugar exactamente igual que lo encontraste al recoger por la mañana."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar tu lista de vivac si es tu primera vez",
+    "paragraphs": [
+      "No compres todo el equipo ultraligero de golpe antes de saber si te gusta dormir bajo las estrellas. Empieza aprovechando tu mochila actual de 30–40 litros y tu saco de dormir habitual, invirtiendo únicamente en una funda de vivac decente y una esterilla de espuma fiable.",
+      "Pesa cada prenda y accesorio en una báscula de cocina antes de meterlo en la mochila: verás cómo dejar en casa los «por si acaso» innecesarios te sitúa de forma natural cerca de los 4 kilos base sin sacrificar confort ni seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta llevar hornillo y cazo para un vivac de una sola noche?",
+      "answer": "No es obligatorio y ahorrarás cerca de 400 gramos si optas por cena fría y desayuno de barritas, frutos secos o fruta deshidratada. Si te apetece algo caliente por la mañana, un hornillo compacto con cartucho de 100 g y taza de titanio añade unos 360 g totales."
+    },
+    {
+      "question": "¿Se pasa miedo o frío durmiendo sin tienda de campaña?",
+      "answer": "Es normal sentir algo de respeto la primera noche por los ruidos del viento o la fauna pequeña, así que conviene estrenarse cerca de un refugio o en compañía. El frío se evita fácilmente con una esterilla adecuada y un gorro; la sensación de amanecer viendo el cielo abierto compensa rápido los nervios iniciales."
+    },
+    {
+      "question": "¿Qué hago si aparece lluvia inesperada durante el vivac?",
+      "answer": "Si la previsión tiene cualquier duda de chubascos, añade un tarp ultraligero de silnylon (300–400 g) que puedas tensar con tus bastones de trekking en cinco minutos. Dormir solo con funda de vivac bajo lluvia fuerte resulta agobiante por la condensación interior y la entrada de agua por la cara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

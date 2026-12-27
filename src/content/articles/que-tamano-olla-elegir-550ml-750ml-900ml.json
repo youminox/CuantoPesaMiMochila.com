@@ -1,0 +1,200 @@
+{
+  "id": 202,
+  "slug": "que-tamano-olla-elegir-550ml-750ml-900ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Olla de 550 ml, 750 ml o 900 ml: Qué Tamaño Cabe con tu Gas",
+  "metaDescription": "Comparamos capacidad útil, gramos y qué ollas permiten guardar dentro la bombona de 100 g o 230 g junto al hornillo.",
+  "primaryKeyword": "que tamano olla trekking elegir 550ml 750ml 900ml",
+  "secondaryKeywords": [
+    "que tamano olla trekking elegir 550ml 750ml 900ml",
+    "que tamano olla trekking elegir 550ml 750ml 900ml senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que tamano olla trekking elegir 550ml 750ml 900ml\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Toaks Titanium 750ml Pot",
+    "Toaks Light Titanium 550ml Pot"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "72 g – 125 g (titanio con tapa)",
+    "idealCapacityOrRange": "550 ml (1 pers. solo hervir) / 750 ml (estándar) / 900 ml (cocinar o 2 pers.)",
+    "recommendedFor": "Optimizar volumen interior guardando gas y hornillo dentro",
+    "weightRuleTip": "Un cartucho de gas de 100 g mide 90 mm de diámetro; la olla debe tener >= 95 mm interiores",
+    "keyAlert": "La capacidad anunciada se mide hasta el borde: la capacidad útil sin derramar es un 15–20% menor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1322,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La olla de 750 ml es el tamaño más equilibrado para senderismo en solitario porque pesa unos 103 g en titanio y permite guardar dentro una bombona de gas de 100 g junto a un hornillo compacto. Elige 550 ml si solo hierves agua para café y liofilizados, y sube a 900 ml si cocinas pasta o compartes comidas en pareja.",
+  "comparisonTable": {
+    "caption": "Capacidad útil real, peso en titanio y compatibilidad con cartuchos de gas",
+    "headers": [
+      "Capacidad Nominal",
+      "Capacidad Útil Real",
+      "Peso Titanio (con tapa)",
+      "Cartucho Gas que Cabe Dentro",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "550 ml",
+        "420 – 450 ml",
+        "72 g – 80 g",
+        "100 g (tapa cierra justa o con hornillo mini aparte)",
+        "1 persona · Solo hervir agua para liofilizados y té"
+      ],
+      [
+        "750 ml",
+        "580 – 620 ml",
+        "98 g – 110 g",
+        "100 g + hornillo plegable (ej. BRS-3000T) + mini Bic",
+        "1 persona · Todoterreno para hervir, sopas y avena"
+      ],
+      [
+        "900 ml (diámetro ancho)",
+        "720 – 760 ml",
+        "115 g – 130 g",
+        "230 g (si tiene >= 115 mm de diámetro) o 100 g holgado",
+        "1–2 personas · Cocinar pasta, arroz o derretir nieve"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Toaks Titanium 750ml Pot",
+      "badge": "Estándar de Oro 1 Persona",
+      "bestFor": "Guardar bombona de 100 g + hornillo dentro sin holguras",
+      "weightGrams": "103 g",
+      "capacityOrSpec": "750 ml · Diámetro interior 95 mm x 110 mm alto",
+      "materialOrTech": "Titanio grado 1 de 0,4 mm sin recubrimiento",
+      "priceRange": "32–38 €/$",
+      "keySpecs": [
+        "Peso total de 103 g (86 g olla + 17 g tapa con pestaña bloqueable)",
+        "Marcas grabadas en ml y oz en el interior",
+        "Asas plegables recubiertas o desnudas para fuego directo",
+        "Funda de malla naranja incluida (14 g)"
+      ],
+      "pros": [
+        "Aloja un cartucho de 100 g y un BRS-3000T cerrando la tapa al ras",
+        "Tamaño cómodo para comer directo de la olla sin quemarse",
+        "Muy fácil de limpiar al tener base redondeada"
+      ],
+      "cons": [
+        "El titanio fino concentra el calor en el centro si cocinas con poco líquido",
+        "Demasiado estrecha para guardar una bombona grande de 230 g"
+      ],
+      "analysis": "La Toaks de 750 ml se ha convertido en la medida universal del trekking ligero por pura geometría: su diámetro interior de 95 mm coincide al milímetro con los cartuchos estándar de 100 gramos (90 mm), dejando arriba el espacio exacto para encajar un hornillo plegable tipo BRS-3000T, un paño fino anti-ruido y un mechero pequeño. A diferencia de los modelos de 550 ml, esos 200 ml extra te permiten preparar un sobre liofilizado grande más un café sin tener que hacer dos tandas de ebullición.",
+      "queryES": "Toaks Titanium 750ml olla",
+      "queryUS": "Toaks Titanium 750ml Pot"
+    },
+    {
+      "name": "Toaks Light Titanium 550ml Pot",
+      "badge": "Mínimo Peso y Volumen",
+      "bestFor": "Salidas rápidas de 1–2 días solo hirviendo agua",
+      "weightGrams": "72 g",
+      "capacityOrSpec": "550 ml · Pared ultrafina de 0,3 mm",
+      "materialOrTech": "Titanio ligero grado 1",
+      "priceRange": "28–34 €/$",
+      "keySpecs": [
+        "Solo 72 gramos combinando olla y tapa",
+        "Cabe una bombona de 100 g en su interior (sin hornillo encima)",
+        "Ideal como taza grande única para desayuno y cena"
+      ],
+      "pros": [
+        "Ahorra unos 30 gramos y reduce altura en mochilas pequeñas de 20–30L",
+        "Calienta 350 ml de agua en apenas dos minutos"
+      ],
+      "cons": [
+        "Pared de 0,3 mm menos tolerante a golpes fuertes sin algo dentro",
+        "Si hierves 450 ml a borbotones, el agua rebosa por el borde"
+      ],
+      "analysis": "Si tu menú en montaña consiste exclusivamente en hidratar bolsas liofilizadas, purés instantáneos y café soluble, la versión Light de 550 ml recorta 31 gramos respecto a la de 750 ml. Funciona como olla y taza única. El único compromiso de volumen es que la bombona de 100 g entra dentro, pero la tapa apenas deja margen para guardar el hornillo encima salvo modelos minúsculos de alcohol.",
+      "queryES": "Toaks Light Titanium 550ml olla",
+      "queryUS": "Toaks Light Titanium 550ml Pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-nominal-vs-capacidad-util",
+      "heading": "Capacidad nominal vs. capacidad útil: por qué no puedes llenar hasta arriba",
+      "level": 2,
+      "paragraphs": [
+        "Todos los fabricantes miden el volumen de sus ollas hasta el mismo borde superior. En la práctica, nadie hierve agua al ras porque al entrar en ebullición burbujea y apaga el hornillo o derrama líquido sobre tus manos al retirar la olla.",
+        "Calcula siempre un margen de seguridad del 15 al 20%. Una olla de 550 ml hierve con comodidad unos 400–430 ml; una de 750 ml maneja sin derrames 600 ml; y una de 900 ml te da 750 ml útiles reales, suficientes para dos sobres pequeños o pasta con salsa."
+      ],
+      "callout": {
+        "label": "Truco del paño anti-tintineo",
+        "text": "Coloca un trozo de bayeta de microfibra fina (6 g) entre la bombona y la pared de la olla para evitar ruidos metálicos al caminar y proteger el titanio."
+      }
+    },
+    {
+      "id": "medidas-de-bombonas-y-anidamiento",
+      "heading": "Qué bombona cabe en cada olla: guía de diámetros exactos",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar espacio en la mochila depende de anidar (guardar unas piezas dentro de otras) el sistema de cocina. Los cartuchos roscados de gas siguen dos estándares de diámetro prácticamente universales: el de 100/110 gramos mide 90 mm de ancho por 68 mm de alto, mientras que el de 230 gramos alcanza los 110 mm de ancho por 90 mm de alto.",
+        "Por tanto, para que un cartucho de 100 g entre sin atascarse necesitas al menos 94–95 mm de diámetro interior en la olla. Si tu prioridad es usar cartuchos de 230 g en travesías de una semana o en pareja, busca una olla de 900 ml o 1.100 ml con formato ancho (115 mm de diámetro), ya que las de 900 ml altas y estrechas tampoco lo admiten."
+      ],
+      "bullets": [
+        "Olla 550 ml (95 x 80 mm): cabe bombona de 100 g; el hornillo suele ir fuera o en bolsa aparte.",
+        "Olla 750 ml (95 x 110 mm): cabe bombona de 100 g + hornillo compacto + mechero mini.",
+        "Olla 900 ml ancha (115 x 92 mm): cabe bombona de 230 g + hornillo plegable."
+      ]
+    },
+    {
+      "id": "cocinar-dentro-vs-solo-hervir-agua",
+      "heading": "Solo hervir agua vs. cocinar dentro de la olla",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro influye tanto como los mililitros totales. Las ollas altas y estrechas (estilo taza de 550 ml o 750 ml) aprovechan muy bien el calor de hornillos pequeños de llama concentrada como el BRS-3000T y caben en bolsillos laterales de mochila.",
+        "Sin embargo, si te gusta hervir pasta, preparar arroz o cocinar sopas espesas directamente en el metal, una olla de 900 ml más ancha y baja reparte mejor la llama, facilita remover con la cuchara sin quemarte los nudillos y reduce el riesgo de que la comida se pegue al fondo."
+      ]
+    },
+    {
+      "id": "por-que-900ml-para-dos-personas-o-invierno",
+      "heading": "Cuándo compensa dar el salto a los 900 ml",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de 750 ml a 900 ml apenas suma entre 15 y 25 gramos en báscula. Si caminas en pareja y compartís un único sistema de cocina para ahorrar peso conjunto, esos 900 ml permiten hervir de una sola vez el agua de dos cenas liofilizadas o dos tazones grandes de desayuno, ahorrando tiempo y gas frente a hacer dos tandas.",
+        "También es el punto de partida mínimo si en invierno necesitas derretir nieve para conseguir agua, ya que la nieve ocupa muchísimo volumen antes de licuarse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para acertar con tu olla",
+    "paragraphs": [
+      "Si caminas solo con comida deshidratada o liofilizada y quieres simplicidad absoluta, compra una de 750 ml: te ahorra tener que llevar bolsa aparte para el hornillo porque todo queda protegido dentro.",
+      "Baja a 550 ml únicamente si optimizas gramos al extremo con comidas pequeñas o usas hornillo de alcohol mini, y sube a 900 ml formato ancho si cocinas ingredientes frescos, compartes equipo o usas cartuchos de 230 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un hornillo PocketRocket 2 dentro de una olla de 750 ml con el gas?",
+      "answer": "Sí, pero muy justo: con el cartucho de 100 g en la base, el MSR PocketRocket 2 (sin su estuche rígido de plástico, envuelto en un pañuelo) permite cerrar la tapa casi por completo, aunque queda unos milímetros levantada si no la sujetas con la goma o bolsa de malla."
+    },
+    {
+      "question": "¿Puedo usar una olla de titanio de 750 ml directamente sobre brasas de fuego?",
+      "answer": "Sí, siempre que no tenga recubrimiento antiadherente ni piezas de silicona en las asas. El titanio puro resiste temperaturas muy altas sin deformarse, aunque la llama de leña dejará una capa de hollín negro en el exterior."
+    },
+    {
+      "question": "¿Es mejor titanio o aluminio anodizado para hervir agua?",
+      "answer": "El titanio es más ligero y resistente a golpes para ollas de hasta 900 ml dedicadas a hervir agua. El aluminio anodizado pesa ligeramente más, pero reparte mejor el calor si vas a cocinar guisos o pasta sin que se peguen al centro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

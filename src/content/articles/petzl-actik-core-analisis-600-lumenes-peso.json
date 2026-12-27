@@ -1,0 +1,246 @@
+{
+  "id": 30,
+  "slug": "petzl-actik-core-analisis-600-lumenes-peso",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "Petzl Actik Core (88 g · 600 lm): Análisis Híbrido USB",
+  "metaDescription": "El frontal más polivalente de montaña: analizamos batería recargable Core + compatibilidad AAA, luz roja y comparativa con Black Diamond Spot 400.",
+  "primaryKeyword": "petzl actik core analisis",
+  "secondaryKeywords": [
+    "petzl actik core analisis",
+    "petzl actik core analisis amazon",
+    "Petzl Actik Core peso",
+    "comparativa bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para petzl actik core analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Petzl Actik Core",
+    "Black Diamond Spot 400-R",
+    "Petzl Tikka Core"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "88 g con batería Core incluida",
+    "idealCapacityOrRange": "600 lm máx · Hasta 100 h en modo bajo",
+    "recommendedFor": "Trekking, trail y vivac de montaña",
+    "weightRuleTip": "Lleva 3 pilas AAA de litio (34 g) como respaldo de emergencia",
+    "keyAlert": "Usa el modo bloqueo físico al guardarlo en la mochila"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1826,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Petzl Actik Core pesa exactamente 88 gramos con su batería recargable USB incluida y entrega hasta 600 lúmenes con haz mixto. Su gran ventaja frente a competidores es el sistema Hybrid Concept, que permite usar la batería Core de 1250 mAh o tres pilas AAA convencionales en caso de emergencia sin adaptadores.",
+  "comparisonTable": {
+    "caption": "Comparativa de frontales híbridos de montaña: Petzl Actik Core vs Spot 400-R y Tikka Core",
+    "headers": [
+      "Modelo / Parámetro",
+      "Peso Real",
+      "Potencia / Autonomía",
+      "Alimentación / Protección",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Petzl Actik Core",
+        "88 g",
+        "600 lm · 2 h máx / 100 h mín",
+        "Batería Core USB + 3x AAA · IPX4",
+        "Trekking polivalente y trail nocturno"
+      ],
+      [
+        "Black Diamond Spot 400-R",
+        "73 g",
+        "400 lm · 4 h máx / 225 h mín",
+        "Batería integrada 1500 mAh · IP67",
+        "Zonas de lluvia intensa y barranquismo"
+      ],
+      [
+        "Petzl Tikka Core",
+        "84 g",
+        "450 lm · 2 h máx / 110 h mín",
+        "Batería Core USB + 3x AAA · IPX4",
+        "Campamento, refugios y sendero fácil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Petzl Actik Core",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Senderismo de varios días, aproximaciones y trail",
+      "weightGrams": "88 g (batería incluida)",
+      "capacityOrSpec": "600 lm · Alcance 115 m · Luz blanca y roja",
+      "materialOrTech": "Hybrid Concept (Core 1250 mAh + AAA) · IPX4",
+      "priceRange": "58–75 €/$",
+      "keySpecs": [
+        "Haz luminoso mixto (amplio + focalizado) para progresar rápido",
+        "3 niveles de luz blanca (7, 100 y 600 lm) + luz roja fija/estroboscópica",
+        "Cinta elástica reflectante lavable con indicador fosforescente",
+        "Incluye funda ultraligera que convierte el frontal en lámpara de tienda"
+      ],
+      "pros": [
+        "Sistema híbrido real: nunca te quedas tirado si se agota el USB",
+        "Un solo botón intuitivo que evita perderse entre menús complejos",
+        "Equilibrio excelente entre 88 g de peso y 600 lm de potencia"
+      ],
+      "cons": [
+        "Resistencia IPX4 (salpicaduras/lluvia) inferior al IP67 sumergible de Black Diamond",
+        "La batería Core tarda unas 3 horas en cargarse por completo"
+      ],
+      "analysis": "El Petzl Actik Core se ha consolidado como el estándar de oro entre los frontales de montaña de peso contenido. En báscula marca 88 gramos con su batería recargable Core de 1250 mAh instalada, un peso muy razonable considerando que ofrece un techo de 600 lúmenes con haz mixto. A diferencia de otros frontales que solo inundan de luz los pies, su doble óptica combina un haz amplio para leer el terreno cercano y otro focalizado que alcanza hasta 115 metros, muy útil para buscar hitos de piedra o marcas de GR de madrugada. Su mayor argumento de venta es la tecnología Hybrid Concept: puedes recargarlo con tu powerbank por USB en travesías largas o insertar tres pilas AAA de litio en segundos si te quedas sin batería en mitad de una cresta. Además, la bolsa de transporte translúcida incluida actúa como difusor para colgarlo del techo de la tienda de campaña y tener luz ambiente cálida.",
+      "queryES": "petzl actik core 600",
+      "queryUS": "petzl actik core headlamp"
+    },
+    {
+      "name": "Black Diamond Spot 400-R",
+      "badge": "Más Resistente al Agua",
+      "bestFor": "Climas muy húmedos y usuarios que buscan menor peso",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "400 lm · Alcance 100 m · Luz roja/blanca",
+      "materialOrTech": "Batería Li-Ion integrada 1500 mAh · IP67",
+      "priceRange": "55–68 €/$",
+      "keySpecs": [
+        "Certificación IP67 sumergible hasta 1 metro durante 30 minutos",
+        "Tecnología PowerTap lateral para pasar a máxima potencia al instante",
+        "15 gramos más ligero y perfil más compacto sobre la frente",
+        "Regulación continua de intensidad manteniendo pulsado"
+      ],
+      "pros": [
+        "Estanqueidad total IP67 superior bajo tormentas severas",
+        "Batería de 1500 mAh con algo más de autonomía en modo medio"
+      ],
+      "cons": [
+        "Batería fija integrada: si se agota, no admite pilas AAA de respaldo",
+        "Interfaz de dos botones algo más lenta de memorizar con guantes"
+      ],
+      "analysis": "El Black Diamond Spot 400-R es el rival directo del Actik Core y le gana la partida en dos aspectos técnicos: pesa 15 gramos menos (73 g frente a 88 g) y presume de sellado IP67 completamente impermeable, frente al IPX4 de Petzl. Su batería interna de 1500 mAh también entrega mayor capacidad. Sin embargo, renuncia a la versatilidad de poder meter pilas AAA de emergencia en un refugio o tienda de pueblo, y su manejo táctil PowerTap a veces se activa sin querer al rozar la capucha de la chaqueta impermeable.",
+      "queryES": "black diamond spot 400 r",
+      "queryUS": "black diamond spot 400-r headlamp"
+    },
+    {
+      "name": "Petzl Tikka Core",
+      "badge": "Opción Campamento",
+      "bestFor": "Camino de Santiago, refugios y senderismo nocturno tranquilo",
+      "weightGrams": "84 g",
+      "capacityOrSpec": "450 lm · Haz amplio homogéneo",
+      "materialOrTech": "Hybrid Concept (Core + AAA) · IPX4",
+      "priceRange": "48–60 €/$",
+      "keySpecs": [
+        "Comparte la misma batería Core y sistema híbrido",
+        "450 lúmenes con haz ancho ideal para caminar o cocinar",
+        "4 gramos más ligero y unos 10–15 € más económico",
+        "Reflector fosforescente para localizarlo a oscuras"
+      ],
+      "pros": [
+        "Misma simplicidad de uso y fiabilidad que el Actik Core",
+        "Suficiente para el 90 % de rutas de senderismo estándar"
+      ],
+      "cons": [
+        "Menor alcance frontal al carecer de haz mixto focalizado",
+        "Solo 150 lm menos por poca diferencia de precio"
+      ],
+      "analysis": "El Petzl Tikka Core es prácticamente el hermano gemelo del Actik Core, pero orientado a un uso más estático o por pistas anchas. Pesa 84 gramos y ofrece 450 lúmenes en un haz completamente abierto. Si solo vas a usarlo para leer en el albergue, montar la tienda al anochecer o caminar por pistas forestales, cumple sin problemas. No obstante, por apenas 10 euros de diferencia, el haz mixto y los 600 lúmenes del Actik Core dan mucha más seguridad cuando te sorprende la noche en senderos técnicos.",
+      "queryES": "petzl tikka core",
+      "queryUS": "petzl tikka core headlamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-peso-real-actik-core",
+      "heading": "Construcción, sistema Hybrid Concept y peso real del Petzl Actik Core",
+      "level": 2,
+      "paragraphs": [
+        "Al sostener el Petzl Actik Core llama la atención su ligereza compacta: 88 gramos exactos en báscula con la batería recargable Core ya montada. Si decides usarlo con tres pilas alcalinas AAA, el peso sube ligeramente hasta unos 98 gramos, mientras que con tres pilas AAA de litio (como las Energizer Ultimate) se mantiene en torno a 84 gramos y gana resistencia frente a temperaturas bajo cero.",
+        "La carcasa gira con varios clics firmes hacia abajo para dirigir el haz hacia tus pies o hacia el hornillo sin deslumbrar a tus compañeros. Un detalle muy práctico es el reflector fosforescente que rodea los LED: tras apagarlo, brilla suavemente durante horas para que lo encuentres a tientas dentro de la tienda. La cinta elástica es desmontable, lavable y lleva bandas reflectantes traseras para mayor seguridad si caminas por arcenes al amanecer."
+      ],
+      "bullets": [
+        "Peso verificado: 88 g con batería Core (1250 mAh / 3.6 V)",
+        "Compatibilidad directa con 3 pilas AAA alcalinas, Ni-MH o de litio",
+        "Indicador LED de carga integrado al encender y apagar"
+      ],
+      "callout": {
+        "label": "Truco de autonomía en invierno",
+        "text": "Las baterías de ion-litio pierden rendimiento bajo 0 °C; si duermes en alta montaña, saca la batería Core y guárdala dentro de un calcetín en el fondo de tu saco de dormir."
+      }
+    },
+    {
+      "id": "comportamiento-ruta-modos-luz",
+      "heading": "Comportamiento en ruta: 600 lúmenes reales, haz mixto y luz roja",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica nocturna, rara vez caminarás al máximo de 600 lúmenes porque el modo estándar de 100 lúmenes (que ofrece hasta 10 horas de autonomía) basta para progresar con seguridad por la mayoría de senderos. El modo de 600 lúmenes (2 horas de duración con regulación progresiva) se reserva para descensos técnicos, búsqueda de mojones en pedreras o tramos de trail running rápido donde necesitas anticipar obstáculos a 80 o 100 metros.",
+        "El botón único superior funciona con una lógica impecable incluso con guantes gruesos: un clic enciende en modo económico (7 lm, ideal para no cegarte al mirar el mapa o buscar algo en la mochila), el segundo pasa a 100 lm y el tercero a 600 lm. Manteniendo pulsado dos segundos cambias a luz roja fija (perfecta para no molestar en refugios compartidos ni atraer insectos) o roja intermitente de señalización."
+      ],
+      "bullets": [
+        "Modo Max Burn Time (7 lm): hasta 100 horas de uso continuo",
+        "Modo Standard (100 lm): 10 horas de autonomía equilibrada",
+        "Modo Max Power (600 lm): 2 horas de potencia máxima"
+      ]
+    },
+    {
+      "id": "pros-contras-petzl-actik-core",
+      "heading": "Ventajas y puntos débiles del Petzl Actik Core frente a la competencia",
+      "level": 2,
+      "paragraphs": [
+        "Lo que diferencia al Actik Core de docenas de frontales baratos de Amazon que prometen 2000 lúmenes ficticios es la calidad constante de su óptica y la fiabilidad de la curva de descarga. Incluso cuando la batería está llegando al final, Petzl incluye un modo de reserva automático que mantiene 20 horas adicionales de luz mínima de emergencia para que nunca te quedes a oscuras de golpe.",
+        "Sus únicos puntos mejorables son dos: primero, la certificación IPX4 protege contra lluvia y salpicaduras desde cualquier ángulo, pero no permite sumergirlo como el IP67 de Black Diamond. Segundo, la generación actual todavía utiliza un puerto Micro-USB directamente en la propia batería Core en lugar de USB-C en la carcasa (aunque en versiones recientes la batería Core incorpora ya USB-C según lote, conviene revisar la ficha del vendedor)."
+      ],
+      "bullets": [
+        "A favor: versatilidad híbrida, luz uniforme sin halos molestos y 5 años de garantía",
+        "En contra: protección IPX4 frente al IP67 de rivales y precio superior a frontales básicos"
+      ]
+    },
+    {
+      "id": "para-quien-conviene-actik-core",
+      "heading": "Para quién sí y para quién no conviene el Petzl Actik Core",
+      "level": 2,
+      "paragraphs": [
+        "El Petzl Actik Core es la recomendación segura si buscas un único frontal para todo: rutas de varios días, ascensiones alpinas antes del amanecer, carreras por montaña de media distancia y noches en refugio. Su equilibrio entre 88 gramos, potencia real y respaldo con pilas AAA lo hace prácticamente invencible en polivalencia.",
+        "Por el contrario, si solo buscas una luz diminuta de emergencia para llevar siempre en el botiquín y nunca planeas caminar de noche, un Petzl Bindi (35 g) o un Nitecore NU25 UL (45 g) te ahorrarán la mitad del peso. Tampoco es el ideal si practicas espeleología o barranquismo acuático donde necesites estanqueidad IP68."
+      ],
+      "bullets": [
+        "Sí conviene: trekking 3 estaciones, alpinismo ligero, trail y Camino de Santiago",
+        "No conviene: kit minimalista de pura emergencia o deportes acuáticos con inmersión"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un frontal de montaña",
+    "paragraphs": [
+      "Al comparar frontales en Amazon, desconfía siempre de las cifras astronómicas de lúmenes sin marca reconocida detrás: un frontal de 600 lúmenes reales bien enfocados como el Petzl Actik Core ilumina el doble y gasta la mitad de batería que un modelo genérico que anuncia 5000 lúmenes.",
+      "Evalúa si prefieres batería intercambiable o integrada. En rutas de más de tres días lejos de enchufes, poder llevar una segunda batería Core (23 g) o tres pilas AAA de litio te da una tranquilidad que un frontal sellado sin pilas nunca podrá igualar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa el Petzl Actik Core con pilas AAA en lugar de la batería Core?",
+      "answer": "Con la batería Core pesa 88 gramos. Si colocas tres pilas AAA alcalinas convencionales sube a unos 98 gramos, mientras que con tres pilas AAA de litio ligeras baja hasta aproximadamente 84 gramos y resiste mejor el frío intenso."
+    },
+    {
+      "question": "¿Se puede cargar la batería Core directamente en el frontal sin sacarla?",
+      "answer": "No, para recargar la batería Core debes abrir la tapa trasera del frontal, extraer la batería y conectar el cable USB directamente al puerto integrado en la propia batería. Esto permite cargar una batería en tu powerbank mientras sigues usando el frontal con pilas AAA."
+    },
+    {
+      "question": "¿Cómo se bloquea el Petzl Actik Core para que no se encienda en la mochila?",
+      "answer": "Mantén pulsado el botón superior durante unos 4 segundos hasta que la luz roja parpadee brevemente. Para desbloquearlo, vuelve a mantener pulsado 4 segundos o haz cuatro clics rápidos."
+    },
+    {
+      "question": "¿Cuál es mejor: Petzl Actik Core o Black Diamond Spot 400-R?",
+      "answer": "El Petzl Actik Core gana en potencia máxima (600 lm frente a 400 lm), facilidad de uso con un botón y compatibilidad híbrida con pilas AAA. El Spot 400-R gana en ligereza (73 g frente a 88 g) e impermeabilidad sumergible IP67."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

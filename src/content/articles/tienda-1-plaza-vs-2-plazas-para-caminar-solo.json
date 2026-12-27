@@ -1,0 +1,211 @@
+{
+  "id": 147,
+  "slug": "tienda-1-plaza-vs-2-plazas-para-caminar-solo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Tienda de 1 Plaza vs 2 Plazas Caminando Solo: ¿Compensa el Peso?",
+  "metaDescription": "Cuándo merece la pena cargar 250–350 g extra para meter tu mochila dentro y moverte cómodo en días de lluvia continua.",
+  "primaryKeyword": "tienda 1 plaza vs 2 plazas para una persona",
+  "secondaryKeywords": [
+    "tienda 1 plaza vs 2 plazas para una persona",
+    "tienda 1 plaza vs 2 plazas para una persona senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"tienda 1 plaza vs 2 plazas para una persona\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "850 g – 1.25 kg (1P) vs 1.15 kg – 1.65 kg (2P)",
+    "idealCapacityOrRange": "Ancho interior: 70–90 cm (1P) vs 115–135 cm (2P)",
+    "recommendedFor": "Senderismo en solitario, vivac en montaña y largas travesías",
+    "weightRuleTip": "La diferencia real suele ser de 220 g a 350 g en modelos equivalentes",
+    "keyAlert": "En tiendas de 1 plaza estrechas (70–75 cm), tocar las paredes húmedas por condensación moja el saco de plumón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1543,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir una tienda de 2 plazas para caminar solo añade entre 220 y 350 gramos reales respecto al mismo modelo de 1 plaza, pero ofrece entre 40 y 55 cm extra de ancho. Compensa claramente en climas lluviosos, travesías largas o para personas de más de 1.80 m que quieren guardar la mochila dentro.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica: tienda de 1 plaza frente a 2 plazas para senderismo en solitario",
+    "headers": [
+      "Parámetro",
+      "Tienda 1 Plaza (1P)",
+      "Tienda 2 Plazas (2P)",
+      "Impacto Real en Ruta"
+    ],
+    "rows": [
+      [
+        "Peso completo típico (ultralight)",
+        "850 g – 1,250 g",
+        "1,100 g – 1,600 g",
+        "+220 g a +350 g en modelos equivalentes"
+      ],
+      [
+        "Ancho interior del suelo",
+        "70 cm – 90 cm",
+        "115 cm – 135 cm",
+        "En 2P cabe esterilla ancha (64 cm) + mochila al lado"
+      ],
+      [
+        "Volumen plegado",
+        "~38 x 12 cm",
+        "~42 x 14 cm",
+        "Diferencia mínima en mochilas de 40–55 L"
+      ],
+      [
+        "Huella en suelo (parcela)",
+        "Muy compacta",
+        "Requiere repisa más ancha",
+        "1P se monta mejor en vivacs estrechos de cresta"
+      ],
+      [
+        "Gestión de condensación",
+        "Mayor riesgo de roce",
+        "Amplio margen lateral",
+        "Menor riesgo de mojar el saco en noches húmedas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 2 (Nylon 20D)",
+      "badge": "Equilibrio Peso-Espacio",
+      "bestFor": "Senderistas en solitario que quieren espacio interior real por menos de 1.5 kg sin gastar 400 €",
+      "weightGrams": "1,400 g (solo tienda, varillas y doble techo)",
+      "capacityOrSpec": "210 x 125 cm interior · 100 cm alto",
+      "materialOrTech": "Nylon 20D siliconado · Impermeabilidad 4,000 mm · Varillas 7001",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Peso mínimo en ruta: ~1,400 g (1,730 g con piquetas y footprint)",
+        "Ancho interior de 125 cm (sobra medio metro junto a una esterilla estándar)",
+        "Estructura semiautoportante con entrada frontal y vestíbulo de 60 cm",
+        "Costuras termoselladas y faldón de ventilación trasera"
+      ],
+      "pros": [
+        "Permite guardar mochila, botas y electrónica dentro del habitáculo seco",
+        "Apenas pesa 260 g más que la versión Cloud Up 1",
+        "Resiste viento moderado si se tensan bien los vientos laterales"
+      ],
+      "cons": [
+        "Entrada frontal menos cómoda que las tiendas de puerta lateral",
+        "La altura en los pies baja rápido, exigiendo centrar bien el saco"
+      ],
+      "analysis": "La Naturehike Cloud Up 2 en tejido 20D ejemplifica por qué tantos caminantes en solitario descartan la versión de una plaza. Mientras la Cloud Up 1 ronda los 1,140 g (sin footprint) con un ancho de apenas 90 cm en cabeza que se estrecha a 75 cm en pies, la Cloud Up 2 aporta 125 cm continuos por unos 260 gramos extra. En una jornada con lluvia continua, poder cambiarte sentado, organizar la mochila seca a tu lado y evitar que los hombros rocen la tela húmeda por condensación transforma por completo la recuperación nocturna.",
+      "queryES": "naturehike cloud up 2 20d",
+      "queryUS": "naturehike cloud up 2 20d"
+    },
+    {
+      "name": "Naturehike Cloud Up 1 (Nylon 20D)",
+      "badge": "Compacta para Vivac Estrecho",
+      "bestFor": "Quienes acampan en crestas rocosas con poco espacio plano o buscan bajar cada gramo",
+      "weightGrams": "1,140 g (solo tienda, varillas y doble techo)",
+      "capacityOrSpec": "210 x 90 cm interior · 100 cm alto",
+      "materialOrTech": "Nylon 20D siliconado · Impermeabilidad 4,000 mm · Varillas 7001",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Peso mínimo en ruta: ~1,140 g (1,450 g completa con suelo adicional)",
+        "Huella estrecha ideal para pequeñas terrazas de alta montaña",
+        "Vestíbulo frontal suficiente para botas y mochila cubierta",
+        "Montaje rápido con una sola varilla en Y"
+      ],
+      "pros": [
+        "Ahorra ~260 g y ocupa menos espacio al empaquetar en mochilas de 35–40 L",
+        "Se instala fácilmente en claros pequeños entre piedras o pinos",
+        "Algo más cálida en noches frías al haber menor volumen de aire interior"
+      ],
+      "cons": [
+        "La mochila debe quedarse fuera en el vestíbulo",
+        "Sensación claustrofóbica si toca pasar 14 horas dentro por temporal"
+      ],
+      "analysis": "La Cloud Up 1 mantiene su sentido para un perfil muy concreto: salidas rápidas de fin de semana con buen tiempo o travesías de alta montaña donde encontrar dos metros cuadrados planos sin rocas es un reto. Sus 1,140 gramos reales permiten llevarla en mochilas compactas de 38 litros sin desequilibrar la carga, y al tener menos volumen interior retiene algo mejor el calor corporal en noches frías. Sin embargo, si mides más de 1.82 m o usas esterillas anchas de 64 cm, notarás de inmediato que el margen lateral es justo.",
+      "queryES": "naturehike cloud up 1 20d",
+      "queryUS": "naturehike cloud up 1 20d"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-de-peso-y-volumen",
+      "heading": "La diferencia real de peso y volumen: ¿cuánto suman esos 250 gramos?",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar dos versiones del mismo modelo de tienda (como la Cloud Up 1 frente a la 2, la MSR Hubba NX frente a la Hubba Hubba NX, o la Big Agnes Copper Spur 1P frente a la 2P), el incremento real en báscula oscila casi siempre entre 220 y 350 gramos. Ese peso equivale a un tercio de litro de agua o a una batería externa pequeña.",
+        "En volumen empaquetado la diferencia también es discreta: el diámetro del saco de compresión aumenta apenas 2 centímetros y las varillas suelen tener exactamente la misma longitud plegada (entre 38 y 45 cm). Por tanto, rara vez necesitarás cambiar de mochila por pasar de una tienda de 1 plaza a una de 2 plazas."
+      ],
+      "bullets": [
+        "Diferencia en modelos ultraligeros de gama alta: 180 g a 260 g.",
+        "Diferencia en tiendas autoportantes de gama media (20D): 250 g a 350 g.",
+        "Diferencia si además usas footprint (suelo protector): añade otros 50–80 g en la versión 2P."
+      ]
+    },
+    {
+      "id": "cuando-compensa-cargar-con-una-tienda-de-2-plazas",
+      "heading": "Cuándo compensa cargar 300 g extra por una tienda de 2 plazas",
+      "level": 2,
+      "paragraphs": [
+        "El argumento decisivo a favor de la tienda de 2 plazas no es el lujo, sino la gestión del equipo y la humedad cuando el tiempo empeora. En una tienda de 1 plaza de 75 a 85 cm de ancho, la esterilla ocupa casi todo el suelo y obliga a dejar la mochila en el ábside exterior, expuesta a salpicaduras, barro o babosas durante la noche.",
+        "Con 120 a 130 cm de ancho en una 2P puedes meter la mochila abierta junto a ti, mantener secos la electrónica y el saco si hay condensación en las paredes, y sentarte erguido para cocinar en el vestíbulo o cambiarte de ropa sin golpear el techo húmedo. Además, te deja la puerta abierta a compartir ruta puntualmente con otra persona sin comprar una segunda tienda."
+      ],
+      "callout": {
+        "label": "Consejo de campo",
+        "text": "Si usas esterilla ancha (Wide, 63–64 cm) o mides más de 1.80 m, una tienda 1P estándar te dejará apenas 10 cm libres a cada lado; en esas medidas la 2P es casi obligatoria."
+      }
+    },
+    {
+      "id": "cuando-elegir-una-tienda-de-1-plaza-sin-arrepentirse",
+      "heading": "Cuándo elegir una tienda de 1 plaza sin arrepentirte",
+      "level": 2,
+      "paragraphs": [
+        "La tienda de 1 plaza sigue siendo superior en tres escenarios concretos. El primero es el terreno técnico de alta montaña, como travesías alpinas o crestas donde apenas hay repisas estrechas de hierba entre bloques de granito; allí una huella de 90 cm cabe donde una de 130 cm no entra.",
+        "El segundo escenario es el ahorro estricto de peso en travesías largas de verano (como el PCT o rutas secas de larga distancia), donde pasas diez horas caminando y solo entras a la tienda para dormir bajo un clima estable. El tercero es el viento lateral extremo: al presentar menos superficie de tela y un arco más corto, una 1P bien tensada suele ofrecer menos resistencia aerodinámica."
+      ]
+    },
+    {
+      "id": "el-factor-condensacion-y-doble-techo",
+      "heading": "El factor invisible: condensación en noches húmedas",
+      "level": 2,
+      "paragraphs": [
+        "Una persona exhala alrededor de medio litro de humedad durante la noche. En habitáculos muy estrechos y cerrados, el aire saturado condensa antes en la cara interna del doble techo y reduce la distancia entre esa capa húmeda y el tejido exterior de tu saco de dormir.",
+        "En una tienda de 2 plazas para una sola persona, el volumen de aire es mayor y la separación respecto a las paredes laterales evita que los codos o los pies del saco presionen la malla contra el doble techo mojado, preservando el poder aislante del plumón durante varias jornadas seguidas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir en 30 segundos según tu perfil de ruta",
+    "paragraphs": [
+      "Hazte dos preguntas directas antes de comprar: ¿qué porcentaje de tus salidas incluye previsión de lluvia o noches largas de más de 11 horas de oscuridad?, y ¿qué ancho tiene tu esterilla actual? Si caminas en climas atlánticos o húmedos, superas el 1.80 m o simplemente quieres tener todo tu equipo seco dentro del habitáculo, elige la versión de 2 plazas sin dudarlo: esos 250–350 g se olvidan en cuanto llueve.",
+      "Si en cambio caminas por alta montaña seca en verano, buscas rebajar tu peso base por debajo de 5 kilos o ya tienes una 2P pesada y quieres una opción mínima para escapadas rápidas en solitario, la tienda de 1 plaza cumplirá con creces."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una tienda de 2 plazas pasa frío respecto a una de 1 plaza?",
+      "answer": "La diferencia térmica es mínima en tiendas tres estaciones con mucha malla interior, ya que el calor depende principalmente del saco de dormir y del Valor R de la esterilla. Solo en invierno con tela interior cerrada se nota que un volumen menor se templa algo antes."
+    },
+    {
+      "question": "¿Cuánto peso extra supone una tienda de 2 plazas en trekking?",
+      "answer": "Comparando el mismo modelo en versión 1P y 2P (por ejemplo, Cloud Up, Mongar o Copper Spur), la diferencia suele ser de entre 220 y 350 gramos. En tiendas con bastones de trekking de una sola pared puede bajar incluso a 150 gramos."
+    },
+    {
+      "question": "¿Cabe realmente una mochila de 50 litros dentro de una tienda 1P?",
+      "answer": "En la inmensa mayoría de tiendas 1P (75–90 cm de ancho), una mochila de 50 litros llena no cabe al lado de la esterilla sin deformar la pared de malla. Tendrás que dejarla en el vestíbulo exterior protegida con su funda o una bolsa estanca."
+    },
+    {
+      "question": "¿Es más difícil montar una tienda 2P con viento fuerte?",
+      "answer": "No necesariamente si es autoportante y sigues el orden correcto (anclar primero las esquinas de barlovento). Sin embargo, al tener mayor superficie de tela, sí exige usar todos los vientos tensores si soplan rachas superiores a 45 km/h."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": 151,
+  "slug": "cuanto-pesa-agua-botella-pet-vs-nalgene-vs-tpu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Botella PET Reutilizable (35 g) vs Nalgene (177 g) vs TPU",
+  "metaDescription": "Por qué la comunidad ultralight usa botellas ligeras de rosca 28 mm compatibles con Sawyer y cuándo conviene una Nalgene rígida.",
+  "primaryKeyword": "peso botella pet smartwater vs nalgene vs soft flask",
+  "secondaryKeywords": [
+    "peso botella pet smartwater vs nalgene vs soft flask",
+    "peso botella pet smartwater vs nalgene vs soft flask senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"peso botella pet smartwater vs nalgene vs soft flask\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "32 g – 177 g (por envase de 1L)",
+    "idealCapacityOrRange": "1 L por botella · Rosca 28 mm / 42 mm / 63 mm",
+    "recommendedFor": "Trekking ultraligero, alta montaña invernal y trail",
+    "weightRuleTip": "Dos botellas PET de 1L ahorran hasta 280 g frente a dos Nalgene",
+    "keyAlert": "Nunca viertas agua hirviendo en botellas PET desechables; usa Nalgene o TPU térmico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1812,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una botella PET reutilizable de 1 litro pesa entre 32 y 38 gramos y encaja directamente en filtros de rosca estándar de 28 mm como el Sawyer Squeeze. Frente a una Nalgene rígida de 177 g, ahorrarás unos 140 g por envase; el TPU plegable ronda los 45–60 g pero destaca al vaciarse.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, rosca y resistencia térmica por envase de 1 litro",
+    "headers": [
+      "Tipo de Envase (1 L)",
+      "Peso Vacío Real",
+      "Rosca / Compatibilidad Filtro",
+      "Resistencia Agua Hirviendo",
+      "Mejor Escenario"
+    ],
+    "rows": [
+      [
+        "Botella PET (Smartwater / agua mineral)",
+        "32 – 38 g",
+        "28 mm (directa en Sawyer Squeeze/Mini)",
+        "No (se deforma > 60 °C)",
+        "Trekking 3 estaciones y larga distancia"
+      ],
+      [
+        "Botella blanda TPU (Hydrapak / Soft Flask)",
+        "45 – 65 g",
+        "28 mm o 42 mm (según modelo y filtro)",
+        "Hasta 60 °C (no hirviendo)",
+        "Chalecos, agua sucia y ahorro de volumen"
+      ],
+      [
+        "Nalgene Boca Ancha (Tritan)",
+        "177 g",
+        "63 mm (requiere adaptador o filtro grande)",
+        "Sí (hasta 100 °C sin problemas)",
+        "Invierno, bolsa de calor en saco y hielo"
+      ],
+      [
+        "Nalgene Boca Estrecha / Ultralite HDPE",
+        "106 g (HDPE) – 168 g",
+        "38 mm / 63 mm",
+        "Sí (hasta 100–120 °C en HDPE)",
+        "Campamento frío buscando algo menos de peso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nalgene Boca Ancha 1L Tritan",
+      "badge": "Estándar Indestructible",
+      "bestFor": "Alta montaña invernal, nieve y agua hirviendo",
+      "weightGrams": "177 g",
+      "capacityOrSpec": "1 litro · Boca 63 mm",
+      "materialOrTech": "Copolímero Tritan libre de BPA",
+      "priceRange": "14–19 €/$",
+      "keySpecs": [
+        "Peso real verificado de 177 g",
+        "Soporta temperaturas de -40 °C a +100 °C",
+        "Marcador de mililitros y onzas grabado en relieve",
+        "Boca ancha de 63 mm que admite cubitos y nieve"
+      ],
+      "pros": [
+        "Prácticamente irrompible ante caídas sobre roca",
+        "Sirve como bolsa de agua caliente dentro del saco en invierno",
+        "Fácil de limpiar a mano y sin retención de olores"
+      ],
+      "cons": [
+        "Pesa cinco veces más que una botella PET de 1 litro",
+        "Demasiado ancha para los bolsillos laterales estrechos de muchas mochilas"
+      ],
+      "analysis": "Aunque la Nalgene Boca Ancha de 1 litro parezca pesada frente a las opciones ultraligeras, sigue siendo insustituible cuando bajan las temperaturas. Su copolímero Tritan resiste caídas congeladas sobre granito y permite rellenarla con agua hirviendo antes de dormir para meterla dentro de un calcetín al fondo del saco de dormir, funcionando como radiador nocturno. Además, su boca de 63 mm facilita recoger nieve para derretir o verter bebidas isotónicas sin derramar polvo, aunque en rutas veraniegas de tres estaciones sus 177 gramos penalizan la báscula frente al PET.",
+      "queryES": "Nalgene boca ancha 1 litro tritan",
+      "queryUS": "Nalgene wide mouth 1 liter tritan"
+    },
+    {
+      "name": "HydraPak Seeker 2L (TPU Plegable)",
+      "badge": "Mejor Bolsa Plegable",
+      "bestFor": "Reserva de agua en campamento y filtrado por gravedad",
+      "weightGrams": "76 g",
+      "capacityOrSpec": "2 litros · Rosca 42 mm",
+      "materialOrTech": "TPU ultrasoldado libre de BPA y PVC",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Peso pluma de 76 g para 2 litros de capacidad",
+        "Se enrolla ocupando el tamaño de un puño cuando está vacía",
+        "Compatible directo con Katadyn BeFree (42 mm)",
+        "Asa lateral robusta y anillas de sujeción"
+      ],
+      "pros": [
+        "Ahorra muchísimo espacio en la mochila al vaciarse",
+        "Más resistente a pinchazos que las bolsas de polietileno incluidas con Sawyer",
+        "Congelable y apta hasta 60 °C"
+      ],
+      "cons": [
+        "Cuesta más secarla por completo en casa que una botella rígida",
+        "No se mantiene de pie sola cuando está medio vacía"
+      ],
+      "analysis": "La HydraPak Seeker de 2 litros resuelve el mayor defecto de las botellas rígidas: el volumen muerto cuando llevas poca agua. Con solo 76 gramos en báscula (38 g por litro de capacidad), permite transportar reservas extra para tramos secos o campamentos sin fuente cercana y enrollarla hasta desaparecer en un bolsillo en cuanto la vacías. Su tejido de TPU flexible aguanta compresiones fuertes al exprimir agua a través de filtros rápidos como el Katadyn BeFree de 42 mm, aunque conviene limpiarla con pastillas o dejarla abierta con un objeto dentro para secarla bien tras cada travesía.",
+      "queryES": "HydraPak Seeker 2L bolsa agua",
+      "queryUS": "HydraPak Seeker 2L collapsible water storage"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuanto-pesa-agua-y-envase",
+      "heading": "El peso real del agua y por qué importa cada gramo del envase",
+      "level": 2,
+      "paragraphs": [
+        "Un litro de agua pesa exactamente 1.000 gramos (1 kg), un dato físico innegociable que nadie puede aligerar sin deshidratarse. Sin embargo, el recipiente donde transportas ese líquido sí varía enormemente: llevar dos litros repartidos en dos botellas Nalgene clásicas suma 354 gramos de plástico vacío, mientras que dos botellas PET reutilizables apenas añaden 70 gramos a tu mochila.",
+        "Ese ahorro de 284 gramos equivale al peso completo de una chaqueta cortavientos, un frontal y un hornillo de titanio juntos. En travesías de varios días, reducir el peso muerto de los envases te permite mantener la carga total por debajo del umbral recomendado sin sacrificar ni una gota de hidratación en jornadas calurosas."
+      ],
+      "bullets": [
+        "1 litro de agua = 1.000 g fijos; el margen de mejora está en el envase.",
+        "Dos botellas PET de 1L (70 g) frente a dos Nalgene (354 g) ahorran 284 g.",
+        "El ahorro se nota especialmente en los bolsillos laterales, donde el balanceo cansa los hombros."
+      ]
+    },
+    {
+      "id": "por-que-pet-rosca-28mm-ultralight",
+      "heading": "Por qué la comunidad ultraligera prefiere botellas PET de rosca 28 mm",
+      "level": 2,
+      "paragraphs": [
+        "Si observas las mochilas en senderos largos como el GR11, el Camino de Santiago o el Pacific Crest Trail, verás repetirse botellas altas y estrechas de agua mineral (como Smartwater o formatos equivalentes de supermercado europeo). No es una moda estética: su diámetro estrecho permite meter dos botellas juntas en un bolsillo lateral sin abultar, y su peso ronda apenas los 35 gramos.",
+        "El argumento técnico definitivo es la rosca estándar de 28 milímetros. Tanto el filtro Sawyer Squeeze como el Sawyer Mini o el HydroBlu Versa Flow enroscan directamente sobre estas botellas sin adaptadores ni fugas. Además, si una botella se abolla, se ensucia demasiado o se pierde tras semanas de uso, puedes reciclarla en el siguiente pueblo y sustituirla por un euro."
+      ],
+      "bullets": [
+        "Rosca universal de 28 mm compatible directa con filtros Sawyer y tapones deportivos.",
+        "Perfil estilizado que entra y sale fácil de los bolsillos laterales en marcha.",
+        "Reemplazo barato e inmediato en cualquier tienda de alimentación."
+      ],
+      "callout": {
+        "label": "Consejo de báscula",
+        "text": "Evita las botellas de agua extremadamente finas tipo 'eco-crush'; busca PET ligeramente más firme (35–38 g) para que no se agriete al exprimir el filtro."
+      }
+    },
+    {
+      "id": "cuando-gana-nalgene-rigida",
+      "heading": "Cuándo sigue compensando cargar una Nalgene de 177 gramos",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de sus 177 gramos, desterrar la Nalgene por sistema es un error cuando sales del senderismo estival. En rutas invernales con temperaturas bajo cero, las boquillas estrechas de las botellas PET y los tubos de bolsas de hidratación se congelan en minutos. La boca de 63 mm de una Nalgene permite beber incluso si se forma una fina capa de escarcha y facilita rellenarla con nieve.",
+        "Su segundo superpoder es la resistencia térmica hasta 100 °C. En vivacs fríos, hervir agua antes de acostarte, llenar la Nalgene, comprobar bien el cierre y meterla dentro del saco de dormir proporciona horas de calor constante. Ninguna botella PET desechable soporta agua hirviendo sin encogerse ni liberar compuestos indeseados."
+      ],
+      "bullets": [
+        "Imprescindible en invierno para usarla como bolsa de agua caliente dentro del saco.",
+        "Boca ancha de 63 mm que no se bloquea fácilmente por congelación.",
+        "Ideal para mezclar bebidas isotónicas o recoger agua en riachuelos muy someros."
+      ]
+    },
+    {
+      "id": "botellas-tpu-soft-flask-ventajas",
+      "heading": "Botellas y bolsas TPU (Soft Flask): el punto intermedio plegable",
+      "level": 2,
+      "paragraphs": [
+        "El poliuretano termoplástico (TPU) ocupa el espacio intermedio entre la rigidez del Tritan y la fragilidad de las bolsas desechables. En formatos pequeños de 500 ml para hombreras de mochila (soft flasks) pesan unos 35 a 45 gramos y evitan el chapoteo molesto del agua al trotar o bajar rápido por senderos técnicos, ya que se encogen conforme bebes.",
+        "En capacidades mayores de 1 a 3 litros (como HydraPak Seeker o CNOC Vecto), el TPU brilla como contenedor de agua sucia para filtrar o como reserva extra en campamento. Al estar vacío ocupa menos que un par de calcetines, aunque requiere algo más de cuidado al limpiarlo y se recomienda comprobar si su rosca es de 28 mm o 42 mm antes de emparejarlo con tu filtro."
+      ],
+      "bullets": [
+        "Cero chapoteo al beber porque el envase se colapsa sin dejar aire dentro.",
+        "Volumen casi nulo en la mochila durante etapas con fuentes frecuentes.",
+        "Modelos de boca ancha trasera (tipo CNOC) facilitan rellenar en charcos poco profundos."
+      ]
+    },
+    {
+      "id": "higiene-microplasticos-vida-util",
+      "heading": "Higiene, reutilización segura y cuándo jubilar cada envase",
+      "level": 2,
+      "paragraphs": [
+        "Reutilizar una botella PET durante una travesía de una a tres semanas es habitual y seguro siempre que respetes dos reglas básicas: no exponerla a líquidos calientes y lavarla periódicamente con agua y una gota de jabón o pastilla potabilizadora si aparece biopelícula en la rosca. Cuando el plástico presente pliegues blancos por fatiga o mal olor persistente, toca reciclarla.",
+        "Tanto las botellas de TPU como las Nalgene de Tritan duran años si se almacenan completamente secas y destapadas en casa. En el caso del TPU, guardarlo húmedo y enrollado en un cajón provoca rápidamente manchas oscuras de moho difíciles de eliminar; un truco sencillo es introducir un batidor de varillas limpio o pinzas de madera para mantener abiertas las paredes hasta que se evapore la última gota."
+      ],
+      "bullets": [
+        "Nunca dejes una botella PET al sol intenso dentro del coche ni viertas agua caliente.",
+        "Seca las bolsas TPU boca abajo y con las paredes separadas al volver de ruta.",
+        "Limpia las roscas periódicamente con un cepillo pequeño para evitar fugas en el filtro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Combinación ganadora según tu tipo de ruta",
+    "paragraphs": [
+      "Para trekking de tres estaciones, la combinación más ligera y eficiente consiste en llevar dos botellas PET de 1 litro (70 g en total) en los bolsillos laterales junto a una bolsa TPU plegable de 2 litros (76 g) guardada dentro para tramos sin fuentes o campamento. Sumas 4 litros de capacidad total por apenas 146 gramos de envases.",
+      "Si vas a dormir en nieve o temperaturas por debajo de 0 °C, cambia una de esas piezas por una Nalgene Boca Ancha de 1 litro (177 g) para poder hervir agua con seguridad y protegerla dentro de una funda aislante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro reutilizar una botella PET de agua mineral en travesías?",
+      "answer": "Sí, siempre que solo contenga agua fría o del tiempo, la enjuagues con regularidad y la deseches cuando el plástico muestre grietas, deformaciones por aplastamiento o desgaste visible en la rosca. No la uses con bebidas calientes ni la rellenes indefinidamente durante meses."
+    },
+    {
+      "question": "¿Qué rosca necesito para usar un filtro Sawyer Squeeze o Katadyn BeFree?",
+      "answer": "El Sawyer Squeeze y el Sawyer Mini utilizan rosca estándar de 28 mm, compatible con casi todas las botellas PET de agua y refresco, además de bolsas CNOC Vecto de 28 mm. El Katadyn BeFree usa rosca ancha de 42 mm, compatible con botellas blandas HydraPak de ese diámetro."
+    },
+    {
+      "question": "¿Cuánto peso ahorro cambiando dos Nalgene por dos botellas PET?",
+      "answer": "Una Nalgene Boca Ancha de 1 litro pesa 177 gramos, por lo que dos unidades suman 354 gramos. Dos botellas PET firmes de 1 litro pesan alrededor de 70 gramos entre ambas, lo que supone un ahorro directo de 284 gramos sin perder capacidad de carga."
+    },
+    {
+      "question": "¿Se puede meter una botella blanda TPU en el congelador?",
+      "answer": "Sí, el TPU soporta la congelación sin agrietarse siempre que dejes un pequeño espacio libre para que el agua se expanda al convertirse en hielo. Sin embargo, para uso invernal extremo en montaña sigue siendo más práctica la boca ancha de una Nalgene para evitar que se bloquee el tapón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

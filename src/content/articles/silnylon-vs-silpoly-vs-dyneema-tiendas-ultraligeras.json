@@ -1,0 +1,226 @@
+{
+  "id": 99,
+  "slug": "silnylon-vs-silpoly-vs-dyneema-tiendas-ultraligeras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Silnylon vs Silpoly vs Dyneema (DCF): Tejidos de Tienda UL",
+  "metaDescription": "Comparamos absorción de agua, estiramiento nocturno bajo lluvia, volumen en la mochila y precio por gramo ahorrado.",
+  "primaryKeyword": "diferencia silnylon silpoly dyneema tienda campana",
+  "secondaryKeywords": [
+    "diferencia silnylon silpoly dyneema tienda campana",
+    "diferencia silnylon silpoly dyneema tienda campana senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"diferencia silnylon silpoly dyneema tienda campana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike Cloud Up 2 20D",
+    "3F UL Gear Lanshan 2"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "450 g (DCF) – 1.45 kg (Silnylon 20D doble techo)",
+    "idealCapacityOrRange": "Columnas de agua 1,500 mm – 8,000+ mm",
+    "recommendedFor": "Elección de tienda ultraligera según clima húmedo, viento o presupuesto",
+    "weightRuleTip": "El Silnylon mojado puede retener hasta 150 g más de agua que el Dyneema",
+    "keyAlert": "El Dyneema no se estira y es el más ligero, pero ocupa más volumen enrollado y resiste peor la abrasión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Silnylon (nylon siliconado) destaca por su gran resistencia al desgarro y bajo volumen plegado, pero absorbe agua y se destensa bajo la lluvia. El Silpoly (poliéster siliconado) no se estira al mojarse ni con rayos UV. El Dyneema (DCF) es el más ligero e impermeable (cero absorción), aunque cuesta el triple y ocupa más espacio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de tejidos en tiendas de campaña ultraligeras",
+    "headers": [
+      "Propiedad Técnica",
+      "Silnylon (20D)",
+      "Silpoly (20D)",
+      "Dyneema / DCF (0.5–0.8 oz)"
+    ],
+    "rows": [
+      [
+        "Peso por m²",
+        "~35–42 g/m²",
+        "~38–45 g/m²",
+        "~18–26 g/m²"
+      ],
+      [
+        "Estiramiento con lluvia (Sag)",
+        "Alto (exige retensar vientos)",
+        "Mínimo (mantiene tensión)",
+        "Cero (totalmente rígido)"
+      ],
+      [
+        "Absorción de agua",
+        "Media-Alta (gana peso mojado)",
+        "Muy baja (sacudes y seca rápido)",
+        "Nula (hidrófobo puro)"
+      ],
+      [
+        "Resistencia al desgarro y punción",
+        "Muy alta (el más elástico)",
+        "Media-Alta (inferior al nylon)",
+        "Muy alta a tracción, baja a punción"
+      ],
+      [
+        "Volumen en la mochila",
+        "Muy compacto",
+        "Muy compacto",
+        "Voluminoso (no se comprime bien)"
+      ],
+      [
+        "Precio de tienda 2P",
+        "130 – 350 €/$",
+        "150 – 380 €/$",
+        "550 – 850 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 2 (Versión Silnylon 20D)",
+      "badge": "Referencia Accesible en Silnylon",
+      "bestFor": "Iniciación al trekking ultraligero con tienda autoportante económica",
+      "weightGrams": "1.40 kg (sin piquetas extra) / 1.70 kg completo",
+      "capacityOrSpec": "2 plazas · 20D Nylon siliconado (4000 mm)",
+      "materialOrTech": "Nylon 20D recubierto silicona/PU + varillas aluminio 7001",
+      "priceRange": "135–175 €/$",
+      "keySpecs": [
+        "Tejido 20D muy ligero y compactable en mochila",
+        "Excelente resistencia al desgarro en rachas de viento",
+        "Incluye footprint protector para el suelo",
+        "Montaje autoportante rápido"
+      ],
+      "pros": [
+        "Relación peso-precio difícil de igualar en Amazon",
+        "Ocupa muy poco espacio comprimida en mochilas de 35–45L",
+        "Buena tolerancia a la tracción en las costuras de los vientos"
+      ],
+      "cons": [
+        "Como todo silnylon, el doble techo cede ligeramente con lluvia nocturna",
+        "Retiene algo más de humedad al recogerla de madrugada que un silpoly"
+      ],
+      "analysis": "La Naturehike Cloud Up 2 en su versión 20D (gris o verde claro, evitando la versión 210T de poliéster grueso más pesada) es el mejor ejemplo práctico de lo que ofrece el silnylon moderno en gama asequible. Por unos 150 euros te llevas una tienda completa de menos de 1.7 kg que cabe sin esfuerzo dentro de una mochila de 40 litros. En rutas con viento, la elasticidad natural del nylon 20D ayuda a absorber sacudidas sin rasgarse. Su única servidumbre es típica del material: si llueve fuerte de noche, conviene salir un momento o tensar bien los vientos antes de dormir para evitar que el doble techo húmedo roce la malla interior.",
+      "queryES": "naturehike cloud up 2 20d",
+      "queryUS": "naturehike cloud up 2 20d tent"
+    },
+    {
+      "name": "3F UL Gear Lanshan 2 (Silnylon 15D)",
+      "badge": "Ultraligera con Bastones",
+      "bestFor": "Senderistas que ya usan bastones y quieren bajar de 1 kg sin pagar Dyneema",
+      "weightGrams": "1.06 kg (doble pared) / 760 g (Pro pared simple)",
+      "capacityOrSpec": "2 plazas · 15D Nylon siliconado (5000 mm)",
+      "materialOrTech": "Silnylon 15D + varillas sustituidas por bastones de trekking",
+      "priceRange": "155–195 €/$",
+      "keySpecs": [
+        "Peso por debajo de 1.1 kg para dos personas",
+        "Doble puerta y doble vestíbulo amplio",
+        "Volumen plegado diminuto",
+        "Compatible con cualquier bastón de 120–125 cm"
+      ],
+      "pros": [
+        "Ahorra más de 600 gramos frente a una autoportante convencional",
+        "Cuesta una cuarta parte que una tienda equivalente en Dyneema",
+        "Buena aerodinámica frente al viento si se clava correctamente"
+      ],
+      "cons": [
+        "Exige suelo blando para clavar piquetas (no es autoportante)",
+        "Requiere sellar costuras en la versión Pro o revisar tensado en noches húmedas"
+      ],
+      "analysis": "La Lanshan 2 demuestra por qué el silnylon de 15 deniers sigue siendo el rey de la relación peso-precio frente al Dyneema. Con apenas 1.06 kg en báscula (y 760 g en su variante Pro de pared simple), ofrece un espacio interior generoso por menos de 200 euros. Mientras una tienda equivalente con bastones en Dyneema como la Zpacks Duplex ronda los 530 gramos pero supera los 700 euros con aduanas, la Lanshan permite recortar más de medio kilo de tu equipo base por una fracción del coste. A cambio, tendrás que asumir que el tejido 15D absorbe algo de humedad nocturna y requiere un pequeño retensado de los vientos al atardecer si hay niebla.",
+      "queryES": "3f ul gear lanshan 2 tienda",
+      "queryUS": "3f ul gear lanshan 2 ultralight tent"
+    }
+  ],
+  "sections": [
+    {
+      "id": "silnylon-resistencia-elasticidad-peso-mojado",
+      "heading": "Silnylon (nylon siliconado): rey de la resistencia al desgarro",
+      "level": 2,
+      "paragraphs": [
+        "El Silnylon es un tejido de nylon ripstop impregnado en silicona líquida por una o ambas caras. La silicona no solo lo hace impermeable sin añadir apenas peso, sino que multiplica la resistencia al desgarro de las fibras de nylon. Por eso sigue siendo el favorito en tiendas de expedición y alta montaña.",
+        "Su principal inconveniente en ruta es hidrofílico: el nylon absorbe microscópicamente agua cuando llueve durante horas o hay mucha condensación. Esto provoca dos efectos: el techo se destensa y cae ligeramente hacia dentro (efecto sag), y la tienda puede pesar entre 100 y 180 gramos más al guardarla mojada."
+      ],
+      "bullets": [
+        "Muy compacto al guardarlo en su funda de compresión.",
+        "Soporta mejor los roces y la tensión extrema de los vientos con rachas fuertes.",
+        "Exige usar sellador de silicona (no cinta PU normal) si necesita sellado de costuras."
+      ]
+    },
+    {
+      "id": "silpoly-cero-estiramiento-bajo-lluvia",
+      "heading": "Silpoly (poliéster siliconado): la alternativa que no se destensa",
+      "level": 2,
+      "paragraphs": [
+        "El Silpoly sustituye la base de nylon por poliéster de baja denier (15D o 20D) tratado con silicona. A diferencia del nylon, el poliéster es naturalmente hidrófobo: no absorbe agua en sus fibras. Esto significa que cuando llueve de madrugada, el techo permanece tan tenso como cuando lo montaste por la tarde.",
+        "Además, el poliéster resiste mucho mejor la degradación por rayos ultravioleta en campamentos prolongados de alta montaña. Su único punto inferior frente al silnylon del mismo grosor es una resistencia al desgarro ligeramente menor si sufre un enganchón puntual."
+      ],
+      "bullets": [
+        "Se seca en minutos con una sacudida vigorosa y algo de viento.",
+        "No añade peso muerto por agua absorbida en las fibras.",
+        "Permite cintas termoselladas de fábrica en muchas marcas modernas."
+      ],
+      "callout": {
+        "label": "Dato clave en ruta",
+        "text": "En travesías muy húmedas como el norte de España o Patagonia, el silpoly evita despertarte con el techo hundido tocándote el saco de dormir."
+      }
+    },
+    {
+      "id": "dyneema-dcf-peso-pluma-precio-oro",
+      "heading": "Dyneema (DCF): el estándar ultraligero extremo y sus compromisos",
+      "level": 2,
+      "paragraphs": [
+        "El Dyneema Composite Fabric (antes llamado Cuben Fiber) no es un tejido trenzado convencional, sino un laminado de fibras de polietileno de ultra alto peso molecular prensadas entre dos finas películas de poliéster mylar. Pesa casi la mitad que el silnylon 20D, no absorbe ni una gota de agua y no cede un milímetro bajo lluvia.",
+        "Sin embargo, tiene dos desventajas poco comentadas fuera de los círculos ultraligeros: su precio es altísimo (tiendas de 600 a 850 €) y no se comprime bien. Al ser rígido, una tienda de Dyneema debe enrollarse en lugar de embutirse a presión, ocupando a veces más espacio en la mochila que una de silnylon 15D."
+      ],
+      "bullets": [
+        "Reparación instantánea en campo con cinta adhesiva de Dyneema sin coser.",
+        "Vida útil más corta ante abrasión o dobleces repetidos en el mismo pliegue.",
+        "Ligeramente translúcido (deja pasar luz lunar o del amanecer)."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-presupuesto-y-ruta",
+      "heading": "Qué tejido te compensa comprar según tu presupuesto y clima",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas tu primera tienda ligera fiable por menos de 200 euros, el silnylon 20D o 15D te dará la mejor relación peso-durabilidad del mercado. Basta con recordar retensar las piquetas una vez caída la noche húmeda.",
+        "Si acampas con frecuencia bajo lluvia persistente y quieres olvidarte de reajustar vientos, el silpoly 20D es hoy el equilibrio más inteligente en calidad-precio. Deja el Dyneema exclusivamente para quienes ya tienen todo su equipo base por debajo de 4.5 kg y compiten contra cada gramo en rutas de miles de kilómetros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "El truco del suelo: por qué el Dyneema rara vez compensa en la base",
+    "paragraphs": [
+      "Incluso muchas marcas boutique que fabrican el techo en Dyneema 0.5 oz prefieren usar nylon o silpoly de 30D para el suelo de la tienda. El motivo es simple: el Dyneema fino sufre microperforaciones ante piedras afiladas o piñas si no usas protector.",
+      "Un buen suelo de nylon 20D–30D con columna de agua de 3,000 mm resiste mejor la abrasión directa del terreno, abulta menos al plegar y mantiene el precio de la tienda en cifras razonables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos ahorras realmente pasando de Silnylon a Dyneema en una tienda de 2 personas?",
+      "answer": "En una tienda equivalente no autoportante (con bastones), pasar de silnylon 15D/20D a Dyneema suele ahorrar entre 250 y 400 gramos en total, a cambio de un sobrecoste de entre 400 y 550 euros. Es decir, pagas más de 1 euro por cada gramo ahorrado."
+    },
+    {
+      "question": "¿El Silnylon se pudre si lo guardo mojado un par de días?",
+      "answer": "Durante un trekking de varios días es normal guardarlo húmedo por la mañana y volverlo a montar por la tarde sin problema. Lo que nunca debes hacer es dejarlo guardado húmedo en casa dentro de su funda más de 48 horas, porque aparecerá moho y se degradará el recubrimiento."
+    },
+    {
+      "question": "¿Qué columna de agua es suficiente en tejidos siliconados?",
+      "answer": "En techos de silnylon, silpoly o Dyneema, una columna real de 1,500 a 2,000 mm es más que suficiente para soportar tormentas intensas. Donde necesitas mayor columna (3,000 mm o más) es en el suelo, porque al arrodillarte o apoyar el cuerpo ejerces mucha presión sobre el agua estancada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

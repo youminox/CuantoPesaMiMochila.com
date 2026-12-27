@@ -1,0 +1,229 @@
+{
+  "id": 78,
+  "slug": "lista-peso-mochila-picos-de-europa-anillo-vindio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Lista y Peso de Mochila para Picos de Europa en Verano",
+  "metaDescription": "Terreno calizo técnico, escasez de fuentes en altura y niebla rápida: cuánto debe pesar tu equipo y cuánta agua cargar en Picos.",
+  "primaryKeyword": "que llevar mochila picos de europa trekking",
+  "secondaryKeywords": [
+    "que llevar mochila picos de europa trekking",
+    "que llevar mochila picos de europa trekking senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que llevar mochila picos de europa trekking\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Katadyn BeFree 1L",
+    "Osprey Talon 33"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "5.5 – 7.5 kg (con agua para refugios)",
+    "idealCapacityOrRange": "30L – 40L / Anillo Vindio o Extrem",
+    "recommendedFor": "Travesías de refugios en terreno calizo",
+    "weightRuleTip": "Carga 2–2.5 L de agua por etapa: la caliza filtra toda la lluvia",
+    "keyAlert": "La niebla cantábrica entra en minutos: GPS offline y chubasquero son obligatorios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1574,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer el Anillo de Picos de Europa en verano durmiendo en refugios, tu mochila no debería superar los 5.5 a 7.5 kg totales con agua incluida. El terreno calizo técnico castiga cada kilo extra en rodillas y tobillos, pero es obligatorio reservar 2 a 2.5 litros para agua por la escasez de fuentes en altura.",
+  "comparisonTable": {
+    "caption": "Desglose de peso objetivo para travesía de verano en Picos de Europa (modalidad refugios)",
+    "headers": [
+      "Categoría de equipo",
+      "Elementos esenciales en Picos",
+      "Peso Ligero Objetivo",
+      "Notas técnicas de terreno"
+    ],
+    "rows": [
+      [
+        "Mochila y protección",
+        "Mochila 30–35 L + bolsa estanca interna",
+        "950 g – 1.150 g",
+        "Tejido resistente al roce de roca caliza"
+      ],
+      [
+        "Pernocta en refugio",
+        "Saco sábana seda/algodón + tapones oídos",
+        "140 g – 220 g",
+        "Los refugios tienen mantas; no cargues saco grueso"
+      ],
+      [
+        "Capas de ropa",
+        "Chaqueta impermeable + plumífero fino + muda",
+        "850 g – 1.100 g",
+        "Niebla húmeda y viento frío en collados >2.000 m"
+      ],
+      [
+        "Orientación y seguridad",
+        "Frontal, powerbank, manta térmica, botiquín, GPS",
+        "450 g – 600 g",
+        "La caliza sin visibilidad desorienta rápido"
+      ],
+      [
+        "Agua y comida de etapa",
+        "2–2.5 L de agua + frutos secos/barritas",
+        "2.400 g – 3.000 g",
+        "No hay arroyos continuos en los macizos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Osprey Talon 33",
+      "badge": "Mochila Ideal para Picos",
+      "bestFor": "Anillo Vindio, Macizo Central y travesías de 3–5 días en refugios",
+      "weightGrams": "1.100 g",
+      "capacityOrSpec": "33 litros",
+      "materialOrTech": "Nylon 100D x 210D reciclado · Espalda AirScape",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "Respaldo pegado al cuerpo para máxima estabilidad en pedreras y trepadas",
+        "33 litros perfectos para agua, capas de lluvia y saco sábana",
+        "Portabastones Stow-on-the-Go sin quitarse la mochila",
+        "Cinturón lumbar con bolsillos para crema solar y barritas"
+      ],
+      "pros": [
+        "Estabilidad excelente en pasos técnicos de roca caliza",
+        "Peso muy contenido de 1.10 kg para su robustez y comodidad",
+        "Acceso rápido a los bastones cuando toca usar las manos en un paso"
+      ],
+      "cons": [
+        "Necesita funda de lluvia o bolsa estanca interna aparte",
+        "Si acampas con tienda y saco de invierno, 33 L se quedan justos"
+      ],
+      "analysis": "La Osprey Talon 33 encaja como un guante con las exigencias del Anillo de Picos de Europa. A diferencia de rutas llanas con buen firme, en Picos caminas constantemente sobre caliza afilada, pedreras inestables y pequeños resaltes donde necesitas las manos libres. Su sistema Stow-on-the-Go permite guardar los bastones en diez segundos sin parar, y el respaldo AirScape pegado a la espalda evita que el peso de 2.5 litros de agua te desequilibre en destrepes.",
+      "queryES": "osprey talon 33 mochila",
+      "queryUS": "osprey talon 33 hiking backpack"
+    },
+    {
+      "name": "Katadyn BeFree 1.0L (Filtro Ultraligero)",
+      "badge": "Ahorro de Agua en Altura",
+      "bestFor": "Potabilizar agua en abrevaderos y fuentes esporádicas de verano",
+      "weightGrams": "63 g",
+      "capacityOrSpec": "1.0 L · Fibra hueca 0.1 micras",
+      "materialOrTech": "Botella blanda Hydrapak + filtro EZ-Clean",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Elimina el 99.99 % de bacterias y protozoos al instante",
+        "Flujo muy rápido de hasta 2 litros por minuto",
+        "Ocupa cero espacio al vaciarse y pesa solo 63 gramos",
+        "Evita cargar agua extra innecesaria cuando pasas por algún pilón"
+      ],
+      "pros": [
+        "Peso mínimo de 63 g frente a cargar un litro extra (1.000 g)",
+        "Muy fácil de limpiar agitando el cartucho con agua limpia",
+        "Sirve como cantimplora blanda normal cuando está lleno"
+      ],
+      "cons": [
+        "No filtra virus ni metales pesados (irrelevante en fuentes de ganado de Picos)",
+        "Hay que proteger el filtro de heladas nocturnas si acampas"
+      ],
+      "analysis": "En Picos de Europa el agua es un bien escaso porque el karst absorbe la lluvia al instante, pero en los puertos bajos y alrededores de majadas hay pilones donde bebe el ganado. Llevar un filtro Katadyn BeFree de 63 gramos te permite recargar con seguridad en esos puntos intermedios sin arriesgarte a una gastroenteritis ni tener que salir del refugio con cuatro litros a la espalda.",
+      "queryES": "katadyn befree 1l filtro agua",
+      "queryUS": "katadyn befree 1l water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-picos-europa-castiga-exceso-peso",
+      "heading": "Por qué Picos de Europa castiga más el peso que otros macizos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las etapas del Anillo Vindio o el Macizo Central no siempre destacan por un kilometraje enorme, el terreno de Picos multiplica el desgaste articular. La roca caliza es dura, irregular y con frecuencia exige subir y bajar escalones naturales de 40 centímetros durante horas sobre pedreras (llamados lleras) o lapiaces afilados.",
+        "Cada kilogramo innecesario en la mochila se traduce en impacto directo sobre rodillas y cuádriceps en los interminables descensos hacia Caín, Poncebos o Fuente Dé. Si duermes en refugios guardados, mantener tu peso base por debajo de 3.5 a 4 kg (antes de sumar agua y comida del día) transforma una paliza en una travesía disfrutable."
+      ],
+      "bullets": [
+        "Evita botas rígidas de invierno en verano: unas zapatillas de trekking o botas flexibles con buena suela Vibram ahorran energía",
+        "Los bastones con puntas de tungsteno en buen estado son casi obligatorios en bajadas de piedra suelta",
+        "Reserva el presupuesto de peso para agua y seguridad, nunca para ropa de recambio excesiva"
+      ],
+      "callout": {
+        "label": "Regla de refugios en Picos",
+        "text": "Todos los refugios guardados del Anillo (Vegarredonda, Vegabaño, Collado Jermoso, Urriellu, Cabrones) disponen de mantas y ofrecen cenas y desayunos. Llevar hornillo y saco grueso de 1 kg duplica tu carga sin sentido."
+      }
+    },
+    {
+      "id": "agua-karst-cuantos-litros-cargar",
+      "heading": "El factor crítico del agua en el karst: cuántos litros llevar",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los Pirineos o Gredos, en la zona alta de los Picos de Europa prácticamente no existen ríos ni arroyos superficiales. La caliza es permeable y toda el agua de deshielo y lluvia desaparece bajo tierra, dejando paisajes lunares completamente secos en julio y agosto.",
+        "Salir de un refugio en verano con menos de 2 litros por persona es un error serio, especialmente en etapas expuestas al sol como la subida a Jou de los Cabrones o la travesía hacia Collado Jermoso. Si hace mucho calor, lleva 2.5 litros en depósitos blandos que no ocupen espacio al vaciarse."
+      ],
+      "bullets": [
+        "Mínimo recomendado por etapa estival: 2 litros (2.5 L en jornadas largas)",
+        "Usa bolsas blandas tipo soft flask o vejiga para ahorrar volumen al ir bebiendo",
+        "Pregunta siempre al guarda del refugio qué fuentes siguen activas esa semana"
+      ]
+    },
+    {
+      "id": "niebla-cantabrica-material-seguridad-ligero",
+      "heading": "Niebla cantábrica y seguridad: lo que nunca debes quitar por ahorrar gramos",
+      "level": 2,
+      "paragraphs": [
+        "El mar Cantábrico está a menos de 25 kilómetros en línea recta, y eso provoca que la niebla suba por las canales en cuestión de minutos, incluso en días que amanecieron despejados. En un terreno sin senderos claros más allá de hitos de piedra, perder la referencia visual puede dejarte bloqueado.",
+        "Por eso, hay cuatro elementos ligeros innegociables que deben ir siempre en tu mochila de Picos: una chaqueta impermeable real con capucha (no un simple cortavientos), un plumífero fino o forro para cuando cae la temperatura con el viento húmedo, un teléfono con mapas offline y batería externa, y una manta térmica de emergencia de 50 gramos."
+      ],
+      "bullets": [
+        "Chaqueta impermeable con membrana (220–350 g) + bolsa estanca interna",
+        "Track GPS descargado en el móvil y en reloj si usas + powerbank de 10.000 mAh",
+        "Gafas de sol categoría 3 o 4 (el reflejo en la caliza blanca es muy intenso)"
+      ]
+    },
+    {
+      "id": "lista-completa-pesos-anillo-vindio",
+      "heading": "Qué dejar en el coche antes de empezar el Anillo Vindio",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido al preparar la mochila para Picos de Europa es aplicar la lógica de acampada libre a una ruta de refugios, o meter ropa como si no pudieras lavar una camiseta al llegar. En verano, con dos camisetas técnicas (una puesta y otra para dormir/lavar), un pantalón corto o desmontable y dos pares de calcetines de lana merino tienes suficiente para cuatro días.",
+        "Deja en el maletero los vaqueros de repuesto, toallas grandes de algodón (lleva una de microfibra tamaño mano de 40 g), neceseres con botes completos y cámaras réflex pesadas salvo que sean tu prioridad principal."
+      ],
+      "bullets": [
+        "Ropa total dentro de la mochila (sin contar la puesta): máximo 1.1 kg",
+        "Botiquín minimalista con compeed para ampollas, ibuprofeno y esparadrapo",
+        "Dinero en efectivo: algunos refugios de altura no tienen cobertura para datáfono"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo cuadrar tu mochila de Picos por debajo de 6.5 kg",
+    "paragraphs": [
+      "Extiende todo tu equipo sobre la cama y pésalo pieza por pieza antes de salir de casa. Si la suma sin agua ni comida pasa de 4.2 kg para una ruta de refugios en verano, revisa dónde estás duplicando prendas o cargando un saco innecesario.",
+      "Invierte el margen de peso que ahorres en llevar suficiente agua y comida energética fácil de digerir en altura. Un equipo ágil de 30–35 litros te permitirá moverte con seguridad en los pasos de trepada sencillos y disfrutar mucho más de las canales y collados de Picos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito llevar saco de dormir al Anillo de Picos de Europa en verano?",
+      "answer": "En los refugios guardados proporcionan mantas suficientes y es obligatorio por higiene usar un saco sábana ligero (130–200 g). Solo necesitarías un saco de dormir propio de 500–600 g si planeas hacer vivac exterior o dormir en refugios libres sin guarda como Cabaña Verónica."
+    },
+    {
+      "question": "¿Qué capacidad de mochila es la ideal para el Anillo Vindio?",
+      "answer": "Entre 30 y 38 litros es el tamaño perfecto para la modalidad de refugios en verano. Permite alojar cómodamente 2.5 litros de agua, ropa de lluvia y abrigo, comida del día y el saco sábana sin que sobre espacio ni te falte sitio."
+    },
+    {
+      "question": "¿Hace falta llevar crampones o piolet en verano en Picos?",
+      "answer": "A partir de mediados de julio y en agosto lo habitual es encontrar las rutas del Anillo limpias de nieve, salvo algún nevero residual puntual en zonas sombrías altas que suele poderse rodear. Sin embargo, en junio o principios de julio conviene llamar al refugio 48 horas antes para confirmar el estado de los collados."
+    },
+    {
+      "question": "¿Puedo usar zapatillas de trail running en lugar de botas en Picos?",
+      "answer": "Sí, muchos senderistas experimentados las usan por su ligereza y agarre en roca seca, siempre que tengan suela con buen taco y protección de puntera. No obstante, si no tienes tobillos fuertes o llevas más de 8 kg a la espalda, una bota de caña media ligera protege mejor contra torceduras en las pedreras calizas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

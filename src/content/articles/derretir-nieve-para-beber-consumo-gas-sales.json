@@ -1,0 +1,218 @@
+{
+  "id": 247,
+  "slug": "derretir-nieve-para-beber-consumo-gas-sales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Derretir Nieve para Agua en Invierno: Gasto Real de Gas y Sales",
+  "metaDescription": "Cuánto combustible extra debes calcular (hasta 40 g/litro), truco de la base de agua líquida y necesidad de remineralizar.",
+  "primaryKeyword": "como derretir nieve para beber montana consumo gas",
+  "secondaryKeywords": [
+    "como derretir nieve para beber montana consumo gas",
+    "como derretir nieve para beber montana consumo gas senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como derretir nieve para beber montana consumo gas\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "30 – 45 g de gas por cada litro obtenido",
+    "idealCapacityOrRange": "Olla de 900 ml – 1.5 L · Gas mezcla propano/isobutano",
+    "recommendedFor": "Alpinismo invernal, vivac en nieve y raquetas de varios días",
+    "weightRuleTip": "1 litro de nieve suelta produce solo 100–250 ml de agua",
+    "keyAlert": "Nunca pongas nieve seca directamente sobre el cazo caliente: quema el metal, sabe a quemado y desperdicia gas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1613,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Derretir nieve para obtener un litro de agua líquida consume entre 25 y 40 gramos de gas, casi el triple que hervir agua líquida. Empieza siempre con una base de 100 ml de agua en el fondo de la olla para transferir calor sin quemar el recipiente y añade sales minerales, ya que el agua de nieve carece de electrolitos.",
+  "comparisonTable": {
+    "caption": "Consumo real de combustible y tiempo para obtener 1 litro de agua a partir de nieve (a 2,500 m y -5°C)",
+    "headers": [
+      "Tipo de Hornillo / Olla",
+      "Gas por 1 Litro",
+      "Tiempo Aprox.",
+      "Rendimiento con Viento",
+      "Peso Cartucho Necesario (3 días / 2 L diarios)"
+    ],
+    "rows": [
+      [
+        "Hornillo clásico + olla titanio fina (sin intercambiador)",
+        "35 – 45 g",
+        "14 – 18 min",
+        "Bajo sin paravientos",
+        "240 g gas (cartucho 450 g)"
+      ],
+      [
+        "Sistema integrado con intercambiador (ej. Jetboil / WindBurner)",
+        "20 – 26 g",
+        "7 – 10 min",
+        "Muy alto",
+        "150 g gas (cartucho 230 g)"
+      ],
+      [
+        "Hornillo remoto con cartucho invertido + olla ancha aluminio",
+        "22 – 28 g",
+        "8 – 11 min",
+        "Alto con pantalla",
+        "160 g gas (cartucho 230 g)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR PocketRocket Deluxe (con regulador de presión)",
+      "badge": "Mejor Hornillo Compacto Invernal",
+      "bestFor": "Salidas invernales ligeras donde un hornillo básico perdería presión",
+      "weightGrams": "83 g",
+      "capacityOrSpec": "Regulador de presión · Cabezal cóncavo cortavientos",
+      "materialOrTech": "Acero y aluminio con regulador interno para frío",
+      "priceRange": "75–90 €/$",
+      "keySpecs": [
+        "Peso real de 83 gramos sin funda",
+        "Regulador de presión que mantiene la llama estable con frío",
+        "Quemador ancho de borde elevado resistente a rachas de viento",
+        "Encendido piezoeléctrico protegido dentro del quemador"
+      ],
+      "pros": [
+        "Mantiene buena potencia cuando el cartucho empieza a enfriarse",
+        "Pesa una fracción de un sistema integrado o de gasolina",
+        "Distribuye mejor el calor en ollas medianas que los microhornillos"
+      ],
+      "cons": [
+        "Menos eficiente frente al viento lateral que un sistema con intercambiador",
+        "Por debajo de -12°C sigue sufriendo frente a hornillos de cartucho invertido"
+      ],
+      "analysis": "Si vas a derretir nieve con un hornillo roscado ultraligero, un modelo sin regulador de presión se quedará sin fuerza en cuanto el cartucho baje de 0°C. El MSR PocketRocket Deluxe (83 g) incorpora un regulador interno que estabiliza la salida de gas en condiciones frías y un quemador ancho con labio protector contra el viento. Aunque gasta algo más de combustible que un sistema cerrado tipo Jetboil o WindBurner al fundir grandes volúmenes, ahorra más de 250 gramos en la mochila para rutas invernales cortas de una o dos noches.",
+      "queryES": "MSR PocketRocket Deluxe",
+      "queryUS": "MSR PocketRocket Deluxe stove"
+    },
+    {
+      "name": "Pastillas de Electrolitos High5 Zero (Tubo 20 uds)",
+      "badge": "Esencial Remineralización",
+      "bestFor": "Reponer sodio, magnesio y potasio al beber agua de nieve derretida",
+      "weightGrams": "95 g (tubo completo)",
+      "capacityOrSpec": "20 pastillas efervescentes · Sin azúcar",
+      "materialOrTech": "Electrolitos (sodio, potasio, magnesio, calcio) + vitamina C",
+      "priceRange": "7–10 €/$",
+      "keySpecs": [
+        "Solo 4.7 g por pastilla (puedes llevar solo las necesarias en una bolsa zip)",
+        "Cero calorías y sabor ligero que enmascara el gusto plano de la nieve",
+        "Disolución rápida incluso en agua templada",
+        "Aporta 250 mg de sodio y 60 mg de magnesio por toma"
+      ],
+      "pros": [
+        "Mejora la hidratación celular real frente al agua destilada de nieve",
+        "Elimina el sabor insípido o metálico del agua fundida",
+        "Permite dosificar exactamente las pastillas por día de ruta"
+      ],
+      "cons": [
+        "El tubo plástico rígido pesa innecesariamente si solo vas dos días",
+        "No aporta calorías si buscas bebida energética completa"
+      ],
+      "analysis": "El agua obtenida de la nieve es prácticamente agua destilada, con una mineralización casi nula. Beber tres litros al día de agua sin sales mientras sudas con raquetas o crampones acelera la fatiga muscular y los calambres. Llevar las pastillas justas de High5 Zero fuera del tubo (unos 5 gramos por pastilla en una bolsita estanca) transforma un agua plana e insípida en una bebida isotónica equilibrada que el organismo absorbe mucho mejor.",
+      "queryES": "High5 Zero electrolitos pastillas",
+      "queryUS": "High5 Zero electrolyte tablets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-derretir-nieve-gasto-gas",
+      "heading": "Por qué derretir nieve gasta tanto gas: el calor latente",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente calcula su cartucho de gas pensando en lo que tarda en hervir medio litro de agua en verano (unos 6 gramos de combustible). En invierno, esa cuenta falla estrepitosamente. Para pasar hielo o nieve a -5°C hasta agua líquida a 0°C y calentarla para beber o cocinar, el hornillo debe vencer el calor latente de fusión, que exige una cantidad enorme de energía térmica sin que apenas suba la temperatura.",
+        "En condiciones reales de montaña con frío y algo de brisa, necesitas entre 25 y 40 gramos de gas por cada litro de agua potable obtenido. Si una pareja necesita 3 litros diarios por persona entre hidratación, sopas y termos, el consumo diario puede rondar fácilmente los 180 gramos de gas. Un cartucho pequeño de 100 g no da ni para un día completo."
+      ],
+      "bullets": [
+        "Regla de seguridad: calcula 35 g de gas por litro de agua fundida más un 20% de margen",
+        "Usa nieve vieja y compacta (névé) siempre que puedas: rinde el doble de agua por cazo que la nieve polvo recién caída",
+        "No hace falta llevar el agua a ebullición si la nieve está limpia de superficie: basta calentarla lo justo para beber o cocinar"
+      ],
+      "callout": {
+        "label": "Dato clave de volumen",
+        "text": "La nieve polvo recién caída tiene hasta un 90% de aire atrapado: llenar una olla de 1 litro produce apenas un dedo de agua líquida."
+      }
+    },
+    {
+      "id": "truco-base-agua-liquida-no-quemar-olla",
+      "heading": "El truco de la base líquida para no quemar la olla ni desperdiciar gas",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al fundir nieve por primera vez es llenar la olla de nieve seca y encender el hornillo a tope. El aire atrapado en la nieve actúa como aislante térmico; la base de metal se sobrecalienta al instante, la nieve de arriba no se derrite y el fondo del cazo acaba chamuscado dejando un sabor amargo imposible de quitar.",
+        "Para evitarlo, guarda siempre unos 100 ml de agua líquida en el termo o botella antes de empezar la siguiente tanda. Vierte ese chorro de agua en el fondo de la olla, añade nieve poco a poco y remueve suavemente con la cuchara. El agua líquida transmite el calor por conducción de forma inmediata y acelera todo el proceso reduciendo el gasto de gas."
+      ],
+      "bullets": [
+        "Mantén una llama media-alta, nunca al máximo si la base aún tiene poca agua",
+        "Tapa siempre la olla: pierdes hasta un 30% menos de calor por evaporación y viento",
+        "Prepara una base aislante de espuma bajo el cartucho para que la nieve fría no enfríe el gas"
+      ]
+    },
+    {
+      "id": "que-gas-y-hornillo-funcionan-bajo-cero",
+      "heading": "Por qué falla el gas normal bajo cero y cómo solucionarlo",
+      "level": 2,
+      "paragraphs": [
+        "Los cartuchos roscados de camping mezclan propano, isobutano y n-butano. El n-butano deja de gasificar a -0.5°C y el isobutano alrededor de -11°C. En cuanto el cartucho se enfría por estar apoyado en la nieve o por la propia evaporación del gas, la llama cae en picado.",
+        "Para salidas invernales elige siempre mezclas de propano e isobutano (como MSR IsoPro, Primus Power Gas o Jetboil Jetpower), evitando cartuchos baratos altos en n-butano. Mantén el cartucho templado dentro del saco antes de cocinar o coloca una pequeña tabla o trozo de esterilla debajo."
+      ],
+      "bullets": [
+        "Aislante bajo el cartucho: imprescindible sobre nieve",
+        "Ollas anchas de aluminio con intercambiador de calor: ahorran hasta un 35% de gas frente al titanio fino",
+        "Por debajo de -15°C: pasa a hornillo de cartucho invertido o combustible líquido"
+      ]
+    },
+    {
+      "id": "remineralizar-y-purificar-agua-nieve",
+      "heading": "Por qué debes añadir sales minerales y cuándo desinfectar",
+      "level": 2,
+      "paragraphs": [
+        "La nieve acumulada en altura carece prácticamente de sales disueltas. Si hidratas el cuerpo solo con agua de nieve durante varios días de esfuerzo intenso, puedes sufrir hiponatremia leve, calambres y una sensación de sed constante aunque bebas mucho.",
+        "Añadir pastillas de electrolitos, sobres de isotónico o incluso una pizca de sal y caldo deshidratado por la noche devuelve el equilibrio osmótico. Respecto a la seguridad biológica, recoge nieve limpia alejada de sendas concurridas, zonas de acampada o restos animales; si tienes dudas sobre su procedencia, llévala a ebullición durante un minuto o usa pastillas potabilizadoras, ya que los filtros de membrana hueca se congelan y rompen por debajo de 0°C."
+      ],
+      "bullets": [
+        "Jamás dejes que un filtro tipo Sawyer o Katadyn se congele con agua dentro",
+        "Alterna agua con electrolitos durante la marcha y caldos calientes en la cena",
+        "Usa una botella termo o funda aislante para que el agua ya fundida no vuelva a congelarse"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación para gestionar el agua en invierno sin sobrecargar la mochila",
+    "paragraphs": [
+      "Planifica el peso total del combustible sumando el peso neto del gas necesario (35 g por litro diario) más la tara metálica del cartucho. A menudo, llevar un sistema de olla con intercambiador de calor que pesa 150 gramos más que una taza de titanio acaba resultando más ligero en rutas de más de tres días porque te permite bajar de un cartucho de 450 g a uno de 230 g.",
+      "Por último, recuerda que la gestión térmica del agua empieza antes de salir del saco: prepara un termo de 500 ml con agua caliente por la mañana y lleva tus pastillas de electrolitos listas para no perder tiempo ni combustible a mediodía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro beber agua de nieve sin hervirla?",
+      "answer": "Si recoges nieve limpia en zonas altas, lejos de árboles, animales y huellas humanas, el riesgo biológico es muy bajo y basta con fundirla hasta que esté tibia. Si hay duda, hiérvela brevemente o usa pastillas de dióxido de cloro."
+    },
+    {
+      "question": "¿Puedo usar un hornillo de alcohol para derretir nieve?",
+      "answer": "No es recomendable en travesías invernales. El alcohol tiene casi la mitad de densidad energética que el gas o la gasolina, tarda muchísimo en fundir nieve con frío y viento y requiere cargar con demasiado peso líquido."
+    },
+    {
+      "question": "¿Cuánto pesa realmente un cartucho de gas de 230 g lleno?",
+      "answer": "Un cartucho estándar de 230 g de gas neto pesa alrededor de 370 a 385 gramos en total en báscula, ya que el envase de acero vacío pesa entre 140 y 155 gramos."
+    },
+    {
+      "question": "¿Por qué no debo comer nieve directamente mientras camino?",
+      "answer": "Comer nieve obliga a tu cuerpo a gastar calorías y calor interno para fundirla en la boca y el estómago, aumentando el riesgo de hipotermia, además de irritar la garganta y no hidratarte eficazmente por su bajo contenido en agua por volumen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

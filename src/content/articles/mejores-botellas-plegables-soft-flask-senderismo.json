@@ -1,0 +1,271 @@
+{
+  "id": 249,
+  "slug": "mejores-botellas-plegables-soft-flask-senderismo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Mejores Botellas Plegables Soft-Flask y TPU Ultraligeras",
+  "metaDescription": "Baja de 180 g a menos de 45 g por botella y elimina el volumen vacío al beber: HydraPak Stow, Salomon Soft Flask y CNOC Vecto.",
+  "primaryKeyword": "mejores botellas plegables senderismo",
+  "secondaryKeywords": [
+    "mejores botellas plegables senderismo",
+    "mejores botellas plegables senderismo amazon",
+    "HydraPak Stow 1L peso",
+    "comparativa hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para mejores botellas plegables senderismo comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "HydraPak Stow 1L",
+    "Salomon Soft Flask 500ml",
+    "HydraPak Seeker 2L",
+    "CNOC Vecto 2L"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "36 g – 78 g (según capacidad)",
+    "idealCapacityOrRange": "500 ml – 2 Litros · Rosca 28 mm o 42 mm",
+    "recommendedFor": "Senderismo ultraligero, trail running y filtrado de agua",
+    "weightRuleTip": "Ahorras 120–140 g frente a una cantimplora metálica de 1L",
+    "keyAlert": "Comprueba el diámetro de rosca (28 mm o 42 mm) si vas a enroscar un filtro Sawyer Squeeze o Katadyn BeFree"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1868,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores botellas plegables de TPU pesan entre 36 y 76 gramos y se enrollan hasta caber en un bolsillo cuando están vacías. La HydraPak Stow 1L (55 g) es la más equilibrada para senderismo, el Salomon Soft Flask 500 ml (36 g) manda en acceso rápido en los tirantes, y la CNOC Vecto 2L (76 g) es imbatible para recoger y filtrar agua.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso real, rosca y compatibilidad con filtros de las mejores botellas plegables",
+    "headers": [
+      "Modelo",
+      "Peso Real",
+      "Capacidad",
+      "Rosca / Boquilla",
+      "Compatibilidad Filtro"
+    ],
+    "rows": [
+      [
+        "HydraPak Stow 1L",
+        "55 g",
+        "1,000 ml",
+        "28 mm con tapón abatible",
+        "Sawyer Squeeze / Mini"
+      ],
+      [
+        "Salomon Soft Flask 500ml (42 mm)",
+        "36 g",
+        "500 ml",
+        "42 mm + válvula de mordida",
+        "Katadyn BeFree (con rosca 42 mm)"
+      ],
+      [
+        "HydraPak Seeker 2L",
+        "76 g",
+        "2,000 ml",
+        "42 mm boca ancha",
+        "Katadyn BeFree directo"
+      ],
+      [
+        "CNOC Vecto 2L (28 mm)",
+        "76 g",
+        "2,000 ml",
+        "28 mm + apertura deslizante trasera",
+        "Sawyer Squeeze / Mini / Micro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HydraPak Stow 1L",
+      "badge": "Mejor Botella 1L Polivalente",
+      "bestFor": "Senderistas que buscan una botella plegable resistente con boquilla cómoda para beber",
+      "weightGrams": "55 g",
+      "capacityOrSpec": "1,000 ml · Rosca 28 mm",
+      "materialOrTech": "TPU ultrasoldado libre de BPA y PVC con asa flexible",
+      "priceRange": "18–24 €/$",
+      "keySpecs": [
+        "Peso exacto de 55 g en báscula (frente a 180 g de una Nalgene 1L)",
+        "Rosca estándar de 28 mm compatible con filtros Sawyer",
+        "Tapón abatible con válvula antiderrame de flujo rápido",
+        "Asa lateral flexible para sujetarla o engancharla al enrollar"
+      ],
+      "pros": [
+        "No chapotea al caminar porque se comprime según bebes",
+        "Se enrolla sobre sí misma quedando del tamaño de un puño",
+        "Soporta congelación y agua caliente hasta 60°C"
+      ],
+      "cons": [
+        "Cuesta más limpiarla y secarla por dentro que una botella rígida",
+        "La boca estrecha de 28 mm requiere paciencia para llenar en arroyos poco profundos"
+      ],
+      "analysis": "La HydraPak Stow de 1 litro ocupa el punto exacto entre durabilidad y ligereza. Frente a las bolsas de agua desechables tipo Platypus, utiliza un TPU bastante más grueso que resiste roces en los bolsillos laterales de la mochila y caídas sobre rocas sin pincharse. Con 55 gramos reales, pesa menos de un tercio que una Nalgene rígida de 1 litro y elimina por completo ese hueco vacío que sigue ocupando espacio en la mochila cuando ya te has bebido el agua. Su rosca de 28 mm permite enroscar directamente un filtro Sawyer Squeeze, y su boquilla abatible evita tener que desenroscar todo el tapón cada vez que quieres dar un trago en marcha.",
+      "queryES": "HydraPak Stow 1L",
+      "queryUS": "HydraPak Stow 1L"
+    },
+    {
+      "name": "Salomon Soft Flask 500ml (42 mm)",
+      "badge": "Mejor para Tirantes de Mochila",
+      "bestFor": "Acceso inmediato al agua desde los bolsillos frontales del chaleco o mochila",
+      "weightGrams": "36 g",
+      "capacityOrSpec": "500 ml · Boca ancha de 42 mm",
+      "materialOrTech": "TPU suave + válvula de mordida de silicona de alto flujo",
+      "priceRange": "20–26 €/$",
+      "keySpecs": [
+        "Peso mínimo de 36 g con boquilla incluida",
+        "Boca ancha de 42 mm para meter hielo o pastillas isotónicas sin esfuerzo",
+        "Válvula de silicona que evita goteos al correr o caminar rápido",
+        "Escala graduada impresa para controlar la hidratación"
+      ],
+      "pros": [
+        "Bebes sin quitarte la mochila ni usar las manos si va en el tirante",
+        "La boca de 42 mm se llena rapidísimo en fuentes y arroyos",
+        "Cero ruido de agua rebotando al correr o descender rápido"
+      ],
+      "cons": [
+        "Menos cómoda para guardar en bolsillos laterales tradicionales cuando está llena",
+        "La válvula de mordida requiere limpieza periódica si usas bebidas con azúcar"
+      ],
+      "analysis": "El Salomon Soft Flask de 500 ml (fabricado por HydraPak con boca ancha de 42 mm) revolucionó el trail running y se ha convertido en un básico del senderismo rápido. Con apenas 36 gramos, te permite llevar medio litro de agua justo delante del pecho en mochilas con bolsillos en las hombreras, equilibrando el peso hacia delante y evitando parar cada veinte minutos para sacar la botella trasera. La nueva versión de 42 mm facilita muchísimo añadir pastillas de electrolitos o cubitos de hielo en refugios, además de aceptar directamente el cartucho filtrante Katadyn BeFree sin necesidad de adaptadores.",
+      "queryES": "Salomon Soft Flask 500ml 42mm",
+      "queryUS": "Salomon Soft Flask 500ml 42mm"
+    },
+    {
+      "name": "CNOC Vecto 2L (28 mm)",
+      "badge": "Mejor Bolsa de Filtrado",
+      "bestFor": "Recoger agua sucia en charcos poco profundos y exprimirla con filtro Sawyer",
+      "weightGrams": "76 g",
+      "capacityOrSpec": "2,000 ml · Doble apertura (28 mm + trasera deslizable)",
+      "materialOrTech": "TPU suave flexible con cierre deslizante hermético",
+      "priceRange": "24–30 €/$",
+      "keySpecs": [
+        "Peso de 76 g para 2 litros completos de capacidad",
+        "Apertura trasera total de borde a borde para llenar en segundos",
+        "Rosca inferior estándar de 28 mm para filtros Sawyer Squeeze o Mini",
+        "Tira de sujeción para colgar en modo filtro de gravedad"
+      ],
+      "pros": [
+        "Se llena en charcos de dos dedos de profundidad donde una botella normal no entra",
+        "Muy fácil de secar por dentro al abrir completamente el fondo",
+        "Mucho más resistente al estrujado que las bolsas rígidas originales de Sawyer"
+      ],
+      "cons": [
+        "El TPU blando tiene un ligero olor plástico los dos primeros usos",
+        "No está pensada para beber cómodamente de ella sin filtro"
+      ],
+      "analysis": "Cualquiera que haya intentado llenar una botella de boca estrecha en un regato casi seco sabe lo frustrante que es. La CNOC Vecto 2L resuelve el problema con un diseño brillante: por un extremo tiene rosca de 28 mm para enroscar tu filtro Sawyer, y por el otro se abre por completo mediante una barra deslizante hermética. La sumerges como un cazo, recoges dos litros en cinco segundos y la cuelgas de una rama para filtrar por gravedad o la exprimes directamente sin miedo a que reviente las costuras como ocurre con las bolsas rígidas de serie. Por 76 gramos, duplica la velocidad de gestión del agua en campamento.",
+      "queryES": "CNOC Vecto 2L 28mm",
+      "queryUS": "CNOC Vecto 2L water container"
+    },
+    {
+      "name": "HydraPak Seeker 2L",
+      "badge": "Mejor Almacenamiento Campamento",
+      "bestFor": "Transportar agua extra al vivac o usar con filtro Katadyn BeFree",
+      "weightGrams": "76 g",
+      "capacityOrSpec": "2,000 ml · Rosca 42 mm",
+      "materialOrTech": "TPU ultra resistente con bucles laterales de anclaje",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Peso de 76 g incluyendo funda de malla diminuta",
+        "Boca ancha de 42 mm compatible con Katadyn BeFree",
+        "Dos puntos de anclaje laterales para colgarla o atarla a la mochila",
+        "Capaz de congelarse para actuar como bloque de frío"
+      ],
+      "pros": [
+        "Construcción muy robusta que aguanta compresión dentro de la mochila",
+        "Se guarda en un paquete del tamaño de un puño cuando no hace falta",
+        "Boca de 42 mm rápida de llenar y fácil de verter en la olla"
+      ],
+      "cons": [
+        "Sin adaptador no sirve para filtros de rosca de 28 mm",
+        "Al ser menos ancha en la apertura que la CNOC Vecto, cuesta algo más secar el fondo"
+      ],
+      "analysis": "La HydraPak Seeker 2L es la compañera ideal para tramos secos entre fuentes o para llevar agua desde el arroyo hasta el campamento sin cargar con botellas rígidas vacías durante todo el día. Pesa 76 gramos y, a diferencia de la CNOC Vecto, apuesta por una rosca superior única de 42 mm con tapón hermético sujeto mediante cordino. Esto la hace compatible al instante con el filtro Katadyn BeFree y muy segura para llevar tumbada dentro de la mochila sin temor a que un cierre deslizante se abra por presión accidental.",
+      "queryES": "HydraPak Seeker 2L",
+      "queryUS": "HydraPak Seeker 2L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ahorro-peso-y-volumen-frente-rigidas",
+      "heading": "Cuánto peso y espacio ahorras frente a cantimploras metálicas o Nalgene",
+      "level": 2,
+      "paragraphs": [
+        "Una cantimplora de acero inoxidable de 1 litro pesa entre 220 y 300 gramos vacía; una botella rígida de Tritan tipo Nalgene ronda los 180 gramos. Si llevas dos botellas de 1 litro, estás cargando casi medio kilo solo en plástico o metal antes de echar una gota de agua.",
+        "Al pasar a botellas plegables de TPU como la HydraPak Stow (55 g) o combinarla con una botella desechable de PET de supermercado (30 g), reduces ese peso muerto a unos 85 o 110 gramos totales. Pero la ventaja oculta es el volumen: conforme bebes durante la jornada, el soft-flask se comprime y deja espacio libre en los bolsillos laterales o frontales, evitando además el molesto ruido de chapoteo a cada paso."
+      ],
+      "bullets": [
+        "2 botellas metálicas de 1L: ~500 g vacías",
+        "2 Nalgene rígidas de 1L: ~360 g vacías",
+        "2 HydraPak Stow de 1L: 110 g vacías (ahorro de 250 a 390 g)"
+      ],
+      "callout": {
+        "label": "Consejo de báscula",
+        "text": "Si buscas el mínimo peso absoluto con presupuesto cero, una botella de agua mineral reciclada de 1L pesa unos 28 gramos y enrosca en filtros de 28 mm, aunque no se pliega."
+      }
+    },
+    {
+      "id": "compatibilidad-roscas-28mm-vs-42mm",
+      "heading": "La regla de oro de las roscas: 28 mm vs 42 mm",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar botellas plegables por internet es no comprobar el diámetro del cuello cuando ya tienes un filtro de agua en casa. En el mercado del senderismo mandan dos estándares incompatibles entre sí.",
+        "La rosca estrecha de 28 mm (la misma que cualquier botella de refresco estándar) es la que utilizan los filtros Sawyer Squeeze, Sawyer Mini y HydroBlu Versa Flow. En cambio, la boca ancha de 42 mm es el estándar de Katadyn BeFree y de la mayoría de soft-flasks modernos de trail running como Salomon o HydraPak UltraFlask."
+      ],
+      "bullets": [
+        "Si tienes filtro Sawyer: elige HydraPak Stow (28 mm) o CNOC Vecto 28 mm",
+        "Si tienes filtro Katadyn BeFree: elige HydraPak Seeker (42 mm) o Salomon Soft Flask 42 mm",
+        "Si no usas filtro enroscado: la boca de 42 mm siempre es más cómoda para llenar y limpiar"
+      ]
+    },
+    {
+      "id": "mantenimiento-y-eliminar-sabor-plastico",
+      "heading": "Cómo evitar el moho y quitar el sabor inicial a TPU",
+      "level": 2,
+      "paragraphs": [
+        "El poliuretano termoplástico (TPU) es seguro y libre de BPA, pero los modelos nuevos suelen desprender un ligero olor a plástico nuevo y, al ser blandos, retienen gotas de humedad si los guardas cerrados tras la ruta.",
+        "Para eliminar el sabor de fábrica antes del estreno, llénala de agua tibia con una cucharadita de bicarbonato o unas gotas de zumo de limón, agita y deja reposar una noche antes de enjuagar. Al volver de la montaña, lávala bien, mete un palillo o pajita abierta dentro para mantener separadas las paredes y déjala secar boca abajo. Una vez seca del todo, guárdala enrollada o en el congelador para evitar cualquier rastro de humedad."
+      ],
+      "bullets": [
+        "Bicarbonato + agua tibia: elimina el olor de fábrica en una noche",
+        "Secado con separador interior: evita que las paredes pegadas generen moho",
+        "Congelador entre travesías: truco clásico para mantener el TPU estéril sin olores"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Combinación ideal de botellas plegables según tu estilo de ruta",
+    "paragraphs": [
+      "Para senderismo clásico o Camino de Santiago donde recargas cada pocas horas, la combinación más práctica es llevar una HydraPak Stow de 1L (55 g) para la bebida principal y un Salomon Soft Flask de 500 ml (36 g) en el tirante frontal si tu mochila dispone de bolsillo en la hombrera.",
+      "Para rutas de montaña autónomas donde filtras agua en ríos y necesitas llevar reserva hasta el vivac, empareja una CNOC Vecto 2L (76 g) marcada como bolsa de agua sucia con una HydraPak Stow 1L o botella limpia, completando un sistema de hidratación de 3 litros de capacidad por apenas 130 gramos en vacío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pinchan con facilidad las botellas plegables de TPU?",
+      "answer": "El TPU moderno de marcas como HydraPak o CNOC es sorprendentemente elástico y resistente a la abrasión. Aguanta caídas sobre piedra y presión dentro de la mochila, aunque conviene mantenerlas alejadas de piquetas, crampones o arbustos espinosos en los bolsillos exteriores."
+    },
+    {
+      "question": "¿Puedo meter agua hirviendo en una botella plegable para usarla de bolsa térmica en el saco?",
+      "answer": "No se recomienda meter agua a 100°C en la mayoría de soft-flasks porque puede ablandar las costuras termoselladas; el límite habitual de HydraPak son 60°C. Si quieres usar agua hirviendo como calentador nocturno en el saco, sigue siendo mejor una Nalgene rígida."
+    },
+    {
+      "question": "¿Cuánto duran las válvulas de mordida de silicona de los soft-flasks?",
+      "answer": "En uso normal duran varias temporadas sin perder estanqueidad. Con el tiempo pueden acumular cal o desgaste por mordida, pero casi todas las marcas venden boquillas de silicona de repuesto por pocos euros."
+    },
+    {
+      "question": "¿Qué diferencia hay entre TPU y silicona en botellas plegables?",
+      "answer": "Las botellas de silicona suelen ser mucho más pesadas (130 a 200 g) y retienen más olores si llevas isotónicos, aunque toleran mejor el agua muy caliente. Para senderismo ultraligero, el TPU ofrece la mejor relación resistencia-peso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

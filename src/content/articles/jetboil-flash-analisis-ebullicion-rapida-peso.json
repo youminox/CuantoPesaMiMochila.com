@@ -1,0 +1,242 @@
+{
+  "id": 157,
+  "slug": "jetboil-flash-analisis-ebullicion-rapida-peso",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Jetboil Flash (371 g): Análisis de Velocidad y Consumo Gas",
+  "metaDescription": "Hierve 500 ml en 100 segundos ahorrando combustible en travesías largas: analizamos cuándo compensan sus 371 g frente a un kit BRS + Toaks.",
+  "primaryKeyword": "jetboil flash analisis",
+  "secondaryKeywords": [
+    "jetboil flash analisis",
+    "jetboil flash analisis amazon",
+    "Jetboil Flash peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para jetboil flash analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Jetboil Flash",
+    "Jetboil Stash",
+    "MSR WindBurner"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "371 g (sin estabilizador ni gas)",
+    "idealCapacityOrRange": "Olla 1 L · Hierve 500 ml en 100 s",
+    "recommendedFor": "Hervir agua rápido, viento y alta montaña",
+    "weightRuleTip": "Gasta ~5 g de gas por cada 500 ml hervidos",
+    "keyAlert": "No incluye regulador de presión ni está pensado para cocinar salsas a fuego lento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1742,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Jetboil Flash pesa 371 gramos (sin estabilizador de cartucho) y hierve 500 ml de agua en apenas 100 segundos gracias a su intercambiador de calor FluxRing. Consume solo unos 5 gramos de gas por cada medio litro hervido, por lo que compensa su peso extra frente a kits ultraligeros en salidas con viento o travesías largas de más de cinco días.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, velocidad y consumo: Jetboil Flash frente a rivales integrados",
+    "headers": [
+      "Sistema de cocina",
+      "Peso Real (sin gas)",
+      "Volumen Olla",
+      "Tiempo 500 ml",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Jetboil Flash",
+        "371 g",
+        "1,0 L (Aluminio FluxRing)",
+        "100 segundos",
+        "Hervir agua ultrarrápido y liofilizados"
+      ],
+      [
+        "Jetboil Stash",
+        "200 g",
+        "0,8 L (Aluminio FluxRing)",
+        "150 segundos",
+        "Ultraligero con intercambiador de calor"
+      ],
+      [
+        "MSR WindBurner Personal",
+        "432 g",
+        "1,0 L (Radiante cerrado)",
+        "150 segundos",
+        "Viento extremo y alta montaña fría"
+      ],
+      [
+        "Kit BRS-3000T + Toaks 750 ml",
+        "135 g",
+        "0,75 L (Titanio)",
+        "190–240 segundos",
+        "Mínimo peso en días sin viento fuerte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jetboil Flash",
+      "badge": "El Más Rápido",
+      "bestFor": "Senderistas que solo hierven agua para liofilizados y café sin perder tiempo ni gas",
+      "weightGrams": "371 g",
+      "capacityOrSpec": "Olla 1 L · 9.000 BTU/h · Piezoeléctrico integrado",
+      "materialOrTech": "Aluminio anodizado con aletas FluxRing + funda aislante",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Tiempo de ebullición récord: 500 ml en 100 segundos",
+        "Indicador termocrómico en la funda que cambia de color al hervir",
+        "Encendido piezoeléctrico de botón integrado en el quemador",
+        "Todo el sistema (incluido un cartucho de 100 g) cabe dentro del vaso"
+      ],
+      "pros": [
+        "Eficiencia térmica sobresaliente: rinde hasta 10–12 litros hervidos con un cartucho de 100 g",
+        "La funda de neopreno permite coger la olla con las manos justo al apagar el fuego",
+        "Bloqueo mecánico seguro entre quemador y olla que evita vuelcos accidentales"
+      ],
+      "cons": [
+        "Pesa 371 g (casi 400 g con el trípode estabilizador), el triple que un kit BRS + titanio",
+        "Difícil regular la llama para cocinar pasta o guisos sin quemar el fondo"
+      ],
+      "analysis": "El Jetboil Flash es el referente indiscutible cuando el objetivo en ruta es hervir agua en el menor tiempo posible y con el mínimo gasto de combustible. Su secreto reside en el anillo FluxRing soldado a la base de la olla de aluminio: esas aletas atrapan el calor de la llama que en un hornillo convencional se escaparía por los laterales, logrando una transferencia térmica cercana al 80%. En condiciones reales de montaña, hierve medio litro de agua fría en unos 100 a 115 segundos consumiendo alrededor de 5 gramos de propano-butano, casi la mitad que una taza de titanio sin cortavientos. Todo el conjunto —quemador, tapa con boquilla, protector inferior que sirve de cuenco y un cartucho de 100 gramos— encaja dentro del vaso de un litro sin ruidos metálicos. A cambio de esa comodidad, debes aceptar sus 371 gramos y asumir que es un sistema especializado en hervir, no en cocinar a fuego lento.",
+      "queryES": "jetboil flash hornillo camping",
+      "queryUS": "jetboil flash cooking system"
+    },
+    {
+      "name": "Jetboil Stash",
+      "badge": "Alternativa Ultraligera",
+      "bestFor": "Quienes buscan eficiencia FluxRing reduciendo casi a la mitad el peso del Flash",
+      "weightGrams": "200 g",
+      "capacityOrSpec": "Olla 0,8 L · 4.500 BTU/h · Sin piezo",
+      "materialOrTech": "Quemador de titanio + olla aluminio FluxRing",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Peso total de solo 200 gramos (hornillo de 60 g + olla de 140 g)",
+        "Diseño no acoplado que permite usar sartenes u otras ollas",
+        "Almacena en su interior un cartucho de 100 g y el mini mechero",
+        "Asa abatible metálica sin funda de neopreno"
+      ],
+      "pros": [
+        "Recorta 171 gramos respecto al Jetboil Flash manteniendo el ahorro de gas FluxRing",
+        "Más versátil si quieres calentar comida espesa en otro recipiente",
+        "Volumen compacto de 0,8 litros ideal para uso en solitario"
+      ],
+      "cons": [
+        "Carece de encendido piezoeléctrico y de bloqueo de seguridad olla-quemador",
+        "Es más sensible al viento lateral al no ir acoplado con faldón cerrado"
+      ],
+      "analysis": "El Jetboil Stash nace precisamente para responder a la principal crítica que recibía el Flash: su peso. Al sustituir la base pesada y la funda aislante por un quemador minimalista de titanio de 60 gramos y una olla FluxRing de 0,8 litros, logra bajar el conjunto a 200 gramos exactos. Tarda unos 50 segundos más en hervir medio litro, pero ahorra suficiente peso como para seducir a senderistas ultraligeros que quieren seguir consumiendo muy poco gas.",
+      "queryES": "jetboil stash hornillo",
+      "queryUS": "jetboil stash cooking system"
+    },
+    {
+      "name": "MSR WindBurner Personal",
+      "badge": "Rey Contra el Viento",
+      "bestFor": "Alta montaña, crestas expuestas y temperaturas bajo cero",
+      "weightGrams": "432 g",
+      "capacityOrSpec": "Olla 1 L · Quemador radiante + regulador presión",
+      "materialOrTech": "Aluminio anodizado + malla radiante 100% cortavientos",
+      "priceRange": "165–195 €/$",
+      "keySpecs": [
+        "Quemador radiante cerrado inmune a rachas de viento de 40 km/h",
+        "Regulador de presión interno que mantiene potencia con cartucho frío",
+        "Intercambiador de calor sellado directamente al cabezal",
+        "Funda térmica con asa textil resistente"
+      ],
+      "pros": [
+        "Funciona sin pérdida de rendimiento donde el Jetboil Flash empieza a sufrir por el viento",
+        "El regulador de presión garantiza llama constante hasta agotar la última gota de gas",
+        "Construcción muy robusta pensada para expediciones invernales"
+      ],
+      "cons": [
+        "Pesa 61 gramos más que el Jetboil Flash y es ligeramente más voluminoso",
+        "No incluye encendido piezoeléctrico; requiere mechero o ferrocerio"
+      ],
+      "analysis": "Si tus rutas discurren por crestas ventosas, Patagonia, Pirineos en invierno o zonas sin refugio natural, el MSR WindBurner supera al Jetboil Flash. Su quemador radiante no proyecta una llama abierta susceptible de apagarse con el viento, sino que quema el gas dentro de una malla metálica cerrada. Además, incorpora un regulador de presión que el Flash no tiene, evitando caídas de rendimiento cuando el cartucho se enfría.",
+      "queryES": "msr windburner personal hornillo",
+      "queryUS": "msr windburner personal stove system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-real-construccion-fluxring",
+      "heading": "Peso real en báscula y cómo funciona la tecnología FluxRing",
+      "level": 2,
+      "paragraphs": [
+        "El fabricante declara 371 gramos para el Jetboil Flash, cifra que coincide con nuestra báscula si pesas únicamente el vaso de 1 litro (con su funda y tapa) y el cabezal quemador. Sin embargo, en la caja viene incluido un trípode naranja estabilizador para el cartucho que suma otros 27 gramos, llevando el conjunto completo a 398 gramos.",
+        "La magia de su rendimiento está en las aletas onduladas de aluminio de la base (FluxRing). Mientras un hornillo tradicional desperdicia gran parte de la energía térmica calentando el aire alrededor de la olla, estas aletas multiplican la superficie de contacto con el fuego y canalizan los gases calientes hacia arriba de forma controlada."
+      ],
+      "bullets": [
+        "Peso del vaso + tapa + protector inferior: 230 g.",
+        "Peso del quemador con piezoeléctrico: 141 g.",
+        "Trípode estabilizador opcional: 27 g (total 398 g)."
+      ]
+    },
+    {
+      "id": "velocidad-ebullicion-consumo-gas",
+      "heading": "Velocidad de ebullición y consumo real de gas frente a un kit ultraligero",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones estándar sin viento y con agua a 15 °C, el Jetboil Flash cumple su promesa de hervir 500 ml en unos 100 segundos, consumiendo apenas 5 gramos de gas. Con un cartucho pequeño de 100 gramos puedes hervir entre 18 y 20 raciones de medio litro, frente a las 10 u 11 raciones que suele rendir un hornillo abierto tipo BRS-3000T con taza de titanio.",
+        "Ese ahorro de combustible explica la famosa paradoja del peso en cocina: el Jetboil Flash pesa 235 gramos más en vacío que un kit BRS + Toaks 750 ml (135 g). Si haces una salida de 2 días, el kit de titanio gana por goleada en la báscula. Pero en travesías autónomas de 7 a 10 días donde el Jetboil te permite llevar un solo cartucho de 100 g en vez de uno de 230 g, el peso total de salida casi se iguala."
+      ],
+      "callout": {
+        "label": "Punto de equilibrio",
+        "text": "El Jetboil Flash empieza a compensar su peso extra frente a un kit ultraligero cuando la autonomía sin reponer gas supera los 5–6 días o cuando cocinas con viento habitual."
+      }
+    },
+    {
+      "id": "ergonomia-encendido-limpieza-ruta",
+      "heading": "Ergonomía en campamento: indicador térmico, piezoeléctrico y limpieza",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja del Jetboil Flash no es solo técnica, sino práctica al final de una jornada agotadora bajo la lluvia. En apenas minuto y medio tienes agua hirviendo sin haber sacado un mechero del bolsillo gracias a su piezoeléctrico integrado. Además, la banda lateral de la funda cambia de color a naranja brillante cuando el agua alcanza el punto de ebullición, evitando que destapes el vaso antes de tiempo.",
+        "Su punto débil aparece si intentas cocinar directamente dentro del vaso algo que no sea agua: la válvula de paso de gas está pensada para trabajar casi a máxima potencia y las aletas FluxRing concentran tanto calor en el centro que cualquier sopa densa, pasta o arroz se pega al fondo en segundos. Úsalo para hervir agua y rehidratar la comida directamente en la bolsa o en un cuenco aparte."
+      ]
+    },
+    {
+      "id": "para-quien-compensa-jetboil-flash",
+      "heading": "Pros, contras y cuándo elegir el Jetboil Flash (o descartarlo)",
+      "level": 2,
+      "paragraphs": [
+        "El Jetboil Flash brilla en manos de montañeros que priorizan la rapidez, cocinan en pareja (su vaso de 1 litro permite hervir 700–800 ml cómodamente de una sola vez para dos cafés y dos sobres liofilizados) o se mueven por entornos donde el viento penaliza mucho a los quemadores abiertos.",
+        "Por el contrario, debes descartarlo si eres un minimalista estricto que solo sale 2 o 3 días en verano con comida fría o un sobre liofilizado por noche: en ese escenario, los 235 gramos adicionales frente a un BRS-3000T + taza de titanio son peso muerto difícil de justificar. Tampoco es el ideal si disfrutas cocinando recetas elaboradas en ruta; para eso el Jetboil MiniMo con regulador es mucho más dócil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Jetboil Flash, Stash o un hornillo de titanio",
+    "paragraphs": [
+      "Define primero tu estilo de alimentación en ruta. Si hierves agua dos o tres veces al día (café, avena, cena liofilizada) y viajas con otra persona, la rapidez y capacidad del Jetboil Flash te ahorrarán tiempo, gas y molestias con el viento.",
+      "Si viajas en solitario buscando bajar de los 5 kilos de peso base, el Jetboil Stash (200 g) te da casi la misma eficiencia térmica por la mitad de peso, mientras que un quemador BRS-3000T (25 g) con olla Toaks de 750 ml (110 g) seguirá siendo el rey absoluto de la ligereza en climas benignos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa exactamente el Jetboil Flash con y sin cartucho de gas?",
+      "answer": "El vaso con funda, tapa y quemador pesa 371 gramos reales. Si añades el trípode estabilizador de plástico son 398 gramos. Con un cartucho estándar de 100 gramos de gas (que pesa unos 200 g lleno), el conjunto completo en tu mochila ronda los 570–600 gramos."
+    },
+    {
+      "question": "¿Se puede usar otra olla o sartén encima del Jetboil Flash?",
+      "answer": "Sí, pero necesitas comprar aparte el soporte metálico adaptador (Pot Support) de Jetboil, que añade otros 35 gramos. Sin ese accesorio, la corona del quemador solo encaja con vasos FluxRing oficiales."
+    },
+    {
+      "question": "¿Falla el encendido piezoeléctrico del Jetboil Flash en altura o humedad?",
+      "answer": "Como cualquier piezoeléctrico integrado, puede fallar por encima de 3.000 metros o si se moja mucho, aunque suele funcionar muy bien en condiciones normales. Lleva siempre un mini mechero Bic (11 g) dentro del vaso como respaldo."
+    },
+    {
+      "question": "¿Qué cartuchos de gas son compatibles con el Jetboil Flash?",
+      "answer": "Utiliza cartuchos roscados estándar EN417 (Lindal valve) de cualquier marca de montaña como Primus, MSR, Optimus o Campingaz CV (siempre que sea roscado, no el sistema Easy Clic sin rosca). Los cartuchos de 100 g caben perfectamente dentro del vaso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

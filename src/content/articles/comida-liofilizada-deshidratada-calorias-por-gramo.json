@@ -1,0 +1,231 @@
+{
+  "id": 122,
+  "slug": "comida-liofilizada-deshidratada-calorias-por-gramo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Comida de Trekking de Más de 450 kcal por 100 g (Guía Peso)",
+  "metaDescription": "Cómo elegir menús ligeros de alta densidad calórica (frutos secos, aceite de oliva, liofilizados) para bajar de 650 g de comida al día.",
+  "primaryKeyword": "comida ligera alta en calorias para trekking",
+  "secondaryKeywords": [
+    "comida ligera alta en calorias para trekking",
+    "comida ligera alta en calorias para trekking senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"comida ligera alta en calorias para trekking\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Real Turmat Comida Liofilizada",
+    "Trek'n Eat Platos Liofilizados"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "550 g – 680 g de comida por día",
+    "idealCapacityOrRange": "450 – 650 kcal por cada 100 g",
+    "recommendedFor": "Travesías de varios días en autosuficiencia",
+    "weightRuleTip": "Objetivo: mínimo 4,5 kcal por gramo de alimento",
+    "keyAlert": "Llevar fruta fresca o latas dispara el peso por encima de 1,3 kg diarios por exceso de agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1448,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para bajar de 650 gramos de comida al día en travesías largas, prioriza alimentos secos con más de 450 kcal por cada 100 gramos. Combinando frutos secos, aceite de oliva virgen, queso curado, barritas energéticas y platos liofilizados ricos en grasas saludables alcanzarás entre 2.800 y 3.200 kcal diarias sin cargar agua innecesaria.",
+  "comparisonTable": {
+    "caption": "Densidad calórica real de alimentos habituales en trekking (kcal por cada 100 g)",
+    "headers": [
+      "Alimento / Parámetro",
+      "Peso Ración",
+      "Calorías / 100 g",
+      "Composición Clave",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Aceite de oliva virgen extra",
+        "30 g (2 cdas)",
+        "884 kcal",
+        "100 % grasas saludables",
+        "Añadir a cenas liofilizadas o purés"
+      ],
+      [
+        "Nueces de macadamia / piñones",
+        "60 g",
+        "680 – 718 kcal",
+        "Grasa monoinsaturada + fibra",
+        "Picoteo en marcha de máxima densidad"
+      ],
+      [
+        "Mantequilla de cacahuete / almendra",
+        "50 g",
+        "590 – 620 kcal",
+        "Grasas + proteína vegetal",
+        "Desayunos con avena o tortitas"
+      ],
+      [
+        "Liofilizado rico en grasa (ej. Real Turmat)",
+        "120–140 g",
+        "440 – 510 kcal",
+        "Proteína + carbohidratos + lípidos",
+        "Cena caliente con solo agua hirviendo"
+      ],
+      [
+        "Lata de atún en conserva (error común)",
+        "110 g (con envase)",
+        "190 – 210 kcal",
+        "Agua + metal de la lata",
+        "Evitar en travesías de varios días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Real Turmat Comida Liofilizada (Pack Variado)",
+      "badge": "Máxima Densidad en Cena",
+      "bestFor": "Travesías de varios días donde buscas 550–650 kcal por sobre con mínimo peso",
+      "weightGrams": "125–145 g por sobre",
+      "capacityOrSpec": "550–680 kcal por ración hidratada",
+      "materialOrTech": "Liofilización al vacío en sobre autocierre",
+      "priceRange": "10–13 €/$ por sobre",
+      "keySpecs": [
+        "Densidad energética de entre 440 y 510 kcal por cada 100 g en seco",
+        "Se hidrata en la propia bolsa sin ensuciar la olla",
+        "Peso neto muy bajo frente a comida húmeda o enlatada",
+        "Recetas equilibradas con carne, pasta o legumbres"
+      ],
+      "pros": [
+        "Sabor y textura muy superiores a la pasta deshidratada de supermercado",
+        "Ahorra gas porque solo requiere hervir 350–400 ml de agua",
+        "Envase resistente que sirve como bolsa de basura hermética"
+      ],
+      "cons": [
+        "Precio elevado por comida frente a opciones caseras",
+        "Contenido alto en sodio en algunas recetas"
+      ],
+      "analysis": "Los sobres de Real Turmat ilustran por qué la comida liofilizada marca la diferencia cuando encadenas cuatro o cinco días lejos de supermercados. Mientras un plato preparado en conserva pesa 400 gramos y aporta apenas 450 kcal, un sobre de Real Turmat de 130 gramos concentra entre 580 y 650 kcal listas en ocho minutos tras verter agua hirviendo. Además, al cocinar dentro de su propio envase zip evitas gastar agua potable y combustible en fregar la olla de titanio. Es una solución cara para usar a diario en salidas cortas, pero muy rentable en gramos ahorrados durante trekkings exigentes.",
+      "queryES": "Real Turmat comida liofilizada",
+      "queryUS": "Real Turmat freeze dried meal"
+    },
+    {
+      "name": "Trek'n Eat Platos Liofilizados",
+      "badge": "Alternativa Económica",
+      "bestFor": "Senderistas que buscan raciones generosas a menor coste por cena",
+      "weightGrams": "150–180 g por sobre",
+      "capacityOrSpec": "550–640 kcal por sobre",
+      "materialOrTech": "Alimentos deshidratados y liofilizados",
+      "priceRange": "7–9 €/$ por sobre",
+      "keySpecs": [
+        "Raciones abundantes en volumen una vez hidratadas",
+        "Densidad calórica media en torno a 380–430 kcal por 100 g",
+        "Amplia variedad de opciones vegetarianas y desayunos",
+        "Disponibilidad constante en tiendas de montaña y Amazon"
+      ],
+      "pros": [
+        "Más asequibles que las marcas nórdicas o estadounidenses",
+        "Porciones muy saciantes tras etapas largas",
+        "Fácil preparación directa en bolsa"
+      ],
+      "cons": [
+        "Algo menos densos en calorías por gramo que Real Turmat",
+        "Requieren algo más de agua y reposo para rehidratar bien ciertos ingredientes"
+      ],
+      "analysis": "Trek'n Eat ofrece una puerta de entrada práctica y más económica al menú deshidratado de montaña. Sus sobres pesan algo más (entre 150 y 180 gramos en seco) y rondan las 400 kcal por cada 100 gramos, por lo que añaden entre 25 y 40 gramos extra respecto a un liofilizado puro de gama alta. Para compensar ese margen y alcanzar fácilmente las 450 kcal/100 g, basta con añadir un chorro de 15 gramos de aceite de oliva o queso curado rallado al abrir el sobre.",
+      "queryES": "Trek n Eat comida liofilizada",
+      "queryUS": "Trek n Eat freeze dried food"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-calorias-por-gramo-en-trekking",
+      "heading": "La regla de las 4,5 kcal por gramo para no cargar agua disfrazada",
+      "level": 2,
+      "paragraphs": [
+        "La comida es el único elemento de la mochila cuyo peso disminuye cada día, pero también suele ser el apartado donde más kilos se desperdician por mala selección. La razón es simple: muchos alimentos cotidianos están compuestos en un 60 % o 80 % por agua.",
+        "Si necesitas 2.800 kcal diarias y eliges alimentos de baja densidad (como pan fresco, fruta o latas con 150–250 kcal/100 g), tendrás que cargar entre 1,2 y 1,5 kilos de comida por jornada. Si aplicas el filtro de 450 kcal por cada 100 gramos (4,5 kcal/g), esa misma energía cabe en apenas 600 a 620 gramos."
+      ],
+      "bullets": [
+        "Carbohidratos secos (arroz, cuscús, avena): rondan las 350–370 kcal/100 g.",
+        "Proteínas deshidratadas o curadas (lomo, fuet seco, queso curado): 380–450 kcal/100 g.",
+        "Grasas saludables (aceite, nueces, mantequilla de frutos secos): 600–884 kcal/100 g."
+      ],
+      "callout": {
+        "label": "Truco de báscula",
+        "text": "Un botecito blando con 100 ml de aceite de oliva aporta casi 800 kcal extra que puedes repartir en cuatro cenas por apenas 105 gramos totales."
+      }
+    },
+    {
+      "id": "liofilizada-vs-deshidratada-supermercado",
+      "heading": "Comida liofilizada de montaña vs deshidratada de supermercado",
+      "level": 2,
+      "paragraphs": [
+        "No toda la comida seca es igual. La deshidratación convencional utiliza aire caliente, lo que encoge el alimento, endurece las fibras y obliga a cocer durante 8 a 12 minutos en el hornillo, disparando el consumo de gas.",
+        "La liofilización congela el plato ya cocinado y extrae el hielo por sublimación al vacío. Conserva prácticamente intacta la estructura y el sabor, pesa menos al eliminar hasta el 98 % del agua y se regenera simplemente añadiendo agua hirviendo y esperando unos minutos."
+      ],
+      "bullets": [
+        "Cuscús instantáneo o puré de patata en copos: alternativas de supermercado que también se hidratan sin cocción prolongada.",
+        "Fideos asiáticos ramen: económicos y rápidos, pero suelen quedarse cortos en proteínas si no los refuerzas.",
+        "Sobres liofilizados: ideales para cenas completas sin gastar gas extra."
+      ]
+    },
+    {
+      "id": "menu-ejemplo-600-gramos-dia",
+      "heading": "Ejemplo de menú diario completo de 610 gramos y 2.850 kcal",
+      "level": 2,
+      "paragraphs": [
+        "Organizar la comida por bolsas diarias con cierre zip evita llevar envases duplicados y permite controlar exactamente las calorías reales antes de salir de casa.",
+        "Un reparto equilibrado para una etapa exigente combina digestión rápida durante la marcha y una cena calórica por la noche para recuperar la temperatura corporal."
+      ],
+      "bullets": [
+        "Desayuno (115 g / 510 kcal): 70 g de copos de avena con leche en polvo + 25 g de mantequilla de cacahuete + 20 g de chocolate negro.",
+        "En marcha (220 g / 1.180 kcal): 80 g de mix de frutos secos (macadamia/almendra), 60 g de queso curado, 40 g de fuet seco y 1 barrita energética de 40 g.",
+        "Comida rápida (130 g / 480 kcal): tortitas de trigo con crema de avellana o paté ligero + frutos secos.",
+        "Cena (145 g / 680 kcal): 1 sobre liofilizado de 130 g + 15 g de aceite de oliva virgen."
+      ]
+    },
+    {
+      "id": "errores-que-disparan-el-peso-en-comida",
+      "heading": "Errores clásicos que añaden medio kilo innecesario al día",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es llevar conservas metálicas (atún, mejillones, legumbres cocidas). Además de su alto contenido en agua y aceite sobrante, luego debes cargar la lata vacía y sucia en la mochila hasta encontrar un contenedor.",
+        "El segundo error es transportar fruta fresca como manzanas o naranjas en travesías de varios días, o dejar los alimentos en sus cajas de cartón originales. Reempaquetar en bolsas ligeras reutilizables ahorra espacio y entre 80 y 150 gramos de envoltorios en una ruta de cuatro días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar tus calorías sin quedarte corto ni pasarte de peso",
+    "paragraphs": [
+      "Calcula tus necesidades reales según el desnivel y la duración de la etapa: en travesías de 6 a 8 horas diarias suelen bastar entre 2.600 y 3.200 kcal por persona. No intentes compensar todo el gasto calórico del día con comida si estás en ruta de 2 o 3 días, ya que el cuerpo utiliza reservas propias sin problema.",
+      "Pesa siempre la bolsa de comida completa antes de meterla en la mochila. Si la media diaria baja de 650 gramos y supera las 2.700 kcal, habrás logrado una densidad energética excelente sin sacrificar la recuperación muscular."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de comida necesito por día de trekking?",
+      "answer": "Con alimentos secos de alta densidad calórica (450 kcal/100 g de media) necesitarás entre 550 y 680 gramos por persona y día para cubrir entre 2.600 y 3.100 kcal. En invierno o con frío intenso conviene subir a unos 750 gramos diarios."
+    },
+    {
+      "question": "¿Es sano comer solo alimentos altos en grasa durante varios días?",
+      "answer": "Durante rutas de 3 a 7 días, priorizar grasas saludables como aceite de oliva, frutos secos y queso curado es muy eficiente y seguro si lo combinas con carbohidratos complejos (avena, arroz, pasta liofilizada) para mantener la energía en subidas intensas."
+    },
+    {
+      "question": "¿Puedo preparar comida deshidratada casera para ahorrar dinero?",
+      "answer": "Sí. Usando un deshidratador doméstico o el horno a baja temperatura puedes secar salsas boloñesas, lentejas o arroz cocido. Asegúrate de reducir al mínimo la grasa al cocinar antes de deshidratar y añade el aceite justo al servir."
+    },
+    {
+      "question": "¿Cuánta agua extra necesito si llevo comida liofilizada?",
+      "answer": "Cada sobre liofilizado suele pedir entre 300 y 450 ml de agua hirviendo para hidratarse. Si acampas cerca de fuentes o arroyos con filtro portátil, ese agua no te suma peso durante la marcha diurna."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

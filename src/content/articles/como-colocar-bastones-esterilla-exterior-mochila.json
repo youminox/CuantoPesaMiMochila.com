@@ -1,0 +1,227 @@
+{
+  "id": 175,
+  "slug": "como-colocar-bastones-esterilla-exterior-mochila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-senderismo-trekking",
+  "title": "Cómo Sujetar Bastones, Esterilla y Tienda Fuera de la Mochila",
+  "metaDescription": "Técnicas limpias de sujeción exterior para que nada golpee tus piernas, enganche ramas ni desestabilice el centro de gravedad.",
+  "primaryKeyword": "como atar esterilla y bastones a la mochila",
+  "secondaryKeywords": [
+    "como atar esterilla y bastones a la mochila",
+    "como atar esterilla y bastones a la mochila senderismo",
+    "peso mochila mochilas senderismo trekking"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como atar esterilla y bastones a la mochila\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Therm-a-Rest Z Lite Sol",
+    "Black Diamond Distance Carbon Z"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "0 – 45 g en cordinos/cintas",
+    "idealCapacityOrRange": "Mochilas 25L – 60L",
+    "recommendedFor": "Trekking de varios días y alta montaña",
+    "weightRuleTip": "Carga exterior < 10% del peso total",
+    "keyAlert": "Nunca cuelgues objetos oscilantes ni pesos altos lejos de la espalda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1665,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sujetar equipo en el exterior sin perder equilibrio, coloca la esterilla de espuma en posición horizontal bajo la base o en vertical pegada a la espalda, fija los bastones plegados en el lateral con la punta hacia abajo y guarda las varillas o tela de la tienda dentro del bolsillo lateral compresible, evitando siempre bultos que oscilen.",
+  "comparisonTable": {
+    "caption": "Dónde colocar cada elemento exterior según impacto en el centro de gravedad",
+    "headers": [
+      "Elemento exterior",
+      "Peso orientativo",
+      "Ubicación recomendada",
+      "Riesgo si se coloca mal",
+      "Sujeción ideal"
+    ],
+    "rows": [
+      [
+        "Esterilla de espuma",
+        "350 – 420 g",
+        "Base inferior horizontal o frontal vertical bajo compresión",
+        "Enganche con ramas en bosques y efecto vela con viento",
+        "Cintas inferiores de compresión + cordino elástico"
+      ],
+      [
+        "Bastones de trekking",
+        "280 – 500 g (par)",
+        "Portabastones lateral (punta abajo) o sistema Stow-on-the-Go",
+        "Golpeo en pantorrillas o lesión al caer hacia atrás",
+        "Presilla inferior + goma superior tensada"
+      ],
+      [
+        "Tienda / varillas",
+        "850 – 1,800 g",
+        "Varillas en bolsillo lateral; lona dentro del compartimento principal",
+        "Desplazamiento del centro de gravedad hacia atrás",
+        "Bolsillo lateral profundo + cinta de compresión superior"
+      ],
+      [
+        "Piolet o crampones",
+        "300 – 750 g",
+        "Portapiolets frontal con hoja protegida y mango hacia arriba",
+        "Cortes en la mochila o en otros excursionistas",
+        "Anilla textil + cinta superior con velcro o hebilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Therm-a-Rest Z Lite Sol",
+      "badge": "Estándar Exterior",
+      "bestFor": "Senderistas que atan la esterilla fuera sin miedo a pinchazos",
+      "weightGrams": "410 g",
+      "capacityOrSpec": "183 x 51 cm (plegada 51 x 13 x 14 cm)",
+      "materialOrTech": "Espuma reticulada de celda cerrada con recubrimiento ThermaCapture",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Valor R 2.0",
+        "Plegado en acordeón compacto",
+        "Indestructible ante zarzas y rocas",
+        "Sirve de asiento en descansos"
+      ],
+      "pros": [
+        "No requiere bolsa estanca ni cuidados extremos en el exterior",
+        "Su formato rectangular en acordeón se comprime mejor bajo la mochila que un rulo cilíndrico",
+        "Aporta protección extra si apoyas la mochila sobre suelo húmedo o pedregoso"
+      ],
+      "cons": [
+        "Abulta bastante en mochilas de menos de 35 litros",
+        "Si sobresale por los lados puede rozar en pasos estrechos de bosque"
+      ],
+      "analysis": "La Therm-a-Rest Z Lite Sol es la esterilla más habitual para transportar por fuera de la mochila porque su espuma de celda cerrada no absorbe agua ni se pincha al rozar granito o matorral. A diferencia de los aislantes enrollables, su plegado plano tipo acordeón permite fijarla bajo la base o en el panel frontal sin que ruede sobre las cintas. Sus 410 gramos apenas alteran la estabilidad si la centras bien, y además te ahorra parar a abrir la mochila cuando quieres sentarte a comer sobre nieve o barro.",
+      "queryES": "Therm-a-Rest Z Lite Sol esterilla",
+      "queryUS": "Therm-a-Rest Z Lite Sol sleeping pad"
+    },
+    {
+      "name": "Black Diamond Distance Carbon Z",
+      "badge": "Plegado Compacto",
+      "bestFor": "Montañeros que guardan los bastones en el lateral o chaleco",
+      "weightGrams": "280 g (par 120 cm)",
+      "capacityOrSpec": "Plegado en Z de 3 tramos (40 cm)",
+      "materialOrTech": "Fibra de carbono 100% con uniones reforzadas",
+      "priceRange": "155–190 €/$",
+      "keySpecs": [
+        "Longitud plegada de 40 cm",
+        "Puntas intercambiables de carburo y goma",
+        "Empuñadura EVA transpirable",
+        "Despliegue rápido por cono"
+      ],
+      "pros": [
+        "Al plegarse en 40 cm no sobresalen por encima de la cabeza",
+        "Peso mínimo que elimina el balanceo lateral en carrera o trepada",
+        "Caben dentro de casi cualquier bolsillo lateral de malla"
+      ],
+      "cons": [
+        "Sin regulación de longitud para pendientes muy pronunciadas",
+        "El carbono exige cuidado al introducirlo entre cintas muy tensas"
+      ],
+      "analysis": "Cuando necesitas liberar las manos para una trepada o un tramo urbano, la longitud plegada marca la diferencia entre llevar un estorbo o olvidarte de los bastones. Los Black Diamond Distance Carbon Z se reducen a unos 40 centímetros, lo que evita que las puntas o rosetas superen la altura de tus hombros y te golpeen la nuca al agacharte. Con solo 280 gramos el par, puedes fijarlos en un lateral de la mochila o deslizarlos en un bolsillo elástico sin notar asimetría en la pisada.",
+      "queryES": "Black Diamond Distance Carbon Z bastones",
+      "queryUS": "Black Diamond Distance Carbon Z trekking poles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-centro-de-gravedad",
+      "heading": "Por qué atar cosas fuera afecta al equilibrio y a tus lumbares",
+      "level": 2,
+      "paragraphs": [
+        "Cada gramo que alejas de tu columna vertebral multiplica el par de fuerza que tiran tus hombros hacia atrás. Colgar una tienda de 1.5 kilos en las anillas traseras de la mochila obliga a tu torso a inclinarse hacia delante para compensar, cargando la zona lumbar y las rodillas en bajadas técnicas.",
+        "La regla práctica es sencilla: el exterior de la mochila solo debe albergar objetos voluminosos pero muy ligeros (esterilla de espuma, bastones, cortavientos húmedo) o piezas largas que no caben dentro por geometría (varillas de aluminio de la tienda). Todo lo denso debe viajar dentro y pegado a la espalda."
+      ],
+      "bullets": [
+        "Evita superar el 10% del peso total de la mochila en bultos exteriores.",
+        "No cuelgues tazas metálicas, cantimploras ni bolsas con mosquetones sueltos: el péndulo constante fatiga los trapecios.",
+        "Comprueba la anchura total: si la esterilla sobresale más de 5 cm por cada hombro, te engancharás en senderos cerrados."
+      ],
+      "callout": {
+        "label": "Consejo de báscula",
+        "text": "Si tu tienda pesa más de 1.1 kg, sepárala: mete la lona y el doble techo húmedos en una bolsa estanca dentro de la mochila y desliza solo las varillas y piquetas en un bolsillo lateral."
+      }
+    },
+    {
+      "id": "como-colocar-bastones-sin-molestias",
+      "heading": "Cómo sujetar los bastones paso a paso para que no golpeen",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de mochilas de senderismo incorporan un par de presillas textiles en la parte inferior y una goma elástica con tanca en la zona superior. El error más común es meter los bastones con las rosetas hacia arriba o dejar las puntas apuntando al cielo, lo que supone un riesgo serio si resbalas hacia atrás o si otra persona camina detrás de ti.",
+        "Plega los bastones al mínimo (telescópicos recogidos o plegables en Z desmontados), coloca los protectores de goma en las puntas de carburo e introdúcelos juntos en la presilla inferior con las puntas hacia abajo. Después, pasa el cordino superior alrededor de las empuñaduras y ténsalo contra el lateral de la mochila."
+      ],
+      "bullets": [
+        "Si tu mochila tiene el sistema lateral tipo Stow-on-the-Go (bucle bajo el brazo izquierdo y otro en el tirante), puedes guardarlos en 5 segundos sin quitarte la mochila.",
+        "En mochilas ultraligeras sin portabastones específico, mete las puntas en el bolsillo lateral de malla y atrinca los mangos con la cinta de compresión superior.",
+        "Nunca lleves bastones en diagonal cruzando toda la espalda si hay ramas bajas."
+      ]
+    },
+    {
+      "id": "donde-atar-esterilla-espuma",
+      "heading": "Cómo atar la esterilla de espuma: base, lateral o panel frontal",
+      "level": 2,
+      "paragraphs": [
+        "La ubicación de la esterilla depende del tamaño de tu mochila y del terreno. En mochilas de 40 a 60 litros con cintas de compresión inferiores, el lugar más limpio es bajo el fondo, centrada de lado a lado. Así no tapa el acceso principal ni bloquea los bolsillos laterales de agua.",
+        "Si tu mochila carece de cintas inferiores o transitas por bosques densos con paso estrecho, colócala en vertical sobre el panel frontal sujeta con las correas de compresión laterales o una cuerda elástica en zigzag. Otra opción muy usada en mochilas sin armazón es doblar la esterilla en acordeón e insertarla dentro contra la espalda como respaldo rígido."
+      ],
+      "bullets": [
+        "Usa dos cintas de nailon con hebilla de liberación rápida de 15 mm (unos 22 g el par) si tu mochila no trae correas inferiores.",
+        "Pasa las cintas por dentro de las trabillas de la esterilla o crúzalas para evitar que resbale lateralmente en marchas largas.",
+        "En días de lluvia intensa, recuerda que una esterilla exterior actúa como alerón y recoge agua en los pliegues; sacúdela antes de meterla en la tienda."
+      ]
+    },
+    {
+      "id": "sujetar-tienda-campana-fuera",
+      "heading": "Cómo transportar la tienda de campaña fuera sin romper el equilibrio",
+      "level": 2,
+      "paragraphs": [
+        "Llevar la tienda entera atada con su funda original colgando debajo de la mochila suele ser mala idea: el fondo se arrastra al sentarte en rocas, absorbe barro y tira de tus lumbares hacia atrás. Solo tiene sentido dividirla en componentes para aprovechar los huecos reales.",
+        "Lo más eficiente en trekking de varios días es guardar el cuerpo interior seco dentro de la mochila, el doble techo mojado en el bolsillo frontal de malla elástica (donde escurre y no moja el saco) y las varillas en un bolsillo lateral sujetas con la correa de compresión superior. Si obligatoriamente debe ir entera fuera, átala en la parte superior bajo la tapa seta, nunca colgando por debajo."
+      ],
+      "bullets": [
+        "Bajo la tapa superior (seta) el peso queda más cerca de los hombros que colgando de la base.",
+        "Guarda siempre las piquetas en su bolsa de tejido grueso y envuélvelas con la cinta para no perforar la tela de la mochila."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios ligeros para mejorar la sujeción exterior",
+    "paragraphs": [
+      "No necesitas comprar una mochila nueva si la tuya carece de anclajes específicos. Con tres metros de cordino elástico de 3 mm y cuatro tancas plásticas (menos de 30 gramos en total) puedes crear un enrejado frontal en las trabillas tipo daisy chain para sujetar una esterilla o una chaqueta húmeda en segundos.",
+      "Si prefieres sujeción rígida para varillas o una tienda compacta bajo la tapa, busca correas de TPU o nailon de 15 mm con hebilla de leva. Evita los pulpos elásticos pesados de ferretería con ganchos metálicos: pesan más de 100 gramos y pueden dañar el tejido ripstop de la mochila o soltarse bajo tensión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor llevar la esterilla arriba o abajo de la mochila?",
+      "answer": "Si es una esterilla de espuma ligera (350–420 g), llevarla en la base inferior mantiene libre el acceso a la tapa superior y protege el fondo de la mochila al apoyarla en el suelo. Solo colócala arriba si el terreno exige trepar o bajar escalones altos donde un bulto inferior chocaría con los glúteos."
+    },
+    {
+      "question": "¿Se puede llevar la esterilla hinchable atada por fuera?",
+      "answer": "No es recomendable. Una esterilla hinchable pesa poco y ocupa como un botellín de agua dentro de la mochila, mientras que atada por fuera queda expuesta a pinchazos por zarzas, rocas afiladas y radiación UV. Resérvala siempre para el interior, protegida dentro de su funda o bolsa estanca."
+    },
+    {
+      "question": "¿Hacia dónde deben apuntar las puntas de los bastones en la mochila?",
+      "answer": "Siempre hacia abajo y con sus tapones de goma puestos. Colocar las puntas metálicas hacia arriba supone un peligro real para tu cara, tus ojos y los de cualquier compañero que camine detrás al agacharte o girar bruscamente en el sendero."
+    },
+    {
+      "question": "¿Qué hago si mi mochila no tiene portabastones?",
+      "answer": "Introduce las puntas dentro de uno de los bolsillos laterales de malla y pasa la cinta de compresión lateral superior por el medio de los bastones, dando una vuelta completa alrededor de los tubos o por las dragoneras para que no se deslicen hacia arriba al caminar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-trekking-senderismo-calidad-precio",
+    "mejores-mochilas-camino-de-santiago-35-40-litros",
+    "osprey-talon-22-analisis-peso-opiniones",
+    "osprey-atmos-ag-65-analisis-anti-gravity"
+  ]
+}

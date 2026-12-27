@@ -1,0 +1,220 @@
+{
+  "id": 226,
+  "slug": "esterilla-corta-torso-ultralight-como-usarla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Esterilla Corta de Torso (120 cm): Cómo Usarla con tu Mochila",
+  "metaDescription": "El truco clásico ultraligero que quita 150 g colocando la mochila vacía bajo tus piernas y cuándo conviene evitarlo en invierno.",
+  "primaryKeyword": "esterilla corta torso ultralight mochila pies",
+  "secondaryKeywords": [
+    "esterilla corta torso ultralight mochila pies",
+    "esterilla corta torso ultralight mochila pies senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"esterilla corta torso ultralight mochila pies\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Therm-a-Rest Z Lite Sol",
+    "Therm-a-Rest NeoAir XLite NXT"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "240 g – 330 g",
+    "idealCapacityOrRange": "119 cm – 130 cm longitud",
+    "recommendedFor": "Trekking ultraligero 3 estaciones",
+    "weightRuleTip": "Ahorra entre 120 g y 180 g frente al modelo regular",
+    "keyAlert": "No uses esterilla corta sobre nieve o suelo helado: tus pies perderán calor rápido aunque lleves la mochila debajo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una esterilla corta de torso mide unos 120 cm y cubre desde los hombros hasta debajo de las caderas, ahorrando entre 120 y 180 gramos. Para no perder aislamiento en las piernas, se coloca la mochila vacía (con la chaqueta o funda de lluvia encima) bajo pantorrillas y pies. Funciona bien en tres estaciones, pero conviene evitarla en invierno.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso y cobertura: esterilla de torso (120 cm) vs longitud completa (183 cm)",
+    "headers": [
+      "Tipo de Esterilla",
+      "Peso Real",
+      "Longitud / Ancho",
+      "Aislamiento / R-Value",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Hinchable Torso (ej. NeoAir corta)",
+        "240 g – 265 g",
+        "119–122 cm x 51 cm",
+        "R 4.2 – 4.5",
+        "3 estaciones, mochilas de volumen reducido"
+      ],
+      [
+        "Espuma Plegable Corta (6–8 paneles)",
+        "250 g – 290 g",
+        "120–130 cm x 51 cm",
+        "R 2.0",
+        "Verano, vivac rápido, refuerzo invernal"
+      ],
+      [
+        "Hinchable Regular Completa",
+        "370 g – 450 g",
+        "183 cm x 51 cm",
+        "R 4.2 – 4.5",
+        "Todo el año y personas que duermen de lado"
+      ],
+      [
+        "Espuma Completa (14 paneles)",
+        "410 g – 430 g",
+        "183 cm x 51 cm",
+        "R 2.0",
+        "Durabilidad máxima sin pinchazos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Therm-a-Rest Z Lite Sol",
+      "badge": "Más Fácil de Recortar",
+      "bestFor": "Quienes quieren probar el largo de torso cortando paneles a medida",
+      "weightGrams": "290 g (8 paneles)",
+      "capacityOrSpec": "120 cm aprox. recortada",
+      "materialOrTech": "Espuma IXPE celular cerrada + capa reflectante",
+      "priceRange": "45–55 €/$",
+      "keySpecs": [
+        "Peso original 410 g en 14 paneles (29 g por panel)",
+        "Valor R 2.0 constante sin riesgo de pinchazo",
+        "Los paneles sobrantes sirven como asiento en descansos"
+      ],
+      "pros": [
+        "Se adapta exactamente a tu altura cortando con cúter por la bisagra",
+        "Cero mantenimiento nocturno y montaje en dos segundos",
+        "Resiste piedras, espinas y suelo húmedo sin sufrir daños"
+      ],
+      "cons": [
+        "Menos cómoda que una hinchable para dormir de lado",
+        "Ocupa más volumen exterior en la mochila"
+      ],
+      "analysis": "La Therm-a-Rest Z Lite Sol es el laboratorio perfecto para pasarse a una esterilla de torso sin arriesgar mucho dinero. Cada panel pesa alrededor de 29 gramos, por lo que al reducirla de 14 a 8 o 9 paneles bajas de 410 g a unos 240–265 g reales. Además, los 5 o 6 paneles que separas no se desperdician: funcionan como asiento aislante en las paradas o como apoyo extra justo bajo los pies dentro de la tienda.",
+      "queryES": "Therm a Rest Z Lite Sol esterilla",
+      "queryUS": "Therm-a-Rest Z Lite Sol"
+    },
+    {
+      "name": "Therm-a-Rest NeoAir XLite NXT",
+      "badge": "Máximo Confort Ligero",
+      "bestFor": "Senderistas que buscan espesor de 7,6 cm y gran aislamiento",
+      "weightGrams": "370 g (Regular)",
+      "capacityOrSpec": "183 cm (o versiones cortas de 122–168 cm)",
+      "materialOrTech": "Tecnología Triangular Core Matrix + ThermaCapture",
+      "priceRange": "185–220 €/$",
+      "keySpecs": [
+        "Valor R de 4.5 válido para tres estaciones y nieve moderada",
+        "7,6 cm de grosor muy cómodo para caderas",
+        "Mucho más silenciosa que la generación anterior"
+      ],
+      "pros": [
+        "Relación calor-peso líder en el mercado",
+        "Ocupa como una botella de medio litro al enrollarla",
+        "Válvula WingLock rápida de inflar y desinflar"
+      ],
+      "cons": [
+        "Precio elevado frente a opciones de espuma",
+        "Si el modelo es hinchable alto, el escalón con la mochila bajo los pies se nota más"
+      ],
+      "analysis": "Aunque la gama actual apuesta sobre todo por largos completos de 168 a 183 cm tras bajar su peso a 370 g, sigue siendo la referencia para entender la diferencia entre longitud de torso y longitud completa. Si usas una hinchable corta de 6 a 7 cm de grosor, necesitarás rellenar bien la mochila para que tus piernas no queden colgando en un desnivel incómodo.",
+      "queryES": "Therm a Rest NeoAir XLite NXT",
+      "queryUS": "Therm-a-Rest NeoAir XLite NXT"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-perdida-calor-suelo",
+      "heading": "Por qué solo necesitas aislar del hombro a la cadera en clima templado",
+      "level": 2,
+      "paragraphs": [
+        "Al acostarte, más del 70 % de la masa corporal y de la superficie de contacto con el suelo se concentra entre la cabeza, los hombros, la caja torácica y las caderas. Son las zonas que comprimen el plumón o la fibra de tu saco de dormir contra el terreno, anulando su capacidad aislante por aplastamiento.",
+        "Las piernas y los pies ejercen mucha menos presión sobre el relleno inferior del saco y generan una superficie de contacto reducida. Por eso, en noches por encima de 5 °C, cubrir desde los hombros hasta la parte superior de los muslos con una esterilla de 120 cm mantiene el núcleo térmico protegido mientras ahorras entre 120 y 180 gramos en la báscula."
+      ],
+      "bullets": [
+        "Cobertura real de 120 cm: apoya hombros, espalda baja y caderas por completo.",
+        "Cabeza: se apoya sobre la almohada hinchable o una bolsa seca con ropa fuera de la esterilla si mides más de 1,75 m.",
+        "Espacio bajo los pies: queda cubierto por la mochila vacía y prendas sobrantes."
+      ]
+    },
+    {
+      "id": "como-colocar-mochila-bajo-pies",
+      "heading": "Cómo colocar la mochila bajo las piernas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Vacía la mochila por completo antes de meterte en el saco y cierra las cremalleras o el cierre enrollable para que atrape un poco de aire interior, como un cojín plano. Colócala tumbada en el suelo de la tienda justo donde termina el borde inferior de tu esterilla.",
+        "Si la mochila tiene respaldo de malla tensada o varillas metálicas rígidas, pon la parte acolchada de las hombreras mirando hacia abajo y coloca encima tu chaqueta de lluvia o el pantalón largo para crear una superficie uniforme. El objetivo es que los gemelos y los talones descansen a una altura parecida a la de tus caderas."
+      ],
+      "bullets": [
+        "Mochila húmeda o sucia: métela dentro de su funda impermeable o en el protector de basura interno antes de apoyar el saco encima.",
+        "Cinturón lumbar: átalo por detrás para que las hebillas no se claven en los tobillos durante la noche.",
+        "Evita el escalón brusco: si usas esterilla hinchable gruesa (7 cm), mete algo de ropa dentro de la mochila para igualar la altura."
+      ],
+      "callout": {
+        "label": "Truco de campamento",
+        "text": "Si duermes con esterilla corta hinchable, deja algo de aire dentro de la bolsa estanca de la ropa y métela dentro de la mochila para igualar los 5–7 cm de altura."
+      }
+    },
+    {
+      "id": "cuando-evitar-esterilla-corta",
+      "heading": "Cuándo conviene evitar la esterilla de torso y llevar una completa",
+      "level": 2,
+      "paragraphs": [
+        "El truco de la mochila bajo los pies falla en tres escenarios muy concretos: frío intenso bajo cero, sueño muy inquieto y suelo empapado sin tienda cerrada. En invierno o sobre nieve compacta, el frío sube por conducción a través de las costuras de la mochila y enfría los talones, impidiendo conciliar el sueño aunque el torso esté caliente.",
+        "Tampoco compensa si te mueves mucho de lado durante la noche. Con una hinchable corta de 7 cm de grosor, al girar las rodillas es habitual que una pierna resbale fuera de la mochila y caiga al suelo frío, creando un escalón molesto en la zona lumbar."
+      ],
+      "bullets": [
+        "Temperaturas bajo 0 °C: usa longitud completa con R-Value ≥ 4.0.",
+        "Personas que duermen de lado: prefieren 168–183 cm para flexionar rodillas sobre la esterilla.",
+        "Mochilas sin estructura (frameless): se aplastan a apenas 1 cm, ideales con esterillas de espuma fina."
+      ]
+    },
+    {
+      "id": "alternativa-espuma-recortada-hibrida",
+      "heading": "La combinación híbrida: esterilla corta + lámina EVA de 3 mm",
+      "level": 2,
+      "paragraphs": [
+        "Muchos senderistas de larga distancia combinan una esterilla corta hinchable o de espuma de 120 cm con una lámina ultrafina de espuma EVA de 3 mm que pesa apenas 55 gramos para todo el cuerpo. Esta lámina se coloca debajo de todo el conjunto: protege la hinchable contra pinchazos, evita que la mochila resbale por el suelo de la tienda y aporta un plus de aislamiento bajo los pies sin apenas sumar peso."
+      ],
+      "bullets": [
+        "Peso total del combo: unos 300 g frente a 430 g de un sistema tradicional.",
+        "La lámina fina sirve además para estirar o descansar a mediodía sin ensuciar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si una esterilla de 120 cm es para ti",
+    "paragraphs": [
+      "Haz una prueba sencilla en el salón de tu casa antes de cortar tu esterilla o comprar una versión corta: dobla tu esterilla actual a 120 cm, coloca tu mochila vacía bajo las pantorrillas y túmbate boca arriba y de lado durante veinte minutos. Si notas tensión en la zona lumbar por el desnivel de altura o tus pies se salen con facilidad, quédate con un modelo de 168 a 183 cm.",
+      "En cambio, si usas una mochila sin armazón rígido y una esterilla de espuma de perfil bajo (2 cm), la transición entre la esterilla y la mochila es casi imperceptible y ahorrarás 150 gramos reales de forma inmediata."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos se ahorran realmente usando una esterilla corta de torso?",
+      "answer": "Dependiendo del modelo, ahorrarás entre 120 y 180 gramos. En esterillas de espuma plegable como la Z Lite Sol pasas de 410 g (14 paneles) a unos 260 g (9 paneles). En colchonetas hinchables ultraligeras la reducción suele rondar los 110–135 gramos, además de ocupar menos espacio dentro de la mochila."
+    },
+    {
+      "question": "¿Se estropea la mochila al usarla como apoyo bajo los pies toda la noche?",
+      "answer": "No si vacías antes los objetos duros como hornillos, piquetas, cantimploras o bastones plegables. Las mochilas modernas de ripstop o Cordura soportan sin problema el peso ligero de las piernas. Solo procura cerrar las hebillas para que no se doblen ni se claven en tus tobillos."
+    },
+    {
+      "question": "¿Qué pasa si la mochila está mojada por la lluvia del día?",
+      "answer": "Si la mochila ha absorbido agua, nunca apoyes directamente el saco de dormir encima o mojarás el plumón de los pies. Cúbrela con tu chubasquero puesto del revés, con la funda impermeable de la mochila o con la bolsa estanca grande que usas como forro interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

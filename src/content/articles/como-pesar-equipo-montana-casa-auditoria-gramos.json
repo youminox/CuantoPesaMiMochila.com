@@ -1,0 +1,221 @@
+{
+  "id": 158,
+  "slug": "como-pesar-equipo-montana-casa-auditoria-gramos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Cómo Pesar Todo tu Equipo de Montaña y Auditar Cada Gramo",
+  "metaDescription": "Guía práctica para catalogar cada pieza con báscula de cocina, detectar fugas de peso y crear tu hoja de ruta ultraligera.",
+  "primaryKeyword": "como pesar equipo senderismo hoja calculo",
+  "secondaryKeywords": [
+    "como pesar equipo senderismo hoja calculo",
+    "como pesar equipo senderismo hoja calculo senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como pesar equipo senderismo hoja calculo\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Amazon Basics Báscula Digital Cocina",
+    "Samsonite Báscula Digital Equipaje"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "Báscula de cocina (1 g) + maleta (50 g)",
+    "idealCapacityOrRange": "Precisión de 1 g hasta 5 kg",
+    "recommendedFor": "Auditoría de equipo y reducción de peso base",
+    "weightRuleTip": "No confíes en el peso de catálogo: suele variar un 5–12%",
+    "keyAlert": "Pesar la mochila entera al final oculta los pequeños «por si acasos» que suman 2 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1421,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para auditar tu equipo de montaña en casa, pesa cada pieza por separado con una báscula digital de cocina de 1 gramo de precisión y registra los datos en una hoja de cálculo o plataforma como LighterPack. Clasifica los ítems en peso base, consumibles y ropa puesta para detectar duplicidades y recortar kilos reales sin gastar dinero.",
+  "comparisonTable": {
+    "caption": "Ejemplo de auditoría real en hoja de cálculo por categorías y desviación típica de catálogo",
+    "headers": [
+      "Categoría de equipo",
+      "Ejemplos de ítems clave",
+      "Báscula recomendada",
+      "Desviación vs catálogo",
+      "Objetivo ultraligero (3 estaciones)"
+    ],
+    "rows": [
+      [
+        "Los Tres Grandes (Big Three)",
+        "Mochila, tienda + piquetas, saco + esterilla",
+        "Cocina 5 kg (1 g) o equipaje",
+        "+4% a +12% (fundas/piquetas)",
+        "2.200 – 3.500 g totales"
+      ],
+      [
+        "Cocina e hidratación",
+        "Hornillo, olla, filtro, botellas vacías",
+        "Cocina digital (1 g)",
+        "+5% a +15%",
+        "250 – 500 g"
+      ],
+      [
+        "Ropa en mochila",
+        "Plumas, chubasquero, calcetines repuesto",
+        "Cocina digital (1 g)",
+        "+3% a +8% según talla",
+        "700 – 1.200 g"
+      ],
+      [
+        "Electrónica y botiquín",
+        "Powerbank, frontal, cables, curas",
+        "Cocina digital (1 g)",
+        "+10% con fundas y cables",
+        "300 – 550 g"
+      ],
+      [
+        "Consumibles (no peso base)",
+        "Agua, comida, gas en cartucho",
+        "Cocina / Equipaje",
+        "Variable según etapa",
+        "750 g comida/día + agua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Basics Báscula Digital Cocina",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Pesar pieza a pieza desde un mechero hasta una tienda de campaña",
+      "weightGrams": "260 g (uso doméstico)",
+      "capacityOrSpec": "Capacidad hasta 5 kg · Precisión de 1 gramo",
+      "materialOrTech": "Plataforma de acero inoxidable + pantalla LCD + función Tara",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Resolución de 1 gramo para detectar fugas de peso en accesorios",
+        "Capacidad máxima de 5.000 g suficiente para cualquier pieza individual",
+        "Botón de Tara instantánea para usar con recipientes o bolsas",
+        "Cambio rápido entre gramos y onzas"
+      ],
+      "pros": [
+        "Precio económico y precisión idéntica a básculas técnicas mucho más caras",
+        "Permite pesar objetos largos (bastones o varillas) apoyando un bol grande encima con Tara",
+        "Te evita depender de fichas técnicas optimistas de los fabricantes"
+      ],
+      "cons": [
+        "No sirve para pesar la mochila entera ya cargada si supera los 5 kilos",
+        "Requiere superficie completamente plana y firme para no falsear la lectura"
+      ],
+      "analysis": "El paso más rentable para aligerar tu mochila no cuesta cientos de euros en titanio ni en fibra de carbono, sino unos 12 euros en una báscula de cocina fiable de 1 gramo de precisión. La báscula digital de Amazon Basics soporta hasta 5 kilos, margen más que sobrado para cualquier componente individual de tu equipo, incluidas tiendas de campaña completas o sacos de invierno. Su botón de Tara facilita pesar elementos pequeños agrupados o piezas voluminosas dentro de una caja ligera. Una vez empiezas a comprobar que esa funda «ultraligera» pesa 45 gramos o que llevas 180 gramos en cables redundantes, cambias por completo tu criterio al hacer la mochila.",
+      "queryES": "bascula digital cocina 5kg 1g amazon basics",
+      "queryUS": "amazon basics digital kitchen scale 5kg"
+    },
+    {
+      "name": "Samsonite Báscula Digital Equipaje",
+      "badge": "Comprobación Final de Mochila",
+      "bestFor": "Verificar el peso total de la mochila cargada antes de salir o volar",
+      "weightGrams": "155 g",
+      "capacityOrSpec": "Capacidad hasta 50 kg · Precisión 10–50 g",
+      "materialOrTech": "Correa de nylon resistente + gancho y pantalla LCD",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Soporta hasta 50 kg para mochilas expedicionarias cargadas",
+        "Correa con hebilla rápida para colgar directamente del asa de la mochila",
+        "Bloqueo automático de lectura al estabilizar el peso",
+        "Tamaño de bolsillo apto para llevar en viajes en avión"
+      ],
+      "pros": [
+        "Te da la cifra real en orden de marcha con agua y comida incluidas",
+        "Evita sorpresas de facturación si viajas en avión con tu equipo",
+        "Más cómoda que subirse a la báscula del baño con la mochila puesta"
+      ],
+      "cons": [
+        "Su precisión por tramos de 10–50 g no sirve para auditar piezas pequeñas",
+        "Solo mide el conjunto final, no dónde está el problema del peso"
+      ],
+      "analysis": "Mientras la báscula de cocina disecciona cada gramo de tu inventario, la báscula colgante de Samsonite cumple el papel de auditoría final antes de cruzar la puerta de casa. Colgar la mochila cargada con agua, comida y gas te permite comprobar en cinco segundos si estás cumpliendo la regla del 10% al 15% de tu peso corporal o si se te ha ido la mano con las provisiones.",
+      "queryES": "bascula digital equipaje samsonite",
+      "queryUS": "samsonite manual luggage scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-fiarse-peso-catalogo",
+      "heading": "Por qué no debes fiarte nunca del peso declarado por el fabricante",
+      "level": 2,
+      "paragraphs": [
+        "Si rellenas tu hoja de cálculo copiando los datos de las fichas técnicas de internet, es casi seguro que tu mochila acabará pesando entre medio kilo y un kilo más de lo previsto. Muchas marcas declaran el «peso mínimo» de una tienda sin incluir piquetas ni fundas, pesan una chaqueta en talla S femenina o redondean a la baja por márgenes de fabricación.",
+        "Además, el uso real altera los números: un saco de dormir absorbe algo de humedad ambiental, a una mochila le añades un mosquetón o una goma elástica para los bastones y los cables USB varían hasta 30 gramos según su longitud. Pesar en casa elimina el autoengaño de raíz."
+      ],
+      "bullets": [
+        "Pesa siempre las fundas de compresión por separado para decidir si las dejas en casa.",
+        "Incluye los gramos de las pilas o baterías dentro de frontales y GPS.",
+        "Anota el peso de los cartuchos de gas llenos (~200 g para el formato de 100 g de gas)."
+      ]
+    },
+    {
+      "id": "pasos-para-pesar-todo-equipo-casa",
+      "heading": "Método paso a paso para vaciar el armario y pesar cada pieza",
+      "level": 2,
+      "paragraphs": [
+        "El mejor momento para hacer una auditoría completa es una tarde tranquila sin prisas antes de preparar una travesía. Extiende todo tu equipo sobre una manta o mesa grande y agrúpalo por funciones: refugio, descanso, mochila, cocina, ropa, electrónica, higiene/botiquín y varios.",
+        "Coloca la báscula de cocina en una superficie firme y ve pasando pieza por pieza. Si un objeto como la tienda de campaña o los bastones no cabe bien sobre la plataforma, pon encima un recipiente amplio de plástico, pulsa el botón «Tara» para dejar la pantalla en cero y pesa el artículo sin que toque la mesa."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si algo tiene varias piezas (tienda = doble techo + interior + varillas + piquetas + funda), pésalas por separado. Descubrirás dónde recortar gramos gratis."
+      }
+    },
+    {
+      "id": "como-estructurar-hoja-calculo-peso-base",
+      "heading": "Cómo estructurar tu hoja de cálculo: Peso Base vs Consumibles vs Ropa Puesta",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al empezar es sumar todo en una única columna. Para saber si tu equipo es realmente ligero, debes dividir tu hoja de cálculo (en Excel, Google Sheets o herramientas gratuitas como LighterPack) en tres bloques diferenciados.",
+        "El primer bloque es el Peso Base (Base Weight): todo lo que va dentro de la mochila y no se consume durante el viaje. El segundo es la Ropa Puesta (Worn Weight): zapatillas, calcetines, pantalón, camiseta y bastones que llevas en la mano. El tercero son los Consumibles: comida, agua y gas, cuyo peso disminuye cada día."
+      ],
+      "bullets": [
+        "Peso Base: la métrica universal para comparar tu equipo entre rutas.",
+        "Peso Total en Salida: Peso Base + Consumibles al empezar la etapa.",
+        "Añade una columna de «¿Lo usé?» para revisar qué sobró al volver a casa."
+      ]
+    },
+    {
+      "id": "detectar-fugas-peso-invisibles",
+      "heading": "Las 5 fugas de peso invisibles que descubre una buena auditoría",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ordenas tu hoja de cálculo de mayor a menor peso, primero saltan a la vista los Tres Grandes (mochila, tienda y saco), pero la segunda sorpresa aparece al sumar la categoría de pequeños accesorios y «por si acasos».",
+        "Es habitual encontrar bolsas estancas pesadas dentro de otras bolsas, un neceser con botes enteros de crema solar de 200 ml, cubiertos metálicos redundantes o tres pares de calcetines extra para una ruta de dos días. Sumados uno a uno parecen insignificantes, pero en la hoja de cálculo revelan fácilmente entre 800 y 1.500 gramos prescindibles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer con los resultados de tu auditoría de gramos",
+    "paragraphs": [
+      "Una vez tengas tu lista completa, no salgas corriendo a comprar material nuevo de titanio. Empieza aplicando la tijera gratuita: elimina todo lo que duplicaste o aquello que sabes que no utilizaste en tus últimas tres salidas.",
+      "Solo cuando hayas depurado el inventario, mira qué elementos de los Tres Grandes concentran el mayor porcentaje de peso y planifica futuras mejoras calculando cuántos euros cuesta cada gramo ahorrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los bastones de trekking cuentan dentro del peso base o como equipo puesto?",
+      "answer": "Si caminas con ellos en la mano todo el día se suelen marcar como equipo puesto (worn weight) para no distorsionar el peso que carga tu espalda, aunque en tramos técnicos donde los guardas en la mochila pasan a sumar peso en hombros."
+    },
+    {
+      "question": "¿Qué porcentaje del peso total suele ser aceptable para senderismo?",
+      "answer": "Como referencia saludable, la mochila cargada con agua y comida no debería superar el 15–20% de tu peso corporal. Si buscas una experiencia ágil de estilo ultraligero, apunta a mantener el peso base por debajo de 5 kg y el total por debajo del 12%."
+    },
+    {
+      "question": "¿Es mejor usar Excel o una web como LighterPack para llevar el control?",
+      "answer": "LighterPack es muy cómodo porque genera gráficos circulares por categorías y permite compartir tu enlace con otros senderistas. Sin embargo, una hoja de Google Sheets propia te da total libertad para añadir columnas de volumen, coste o notas de clima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

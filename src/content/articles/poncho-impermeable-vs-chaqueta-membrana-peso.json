@@ -1,0 +1,209 @@
+{
+  "id": 123,
+  "slug": "poncho-impermeable-vs-chaqueta-membrana-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Poncho Cubremochila vs Chaqueta Membrana: Peso y Sudor",
+  "metaDescription": "Cuándo un poncho de 150 g gana por ventilación en el Camino de Santiago y cuándo el viento de alta montaña exige membrana.",
+  "primaryKeyword": "poncho impermeable vs chubasquero senderismo",
+  "secondaryKeywords": [
+    "poncho impermeable vs chubasquero senderismo",
+    "poncho impermeable vs chubasquero senderismo senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"poncho impermeable vs chubasquero senderismo\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Sea to Summit Ultra-Sil Nano Tarp Poncho",
+    "Patagonia Torrentshell 3L"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "150–230 g (poncho) vs 280–400 g (chaqueta + funda)",
+    "idealCapacityOrRange": "Ventilación máxima vs protección en viento fuerte",
+    "recommendedFor": "Camino de Santiago, bosque y alta montaña",
+    "weightRuleTip": "Un poncho cubre cuerpo y mochila en una sola pieza",
+    "keyAlert": "Con rachas de más de 50 km/h en cresta, un poncho hace efecto vela y se vuelve peligroso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1347,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un poncho cubremochila de 150 a 230 gramos gana en climas templados y rutas como el Camino de Santiago porque ventila mucho mejor, evita la condensación de sudor y protege también la mochila sin funda extra. Sin embargo, en alta montaña con viento fuerte, frío o pasos técnicos, una chaqueta con membrana impermeable es insustituible por ajuste y seguridad.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre poncho cubremochila y chaqueta de membrana impermeable",
+    "headers": [
+      "Parámetro / Sistema",
+      "Peso Total",
+      "Transpiración / Sudor",
+      "Comportamiento al Viento",
+      "Terreno Ideal"
+    ],
+    "rows": [
+      [
+        "Poncho cubremochila ultraligero",
+        "150 – 230 g",
+        "Muy alta (circulación abierta)",
+        "Malo (efecto vela con rachas)",
+        "Camino de Santiago, pistas y bosques"
+      ],
+      [
+        "Chaqueta membrana 2.5L / 3L + funda",
+        "280 – 450 g",
+        "Media (depende de cremalleras)",
+        "Excelente (corte ceñido)",
+        "Alta montaña, crestas y lluvia fría"
+      ],
+      [
+        "Chaqueta membrana + bolsa estanca interna",
+        "250 – 380 g",
+        "Media",
+        "Excelente",
+        "Trekking ligero todo terreno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sea to Summit Ultra-Sil Nano Tarp Poncho",
+      "badge": "Poncho Ultraligero Referencia",
+      "bestFor": "Peregrinos y senderistas de clima templado que buscan mínimo peso y polivalencia",
+      "weightGrams": "230 g (versión Tarp Poncho)",
+      "capacityOrSpec": "Cubre mochilas de hasta 50–60 L y sirve como toldo",
+      "materialOrTech": "Nailon siliconado 15D Ultra-Sil Nano con costuras selladas",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Peso contenido de 230 g incluyendo función de toldo de emergencia",
+        "Espalda extendida diseñada para cubrir la mochila sin tirantez",
+        "Cierres laterales con corchetes para modular la ventilación",
+        "Volumen plegado mínimo en funda propia"
+      ],
+      "pros": [
+        "Elimina la necesidad de llevar funda cubremochila aparte",
+        "Permite caminar con lluvia suave sin empaparse por dentro de sudor",
+        "Puede montarse como refugio de sombra o lluvia con bastones"
+      ],
+      "cons": [
+        "Precio alto frente a ponchos básicos de poliuretano",
+        "No sirve como cortavientos térmico en crestas expuestas"
+      ],
+      "analysis": "El Ultra-Sil Nano Tarp Poncho demuestra lo lejos que puede llegar un poncho técnico bien diseñado. Frente a los ponchos rígidos de plástico barato que se desgarran con una rama, su nailon 15D siliconado pesa 230 gramos y ocupa menos que una lata de refresco. Al cubrir tanto el tronco como las correas y el respaldo de la mochila, evita que el agua se cuele entre la espalda y el chubasquero, un punto débil clásico de las fundas independientes. Es una pieza brillante en senderos protegidos, bosques y etapas del Camino de Santiago, aunque en terreno alpino abierto sigue sufriendo frente al viento.",
+      "queryES": "Sea to Summit Ultra Sil Tarp Poncho",
+      "queryUS": "Sea to Summit Ultra-Sil Nano Tarp Poncho"
+    },
+    {
+      "name": "Patagonia Torrentshell 3L",
+      "badge": "Chaqueta Membrana Fiable",
+      "bestFor": "Rutas de montaña con viento, frío y lluvia prolongada donde buscas durabilidad",
+      "weightGrams": "352 g (talla mujer) / 400 g (hombre)",
+      "capacityOrSpec": "Membrana 3 capas H2No con cremalleras bajo axilas",
+      "materialOrTech": "Nailon reciclado 50D Ripstop · Membrana 3L",
+      "priceRange": "150–180 €/$",
+      "keySpecs": [
+        "Construcción real de 3 capas que no se despega tras años de uso",
+        "Amplias cremalleras de ventilación en las axilas",
+        "Capucha ajustable en dos puntos con visera semirrígida",
+        "Se guarda dentro de su propio bolsillo con trabilla"
+      ],
+      "pros": [
+        "Bloquea por completo viento gélido y lluvia horizontal",
+        "Funciona como tercera capa térmica diaria aunque no llueva",
+        "Resistencia excelente al roce continuo de las hombreras"
+      ],
+      "cons": [
+        "Pesa entre 120 y 170 g más que un poncho ligero",
+        "No protege las correas ni el exterior de la mochila sin bolsa estanca"
+      ],
+      "analysis": "La Patagonia Torrentshell 3L representa el polo opuesto al poncho: es una chaqueta de tres capas robusta que aguanta lluvias persistentes, granizo y rachas fuertes en collados de alta montaña sin perder estanqueidad. Aunque pesa en torno a 350–400 gramos según la talla, cumple una doble función crucial en montaña al actuar como cortavientos exterior cuando baja la temperatura al atardecer. Sus cremalleras axilares ayudan a evacuar calor en subidas, aunque nunca igualan la ventilación abierta de un poncho en verano húmedo.",
+      "queryES": "Patagonia Torrentshell 3L chaqueta",
+      "queryUS": "Patagonia Torrentshell 3L jacket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-real-condensacion-membranas",
+      "heading": "El mito de la transpirabilidad: por qué sudas más con membrana",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las mejores membranas impermeables del mercado dejan de evacuar vapor cuando el aire exterior está saturado de humedad bajo una lluvia intensa y subes una pendiente con 8 kilos a la espalda. El resultado es conocido: no te calas por la lluvia, pero terminas empapado en tu propio sudor.",
+        "El poncho resuelve este problema por pura física. Al quedar abierto por debajo y por los laterales, crea una chimenea de aire natural en cada zancada que disipa el calor corporal mucho antes de que empapes la camiseta."
+      ],
+      "bullets": [
+        "En lluvia templada (12–22 °C), un poncho mantiene la ropa interior mucho más seca que un chubasquero.",
+        "Las cremalleras bajo las axilas de una chaqueta ayudan, pero no igualan la ventilación inferior abierta."
+      ],
+      "callout": {
+        "label": "Ahorro doble de peso",
+        "text": "Un poncho cubre la mochila entera, evitando cargar los 80–120 g extra de una funda cubremochila y protegiendo además las hombreras."
+      }
+    },
+    {
+      "id": "cuando-el-viento-y-terreno-descartan-poncho",
+      "heading": "Cuándo el viento y la montaña exigen chaqueta con membrana",
+      "level": 2,
+      "paragraphs": [
+        "El gran talón de Aquiles del poncho aparece en cuanto sales del bosque o ganas altura. Con rachas de viento por encima de 40–50 km/h, la tela suelta actúa como una vela, se levanta por encima de la cintura, golpea la cara y deja pasar el agua por los costados.",
+        "Además, en pasos estrechos de roca, trepadas o senderos con matorral espinoso, un poncho largo tapa la visibilidad de tus propios pies y se engancha con facilidad. En esas condiciones, una chaqueta ceñida con membrana 2.5L o 3L y capucha ajustada es una cuestión directa de seguridad."
+      ],
+      "bullets": [
+        "Alta montaña y crestas: siempre chaqueta membrana por su corte ceñido y función cortavientos.",
+        "Ciclismo de montaña o senderismo rápido con bastones: el poncho resulta molesto si no se ciñe con un cordín a la cintura."
+      ]
+    },
+    {
+      "id": "poncho-vs-chaqueta-segun-peso-mochila",
+      "heading": "Balance real de gramos en la báscula",
+      "level": 2,
+      "paragraphs": [
+        "Si comparas solo las dos prendas, un poncho ultraligero pesa entre 150 y 230 gramos frente a los 260–400 gramos de una chaqueta impermeable. Pero el cálculo correcto debe incluir cómo proteges el resto del equipo.",
+        "Con el poncho no necesitas funda exterior de mochila. Con la chaqueta membrana, el agua resbala por la espalda y acaba entrando por las costuras de la mochila, por lo que conviene usar al menos una bolsa estanca ligera (40–60 g) dentro de la mochila para mantener secos el saco y la ropa de recambio."
+      ]
+    },
+    {
+      "id": "combinacion-optima-segun-ruta",
+      "heading": "Qué llevar en el Camino de Santiago vs travesía pirenaica",
+      "level": 2,
+      "paragraphs": [
+        "Para el Camino de Santiago entre abril y octubre, un poncho cubremochila de calidad con un paraguas ligero o una gorra con visera suele ofrecer la mejor experiencia global: te lo pones en 10 segundos sobre la marcha sin quitarte la mochila y no te asas caminando.",
+        "En cambio, para una travesía por Pirineos, Picos de Europa o los Andes en cualquier época del año, la chaqueta impermeable con membrana combinada con una bolsa interior impermeable para el saco es la configuración más segura y versátil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre poncho y chubasquero antes de hacer la mochila",
+    "paragraphs": [
+      "Hazte dos preguntas sencillas antes de salir: ¿vas a caminar por zonas expuestas al viento o por encima de la línea de árboles? ¿Usarás la prenda también como cortavientos cuando refresque sin que llueva? Si la respuesta a cualquiera de las dos es sí, elige una chaqueta membrana.",
+      "Si caminas por pistas, bosques, valles o etapas de peregrinaje donde la prioridad es ventilar al máximo con lluvia intermitente y ahorrar el peso de la funda de mochila, un poncho técnico de nailon siliconado te dará mejor resultado y menor peso en báscula."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El poncho sirve como tercera capa contra el frío?",
+      "answer": "Muy poco. Al estar abierto por los laterales y ser amplio, deja escapar el aire caliente que genera tu cuerpo y no sella las muñecas ni la cintura. Una chaqueta de membrana sí funciona como cortavientos eficaz para retener el calor de tu forro polar o plumas."
+    },
+    {
+      "question": "¿Se puede usar poncho cuando hace algo de viento en pista?",
+      "answer": "Sí, si lo atas a la cintura con un cordín elástico fino o una cinta ligera por fuera. Ese gesto sencillo de 5 gramos reduce el flameo, mejora la visibilidad hacia tus pies y evita que se levante con brisas moderadas."
+    },
+    {
+      "question": "¿Hace falta funda cubremochila si llevo chaqueta impermeable?",
+      "answer": "Las fundas exteriores protegen de chubascos cortos, pero dejan pasar agua entre la espalda y las hombreras en lluvias largas. Es más fiable y ligero meter una bolsa estanca o bolsa de basura resistente dentro de la mochila para proteger saco y ropa."
+    },
+    {
+      "question": "¿Cuánto dura un poncho ultraligero frente a una chaqueta 3L?",
+      "answer": "Un poncho de nailon siliconado 15D o 20D dura muchos años si no lo enganchas con zarzas, porque no tiene membrana que se delamine. Una chaqueta 3L aguanta mejor la abrasión de la mochila, aunque requiere renovar su tratamiento repelente al agua con el tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "lana-merina-vs-poliester-tecnico-trekking-peso"
+  ]
+}

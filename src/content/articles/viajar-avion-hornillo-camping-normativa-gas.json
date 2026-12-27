@@ -1,0 +1,215 @@
+{
+  "id": 186,
+  "slug": "viajar-avion-hornillo-camping-normativa-gas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Cómo Viajar en Avión con tu Hornillo de Montaña (Normativa)",
+  "metaDescription": "Los cartuchos de gas están siempre prohibidos en vuelo: cómo limpiar el quemador para pasarlo sin problemas y comprar gas en destino.",
+  "primaryKeyword": "se puede llevar hornillo camping en avion",
+  "secondaryKeywords": [
+    "se puede llevar hornillo camping en avion",
+    "se puede llevar hornillo camping en avion senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"se puede llevar hornillo camping en avion\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "25 g – 75 g (solo quemador)",
+    "idealCapacityOrRange": "Rosca estándar EN417 (Lindal)",
+    "recommendedFor": "Vuelos internacionales de trekking",
+    "weightRuleTip": "Viaja solo con el quemador limpio y compra el cartucho en destino",
+    "keyAlert": "Un cartucho de gas (aunque esté vacío) está estrictamente prohibido en cabina y en bodega por normativa IATA."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes viajar en avión con un hornillo de gas siempre que transportes únicamente el quemador metálico limpio, sin restos de combustible ni olor, preferiblemente en equipaje facturado. Los cartuchos de gas isobutano o propano están terminantemente prohibidos tanto en cabina como en bodega, incluso si están vacíos o perforados.",
+  "comparisonTable": {
+    "caption": "Normativa aérea IATA/TSA para equipo de cocina de montaña",
+    "headers": [
+      "Elemento de cocina",
+      "Equipaje de mano",
+      "Equipaje facturado",
+      "Condición obligatoria",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Quemador de gas (solo cabezal)",
+        "Riesgo de retención",
+        "Permitido",
+        "Sin cartucho, limpio y sin olor a gas",
+        "Facturar junto a la olla de titanio"
+      ],
+      [
+        "Cartucho de gas rosca EN417",
+        "Prohibido",
+        "Prohibido",
+        "Prohibición total (llenos o vacíos)",
+        "Comprar en tienda de montaña en destino"
+      ],
+      [
+        "Hornillo multicombustible / gasolina",
+        "Prohibido si tuvo uso",
+        "Permitido solo limpio",
+        "Botella sin vapores ni restos líquidos",
+        "Lavar botella con agua y jabón y dejar abierta"
+      ],
+      [
+        "Encendedor / Ferrocerio",
+        "1 mechero encima",
+        "Prohibido (soplete)",
+        "Mechero estándar en bolsillo personal",
+        "Llevar cerillas de seguridad o BIC encima"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BRS-3000T Hornillo Titanio",
+      "badge": "Más Ligero para Viajar",
+      "bestFor": "Viajeros minimalistas que llevan el quemador dentro de la taza",
+      "weightGrams": "25 g",
+      "capacityOrSpec": "Rosca estándar EN417 · 2700 W",
+      "materialOrTech": "Aleación de titanio plegable",
+      "priceRange": "17–22 €/$",
+      "keySpecs": [
+        "Tamaño plegado de solo 37 x 52 mm",
+        "Compatible con cartuchos de rosca universales en Europa, EE. UU. y Asia",
+        "Peso real verificado de 25 gramos",
+        "Funda verde ultraligera incluida"
+      ],
+      "pros": [
+        "No huele a combustible al ser de gas limpio, pasa el escáner sin residuos",
+        "Ocupa menos que un carrete de fotos dentro de la mochila",
+        "Si por error un agente de seguridad lo retuviera en cabina, cuesta menos de 20 €"
+      ],
+      "cons": [
+        "Sin paravientos pierde mucha eficiencia con ráfagas fuertes",
+        "Sus patas son estrechas para ollas de más de 1 litro"
+      ],
+      "analysis": "El BRS-3000T es el rey absoluto de los viajes en avión con mochila ligera. Al pesar apenas 25 gramos y funcionar con gas limpio (isobutano/propano), no acumula hollín ni restos líquidos de gasolina o alcohol que disparen alertas olfativas en los controles aeroportuarios. Además, utiliza la rosca estándar internacional EN417 (válvula Lindal), la misma que venden tiendas de trekking en Islandia, Noruega, Alpes, Patagonia o Estados Unidos. Su bajo coste también aporta tranquilidad psicológica si decides viajar sin facturar y te topas con un agente estricto.",
+      "queryES": "BRS 3000T hornillo titanio",
+      "queryUS": "BRS 3000T titanium backpacking stove"
+    },
+    {
+      "name": "MSR PocketRocket 2",
+      "badge": "Referencia en Estabilidad y Rosca",
+      "bestFor": "Travesías internacionales con viento donde buscas fiabilidad probada",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "Rosca EN417 · Hierve 1L en 3,5 min",
+      "materialOrTech": "Acero inoxidable con estuche rígido",
+      "priceRange": "48–59 €/$",
+      "keySpecs": [
+        "Soportes dentados plegables estables para ollas medianas",
+        "Estuche rígido incluido para proteger las roscas en la maleta",
+        "Regulación de llama precisa para cocinar a fuego lento",
+        "Rosca de latón muy duradera frente a cambios de cartucho"
+      ],
+      "pros": [
+        "El estuche rígido protege la válvula de golpes en el equipaje facturado",
+        "Mejor resistencia al viento que los quemadores ultrabaratos",
+        "Compatible con cartuchos universales en todo el mundo"
+      ],
+      "cons": [
+        "Pesa el triple que el BRS-3000T (73 g frente a 25 g)",
+        "Precio más elevado si se extravía el equipaje"
+      ],
+      "analysis": "Si vas a facturar tu mochila en un vuelo de larga distancia hacia los Andes, Nepal o Canadá, el MSR PocketRocket 2 ofrece la tranquilidad de una válvula robusta protegida dentro de su carcasa rígida. En bodega las maletas sufren golpes constantes y una rosca doblada te deja sin comida caliente en ruta. Con 73 g sigue siendo ultraligero, regula la llama con suavidad y rinde con solvencia en cuanto consigues un cartucho de rosca en el país de destino.",
+      "queryES": "MSR PocketRocket 2 hornillo",
+      "queryUS": "MSR PocketRocket 2 ultralight stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-estan-prohibidos-cartuchos-gas",
+      "heading": "Por qué los cartuchos de gas nunca pueden subir al avión",
+      "level": 2,
+      "paragraphs": [
+        "La Asociación Internacional de Transporte Aéreo (IATA) y las autoridades de seguridad como la TSA prohíben sin excepción cualquier recipiente a presión con gases inflamables (butano, isobutano o propano). Esto aplica tanto al equipaje de cabina como a la bodega presurizada del avión.",
+        "Incluso un cartucho completamente gastado contiene vapores residuales bajo ligera presión que pueden expandirse con los cambios de altitud. Intentar colarlo en la maleta facturada suele terminar con la apertura del equipaje por seguridad, la retirada del bote y posibles retrasos o sanciones."
+      ],
+      "bullets": [
+        "Nunca lleves cartuchos llenos, a medias ni vacíos en ningún bulto.",
+        "Las pastillas de combustible sólido (Esbit) también están prohibidas en vuelos comerciales.",
+        "El alcohol de quemar y la gasolina blanca están igualmente vetados."
+      ]
+    },
+    {
+      "id": "como-limpiar-hornillo-antes-volar",
+      "heading": "Cómo preparar el quemador para pasar el control sin problemas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cabezal de un hornillo de gas es simplemente una pieza metálica con una válvula, los escáneres de seguridad y los perros detectores buscan trazas de hidrocarburos. Un quemador de gas limpio casi nunca genera problemas, pero conviene prepararlo bien si viajas solo con equipaje de mano o si usas sistemas de combustible líquido.",
+        "En hornillos de gas, desenrosca el cartucho días antes, abre la válvula al máximo al aire libre para evacuar cualquier microgota residual y limpia las patas con un paño húmedo si tienen restos de grasa de cocina."
+      ],
+      "bullets": [
+        "Si llevas hornillo multicombustible, desmonta la bomba, lava la botella de aluminio con agua caliente y jabón desengrasante y déjala destapada 48 horas para que no huela a gasolina.",
+        "Guarda el quemador desmontado dentro de la olla o en una bolsa transparente visible si va en cabina para facilitar la inspección visual.",
+        "Recuerda que un ferrocerio o mechero Bic estándar debe viajar en tu bolsillo o equipaje de mano (nunca en la maleta facturada)."
+      ],
+      "callout": {
+        "label": "Regla de oro en cabina",
+        "text": "Si viajas sin facturar, los agentes de aeropuerto pueden rechazar un hornillo sucio a su criterio aunque sea legal. Limpiarlo a fondo reduce ese riesgo casi a cero."
+      }
+    },
+    {
+      "id": "donde-conseguir-gas-en-destino",
+      "heading": "Dónde comprar cartuchos de gas compatibles al aterrizar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de volar, investiga qué tipo de válvula domina en tu país de destino. En Norteamérica, Escandinavia, Reino Unido, Alpes y gran parte de Sudamérica encontrarás sin dificultad cartuchos de rosca estándar EN417 (tipo Primus, MSR, Jetboil o Coleman de rosca).",
+        "Sin embargo, en zonas rurales de Francia, España o ciertos países del sur de Europa abundan los cartuchos sin rosca de sistema Easy Clic (Campingaz) o de bayoneta. Llevar un pequeño adaptador de 30 gramos o localizar previamente una tienda Decathlon o de montaña cerca del aeropuerto te ahorrará horas de búsqueda."
+      ]
+    },
+    {
+      "id": "alternativa-hornillo-alcohol-viaje",
+      "heading": "El truco del hornillo de alcohol o la compra local en destino",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a una región remota donde no existe garantía de encontrar cartuchos de rosca EN417, tienes dos opciones ligeras: enviar el cartucho por mensajería terrestre a tu alojamiento de llegada (solo dentro del mismo país o continente) o llevar un hornillo de alcohol de titanio de 20 g completamente seco y comprar alcohol etílico o metanol en cualquier farmacia o ferretería al llegar.",
+        "Para rutas populares como el Tour del Mont Blanc, el Camino de Santiago o los parques nacionales de Estados Unidos, no hace falta complicarse: los albergues, campings y tiendas locales suelen tener incluso botes medio llenos que dejan otros senderistas antes de volver a casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista rápida antes de cerrar la mochila para el aeropuerto",
+    "paragraphs": [
+      "Revisa dos veces que no quede ningún cartucho olvidado en el fondo de la olla ni cerillas sueltas en la mochila facturada. Coloca el hornillo de gas limpio y seco junto con tus cubiertos de titanio en la maleta que va a bodega siempre que factures, ya que en bodega rara vez es cuestionado por los filtros de mano.",
+      "Si vuelas exclusivamente con equipaje de cabina, apuesta por un quemador ultraligero y limpio como el BRS-3000T o un modelo económico fácilmente reemplazable, lleva las instrucciones o una foto de la pieza montada por si el agente pregunta qué es, y planifica tu primera parada en una tienda outdoor nada más aterrizar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar el hornillo de gas en el equipaje de mano?",
+      "answer": "La normativa permite transportar quemadores de gas limpios y sin cartucho en cabina, pero la decisión final siempre recae en el agente de seguridad del aeropuerto. Si detectan olor a combustible o consideran que tiene piezas metálicas punzantes, pueden retirarlo. Facturarlo en bodega es la opción más segura."
+    },
+    {
+      "question": "¿Qué pasa si meto un cartucho de gas vacío en la maleta facturada?",
+      "answer": "Está totalmente prohibido. Los escáneres de bodega detectan inmediatamente la forma cilíndrica metálica del cartucho, abren tu equipaje, confiscan el bote y pueden retener la maleta, haciendo que llegues a destino sin tu equipo."
+    },
+    {
+      "question": "¿Se puede llevar un mechero o pedernal (ferrocerio) en el avión?",
+      "answer": "Sí, la normativa permite llevar un encendedor convencional (tipo Bic) o una caja de cerillas de seguridad encima de tu persona o en el equipaje de mano. Nunca deben ir en el equipaje facturado, y los mecheros de tipo soplete (llama azul) están prohibidos."
+    },
+    {
+      "question": "¿Todos los cartuchos de gas de montaña tienen la misma rosca?",
+      "answer": "La inmensa mayoría de hornillos ultraligeros (BRS, MSR, Jetboil, Soto, Primus) usan rosca estándar EN417 (válvula Lindal). No obstante, marcas como Campingaz usan sistema Easy Clic sin rosca, por lo que conviene llevar un adaptador ligero si viajas por zonas rurales europeas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

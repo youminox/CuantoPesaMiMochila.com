@@ -1,0 +1,213 @@
+{
+  "id": 219,
+  "slug": "guantes-gorro-braga-cuello-peso-minimo-calor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Gorro, Braga Buff y Guantes: Máximo Calor en Solo 110 Gramos",
+  "metaDescription": "Proteger extremidades y cuello reduce drásticamente la necesidad de cargar chaquetas más pesadas en alta montaña.",
+  "primaryKeyword": "accesorios abrigo cabeza manos senderismo ligero",
+  "secondaryKeywords": [
+    "accesorios abrigo cabeza manos senderismo ligero",
+    "accesorios abrigo cabeza manos senderismo ligero senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"accesorios abrigo cabeza manos senderismo ligero\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Buff Lightweight Merino Wool",
+    "Black Diamond Lightweight ScreenTap"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "100 g – 135 g (kit completo)",
+    "idealCapacityOrRange": "3 piezas clave · 3 estaciones",
+    "recommendedFor": "Alta montaña, crestas y vivac fresco",
+    "weightRuleTip": "Más calor por gramo que una chaqueta gruesa",
+    "keyAlert": "Evita bragas o gorros de algodón: empapan el sudor y enfrían la cabeza al parar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un kit de gorro de forro polar o lana merina (35-45 g), braga tubular ligera (38-45 g) y guantes finos técnicos (35-45 g) suma alrededor de 110 gramos totales. Sellar cuello, cabeza y manos evita la pérdida de calor por convección y te permite llevar una chaqueta de plumón mucho más ligera sin pasar frío.",
+  "comparisonTable": {
+    "caption": "Desglose de peso real de un kit completo de cabeza, cuello y manos de tres estaciones",
+    "headers": [
+      "Prenda",
+      "Material Recomendado",
+      "Peso Real",
+      "Uso Principal",
+      "Qué Evitar"
+    ],
+    "rows": [
+      [
+        "Braga tubular",
+        "Lana merina 125 g/m² o poliéster",
+        "38 g – 47 g",
+        "Sellar cuello, orejas o sol en cresta",
+        "Bragas gruesas de polar en verano"
+      ],
+      [
+        "Gorro ligero",
+        "Microfleece o merino fino",
+        "30 g – 45 g",
+        "Paradas en collados y dormir en saco",
+        "Gorros con pompón o algodón grueso"
+      ],
+      [
+        "Guantes finos",
+        "Forro elástico o Power Stretch",
+        "35 g – 48 g",
+        "Primeras horas, viento y uso de bastones",
+        "Guantes de esquí voluminosos"
+      ],
+      [
+        "Kit completo (3 piezas)",
+        "Sintético / Merino técnico",
+        "105 g – 135 g",
+        "Tres estaciones y noches hasta 0 °C",
+        "Duplicar prendas sin función distinta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Buff Lightweight Merino Wool",
+      "badge": "Referencia en versatilidad y olor",
+      "bestFor": "Travesías de varios días donde necesitas regular temperatura sin malos olores",
+      "weightGrams": "47 g",
+      "capacityOrSpec": "100 % lana merina 125 g/m²",
+      "materialOrTech": "Tejido tubular sin costuras",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Peso comprobado de 47 g",
+        "Mantiene capacidad térmica incluso húmeda por el aliento",
+        "Resistente de forma natural a olores tras varios días",
+        "Se convierte en gorro improvisado o cinta para orejas"
+      ],
+      "pros": [
+        "Tacto suave que no pica ni irrita la barbilla",
+        "Aislamiento superior al poliéster fino cuando sopla viento frío",
+        "Muy compacta: cabe en cualquier bolsillo de malla"
+      ],
+      "cons": [
+        "Tarda un poco más en secar que el Buff sintético Original",
+        "Precio más elevado que las bragas de microfibra"
+      ],
+      "analysis": "La Buff Lightweight Merino Wool pesa 47 gramos en báscula y actúa como la pieza más rentable de tu mochila en relación calor-gramo. Al sellar el hueco del cuello de tu chaqueta evitas el efecto chimenea por donde escapa el aire caliente cada vez que caminas. A diferencia de los tubulares sintéticos baratos que se empapan y quedan helados si los subes sobre la boca para respirar aire frío, la lana merina sigue aislando incluso húmeda y no coge mal olor tras una semana de travesía.",
+      "queryES": "buff lightweight merino wool",
+      "queryUS": "buff lightweight merino wool"
+    },
+    {
+      "name": "Black Diamond Lightweight ScreenTap",
+      "badge": "Mejores guantes finos para bastones",
+      "bestFor": "Madrugones frescos, crestas ventosas y manejo de móvil o GPS sin quitárselos",
+      "weightGrams": "42 g (par)",
+      "capacityOrSpec": "Forro elástico 218 g/m² + palma conductiva",
+      "materialOrTech": "Poliéster elástico con tratamiento DWR",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "42 gramos el par en talla M",
+        "Palma completa compatible con pantallas táctiles",
+        "Refuerzo ligero en palma para agarre de bastones",
+        "Secado rápido en marcha"
+      ],
+      "pros": [
+        "No pierdes sensibilidad al manejar cremalleras, mapas o cámara",
+        "Evitan ampollas o roces fríos en la empuñadura del bastón",
+        "Muy ligeros para llevar siempre en el bolsillo del pantalón"
+      ],
+      "cons": [
+        "No son impermeables bajo lluvia continua ni sirven para nieve húmeda",
+        "Con viento muy fuerte por debajo de -2 °C necesitan manopla cortavientos encima"
+      ],
+      "analysis": "Los Black Diamond Lightweight ScreenTap pesan apenas 42 gramos el par y cubren el 90 % de las situaciones de frío de tres estaciones en montaña. Su gran ventaja frente a unos guantes de correr genéricos es el ajuste limpio en dedos y la palma conductiva completa, que te permite consultar el track en el teléfono sin desabrigar las manos en mitad de una cresta ventosa. Si prevés lluvia o viento gélido, combinarlos con unas manoplas impermeables de 25 gramos ofrece más abrigo que un guante grueso de 180 gramos.",
+      "queryES": "black diamond lightweight screentap",
+      "queryUS": "black diamond lightweight screentap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-110-gramos-ahorran-chaqueta",
+      "heading": "Por qué 110 gramos en cabeza y cuello ahorran 200 gramos en chaqueta",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas resuelven el frío en campamento comprando un plumas más grueso y pesado, pero dejan el cuello abierto y la cabeza descubierta. La cabeza, el cuello y las muñecas concentran vasos sanguíneos muy superficiales que disipan calor a gran velocidad cuando sopla brisa.",
+        "Sellar esos puntos con un gorro fino de 35 gramos y una braga tubular de 40 gramos eleva notablemente tu sensación térmica global. Además, dormir con el gorro puesto dentro del saco de dormir permite estirar un par de grados la temperatura límite real sin añadir relleno."
+      ],
+      "bullets": [
+        "Gorro de microfleece o merino (30-45 g): imprescindible para dormir en vivac y parar en cimas.",
+        "Braga tubular (38-47 g): sella el cuello de la chaqueta y protege las orejas en ascensos.",
+        "Guantes finos (35-45 g): evitan que el viento entumezca los dedos al sujetar los bastones."
+      ],
+      "callout": {
+        "label": "Regla práctica de peso",
+        "text": "Este kit de 3 piezas (aprox. 115 g) ocupa menos de medio litro y aporta más confort nocturno que sumar 150 g de relleno en el saco o la chaqueta."
+      }
+    },
+    {
+      "id": "merino-vs-sintetico-accesorios",
+      "heading": "Lana merina o tejido sintético en gorro, braga y guantes",
+      "level": 2,
+      "paragraphs": [
+        "En la braga del cuello, la lana merina fina (125 g/m²) gana por goleada en comodidad porque absorbe la condensación de la respiración sin resultar pegajosa ni fría. En cambio, para los guantes el tejido sintético elástico suele durar mucho más, ya que el roce constante con las dragoneras y el corcho de los bastones desgasta rápido la lana pura.",
+        "En el gorro, tanto un microfleece Polartec 100 como un gorro fino de merino funcionan excelente; el sintético seca antes tras sudar en una subida fuerte, mientras que el merino resulta más agradable para dormir toda la noche."
+      ],
+      "bullets": [
+        "Braga: elige lana merina si vas a usarla varios días seguidos o en noches frías.",
+        "Guantes: prioriza poliéster elástico o mezcla con refuerzo en palma para bastones.",
+        "Gorro: evita costuras gruesas en la frente que marquen al apoyar la cabeza en la almohada."
+      ]
+    },
+    {
+      "id": "truco-sobremanopla-lluvia-viento",
+      "heading": "El combo modular: guante fino más manopla impermeable",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llueve a 4 °C en un puerto de montaña, unos guantes gruesos convencionales terminan empapados como esponjas y tardan días en secarse. La alternativa ultraligera consiste en llevar guantes finos de 40 gramos y añadir unas sobremanoplas impermeables de nylon silnylon o Pertex Shield de apenas 25-30 gramos.",
+        "Con 70 gramos totales tienes un sistema modular que transpira en subidas secas y bloquea por completo la lluvia y el viento helado en la bajada, secándose en minutos al guardarlas."
+      ],
+      "bullets": [
+        "Guante fino solo: de 2 °C a 12 °C en tiempo seco.",
+        "Guante fino + sobremanopla: viento fuerte, lluvia fría o nieve húmeda cerca de 0 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu ruta y peso",
+    "paragraphs": [
+      "Pesa siempre las piezas por separado antes de meterlas en la mochila. Un gorro urbano de punto grueso puede alcanzar los 120 gramos por sí solo, lo mismo que todo este conjunto técnico de tres prendas.",
+      "Guarda el kit en un bolsillo exterior o en la tapa superior de la mochila dentro de una bolsa zip pequeña. Tener los guantes y la braga a mano sin abrir el compartimento principal marca la diferencia cuando el tiempo cambia en cinco minutos al coronar un collado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta llevar gorro si mi chaqueta de plumas ya tiene capucha?",
+      "answer": "Sí, especialmente para dormir y caminar. Al caminar con bastones, la capucha de una chaqueta suele restar visión periférica y generar ruido con el viento, mientras que un gorro de 35 g permite girar la cabeza con libertad y se mantiene fijo dentro del saco de dormir."
+    },
+    {
+      "question": "¿Puedo sustituir el gorro por una segunda braga Buff?",
+      "answer": "En rutas suaves de verano es una buena forma de ahorrar unos 35 gramos, doblando la braga como gorro ligero. Sin embargo, para noches por debajo de 5 °C un gorro específico de microfleece o merino abriga bastante más la coronilla y no deja aire frío por la parte superior."
+    },
+    {
+      "question": "¿Qué peso es aceptable para unos guantes de tres estaciones?",
+      "answer": "Para senderismo de primavera, verano y otoño en montaña, unos guantes polivalentes deberían pesar entre 35 y 55 gramos el par. Por encima de 90 gramos suelen estar pensados ya para esquí de montaña o condiciones invernales severas."
+    },
+    {
+      "question": "¿Sirven los guantes de lana merina para usar con bastones de trekking?",
+      "answer": "Son muy cálidos, pero la lana pura se desgasta y hace agujeros rápidamente en la palma y el pulgar por la fricción con las empuñaduras y correas. Si vas a caminar mucho con bastones, elige guantes sintéticos elásticos o modelos con mezcla de nylon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "lana-merina-vs-poliester-tecnico-trekking-peso"
+  ]
+}

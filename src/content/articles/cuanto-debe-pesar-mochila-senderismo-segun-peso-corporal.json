@@ -1,0 +1,222 @@
+{
+  "id": 33,
+  "slug": "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "¿Cuánto Debe Pesar una Mochila de Senderismo? Tabla por Peso",
+  "metaDescription": "Descubre exactamente cuántos kilos puedes cargar según tu peso corporal (de 50 a 100 kg) aplicando la regla biomecánica del 10% y 15%.",
+  "primaryKeyword": "cuanto debe pesar una mochila de senderismo",
+  "secondaryKeywords": [
+    "tabla peso mochila segun peso corporal",
+    "regla 10 por ciento mochila senderismo",
+    "peso maximo mochila trekking",
+    "cuanto debe pesar mochila camino de santiago"
+  ],
+  "searchIntentSummary": "El usuario busca una respuesta cuantitativa clara sobre cuántos kilos puede cargar en su mochila de senderismo o trekking según su peso corporal, diferenciando salidas de un día y travesías de varios días, junto con herramientas para medirlo.",
+  "amazonBrandsModels": [
+    "Etekcity Báscula Digital Equipaje 50 kg",
+    "Osprey Talon 22"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "5 kg – 15 kg cargada (según peso corporal)",
+    "idealCapacityOrRange": "10% rutas de 1 día · 15–20% travesías",
+    "recommendedFor": "Todos los niveles de senderismo y trekking",
+    "weightRuleTip": "Nunca superes el 20% de tu peso corporal en rutas exigentes",
+    "keyAlert": "Cada kilo extra en la espalda multiplica por 3 o 4 la fuerza de impacto sobre tus rodillas en bajadas pronunciadas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Como regla biomecánica general, una mochila de senderismo de 1 día no debe superar el 10% de tu peso corporal, y en travesías de varios días con acampada el límite saludable se sitúa entre el 15% y el 20% como máximo absoluto. Por ejemplo, una persona de 70 kg debería cargar hasta 7 kg en rutas diarias y entre 10.5 y 14 kg en travesías.",
+  "comparisonTable": {
+    "caption": "Tabla de peso máximo recomendado de mochila cargada (incluyendo agua y comida) según peso corporal",
+    "headers": [
+      "Tu Peso Corporal",
+      "Ruta 1 Día (10%)",
+      "Travesía Ligera (15%)",
+      "Límite Máximo Expedición (20%)",
+      "Alerta Articular"
+    ],
+    "rows": [
+      [
+        "50 kg",
+        "5.0 kg",
+        "7.5 kg",
+        "10.0 kg",
+        "Priorizar equipo ultraligero"
+      ],
+      [
+        "60 kg",
+        "6.0 kg",
+        "9.0 kg",
+        "12.0 kg",
+        "Vigilar carga en rodillas en descenso"
+      ],
+      [
+        "70 kg",
+        "7.0 kg",
+        "10.5 kg",
+        "14.0 kg",
+        "Rango estándar con bastidor"
+      ],
+      [
+        "80 kg",
+        "8.0 kg",
+        "12.0 kg",
+        "16.0 kg",
+        "Cinturón lumbar obligatorio > 9 kg"
+      ],
+      [
+        "90 kg",
+        "9.0 kg",
+        "13.5 kg",
+        "18.0 kg",
+        "Ajustar torso para no cargar hombros"
+      ],
+      [
+        "100 kg",
+        "10.0 kg",
+        "15.0 kg",
+        "20.0 kg",
+        "El agua sigue siendo clave (1 kg/L)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Etekcity Báscula Digital Equipaje 50 kg",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Verificar el peso real de la mochila cargada antes de salir de casa",
+      "weightGrams": "90 g (herramienta en casa)",
+      "capacityOrSpec": "Hasta 50 kg · Precisión 10 g",
+      "materialOrTech": "Gancho metálico con cinta de nailon y pantalla retroiluminada",
+      "priceRange": "11–16 € / $",
+      "keySpecs": [
+        "Función tara para restar bolsas o fundas",
+        "Lectura bloqueada automática al estabilizarse",
+        "Tamaño compacto para guardar en cajón o viaje",
+        "Lectura en kg y libras"
+      ],
+      "pros": [
+        "Evita estimaciones a ojo que suelen fallar por 2 o 3 kg",
+        "Muy económica y precisa para pesar mochilas completas",
+        "Sirve también para equipaje de avión"
+      ],
+      "cons": [
+        "Para objetos diminutos de menos de 50 g conviene una báscula de cocina"
+      ],
+      "analysis": "Calcular a ojo cuánto pesa tu mochila suele llevar a subestimar la carga real entre 2 y 3 kilos, especialmente cuando sumas agua, comida y ropa húmeda. Una báscula colgante digital como la Etekcity de 50 kg resuelve el problema en diez segundos: enganchas el asa superior de la mochila, levantas y obtienes el peso exacto con margen de 10 gramos. Es la inversión más rentable para comprobar si realmente estás dentro del 10% o 15% de tu peso corporal antes de enfrentarte al primer puerto de montaña.",
+      "queryES": "etekcity bascula digital equipaje 50kg",
+      "queryUS": "etekcity digital luggage scale 110lb"
+    },
+    {
+      "name": "Osprey Talon 22",
+      "badge": "Referencia 10% Ligero",
+      "bestFor": "Mantener la carga por debajo de 6–7 kg en rutas de un día",
+      "weightGrams": "900 g",
+      "capacityOrSpec": "22 litros",
+      "materialOrTech": "Nylon reciclado 100D · Respaldo AirScape",
+      "priceRange": "125–155 € / $",
+      "keySpecs": [
+        "Peso propio inferior al kilo",
+        "Cinturón lumbar ergonómico",
+        "Bolsillos accesibles en marcha",
+        "Compatible con hidratación externa"
+      ],
+      "pros": [
+        "Deja casi todo el margen del 10% para agua y comida",
+        "Estabilidad excelente en terreno irregular",
+        "Gran durabilidad con bajo peso"
+      ],
+      "cons": [
+        "Capacidad limitada para travesías con tienda de campaña"
+      ],
+      "analysis": "Para cumplir con la regla del 10% en salidas de jornada completa, el peso de la mochila vacía importa tanto como lo que metes dentro. La Osprey Talon 22 pesa apenas 900 gramos, lo que significa que una persona de 65 kg todavía dispone de 5.6 kg limpios para agua, comida, chubasquero y botiquín sin salir de la zona segura.",
+      "queryES": "osprey talon 22 mochila senderismo",
+      "queryUS": "osprey talon 22 hiking backpack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-regla-10-15-20-por-ciento",
+      "heading": "Cuándo aplicar el 10%, el 15% o el 20% de tu peso corporal",
+      "level": 2,
+      "paragraphs": [
+        "No todas las salidas exigen el mismo límite. La regla del 10% es el estándar para senderismo de un día o rutas rápidas (como el Camino de Santiago durmiendo en albergues): mantiene tu postura erguida, evita sobrecargas en los trapecios y reduce la fatiga muscular tras caminar más de 20 kilómetros.",
+        "El rango del 15% al 20% se reserva para travesías con autonomía completa en las que necesitas cargar tienda de campaña, saco de dormir, esterilla, hornillo y comida para varios días. Superar el 20% de forma sostenida aumenta drásticamente el riesgo de tendinitis rotuliana, fascitis plantar y dolor lumbar."
+      ],
+      "bullets": [
+        "10% máximo: senderismo de 1 día, Camino de Santiago en albergues y rutas técnicas.",
+        "15% objetivo ideal: trekking de 2 a 5 días con pernocta en tienda.",
+        "20% tope de seguridad: expediciones invernales o tramos largos sin fuentes de agua."
+      ]
+    },
+    {
+      "id": "agua-comida-peso-consumible-vs-peso-base",
+      "heading": "Peso base frente a peso total: el papel del agua y la comida",
+      "level": 2,
+      "paragraphs": [
+        "Al planificar tu mochila conviene separar el peso base (todo lo que no se consume durante la ruta: mochila, saco, ropa, electrónica) del peso consumible (agua, comida y gas). Mientras el peso base permanece constante, cada litro de agua añade exactamente 1 kilogramo y la comida aporta entre 600 y 850 gramos por jornada.",
+        "Si sales en verano por una zona sin fuentes y debes cargar 3 litros de agua desde el coche, ya llevas 3 kg fijos antes de contar el resto del equipo. Por eso los senderistas experimentados optimizan primero el peso base para absorber los picos de agua sin rebasar el 15% total."
+      ],
+      "callout": {
+        "label": "Matiz importante sobre el peso corporal",
+        "text": "Si tienes sobrepeso, calcula el 10% o 15% sobre tu peso corporal saludable objetivo, no sobre tu peso actual, para no castigar tus articulaciones con una carga doble."
+      }
+    },
+    {
+      "id": "como-repartir-carga-dentro-mochila",
+      "heading": "Cómo colocar el peso dentro para que se sienta más ligero",
+      "level": 2,
+      "paragraphs": [
+        "Dos mochilas con idénticos 10 kilos en báscula pueden sentirse completamente distintas según cómo estén empaquetadas. Si colocas los objetos pesados en el fondo o alejados de la espalda, la mochila tirará de tus hombros hacia atrás y te obligará a encorvarte para compensar.",
+        "Sitúa siempre los elementos más densos (bolsa de agua, hornillo, comida) pegados al panel dorsal, entre los omóplatos y la zona lumbar. Reserva el fondo para el saco de dormir o la ropa voluminosa y deja en la parte superior lo que necesites sacar rápido, como el chubasquero o el botiquín."
+      ]
+    },
+    {
+      "id": "senales-de-que-llevas-demasiado-peso",
+      "heading": "Cuatro señales claras de que tu mochila pesa demasiado",
+      "level": 2,
+      "paragraphs": [
+        "Tu cuerpo avisa antes de que aparezca una lesión. Si notas hormigueo en los dedos por compresión de los tirantes sobre los nervios del hombro, dolor punzante en las rodillas durante la primera bajada o una inclinación constante del torso hacia delante en terreno llano, llevas más kilos de los que tu musculatura y tu bastidor pueden gestionar.",
+        "Ante cualquiera de estos síntomas, revisa primero el ajuste del cinturón lumbar para que soporte el 70% de la carga sobre las caderas. Si el problema persiste, toca vaciar la mochila al llegar a casa, pesar cada objeto por separado y eliminar duplicidades."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pasos rápidos para ajustar tu mochila a tu peso hoy mismo",
+    "paragraphs": [
+      "Vacía tu mochila por completo sobre una mesa y pesa por separado los tres grandes bloques: mochila vacía, sistema de descanso/abrigo y accesorios varios. Anotar cada cifra en una hoja te permitirá detectar enseguida qué objeto está disparando tu porcentaje.",
+      "Si estás por encima del 15% y no puedes reducir más comida o agua, valora cambiar primero los elementos más pesados (mochila de más de 2 kg, saco sintético antiguo o tienda básica) antes de gastar dinero en accesorios pequeños."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto debe pesar la mochila para el Camino de Santiago?",
+      "answer": "Como norma clásica en el Camino de Santiago durmiendo en albergues, tu mochila cargada con agua no debería superar el 10% de tu peso corporal, situándose normalmente entre 5.5 y 7.5 kg. Al no necesitar tienda ni hornillo, llevar más de 8 kg suele deberse a exceso de ropa de repuesto."
+    },
+    {
+      "question": "¿El peso recomendado incluye el agua y la comida?",
+      "answer": "Sí. Los porcentajes del 10%, 15% y 20% se calculan siempre sobre el peso total que soportan tus hombros y caderas al empezar a caminar, es decir, mochila vacía más equipo, agua, comida y combustible."
+    },
+    {
+      "question": "¿Cuánto peso ayudan a aliviar los bastones de trekking?",
+      "answer": "Usados con técnica correcta, los bastones de trekking transfieren parte del esfuerzo a los brazos y reducen el impacto sobre las rodillas en bajadas pronunciadas entre un 15% y un 25%, aunque no cambian el peso real que carga tu espalda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano",
+    "que-es-peso-base-ultralight-como-bajar-5-kg"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": 53,
+  "slug": "filtro-fibra-hueca-vs-pastillas-vs-uv-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Filtro de Membrana vs Pastillas vs UV: Qué Elimina Cada Uno",
+  "metaDescription": "Tabla clara contra bacterias, protozoos (Giardia/Cryptosporidium) y virus para elegir el sistema más ligero según tu destino.",
+  "primaryKeyword": "filtro fibra hueca vs pastillas potabilizadoras vs uv",
+  "secondaryKeywords": [
+    "filtro fibra hueca vs pastillas potabilizadoras vs uv",
+    "filtro fibra hueca vs pastillas potabilizadoras vs uv senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"filtro fibra hueca vs pastillas potabilizadoras vs uv\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "15 g (pastillas) · 60–85 g (filtro) · 140 g (UV)",
+    "idealCapacityOrRange": "0.1 micras (bacterias/protozoos) vs espectro completo",
+    "recommendedFor": "Potabilización segura según continente y agua",
+    "weightRuleTip": "En Europa/EE.UU. basta fibra hueca 0.1 micras; en zonas tropicales añade virus",
+    "keyAlert": "Los filtros de 0.1 micras NO eliminan virus ni la luz UV funciona en agua turbia"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los filtros de fibra hueca (0,1 micras) eliminan el 99,9999% de bacterias y 99,9% de protozoos al instante, pero dejan pasar virus. Las pastillas de dióxido de cloro y los purificadores UV sí neutralizan virus, bacterias y protozoos, aunque exigen esperar 30–240 minutos (pastillas) o agua totalmente cristalina y batería cargada (UV).",
+  "comparisonTable": {
+    "caption": "Eficacia frente a patógenos, peso y limitaciones de cada sistema de potabilización",
+    "headers": [
+      "Sistema",
+      "Bacterias (E. coli)",
+      "Protozoos (Giardia/Crypto)",
+      "Virus (Hepatitis A/Norovirus)",
+      "Peso y tiempo de espera"
+    ],
+    "rows": [
+      [
+        "Filtro fibra hueca (0,1 μm)",
+        "Sí (99,9999%)",
+        "Sí (99,9%)",
+        "No (pasan por tamaño)",
+        "60–85 g · Inmediato"
+      ],
+      [
+        "Purificador ultrafiltración (0,02 μm)",
+        "Sí (99,9999%)",
+        "Sí (99,99%)",
+        "Sí (99,99%)",
+        "300–450 g · Inmediato"
+      ],
+      [
+        "Pastillas dióxido de cloro",
+        "Sí",
+        "Sí (Crypto requiere 4 h)",
+        "Sí",
+        "15–25 g · 30–240 min"
+      ],
+      [
+        "Pastillas cloro clásico (Micropur Forte)",
+        "Sí",
+        "Parcial (Crypto resiste)",
+        "Sí",
+        "15–20 g · 30–120 min"
+      ],
+      [
+        "Luz UV (SteriPEN)",
+        "Sí (99,9999%)",
+        "Sí (99,9%)",
+        "Sí (99,99%)",
+        "80–145 g · 90 seg (agua clara)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sawyer Squeeze Water Filter",
+      "badge": "Estándar Larga Distancia",
+      "bestFor": "Senderismo en Europa, Norteamérica y rutas de varios días",
+      "weightGrams": "85 g (solo filtro)",
+      "capacityOrSpec": "0,1 micras absolutas · Hasta 378.000 L",
+      "materialOrTech": "Membrana de fibra hueca · Rosca 28 mm",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Poro absoluto de 0,1 micras",
+        "Compatible con botellas de agua estándar (28 mm)",
+        "Incluye jeringa de retrolavado para limpiar sedimentos",
+        "85 g el cartucho filtrante"
+      ],
+      "pros": [
+        "Vida útil prácticamente ilimitada si se limpia y no se congela",
+        "Agua lista para beber al instante sin sabor químico",
+        "Muy fiable en arroyos con algo de turbidez"
+      ],
+      "cons": [
+        "No filtra virus ni metales pesados",
+        "Las bolsas originales que incluye de serie son poco duraderas"
+      ],
+      "analysis": "El Sawyer Squeeze es el filtro de membrana hueca más extendido en travesías de larga distancia por su durabilidad y rosca universal de 28 mm. Sus fibras de 0,1 micras bloquean físicamente bacterias y quistes de Giardia o Cryptosporidium al instante, permitiendo beber sin esperas ni sabor a cloro en cualquier ruta de montaña europea o norteamericana.",
+      "queryES": "sawyer squeeze filtro agua",
+      "queryUS": "sawyer squeeze water filter"
+    },
+    {
+      "name": "Katadyn Micropur Forte MF 1T",
+      "badge": "Respaldo Ultraligero (15 g)",
+      "bestFor": "Botiquín de emergencia o combinación contra virus en viajes",
+      "weightGrams": "15 g (caja 25 pastillas)",
+      "capacityOrSpec": "1 pastilla por litro · Iones plata + cloro",
+      "materialOrTech": "Trocloseno sódico + plata",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Cada pastilla trata 1 litro de agua clara",
+        "Elimina bacterias y virus en 30 minutos",
+        "Mantiene el agua libre de gérmenes hasta 6 meses",
+        "Peso mínimo de unos 15 g el blíster"
+      ],
+      "pros": [
+        "No se congela ni se rompe por heladas nocturnas",
+        "Peso despreciable para llevar siempre en el botiquín",
+        "Inactiva virus donde un filtro de 0,1 micras no llega"
+      ],
+      "cons": [
+        "Deja ligero sabor a cloro si no se neutraliza",
+        "Necesita 2 horas en agua muy fría frente a Giardia"
+      ],
+      "analysis": "Llevar un blíster de Katadyn Micropur Forte en el botiquín apenas suma 15 gramos y cubre dos puntos ciegos de los filtros mecánicos: las heladas que dañan la membrana y la presencia de virus en viajes remotos. Aunque requiere esperar 30 minutos en agua clara para bacterias y virus (y 2 horas para protozoos en agua fría), es el seguro más ligero que existe.",
+      "queryES": "katadyn micropur forte",
+      "queryUS": "katadyn micropur tablets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filtros-fibra-hueca-ventajas-y-limite",
+      "heading": "Filtros de fibra hueca (0,1 micras): rápidos pero ciegos ante virus",
+      "level": 2,
+      "paragraphs": [
+        "Los filtros de membrana hueca funcionan como un colador microscópico de tubos porosos de 0,1 micras. Dado que bacterias como E. coli o Salmonella miden entre 0,2 y 2 micras, y protozoos como Giardia y Cryptosporidium superan las 3 micras, quedan retenidos físicamente en el acto sin alterar el sabor del agua ni gastar pilas.",
+        "Su límite físico está en los virus (Norovirus, Hepatitis A, Rotavirus), cuyo tamaño ronda entre 0,02 y 0,08 micras y atraviesan sin problema una membrana de 0,1 micras. En alta montaña de Europa, Norteamérica o Patagonia el riesgo viral en arroyos remotos es muy bajo, pero en zonas agrícolas densas o países en desarrollo no son suficientes por sí solos."
+      ],
+      "bullets": [
+        "Eliminan sedimentos, barro fino y turbidez visual además de bacterias y protozoos.",
+        "Peso habitual entre 55 y 85 gramos y agua potable inmediata.",
+        "Nunca dejes que un filtro húmedo se congele bajo cero: el hielo rompe las fibras por dentro."
+      ],
+      "callout": {
+        "label": "Regla geográfica",
+        "text": "En Europa y EE.UU. los patógenos principales de montaña son Giardia y bacterias; fuera de ahí, asume riesgo de virus."
+      }
+    },
+    {
+      "id": "pastillas-potabilizadoras-cloro-vs-dioxido",
+      "heading": "Pastillas potabilizadoras: dióxido de cloro frente a cloro clásico",
+      "level": 2,
+      "paragraphs": [
+        "Las pastillas químicas destacan por su peso mínimo (15–25 gramos para tratar 25 o 30 litros) y su capacidad para inactivar virus, bacterias y protozoos sin piezas mecánicas que puedan atascarse o romperse con el frío. Sin embargo, no todas las pastillas ofrecen la misma eficacia frente a parásitos resistentes.",
+        "Las pastillas de cloro tradicional (hipoclorito o trocloseno sódico) son muy rápidas contra virus y bacterias, pero tienen eficacia limitada frente a quistes de Cryptosporidium. En cambio, las de dióxido de cloro (como Aquamira o Katadyn Micropur MP1) destruyen también Cryptosporidium si respetas un tiempo de contacto de hasta 4 horas en agua fría."
+      ],
+      "bullets": [
+        "Con agua turbia o con partículas orgánicas, prefiltra antes con un pañuelo o filtro para que el químico actúe bien.",
+        "En agua muy fría (<10 °C), duplica el tiempo de espera indicado en el envase.",
+        "Ideales como sistema de respaldo permanente en el botiquín de emergencia."
+      ],
+      "callout": {
+        "label": "Diferencia clave",
+        "text": "Si buscas cobertura total frente a Cryptosporidium en pastillas, elige dióxido de cloro y no cloro convencional."
+      }
+    },
+    {
+      "id": "purificadores-luz-uv-steripen",
+      "heading": "Luz ultravioleta (UV): rápida contra virus, exigente con la claridad",
+      "level": 2,
+      "paragraphs": [
+        "Los dispositivos portátiles de luz UV-C (como SteriPEN) destruyen el ADN de virus, bacterias y protozoos en apenas 60 a 90 segundos por litro sin añadir sabor químico ni esperar media hora. Su eficacia frente a microorganismos en aguas claras supera el 99,9%.",
+        "El inconveniente práctico en montaña es doble: dependen de batería (que sufre en invierno) y exigen agua totalmente cristalina. Cualquier partícula en suspensión o turbidez crea microsombras donde los patógenos quedan protegidos de la radiación UV, además de no retirar tierra ni sedimentos del vaso."
+      ],
+      "bullets": [
+        "Peso habitual entre 80 y 145 gramos incluyendo batería o pilas de litio.",
+        "Requieren botellas de boca ancha para introducir y remover la lámpara durante 90 segundos.",
+        "Muy útiles en viajes internacionales combinados con agua del grifo dudosa."
+      ],
+      "callout": {
+        "label": "Límite óptico",
+        "text": "Si no puedes leer la letra pequeña de una etiqueta a través de tu botella llena de agua, el agua está demasiado turbia para UV directo."
+      }
+    },
+    {
+      "id": "combinacion-ganadora-en-travesias",
+      "heading": "La combinación más ligera y segura para rutas exigentes",
+      "level": 2,
+      "paragraphs": [
+        "Ningún método portátil de menos de 100 gramos es perfecto en solitario, pero combinar dos de ellos cuesta apenas 15 gramos extra y cubre casi cualquier escenario. La dupla más eficiente para trekking internacional consiste en un filtro de fibra hueca (60–85 g) más un blíster de pastillas de dióxido de cloro (15 g).",
+        "Con este esquema, el filtro retira todo el barro, sedimentos, bacterias y protozoos al instante, dejando el agua transparente para beber de inmediato en montaña limpia o para aplicar una pastilla (o luz UV) si sospechas contaminación viral aguas abajo de poblaciones o granjas."
+      ],
+      "bullets": [
+        "Filtro + pastillas = 75–100 g totales y protección frente a barro, bacterias, protozoos y virus.",
+        "Ninguno de estos tres métodos elimina metales pesados, pesticidas ni salinidad (para químicos hace falta carbón activo).",
+        "Hervir el agua durante 1 minuto a borbotones (3 minutos por encima de 2.000 m) sigue siendo un respaldo infalible si llevas hornillo."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad",
+        "text": "Coge siempre el agua en corrientes vivas lejos de senderos muy transitados o corrales de ganado para reducir la carga patógena inicial."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sistema elegir según tu destino y presupuesto de peso",
+    "paragraphs": [
+      "Si caminas por España, Alpes, Pirineos, Estados Unidos o rutas de montaña sin presión humana aguas arriba, un filtro de fibra hueca de 0,1 micras (60–85 g) es la opción más cómoda, rápida y económica por litro tratado.",
+      "Si viajas a Sudamérica, Asia o zonas rurales con riesgo de virus, o si vas a temperaturas bajo cero donde un filtro húmedo puede congelarse, combina el filtro mecánico con pastillas de dióxido de cloro o lleva directamente purificador UV para aguas claras junto a un prefiltro de tela."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un filtro tipo Sawyer Squeeze o Katadyn BeFree elimina los virus?",
+      "answer": "No. Sus membranas de fibra hueca tienen un tamaño de poro de 0,1 micras, suficiente para bloquear bacterias y protozoos, pero los virus miden entre 0,02 y 0,08 micras y pueden atravesarlas. Para eliminar virus necesitas pastillas químicas, luz UV, ebullición o un purificador de ultrafiltración de 0,02 micras."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar tras echar una pastilla potabilizadora?",
+      "answer": "Depende del compuesto y de la temperatura del agua: para bacterias y virus suelen bastar 30 minutos con cloro o dióxido de cloro. Para neutralizar quistes resistentes de protozoos como Cryptosporidium en agua fría, el dióxido de cloro requiere hasta 4 horas."
+    },
+    {
+      "question": "¿Puedo usar luz UV en agua ligeramente turbia de un río de deshielo?",
+      "answer": "No es seguro hacerlo directamente. Las partículas de barro o limo en suspensión bloquean los rayos ultravioleta y protegen a los microorganismos en su sombra. Debes filtrar primero el agua con un pañuelo denso o filtro mecánico antes de aplicar la lámpara UV."
+    },
+    {
+      "question": "¿Cuál es el sistema de potabilización más ligero para llevar en la mochila?",
+      "answer": "Las pastillas potabilizadoras en blíster son el sistema más ligero con diferencia, pesando apenas 15 gramos para tratar unos 25 litros. Sin embargo, para uso diario continuo en ruta resulta mucho más agradable beber con un filtro de fibra hueca de 60 a 85 gramos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

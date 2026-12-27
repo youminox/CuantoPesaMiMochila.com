@@ -1,0 +1,208 @@
+{
+  "id": 263,
+  "slug": "hidratacion-camino-de-santiago-cuanto-cargar-etapa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Cuánta Agua Llevar en Cada Etapa del Camino de Santiago",
+  "metaDescription": "Por qué casi nunca necesitas más de 1 a 1.5 litros salvo en la Meseta en julio y agosto, ahorrando 1 kg cada mañana.",
+  "primaryKeyword": "cuanta agua llevar camino de santiago",
+  "secondaryKeywords": [
+    "cuanta agua llevar camino de santiago",
+    "cuanta agua llevar camino de santiago senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuanta agua llevar camino de santiago\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "1 kg – 1.5 kg de agua (1 a 1.5 litros)",
+    "idealCapacityOrRange": "750 ml en Galicia/primavera · 2–2.5 L en Meseta julio/agosto",
+    "recommendedFor": "Camino Francés, Norte, Primitivo y Vía de la Plata",
+    "weightRuleTip": "1 litro de agua = 1,000 gramos exactos en tu espalda",
+    "keyAlert": "Salir cada mañana con 2.5 litros llenos 'por si acaso' te hace cargar 1.5 kg innecesarios durante horas cuando hay fuentes cada 4–6 km."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la mayoría de etapas del Camino de Santiago basta llevar entre 1 y 1.5 litros de agua en la mochila, rellenando en las fuentes y bares que encuentras cada 4 a 8 kilómetros. Solo en tramos sin servicios de la Meseta castellana o la Vía de la Plata en julio y agosto conviene subir a 2 o 2.5 litros.",
+  "comparisonTable": {
+    "caption": "Cantidad recomendada de agua y peso en mochila según tramo y época",
+    "headers": [
+      "Tramo / Época",
+      "Distancia sin Fuentes",
+      "Agua Recomendada",
+      "Peso Real en Mochila"
+    ],
+    "rows": [
+      [
+        "Galicia / Camino Norte (Primavera-Otoño)",
+        "2 – 5 km",
+        "750 ml – 1 L",
+        "750 g – 1.0 kg"
+      ],
+      [
+        "Navarra / La Rioja (Mayo-Septiembre)",
+        "5 – 9 km",
+        "1 L – 1.5 L",
+        "1.0 kg – 1.5 kg"
+      ],
+      [
+        "Meseta (Burgos–León) en Julio/Agosto",
+        "12 – 17 km (ej. Carrion-Calzadilla)",
+        "2 L – 2.5 L",
+        "2.0 kg – 2.5 kg"
+      ],
+      [
+        "Vía de la Plata en Verano",
+        "15 – 24 km",
+        "2.5 L – 3 L",
+        "2.5 kg – 3.0 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Katadyn BeFree 1.0L",
+      "badge": "Botella + Filtro Ultraligero",
+      "bestFor": "Peregrinos que quieren rellenar en fuentes rurales sin dudar de la potabilidad",
+      "weightGrams": "63 g (vacía)",
+      "capacityOrSpec": "1.0 litro · Caudal hasta 2 L/minuto",
+      "materialOrTech": "Botella blanda HydraPak TPU + filtro fibra hueca 0.1 micras",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Pesa 63 gramos vacía y se enrolla en el bolsillo cuando no la usas",
+        "Elimina el 99.9999 % de bacterias y 99.9 % de protozoos",
+        "Se limpia agitándola suavemente en agua limpia"
+      ],
+      "pros": [
+        "Permite llevar solo 1 litro y recargar con tranquilidad en arroyos o pilones",
+        "Caudal muy rápido sin tener que apretar con fuerza",
+        "Cero peso muerto cuando vas descargado"
+      ],
+      "cons": [
+        "No elimina virus (aunque en fuentes del Camino el riesgo vírico es muy bajo)",
+        "La botella blanda requiere cuidado ante pinchazos"
+      ],
+      "analysis": "Aunque casi todas las fuentes públicas del Camino de Santiago están tratadas, en verano algunas aparecen con el cartel de 'Agua no controlada sanitariamente'. Llevar una Katadyn BeFree de 1 litro (apenas 63 g en vacío) te permite rellenar en esos puntos intermedios sin cargar 2 litros extra desde el albergue por miedo a quedarte seco.",
+      "queryES": "Katadyn BeFree 1L filtro agua",
+      "queryUS": "Katadyn BeFree 1.0L water filter"
+    },
+    {
+      "name": "Nalgene Sustain Boca Ancha 1L",
+      "badge": "Clásica Irrompible",
+      "bestFor": "Quienes prefieren una botella rígida duradera y fácil de limpiar cada noche",
+      "weightGrams": "177 g (vacía)",
+      "capacityOrSpec": "1.0 litro con escala graduada",
+      "materialOrTech": "Tritan reciclado libre de BPA",
+      "priceRange": "14–18 €/$",
+      "keySpecs": [
+        "Indestructible frente a caídas sobre asfalto o piedra",
+        "Boca ancha de 63 mm ideal para añadir hielo o electrolitos",
+        "No retiene olores tras semanas de uso continuo"
+      ],
+      "pros": [
+        "Extremadamente fácil de lavar en el albergue cada tarde",
+        "Escala en mililitros para controlar cuánto bebes por hora",
+        "Compatible con pastillas potabilizadoras y filtros de rosca"
+      ],
+      "cons": [
+        "Pesa 114 gramos más que una botella blanda o de PET ligero",
+        "Ocupa el mismo volumen en la mochila esté llena o vacía"
+      ],
+      "analysis": "Si recorres rutas con fuentes cada pocos kilómetros y no necesitas filtrar agua dudosa, la Nalgene de 1 litro ofrece comodidad y limpieza insuperables durante 30 días seguidos de albergues. Su boca ancha permite introducir cubitos de hielo en bares de la Meseta y lavarla a fondo cada noche para evitar biopelícula bacteriana.",
+      "queryES": "Nalgene boca ancha 1 litro",
+      "queryUS": "Nalgene wide mouth 1 liter sustain"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-peso-agua-camino",
+      "heading": "Un litro pesa un kilo: el error de llenar depósitos de 2.5 L cada mañana",
+      "level": 2,
+      "paragraphs": [
+        "El agua es el elemento más pesado de tu mochila y, paradójicamente, el que peor se planifica en el Camino de Santiago. Muchos peregrinos invierten cientos de euros en ahorrar 400 gramos entre saco y mochila, y luego salen del albergue a las 6:30 de la mañana con una bolsa de hidratación de 2.5 litros llena hasta los topes.",
+        "En rutas tan humanizadas como el Camino Francés, el Portugués o el Norte, rara vez caminarás más de una hora y media sin cruzarte con una fuente municipal, un bar abierto o un pueblo. Llevar 1.5 litros de más 'por si acaso' significa cargar 1.5 kilos muertos sobre tus hombros y rodillas durante toda la jornada."
+      ],
+      "bullets": [
+        "1 litro = 1,000 gramos exactos de carga constante.",
+        "En el 85 % de las etapas francesas y gallegas tienes agua cada 3–6 kilómetros.",
+        "Bebe 300–400 ml bien hidratado en el desayuno antes de empezar a andar: es peso que llevas en el cuerpo, no en la mochila."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Planifica tu agua por tramos entre fuentes, no para los 25 km totales de la etapa. Consulta la distancia al siguiente pueblo cada tarde antes de dormir."
+      }
+    },
+    {
+      "id": "etapas-criticas-donde-si-cargar-mas",
+      "heading": "Las excepciones reales: etapas largas sin sombra ni fuentes",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar peso jamás debe poner en riesgo tu hidratación en tramos expuestos al sol. Existen etapas muy concretas donde la distancia entre pueblos supera los 12 kilómetros y no hay ni un solo árbol ni fuente intermedia. El ejemplo más famoso en el Camino Francés es el tramo entre Carrión de los Condes y Calzadilla de la Cueza (17 km rectos de pista agrícola sin servicios).",
+        "Algo similar ocurre entre Hontanas y Boadilla del Camino, o en numerosos tramos de la Vía de la Plata entre Sevilla y Zamora. En esos días concretos, especialmente entre junio y septiembre, lleva dos botellas de 1 litro (o una de 1 L más una botella blanda plegable de 1 L que normalmente viaja vacía y pesa 35 gramos)."
+      ],
+      "bullets": [
+        "Carrión de los Condes – Calzadilla de la Cueza: 17 km sin pueblos ni fuentes.",
+        "Terradillos – Sahagún (variantes) y tramos de León: tramos de 10–13 km al sol.",
+        "Vía de la Plata en verano: etapas de 18 a 24 km donde 2.5–3 L son obligatorios."
+      ]
+    },
+    {
+      "id": "dos-botellas-vs-bolsa-hidratacion",
+      "heading": "Botellas de acceso lateral frente a bolsa de hidratación (CamelBak)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las bolsas de hidratación con tubo permiten beber sorbos continuos sin quitarte la mochila, presentan dos inconvenientes claros en el Camino de Santiago: no ves cuánta agua te queda sin abrir la mochila y resultan lentas de rellenar en fuentes de caño bajo o en los lavabos de los bares.",
+        "La combinación más ligera y práctica para peregrinos es llevar dos botellas ligeras de 750 ml o 1 L en los bolsillos laterales elásticos (o una botella rígida de 750 ml en el bolsillo y una bolsa blanda plegable vacía dentro para los días de calor). Así ves el nivel de un vistazo y rellenas en 10 segundos."
+      ]
+    },
+    {
+      "id": "electrolitos-y-ritmo-de-hidratacion",
+      "heading": "Cuánto beber por hora y cuándo añadir sales minerales",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones frescas de primavera u otoño, un peregrino medio necesita entre 350 y 500 ml de agua por cada hora de marcha. Con temperaturas por encima de 28 °C en la Meseta, la pérdida por sudoración se dispara hasta 750 ml o 1 litro por hora.",
+        "Si solo bebes agua pura durante 6 horas de calor intenso, corres el riesgo de sufrir calambres o hiponatremia leve por pérdida de sodio. Lleva 4 o 5 sobres ligeros de sales de rehidratación o pastillas de electrolitos (unos 25 g en total) para disolver uno en tu botella en las horas centrales del día."
+      ],
+      "callout": {
+        "label": "Señal de alarma",
+        "text": "Si llevas más de 3 horas caminando sin orinar o notas dolor de cabeza sordo en la frente, no te falta ritmo: necesitas parar a la sombra y beber 500 ml con sales minerales."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Sistema de hidratación recomendado para ahorrar 1 kg diario",
+    "paragraphs": [
+      "La configuración ganadora en peso y practicidad para el Camino de Santiago consiste en una botella principal de 750 ml a 1 L en el bolsillo lateral accesible sin quitarte la mochila, acompañada de una botella blanda plegable de 1 L (35–40 g vacía) guardada en el bolsillo delantero.",
+      "El 80 % de los días caminarás con un solo recipiente lleno (750 g – 1 kg), y en las tres o cuatro jornadas de Meseta o calor extremo llenarás también la botella blanda para alcanzar 2 litros sin haber cargado plástico rígido innecesario durante todo el mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es potable el agua de las fuentes del Camino de Santiago?",
+      "answer": "La gran mayoría de fuentes municipales en pueblos del Camino Francés, Norte y Portugués ofrecen agua potable tratada. Si ves el cartel 'Agua no potable' o 'Sin control sanitario', no la bebas directamente: usa un filtro portátil o espera al bar del siguiente pueblo."
+    },
+    {
+      "question": "¿Cuánto pesa realmente llevar una botella de plástico de supermercado?",
+      "answer": "Una botella estándar de agua mineral de 1 litro pesa entre 24 y 32 gramos vacía, frente a los 177 gramos de una Nalgene. Muchos peregrinos ultraligeros reutilizan una botella de PET resistente durante 10–15 días y la reciclan al terminar."
+    },
+    {
+      "question": "¿Conviene llevar pastillas potabilizadoras en el Camino?",
+      "answer": "No es imprescindible para el uso diario gracias a la abundancia de bares y fuentes urbanas, pero llevar 4 pastillas recortadas en el botiquín (apenas 3 gramos) te da tranquilidad absoluta si alguna vez te quedas sin agua cerca de una fuente rural sin certificar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

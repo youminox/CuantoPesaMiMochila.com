@@ -1,0 +1,229 @@
+{
+  "id": 43,
+  "slug": "saco-dormir-plumon-vs-sintetico-peso-humedad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Saco de Plumón vs Fibra Sintética: Peso, Volumen y Humedad",
+  "metaDescription": "Comparativa técnica honesta en gramos, compresión, vida útil y comportamiento bajo condensación para decidir cuál va en tu mochila.",
+  "primaryKeyword": "saco de dormir plumon vs sintetico ventajas",
+  "secondaryKeywords": [
+    "saco de dormir plumon vs sintetico ventajas",
+    "saco de dormir plumon vs sintetico ventajas senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"saco de dormir plumon vs sintetico ventajas\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike CW400",
+    "Snugpak Travelpak Traveller"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "600 g (plumón) vs 1.25 kg (sintético)",
+    "idealCapacityOrRange": "Mismo rango térmico (Confort 0 °C – 5 °C)",
+    "recommendedFor": "Trekking de varios días y vivac húmedo",
+    "weightRuleTip": "El plumón ahorra 400–650 g y la mitad de volumen",
+    "keyAlert": "El plumón mojado pierde todo el loft; la fibra conserva ~70 % del calor"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1522,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El plumón gana con claridad en relación calor-peso, compresión y durabilidad: a igualdad de temperatura (Confort 0 °C), pesa entre 450 y 650 gramos menos y ocupa la mitad en la mochila. La fibra sintética gana en precio, facilidad de lavado y seguridad térmica ante humedad extrema o condensación continua sin posibilidad de secar.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre saco de plumón (800 cuin) y fibra sintética para Confort 0 °C – 5 °C",
+    "headers": [
+      "Parámetro Técnico",
+      "Plumón (800 cuin)",
+      "Fibra Sintética (Climashield / Hollowfibre)",
+      "Diferencia Práctica en Mochila"
+    ],
+    "rows": [
+      [
+        "Peso total típico",
+        "600 g – 820 g",
+        "1.100 g – 1.450 g",
+        "Ahorro directo de 450–650 g con plumón"
+      ],
+      [
+        "Volumen comprimido",
+        "3,5 – 4,5 litros",
+        "7,5 – 10 litros",
+        "Permite usar mochila de 40L en lugar de 55L"
+      ],
+      [
+        "Comportamiento húmedo",
+        "Colapsa y pierde aislamiento si se empapa",
+        "Conserva ~65–75 % del poder térmico",
+        "Sintético más seguro en climas muy lluviosos"
+      ],
+      [
+        "Vida útil estimada",
+        "10 a 15+ años bien almacenado",
+        "3 a 6 años de uso frecuente",
+        "El plumón recupera su loft tras compresiones"
+      ],
+      [
+        "Precio orientativo",
+        "130 € – 380 €",
+        "65 € – 170 €",
+        "Sintético cuesta menos de la mitad al inicio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike CW400",
+      "badge": "Referencia Plumón Ligero",
+      "bestFor": "Trekking de 3 estaciones buscando bajo peso y poco volumen",
+      "weightGrams": "790 g",
+      "capacityOrSpec": "Confort 5 °C / Límite 0 °C",
+      "materialOrTech": "Plumón de ganso 800 cuin (400 g) · Nylon 20D",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "790 g reales en talla estándar",
+        "Capucha ajustable con collarín ceñido",
+        "Bolsa de transporte de 16 x 35 cm",
+        "Tejido exterior 20D con tratamiento repelente"
+      ],
+      "pros": [
+        "Relación peso-abrigo imbatible en su franja de precio",
+        "Cabe sin esfuerzo en la base de una mochila de 40 L",
+        "Se hincha rápidamente al sacarlo de la funda"
+      ],
+      "cons": [
+        "Requiere bolsa estanca obligatoria los días de lluvia",
+        "Cremallera algo fina que pide cuidado al subir"
+      ],
+      "analysis": "El Naturehike CW400 refleja exactamente por qué el plumón domina el senderismo ultraligero. Con 790 gramos totales y 400 gramos de relleno 800 cuin, ofrece un rango cómodo para noches frescas de primavera y otoño ocupando menos espacio que un termo grande. Para lograr ese mismo confort en fibra sintética necesitarías cargar alrededor de 1,35 kg y sacrificar casi 5 litros extra de mochila. Protegiéndolo dentro de una bolsa estanca durante la marcha, resulta difícil de batir.",
+      "queryES": "Naturehike CW400 saco dormir plumon",
+      "queryUS": "Naturehike CW400 down sleeping bag"
+    },
+    {
+      "name": "Snugpak Travelpak Traveller",
+      "badge": "Opción Sintética Compacta",
+      "bestFor": "Climas húmedos, verano y albergues sin preocupaciones",
+      "weightGrams": "1100 g",
+      "capacityOrSpec": "Confort 7 °C / Límite 2 °C",
+      "materialOrTech": "Fibra Travelsoft · Tejido antibacteriano",
+      "priceRange": "55–80 €/$",
+      "keySpecs": [
+        "Mosquitera integrada en la capucha",
+        "Cremallera bidireccional completa",
+        "Lavable en lavadora doméstica sin cuidados especiales",
+        "Incluye saco de compresión con cintas"
+      ],
+      "pros": [
+        "No pierde capacidad térmica con condensación ligera",
+        "Muy económico y resistente al trato duro",
+        "Fácil de lavar y secar al volver de ruta"
+      ],
+      "cons": [
+        "Pesa 300–500 g más que un saco de plumón equivalente",
+        "Aislamiento menor para noches cercanas a 0 °C"
+      ],
+      "analysis": "El Snugpak Travelpak Traveller demuestra dónde sigue teniendo sentido la fibra sintética: presupuesto ajustado, climas húmedos o rutas donde no quieres preocuparte por el mantenimiento del plumón. Con 1,1 kg y una mosquitera enrollable muy práctica para vivac en zonas cálidas o albergues, resiste lavados frecuentes en lavadora y seca rápido al sol. Aunque ocupa más volumen que un saco de pluma, su fiabilidad frente a la humedad nocturna da tranquilidad a quienes acampan cerca de ríos o costa.",
+      "queryES": "Snugpak Travelpak Traveller saco dormir",
+      "queryUS": "Snugpak Travelpak Traveller sleeping bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-y-volumen-el-dominio-del-plumon",
+      "heading": "Peso y volumen en la mochila: por qué el plumón gana por goleada",
+      "level": 2,
+      "paragraphs": [
+        "El plumón de pato o ganso posee una estructura tridimensional de filamentos microscópicos que atrapa miles de bolsas de aire caliente con una masa mínima. Ninguna fibra sintética actual iguala esa eficiencia: para lograr un aislamiento equivalente a 0 °C de confort, un saco de plumón de 800 cuin pesa entre 600 y 800 gramos, mientras que uno sintético se sitúa entre 1.150 y 1.450 gramos.",
+        "Pero en senderismo el volumen importa casi tanto como los gramos. Al comprimirse, el plumón reduce su tamaño a la mitad que la fibra sintética, permitiéndote viajar con una mochila de 40 litros en lugar de una de 55 litros más pesada y voluminosa."
+      ],
+      "bullets": [
+        "Cada 100 cuin adicionales de calidad en el plumón reducen tanto el peso necesario como el tamaño del bulto.",
+        "Un saco sintético económico de invierno puede llenar por sí solo la mitad de una mochila de 50 litros.",
+        "El plumón recupera su volumen original tras cientos de viajes si en casa se guarda suelto en una bolsa amplia de algodón."
+      ],
+      "callout": {
+        "label": "Impacto real en báscula",
+        "text": "Cambiar un saco sintético de 1,4 kg por uno de plumón de 700 g reduce de golpe 700 gramos del 'Big Three' (refugio, mochila y saco)."
+      }
+    },
+    {
+      "id": "el-factor-humedad-y-condensacion-en-ruta",
+      "heading": "Humedad y condensación: el punto débil del plumón (y sus matices)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el plumón natural absorbe agua líquida —ya sea por lluvia que cala la mochila o por condensación acumulada durante varios días sin sol— los racimos se apelmazan y pierden su volumen (loft). Un saco de plumón empapado deja de aislar casi por completo y tarda horas en secar.",
+        "Las fibras sintéticas de poliéster hueco, en cambio, no absorben agua en su núcleo. Aunque el saco esté húmedo al tacto, mantiene entre el 65 % y el 75 % de su capacidad térmica y el propio calor corporal ayuda a evaporar la humedad durante la noche."
+      ],
+      "bullets": [
+        "Plumón hidrofóbico (tratado con DWR): resiste mucho mejor la condensación matinal en tienda, aunque no es impermeable.",
+        "El riesgo real de empapar un saco de plumón ocurre casi siempre durante el transporte en mochila sin bolsa estanca, no dentro de la tienda.",
+        "En travesías de más de 4 días bajo niebla y lluvia continua (tipo Escocia, Patagonia o norte peninsular en otoño), la fibra sintética ofrece un margen extra de seguridad."
+      ]
+    },
+    {
+      "id": "durabilidad-mantenimiento-y-coste-real",
+      "heading": "Durabilidad, lavado y precio por año de uso",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista el plumón parece caro, pero su vida útil compensa la inversión. Un buen saco de plumón conserva su poder aislante durante 10 a 15 años si se almacena descomprimido en casa y se lava solo cada dos o tres temporadas con jabón específico neutro.",
+        "Las fibras sintéticas sufren fatiga mecánica: cada vez que introduces el saco a presión en su funda de compresión se rompen microfilamentos. Tras 4 o 5 años de uso frecuente, un saco sintético pierde grosor y puede bajar varios grados su temperatura real de confort."
+      ],
+      "bullets": [
+        "Nunca guardes un saco (ni de plumón ni sintético) dentro de su funda pequeña de viaje en el armario.",
+        "El lavado del plumón requiere secado lento a baja temperatura con pelotas de tenis para deshacer grumos.",
+        "Si solo acampas 2 o 3 noches al año en verano, un saco sintético de 70 € cumple de sobra sin gastar de más."
+      ]
+    },
+    {
+      "id": "alternativa-hibrida-quilt-sintetico-sobre-plumon",
+      "heading": "Estrategia híbrida para invierno o humedad extrema",
+      "level": 2,
+      "paragraphs": [
+        "En expediciones largas con frío intenso y alta condensación (donde el punto de rocío se congela dentro del propio aislamiento), muchos montañeros combinan ambos materiales: usan su saco de plumón ligero habitual en el interior y colocan encima un edredón o sobre-saco sintético ultrafino de 350–450 gramos.",
+        "Esta capa sintética exterior desplaza el punto de condensación fuera del plumón, protege de los roces con las paredes húmedas de la tienda y suma entre 5 °C y 8 °C de abrigo adicional sin comprar un segundo saco invernal de 1,8 kg."
+      ],
+      "bullets": [
+        "Combinación modular: te permite usar el saco de plumón solo en verano y sumar el quilt sintético en invierno.",
+        "Evita que la escarcha de la respiración arruine el plumón en travesías de varios días bajo cero.",
+        "Alternativa más barata que mantener dos sacos completos de gama alta en el armario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para elegir en 10 segundos",
+    "paragraphs": [
+      "Elige plumón (preferiblemente 700–850 cuin con certificación ética RDS) si caminas rutas de varios días donde cada gramo cuenta, buscas una mochila compacta de 35–45 litros y duermes en climas secos o de montaña estándar protegiendo el saco con una bolsa estanca.",
+      "Elige fibra sintética si tienes un presupuesto ajustado, haces salidas muy esporádicas en verano, sufres alergia severa a la pluma o planeas travesías largas en entornos de humedad constante y lluvia diaria donde secar el equipo sea imposible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El plumón hidrofóbico sustituye a la fibra sintética bajo la lluvia?",
+      "answer": "No completamente. El tratamiento hidrofóbico (como Ultra-Dry Down o Nikwax Hydrophobic Down) hace que el plumón absorba mucha menos humedad ambiental y se seque antes ante la condensación de la tienda, pero si se sumerge o cala bajo lluvia directa seguirá perdiendo volumen frente a una fibra sintética."
+    },
+    {
+      "question": "¿Cuánto peso real ahorro eligiendo plumón frente a sintético?",
+      "answer": "Para un rango de Temperatura de Confort alrededor de 0 °C a 5 °C, el ahorro habitual oscila entre 450 y 650 gramos, además de reducir el volumen ocupado en la mochila prácticamente a la mitad. En sacos invernales de -10 °C la diferencia supera el kilogramo completo."
+    },
+    {
+      "question": "¿Es cierto que el saco sintético abriga más si hace calor y sudo?",
+      "answer": "En noches muy cálidas ningún saco cerrado resulta agradable, pero la fibra sintética gestiona mejor la humedad del sudor al tacto sin apelmazarse. Además, al ser mucho más fácil de lavar en casa que el plumón, resulta más higiénico si sueles dormir en refugios o zonas tropicales."
+    },
+    {
+      "question": "¿Qué significa 90/10 u 80/20 en las etiquetas de sacos de plumón?",
+      "answer": "Indica la proporción en peso entre plumón puro (los copos tridimensionales que retienen el calor) y pluma pequeña (que aporta algo de estructura pero pesa más y aísla menos). Un saco 90/10 tiene mucha mejor relación calor-peso que uno 80/20."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

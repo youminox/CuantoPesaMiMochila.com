@@ -1,0 +1,234 @@
+{
+  "id": 270,
+  "slug": "checklist-revision-peso-24-horas-antes-trekking",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Checklist Final de Peso 24 Horas Antes de Empezar tu Travesía",
+  "metaDescription": "Protocolo rápido en 10 pasos para revisar agua, baterías, capas, botiquín y peso total en báscula la tarde previa a la salida.",
+  "primaryKeyword": "checklist final mochila antes de salir ruta",
+  "secondaryKeywords": [
+    "checklist final mochila antes de salir ruta",
+    "checklist final mochila antes de salir ruta senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"checklist final mochila antes de salir ruta\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Etekcity Báscula Digital de Equipaje 50 kg",
+    "Nitecore NB10000 Gen 2 Power Bank"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "Báscula 90 g · Ahorro medio 600–1,400 g",
+    "idealCapacityOrRange": "Revisión 18–24 h antes de salir",
+    "recommendedFor": "Travesías de varios días, Camino y alta montaña",
+    "weightRuleTip": "Pesa la mochila cargada con agua y comida real",
+    "keyAlert": "El 70 % del sobrepeso aparece por meter 'por si acasos' de última hora la mañana de la salida."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La revisión final 24 horas antes de una travesía consiste en vaciar la mochila sobre la cama, verificar la previsión meteorológica, pesar el equipo completo con báscula digital (incluyendo agua y comida) y eliminar duplicados o prendas de respaldo innecesarias. Este protocolo de diez pasos evita sobrecargas de última hora y garantiza un peso base controlado.",
+  "comparisonTable": {
+    "caption": "Protocolo de auditoría 24 horas antes: qué revisar y cuánto peso ahorras",
+    "headers": [
+      "Bloque de equipo",
+      "Comprobación clave a 24 h",
+      "Error habitual",
+      "Ahorro potencial",
+      "Prioridad"
+    ],
+    "rows": [
+      [
+        "Ropa y capas",
+        "Contrastar parte meteo real en cumbre",
+        "Llevar doble forro polar 'por si acaso'",
+        "300 – 650 g",
+        "Crítica"
+      ],
+      [
+        "Agua y filtrado",
+        "Verificar fuentes activas en el track",
+        "Salir con 3 L habiendo fuentes cada 6 km",
+        "1,000 – 1,500 g",
+        "Crítica"
+      ],
+      [
+        "Comida de ruta",
+        "Sacar de envases rígidos a bolsas zip",
+        "Cargar botes, latas o comida para 1 día extra",
+        "250 – 700 g",
+        "Alta"
+      ],
+      [
+        "Electrónica y luz",
+        "Cargar powerbank y frontal al 100 %",
+        "Llevar 3 cables distintos y regleta",
+        "120 – 280 g",
+        "Media"
+      ],
+      [
+        "Botiquín y aseo",
+        "Reponer tiritas, compeed y pastillas justas",
+        "Meter cajas enteras de medicamentos",
+        "150 – 350 g",
+        "Alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Etekcity Báscula Digital de Equipaje 50 kg",
+      "badge": "Herramienta clave de auditoría",
+      "bestFor": "Pesar la mochila completa ya cargada antes de salir",
+      "weightGrams": "90 g",
+      "capacityOrSpec": "Hasta 50 kg · Precisión 50 g",
+      "materialOrTech": "Correa de nylon con gancho metálico y pantalla LCD",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Función tara para descontar bolsas auxiliares",
+        "Bloqueo automático de lectura al estabilizarse",
+        "Sensor de temperatura ambiente integrado",
+        "Pila de botón CR2032 incluida"
+      ],
+      "pros": [
+        "Muestra el peso real exacto con agua y víveres dentro",
+        "Muy económica y ocupa lo mismo que un puñado de llaves",
+        "Evita el autoengaño de calcular pesos de memoria"
+      ],
+      "cons": [
+        "No tiene precisión de 1 gramo para piezas ultraligeras sueltas",
+        "Requiere mantener el brazo firme un par de segundos"
+      ],
+      "analysis": "Colgar la mochila terminada de una báscula digital de equipaje como la Etekcity de 50 kg es el único método fiable para saber cuánto vas a cargar realmente en los hombros. Muchas veces sumamos pesos teóricos en una hoja de cálculo y olvidamos los envases, el gas restante del cartucho o el barro seco en las suelas. En apenas diez segundos obtienes el dato total exacto; si la cifra supera tu límite saludable (entre el 10 % y el 15 % de tu peso corporal en rutas sin tienda, o el 20 % con autonomía completa), todavía estás a tiempo de retirar lastre antes de acostarte.",
+      "queryES": "Etekcity bascula digital equipaje 50 kg",
+      "queryUS": "Etekcity digital luggage scale 110 lb"
+    },
+    {
+      "name": "Nitecore NB10000 Gen 2 Power Bank",
+      "badge": "Referencia ultraligera",
+      "bestFor": "Ahorrar peso en electrónica manteniendo carga para 3–4 días",
+      "weightGrams": "150 g",
+      "capacityOrSpec": "10,000 mAh · Carga rápida USB-C / USB-A",
+      "materialOrTech": "Carcasa de fibra de carbono · Resistencia IPX5",
+      "priceRange": "55–68 €/$",
+      "keySpecs": [
+        "Solo 150 gramos reales frente a 230 g de modelos convencionales",
+        "Modo de baja corriente para relojes GPS y auriculares",
+        "Salida bidireccional USB-C de 20 W",
+        "Dimensiones ultracompactas de 121 x 59 x 10.6 mm"
+      ],
+      "pros": [
+        "Ahorra entre 80 y 120 gramos respecto a baterías estándar",
+        "Resiste salpicaduras y humedad en alta montaña",
+        "Indicadores LED claros del porcentaje de carga restante"
+      ],
+      "cons": [
+        "Precio notablemente superior a una batería de aluminio común",
+        "Bordes ligeramente angulosos si va suelta sin funda"
+      ],
+      "analysis": "Durante la revisión de las 24 horas previas, la electrónica suele ser uno de los puntos donde más gramos inútiles se acumulan por falta de previsión. Comprobar que tu batería externa está al 100 % y sustituir ladrillos antiguos de 250 o 300 gramos por una Nitecore NB10000 Gen 2 de 150 gramos reduce la carga sin sacrificar autonomía. Con 10,000 mAh reales puedes recargar un teléfono móvil moderno en modo avión unas dos veces completas y mantener operativos tu reloj GPS y linterna frontal durante una travesía de fin de semana largo.",
+      "queryES": "Nitecore NB10000 Gen 2 power bank",
+      "queryUS": "Nitecore NB10000 Gen 2 power bank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-revisar-24-horas-antes-y-no-la-misma-manana",
+      "heading": "Por qué hacer el chequeo 24 horas antes y no al amanecer",
+      "level": 2,
+      "paragraphs": [
+        "Preparar la mochila con prisas treinta minutos antes de que salga el autobús o de arrancar el coche es la receta segura para cargar material duplicado o dejarte algo crítico en casa. Con el reloj en contra, el cerebro prioriza la seguridad psicológica frente a la eficiencia: metes una camiseta extra, un jersey grueso que no estaba en la lista y una botella de más por miedo a quedarte corto.",
+        "Hacer la auditoría completa la tarde anterior te da margen para consultar el último parte meteorológico de montaña, comprobar si ha llovido en los collados y tomar decisiones frías sobre cada gramo. Además, te permite cargar todas las baterías durante la noche y dejar la mochila cerrada junto a la puerta, reduciendo el estrés previo a la salida."
+      ],
+      "bullets": [
+        "Extiende todo el equipo sobre el suelo o la cama para verlo en conjunto",
+        "Separa en dos montones: material imprescindible y material 'por si acaso'",
+        "Verifica cierres, costuras de hombreras y estado del cubre-mochilas"
+      ],
+      "callout": {
+        "label": "Regla de oro de última hora",
+        "text": "Si un objeto lleva tres salidas seguidas viajando en el fondo de tu mochila sin usarse ni una vez (salvo el botiquín y la manta térmica), sácalo hoy mismo."
+      }
+    },
+    {
+      "id": "pasos-1-al-5-meteo-capas-agua-y-comida",
+      "heading": "Pasos 1 al 5: parte meteorológico, capas, hidratación y víveres",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso es revisar el pronóstico específico por cota de altitud, no el del pueblo del valle. Si las mínimas nocturnas suben 5 grados respecto a lo previsto hace una semana, puedes dejar en casa la malla térmica de repuesto o cambiar unos guantes gruesos por unos finos. Ajustar el sistema de capas a la ventana meteorológica real suele ahorrar entre 250 y 500 gramos sin perder seguridad.",
+        "A continuación, revisa la logística de agua y comida. Si el track reciente confirma que las fuentes del recorrido tienen caudal, no tiene sentido cargar tres litros desde el kilómetro cero: salir con 1 litro o 1,5 litros y un filtro ligero te ahorra kilo y medio desde el primer paso. Con la comida, trasvasa frutos secos, café, sales y pasta a bolsas zip herméticas para eliminar cartones y plásticos rígidos."
+      ],
+      "bullets": [
+        "Paso 1: Confirmar previsión de viento, lluvia y temperatura mínima en cota",
+        "Paso 2: Eliminar prendas redundantes y dejar solo el sistema de 3 capas",
+        "Paso 3: Revisar fuentes en el track y ajustar los litros de salida",
+        "Paso 4: Pesar las raciones de comida por día y retirar envases rígidos",
+        "Paso 5: Comprobar la carga de gas restante pesando el cartucho en báscula de cocina"
+      ]
+    },
+    {
+      "id": "pasos-6-al-10-electronica-botiquin-documentacion-y-bascula",
+      "heading": "Pasos 6 al 10: electrónica, botiquín, documentos y pesaje final",
+      "level": 2,
+      "paragraphs": [
+        "Con la parte textil y alimentaria resuelta, pasa a la electrónica y el botiquín. Descarga los mapas offline de la zona en tu teléfono y en tu reloj GPS, comprueba que el cable que llevas coincide con los puertos de todos tus dispositivos (idealmente un único cable USB-C corto con adaptador si hace falta) y verifica que la linterna frontal tiene la batería cargada o pilas nuevas.",
+        "En el botiquín, retira cajas de cartón y blísteres enteros: lleva únicamente las dosis necesarias para la duración de la ruta más un margen de 24 horas. Guarda el DNI, la tarjeta federativa, algo de efectivo y las llaves del coche en una bolsa estanca pequeña. Por último, cierra la mochila con el agua y la comida dentro y cuélgala de la báscula para confirmar el peso total de marcha."
+      ],
+      "bullets": [
+        "Paso 6: Cargar al 100 % móvil, frontal, reloj GPS y powerbank",
+        "Paso 7: Verificar mapas offline descargados y track cargado en la app",
+        "Paso 8: Auditar botiquín mínimo (apósitos para ampollas, analgésico, manta térmica)",
+        "Paso 9: Repartir el peso correctamente (lo pesado pegado a la espalda a media altura)",
+        "Paso 10: Pesar la mochila completa en báscula digital y anotar la cifra real"
+      ]
+    },
+    {
+      "id": "distribucion-de-carga-y-ajuste-en-seco",
+      "heading": "Distribución final de la carga y prueba de ajuste en casa",
+      "level": 2,
+      "paragraphs": [
+        "Pesar la mochila no sirve de nada si los objetos pesados quedan bailando en el fondo o alejados de tu centro de gravedad. Antes de dar por terminado el protocolo, asegúrate de que el saco de dormir y la ropa de campamento ocupan la zona inferior, la comida y el hornillo quedan pegados a la columna vertebral a la altura de los omóplatos, y el chubasquero junto con el botiquín permanecen arriba o en el bolsillo exterior de acceso rápido.",
+        "Póntela durante dos minutos en casa con las correas bien tensadas: primero el cinturón lumbar sobre las crestas ilíacas, luego las hombreras y por último los estabilizadores superiores y la cinta pectoral. Si notas presión en las clavículas o algún objeto duro clavándose en los riñones, corrígelo ahora con luz y tranquilidad."
+      ],
+      "callout": {
+        "label": "Chequeo de equilibrio",
+        "text": "Una mochila bien equilibrada permite soltar las hombreras un segundo manteniendo el 70–80 % del peso descansando cómodamente sobre el cinturón lumbar."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo convertir este checklist en tu rutina de ahorro de gramos",
+    "paragraphs": [
+      "La clave para no volver a sufrir dolor de hombros en travesías largas es medir siempre con datos reales. Anotar en una nota del móvil el peso final que marcó tu báscula y qué objetos volvieron sin estrenar al regresar a casa crea un historial personal impagable.",
+      "Después de tres o cuatro rutas aplicando esta auditoría de 24 horas previas, reducirás tu peso base entre 800 gramos y 2 kilos sin necesidad de gastar dinero en material nuevo, simplemente dejando en casa lo que no aporta valor ni seguridad real en el monte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto antes debo empezar a preparar la mochila para una travesía de varios días?",
+      "answer": "Lo ideal es reunir el material 48 horas antes si necesitas comprar comida o gas, y ejecutar el checklist final de revisión y pesaje entre 18 y 24 horas antes de salir. Así tienes la última previsión meteorológica y tiempo suficiente para cargar baterías."
+    },
+    {
+      "question": "¿Debo pesar la mochila vacía de agua o con la carga completa?",
+      "answer": "Conviene registrar ambos datos. El peso base (sin agua, comida ni combustible) te sirve para comparar mejoras en tu equipo, mientras que el peso total en orden de marcha (con agua y víveres) determina el esfuerzo real que soportarán tus rodillas y espalda."
+    },
+    {
+      "question": "¿Qué hago si la báscula marca más peso del previsto la noche anterior?",
+      "answer": "Revisa primero el agua de salida según las fuentes del recorrido, elimina prendas duplicadas que cubran la misma función térmica y retira envases rígidos de comida. Esos tres ajustes suelen rebajar entre 500 y 1,200 gramos en cinco minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

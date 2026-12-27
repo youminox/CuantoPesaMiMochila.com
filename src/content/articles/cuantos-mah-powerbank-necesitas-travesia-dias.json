@@ -1,0 +1,205 @@
+{
+  "id": 166,
+  "slug": "cuantos-mah-powerbank-necesitas-travesia-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "Cuántos mAh de Powerbank Necesitas Según los Días de Ruta",
+  "metaDescription": "Cálculo real de eficiencia (65%–70% utilizable) para saber si bastan 5.000 mAh (100 g), 10.000 mAh (150 g) o 20.000 mAh.",
+  "primaryKeyword": "cuantos mah powerbank necesito senderismo",
+  "secondaryKeywords": [
+    "cuantos mah powerbank necesito senderismo",
+    "cuantos mah powerbank necesito senderismo senderismo",
+    "peso mochila bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuantos mah powerbank necesito senderismo\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "100 g (5k) · 150 g (10k) · 325 g (20k)",
+    "idealCapacityOrRange": "Eficiencia real útil: 65% – 70%",
+    "recommendedFor": "Travesías de 2 a 7 días sin enchufes",
+    "weightRuleTip": "10.000 mAh en fibra de carbono pesa ~150 g y da ~2 cargas de móvil",
+    "keyAlert": "El frío por debajo de 0 °C reduce hasta un 25% la capacidad utilizable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1328,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para rutas de 2 a 3 días basta una powerbank de 5.000 mAh (~100 g). Entre 3 y 6 días con el móvil en modo avión para mapas GPS y fotos, elige 10.000 mAh (~150 g), que entrega 6.500–7.000 mAh reales útiles. Supera los 20.000 mAh solo en travesías de más de 7 días.",
+  "comparisonTable": {
+    "caption": "Capacidad real útil, cargas estimadas y peso en báscula según días de ruta",
+    "headers": [
+      "Capacidad Nominal",
+      "Capacidad Real Útil (65%–70%)",
+      "Cargas de Móvil (4.500 mAh)",
+      "Peso Típico Ligero",
+      "Duración Recomendada"
+    ],
+    "rows": [
+      [
+        "5.000 mAh",
+        "3.250 – 3.500 mAh",
+        "0.7 – 0.8 cargas",
+        "95 – 115 g",
+        "1 – 2 noches (emergencia)"
+      ],
+      [
+        "10.000 mAh",
+        "6.500 – 7.000 mAh",
+        "1.4 – 1.6 cargas",
+        "150 – 190 g",
+        "3 – 6 días (modo avión)"
+      ],
+      [
+        "20.000 mAh",
+        "13.000 – 14.000 mAh",
+        "2.9 – 3.1 cargas",
+        "320 – 380 g",
+        "7+ días o 2 personas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nitecore NB10000 Gen 2",
+      "badge": "Referencia Ultraligera 10.000 mAh",
+      "bestFor": "Senderistas de larga distancia que buscan máxima energía por gramo",
+      "weightGrams": "150 g",
+      "capacityOrSpec": "10.000 mAh · USB-C / USB-A (20W)",
+      "materialOrTech": "Chasis de fibra de carbono · Resistencia IPX5",
+      "priceRange": "55–68 €/$",
+      "keySpecs": [
+        "Peso verificado de 150 gramos exactos",
+        "Modo de baja corriente para relojes GPS y auriculares",
+        "Protección IPX5 frente a salpicaduras y humedad",
+        "Grosor ultraplano de solo 10,6 mm"
+      ],
+      "pros": [
+        "Ahorra entre 50 y 80 gramos frente a baterías de aluminio o plástico",
+        "Carga rápida bidireccional por USB-C para recargar rápido en refugios",
+        "Resistente a lluvia ligera y roces dentro de la mochila"
+      ],
+      "cons": [
+        "Precio muy superior al de una batería convencional",
+        "Los bordes de carbono pueden marcar la pantalla del móvil si van juntos"
+      ],
+      "analysis": "La Nitecore NB10000 Gen 2 es el estándar de facto en trekking ultraligero porque exprime 10.000 mAh en apenas 150 gramos gracias a su carcasa de fibra de carbono. Su eficiencia de conversión supera ligeramente la media (alrededor del 67% a 5V), ofreciendo carga completa y media para un teléfono actual más varias recargas para tu linterna frontal o reloj GPS en travesías de hasta cinco días.",
+      "queryES": "nitecore nb10000 gen 2 powerbank",
+      "queryUS": "nitecore nb10000 gen 2 power bank"
+    },
+    {
+      "name": "Anker PowerCore 10000 Redux",
+      "badge": "Alternativa Económica Fiable",
+      "bestFor": "Rutas de fin de semana y Camino de Santiago con enchufes periódicos",
+      "weightGrams": "194 g",
+      "capacityOrSpec": "10.000 mAh · USB-C PD 25W",
+      "materialOrTech": "Policarbonato texturizado · PowerIQ",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Carga rápida de hasta 25W por USB-C",
+        "Modo carga lenta (trickle-charging) para relojes",
+        "Formato compacto fácil de agarrar",
+        "Control térmico ActiveShield"
+      ],
+      "pros": [
+        "Cuesta la mitad que la Nitecore con una fiabilidad electrónica excelente",
+        "Recarga más rápido dispositivos compatibles con Power Delivery 25W",
+        "Fácil de encontrar en cualquier tienda o Amazon"
+      ],
+      "cons": [
+        "Pesa 44 gramos más que un modelo de carbono",
+        "Sin certificación oficial IPX frente a humedad"
+      ],
+      "analysis": "Si no quieres pagar el sobreprecio del carbono, la Anker PowerCore 10000 Redux ofrece una entrega de energía muy estable en 194 gramos. Es especialmente útil en rutas donde paras en albergues o refugios cada pocos días y necesitas recargar tanto el móvil como la propia batería externa a buena velocidad durante una comida o parada corta.",
+      "queryES": "anker powercore 10000 redux",
+      "queryUS": "anker powercore 10000 redux"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-recibes-10000-mah-reales",
+      "heading": "Por qué una powerbank de 10.000 mAh nunca entrega 10.000 mAh",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al planificar la electrónica de una travesía es dividir los mAh anunciados en la caja entre la batería de tu teléfono. Las celdas internas de litio trabajan a un voltaje nominal de 3,7V, mientras que la salida USB estándar carga tu móvil a 5V (o 9V en carga rápida). Al elevar el voltaje y disipar calor en el cable y el circuito regulador, se pierde alrededor de un 30% a 35% de la energía.",
+        "En términos prácticos, una batería externa de 10.000 mAh entrega entre 6.500 y 7.000 mAh reales a 5V. Si tu smartphone tiene una batería de 4.500 mAh, obtendrás aproximadamente una carga completa y media (1,5 cargas), no dos cargas enteras."
+      ],
+      "bullets": [
+        "Fórmula rápida: Capacidad Nominal x 0,67 = mAh útiles aproximados.",
+        "Cables cortos y gruesos (15–20 cm) reducen las pérdidas por resistencia.",
+        "La carga rápida (9V/12V) genera más calor y reduce ligeramente la eficiencia total."
+      ],
+      "callout": {
+        "label": "Regla de oro de eficiencia",
+        "text": "Multiplica siempre los mAh nominales de tu powerbank por 0,65 para calcular la energía real disponible en montaña."
+      }
+    },
+    {
+      "id": "consumo-real-por-dia-en-montana",
+      "heading": "Cuánto consume realmente tu equipo cada día de senderismo",
+      "level": 2,
+      "paragraphs": [
+        "El consumo diario depende por completo de cómo gestiones la conectividad. Un teléfono buscando cobertura 4G/5G de forma constante en valles profundos puede agotar el 100% de su batería en seis horas aunque no lo toques. En cambio, activando el modo avión y usando mapas offline (como Wikiloc, Gaia GPS o Organic Maps) junto con 20 o 30 fotos diarias, el gasto cae a un 20%–30% por jornada.",
+        "A esto debes sumar los dispositivos secundarios: un reloj GPS grabando ocho horas de actividad suele consumir entre 150 y 250 mAh al día, mientras que una linterna frontal usada 45 minutos en el campamento gasta apenas 100–150 mAh. Un comunicador satelital tipo inReach Mini consume unos 200 mAh diarios en modo seguimiento cada 10 minutos."
+      ],
+      "bullets": [
+        "Móvil en modo avión + GPS offline + fotos: 900 – 1.300 mAh/día.",
+        "Reloj GPS (1 carga cada 2–3 días): ~200 mAh/día.",
+        "Frontal LED en uso de campamento: ~100 mAh/día.",
+        "Total medio por jornada optimizada: 1.200 – 1.600 mAh/día."
+      ]
+    },
+    {
+      "id": "elegir-entre-5000-10000-y-20000-mah",
+      "heading": "Qué capacidad elegir según tus días de autonomía",
+      "level": 2,
+      "paragraphs": [
+        "Con un gasto medio de 1.300 mAh diarios en modo avión, una batería ultraligera de 5.000 mAh (~100 g) cubre sin problemas rutas de 2 a 3 días donde solo necesitas un empujón extra para asegurar el track de regreso y fotos. Es la opción predilecta para fast hiking o salidas de fin de semana.",
+        "La capacidad de 10.000 mAh (~150–195 g) es el punto dulce para el 85% de los trekkings de 3 a 6 días. Permite recargar el teléfono por completo una vez y media, además de mantener vivos el reloj y el frontal. Solo deberías cargar con 20.000 mAh (~325–380 g) si vas a pasar más de una semana sin pisar un refugio o si grabas vídeo de forma intensiva."
+      ]
+    },
+    {
+      "id": "como-proteger-bateria-del-frio-y-ahorrar-peso",
+      "heading": "El impacto del frío en las celdas de litio y trucos de ahorro",
+      "level": 2,
+      "paragraphs": [
+        "Las temperaturas bajo cero ralentizan las reacciones químicas dentro de las baterías de iones de litio, provocando caídas bruscas de voltaje y hasta un 25% menos de capacidad utilizable. Si duermes en alta montaña o en invierno, mete tanto el móvil como la powerbank dentro de una bolsa hermética en el fondo de tu saco de dormir.",
+        "Otro detalle para ahorrar gramos y pérdidas es llevar un único cable corto multi-punta o un cable USB-C a USB-C con un adaptador micro-USB de 3 gramos si tu frontal antiguo aún lo necesita. Dejar el cargador de pared en casa solo tiene sentido si no vas a pasar por ningún albergue o bar en toda la ruta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de meter la powerbank en la mochila",
+    "paragraphs": [
+      "Antes de comprar, comprueba que la batería incluya modo de baja corriente si cargas dispositivos pequeños como frontales o relojes GPS, ya que algunas baterías externas se apagan automáticamente al detectar un consumo inferior a 50 mA.",
+      "Vigila también la velocidad de recarga de entrada (Input): en rutas tipo Camino de Santiago o GR con paradas breves en bares, una powerbank con entrada USB-C de 18W o 20W se recarga al 50% en poco más de una hora, mientras que un modelo básico de 5V/2A tardará toda la noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos pesa una buena powerbank de 10.000 mAh para trekking?",
+      "answer": "Los modelos ultraligeros con carcasa de fibra de carbono como la Nitecore NB10000 pesan exactamente 150 gramos. Las opciones convencionales de policarbonato de marcas fiables como Anker o Xiaomi suelen moverse entre 185 y 225 gramos."
+    },
+    {
+      "question": "¿Es mejor llevar dos baterías de 10.000 mAh o una de 20.000 mAh?",
+      "answer": "Una sola de 20.000 mAh pesa menos (unos 325 g frente a 380–400 g de dos unidades) y es más barata. Sin embargo, si viajas en pareja o en invierno extremo, llevar dos de 10.000 mAh ofrece redundancia por si una falla o se moja."
+    },
+    {
+      "question": "¿Sirve un cargador solar pequeño colgado de la mochila en lugar de powerbank?",
+      "answer": "En la mayoría de rutas con árboles, nubes o cambios de orientación, los paneles solares miniatura integrados en powerbanks no generan energía útil suficiente. Un panel solar plegable real solo compensa en expediciones estáticas de más de 10 días con sol constante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

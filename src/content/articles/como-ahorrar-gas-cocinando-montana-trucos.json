@@ -1,0 +1,234 @@
+{
+  "id": 154,
+  "slug": "como-ahorrar-gas-cocinando-montana-trucos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "7 Trucos para Ahorrar un 40% de Gas en Travesías de Montaña",
+  "metaDescription": "Llama media en lugar de máxima, tapa siempre puesta, rehidratación en funda térmica (pot cozy) y agua a temperatura ambiente.",
+  "primaryKeyword": "como ahorrar gas cocinando camping montana",
+  "secondaryKeywords": [
+    "como ahorrar gas cocinando camping montana",
+    "como ahorrar gas cocinando camping montana senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como ahorrar gas cocinando camping montana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "25 g – 110 g (hornillo) · 198 g (cartucho 100g lleno)",
+    "idealCapacityOrRange": "5–7 g de gas por cada 500 ml hervidos",
+    "recommendedFor": "Travesías de 3 a 7 días con un solo cartucho de 100 g",
+    "weightRuleTip": "Un cartucho de 100 g ahorra ~180 g frente a uno de 230 g",
+    "keyAlert": "Evita usar paravientos cerrados que rodeen el cartucho de gas; puede sobrecalentarse y explotar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "9 min de lectura",
+  "wordCount": 1736,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ahorrar hasta un 40% de gas en montaña, cocina siempre con llama media ajustada al diámetro de la olla, usa tapa desde el primer segundo, protege la llama de la brisa y apaga el hornillo en cuanto rompa a hervir para rehidratar la comida dentro de una funda térmica (pot cozy). Así alargarás un cartucho de 100 g hasta 7 días.",
+  "comparisonTable": {
+    "caption": "Consumo medio de gas para hervir 500 ml de agua según técnica",
+    "headers": [
+      "Hábito de Cocina",
+      "Gas Consumido (500 ml)",
+      "Tiempo Aproximado",
+      "Hervidos por Cartucho 100 g",
+      "Impacto en Peso Mochila"
+    ],
+    "rows": [
+      [
+        "Llama máxima + sin tapa + brisa leve",
+        "13 – 16 g",
+        "4 min 30 s",
+        "6 – 7 veces",
+        "Obliga a cargar cartucho de 230 g (380 g)"
+      ],
+      [
+        "Llama media + tapa + cortavientos seguro",
+        "6 – 7 g",
+        "3 min 20 s",
+        "14 – 16 veces",
+        "Permite llevar cartucho de 100 g (198 g)"
+      ],
+      [
+        "Funda térmica (Pot Cozy) + remojo previo",
+        "5 – 6 g (sin cocción extra)",
+        "3 min + 10 min reposo",
+        "16 – 20 veces",
+        "Ahorro máximo: 1 cartucho dura 7–9 días"
+      ],
+      [
+        "Olla con intercambiador de calor (tipo Jetboil)",
+        "4,5 – 5,5 g",
+        "1 min 45 s",
+        "18 – 22 veces",
+        "Mayor peso de olla, mínimo peso en combustible"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOAKS Olla de Titanio 750 ml con Tapa",
+      "badge": "Estándar Ultraligero",
+      "bestFor": "Caben dentro un cartucho de 100 g y un mini hornillo",
+      "weightGrams": "103 g (con tapa)",
+      "capacityOrSpec": "750 ml · Titanio grado 1",
+      "materialOrTech": "Titanio ultraligero de 0,3 mm",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Peso total de olla y tapa: 103 g (86 g sin tapa)",
+        "Diámetro de 95 mm optimizado para anidar bombona de 100 g",
+        "Asas plegables de alambre y marcas de volumen",
+        "Bolsa de malla incluida"
+      ],
+      "pros": [
+        "Tapa con ajuste preciso que retiene vapor y acelera el hervor",
+        "No se oxida y dura prácticamente toda la vida",
+        "Tamaño perfecto para raciones individuales y pot cozy"
+      ],
+      "cons": [
+        "El titanio conduce el calor de forma puntual: no es apto para freír sin líquido",
+        "Las asas pueden calentarse si la llama sobresale por los lados"
+      ],
+      "analysis": "La TOAKS de 750 ml es el recipiente favorito de quienes buscan optimizar tanto el peso del menaje como el consumo de combustible. Su tapa ventilada encaja con precisión para impedir que escape el calor durante el calentamiento, y su base ancha de 95 mm aprovecha mejor la llama de hornillos compactos que los vasos demasiado estrechos. Además, su interior aloja sin holguras un cartucho estándar de 100 g y un hornillo plegable, eliminando cualquier espacio muerto dentro de tu mochila y facilitando fabricarle una funda térmica a medida.",
+      "queryES": "TOAKS olla titanio 750ml",
+      "queryUS": "TOAKS titanium 750ml pot"
+    },
+    {
+      "name": "BRS-3000T Hornillo Titanio Ultraligero",
+      "badge": "Mínimo Peso",
+      "bestFor": "Hervir agua para comidas liofilizadas o pasta rápida",
+      "weightGrams": "25 g",
+      "capacityOrSpec": "2.700 W · Rosca Lindal estándar",
+      "materialOrTech": "Aleación de titanio y cobre",
+      "priceRange": "16–22 €/$",
+      "keySpecs": [
+        "Peso pluma real de 25 g",
+        "Tamaño plegado menor que un dedo pulgar",
+        "Compatible con cualquier cartucho roscado EN417",
+        "Regulador de llama fino"
+      ],
+      "pros": [
+        "Ahorra entre 60 y 150 g frente a hornillos convencionales",
+        "Cabe en cualquier rincón junto al mechero",
+        "Precio muy económico para su peso"
+      ],
+      "cons": [
+        "Muy sensible al viento: requiere pantalla protectora o abrigo natural",
+        "No está pensado para ollas pesadas de más de 1 litro"
+      ],
+      "analysis": "Con apenas 25 gramos en báscula, el BRS-3000T demuestra que llevar cocina caliente en travesía no exige cargar medio kilo. Su quemador concentrado funciona de maravilla con tazas de titanio de 550 a 750 ml si aplicas la regla de oro del ahorro: mantener la válvula abierta a potencia media para que la llama no desborde los bordes de la olla. Dado que su llama es vulnerable a la brisa, combinarlo con un abrigo natural o una pantalla ligera de aluminio multiplica su eficiencia y evita desperdiciar gas.",
+      "queryES": "BRS 3000T hornillo titanio",
+      "queryUS": "BRS 3000T ultralight titanium stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "llama-media-diametro-olla",
+      "heading": "1. Usa llama media: el calor que sube por fuera se pierde",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al encender un hornillo de montaña es abrir la válvula al máximo buscando ahorrar tiempo. En las ollas estrechas de titanio de 550 a 900 ml, una llama desbocada lame las paredes exteriores y calienta el aire de la atmósfera en lugar del agua. Así puedes llegar a hervir 30 segundos antes, pero gastando casi el doble de isobutano en el proceso.",
+        "Ajusta el regulador hasta que el círculo de llama azul quede completamente contenido bajo la base plana del cazo. Notarás que el silbido del quemador disminuye y que las asas dejan de ponerse al rojo vivo, reduciendo el consumo por cada medio litro de unos 13 gramos a apenas 6 o 7 gramos."
+      ],
+      "bullets": [
+        "Si ves fuego saliendo por los bordes de la base, estás tirando combustible.",
+        "Las ollas algo más anchas y bajas aprovechan mejor el calor que los vasos altos y estrechos."
+      ]
+    },
+    {
+      "id": "tapa-siempre-puesta-corte-viento",
+      "heading": "2. Tapa puesta desde el segundo cero y protección contra la brisa",
+      "level": 2,
+      "paragraphs": [
+        "Calentar agua sin tapa en el exterior dispara las pérdidas por evaporación y convección, alargando el tiempo de ebullición más de un 30 %. Pon la tapa desde que enciendes el mechero; si olvidaste la original o quieres ahorrar peso, un trozo de papel de aluminio grueso doblado pesa apenas 4 gramos y cumple exactamente la misma función.",
+        "El segundo ladrón invisible de gas es el viento, incluso una brisa suave de 10 km/h que apenas notas en la cara. Busca siempre el abrigo de una roca, un tronco o el vestíbulo ventilado de la tienda. Si usas un paravientos plegable de aluminio alrededor de un hornillo acoplado directamente al cartucho, deja siempre la parte del cartucho ventilada y abierta por un lado para evitar que la bombona se sobrecaliente peligrosamente."
+      ],
+      "bullets": [
+        "La tapa reduce el consumo de combustible entre un 20 % y un 30 %.",
+        "Nunca encierres completamente un cartucho de gas dentro de un paravientos cerrado."
+      ],
+      "callout": {
+        "label": "Seguridad térmica",
+        "text": "Si al tocar el cartucho de gas mientras cocinas lo notas caliente al tacto, retira el paravientos de inmediato y deja que se enfríe."
+      }
+    },
+    {
+      "id": "funda-termica-pot-cozy-remojo",
+      "heading": "3. Rehidratación en funda térmica (Pot Cozy) y remojo previo",
+      "level": 2,
+      "paragraphs": [
+        "Cocer pasta o arroz a fuego lento durante diez minutos devora el cartucho en dos días. La técnica más efectiva de la cocina ultraligera consiste en llevar el agua justo hasta el punto de ebullición, volcar la comida dentro, remover, apagar el hornillo al instante y meter la olla entera dentro de una funda aislante casera (pot cozy) fabricada con parasol de coche reflectante y cinta americana (unos 25 gramos).",
+        "Al mantener el calor atrapado durante 10 o 12 minutos sin gastar una gota más de gas, el cuscús, el puré, los fideos finos o las comidas liofilizadas se hidratan a la perfección. Si además pones en remojo frío las legumbres secas o la pasta en un bote estanco una hora antes de llegar al campamento, necesitarán apenas un minuto de hervor final."
+      ],
+      "bullets": [
+        "Apaga el hornillo en cuanto salgan las primeras burbujas grandes (no hace falta hervir a borbotones).",
+        "El pot cozy mantiene la cena caliente incluso con viento frío en el campamento."
+      ]
+    },
+    {
+      "id": "temperatura-agua-y-agua-justa",
+      "heading": "4. Mide el agua exacta y no partas de agua helada",
+      "level": 2,
+      "paragraphs": [
+        "Cada mililitro sobrante que hierves 'por si acaso' es gas desperdiciado. Si tu sobre liofilizado pide 350 ml y añades 500 ml a ojo, has gastado casi un 43 % más de energía para nada. Usa las marcas grabadas dentro de tu olla o taza para calentar exactamente la cantidad que vas a consumir.",
+        "Por otro lado, en fuentes de alta montaña el agua suele salir a 4 °C o 5 °C. Si recoges el agua un rato antes y la dejas en tu botella exterior al sol o dentro de la mochila junto a la espalda mientras caminas el último tramo, subirá fácilmente a 15 °C o 18 °C, ahorrando energía valiosa antes incluso de sacar el mechero."
+      ],
+      "bullets": [
+        "Mide siempre los mililitros exactos antes de encender el quemador.",
+        "En mañanas heladas, mete el cartucho de gas dentro del saco de dormir 10 minutos antes para mejorar su presión."
+      ]
+    },
+    {
+      "id": "limpieza-quemador-eleccion-cartucho",
+      "heading": "5. Elige bien el tamaño del cartucho y mantén limpio el quemador",
+      "level": 2,
+      "paragraphs": [
+        "Aplicando estos trucos, pasarás de necesitar un cartucho mediano de 230 gramos (que pesa unos 380 g lleno) a completar travesías de hasta una semana con un cartucho pequeño de 100 gramos (198 g lleno). Ese simple cambio elimina casi 180 gramos de peso muerto de tu mochila sin renunciar a cenas y desayunos calientes.",
+        "Por último, evita que la comida rebose sobre los orificios del quemador, ya que los restos carbonizados obstruyen el flujo y generan llamas amarillas ineficientes con hollín que mancha la olla. Un hornillo limpio quema con llama azul pura y aprovecha el 100 % del poder calorífico del combustible."
+      ],
+      "bullets": [
+        "Cartucho de 100 g: rinde unas 15–18 hervidas de 500 ml aplicando buena técnica.",
+        "Pesa tu cartucho antes de salir para saber exactamente cuántos gramos de gas quedan dentro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular el gas exacto antes de salir de ruta",
+    "paragraphs": [
+      "Un cartucho estándar pequeño contiene 100 gramos netos de mezcla isobutano-propano (el envase metálico vacío pesa alrededor de 98 gramos). Con tapa, llama media y funda térmica gastarás entre 6 y 7 gramos para hervir medio litro de agua, lo que te da unas 14 o 15 cenas o cafés.",
+      "Antes de cada viaje, coloca tu cartucho usado en la báscula de cocina y réstale 98 gramos para conocer el gas real restante. Así nunca cargarás una bombona nueva por miedo ni te quedarás a medias en el último collado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un cartucho de gas de 100 gramos en montaña?",
+      "answer": "Si aplicas llama media, tapa puesta y rehidratación en funda térmica, un cartucho de 100 gramos permite hervir 500 ml de agua unas 14 a 16 veces, suficiente para 6 o 7 días haciendo un desayuno y una cena caliente diarios."
+    },
+    {
+      "question": "¿Por qué gasta mucho más gas cocinar a 2.500 o 3.000 metros de altitud?",
+      "answer": "A mayor altitud suele hacer más frío y viento, lo que enfría la olla y reduce la presión interna del cartucho de isobutano. Aunque el agua hierve a menor temperatura (unos 90 °C a 3.000 m), las comidas tardan más en cocerse, por lo que usar funda térmica es aún más importante."
+    },
+    {
+      "question": "¿Es peligroso usar un paravientos con hornillos acoplados al cartucho?",
+      "answer": "Puede serlo si el paravientos rodea por completo el cartucho de gas y atrapa el calor hacia abajo. Deja siempre al menos un tercio del perímetro abierto para que circule aire frío y comprueba con la mano que la bombona no se caliente."
+    },
+    {
+      "question": "¿Cómo sé cuánto gas queda en un cartucho sin gastar?",
+      "answer": "La forma más precisa es pesarlo en una báscula de cocina digital. Un cartucho estándar de 100 g pesa unos 198 g lleno y 98 g vacío; si marca 140 g, te quedan exactamente 42 gramos de combustible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

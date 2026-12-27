@@ -1,0 +1,296 @@
+{
+  "id": 252,
+  "slug": "mejores-hornillos-jetboil-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Mejores Hornillos Jetboil: Flash vs Stash vs Zip vs MightyMo",
+  "metaDescription": "Comparamos peso, eficiencia FluxRing y velocidad de ebullición en toda la gama Jetboil disponible en Amazon España y USA.",
+  "primaryKeyword": "mejores hornillos jetboil",
+  "secondaryKeywords": [
+    "mejores hornillos jetboil",
+    "mejores hornillos jetboil amazon",
+    "Jetboil Flash peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para mejores hornillos jetboil comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Jetboil Flash",
+    "Jetboil Stash",
+    "Jetboil Zip",
+    "Jetboil MightyMo"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "95 g – 371 g",
+    "idealCapacityOrRange": "0.8L – 1.0L · 100 s a 2 min 30 s / 500 ml",
+    "recommendedFor": "Hervir rápido con viento, travesías alpinas y grupos",
+    "weightRuleTip": "Para trekking ultraligero elige Stash (200 g); para viento extremo elige MiniMo o Flash",
+    "keyAlert": "El sistema FluxRing reduce el consumo de gas casi a la mitad frente a ollas convencionales sin intercambiador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "10 min de lectura",
+  "wordCount": 2040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor hornillo Jetboil para senderismo ultraligero es el Jetboil Stash (200 g completos), al combinar un quemador de titanio con olla FluxRing de 0,8 litros. Si priorizas hervir medio litro en 100 segundos bajo viento fuerte, el Jetboil Flash (371 g) sigue siendo el líder en velocidad, mientras el Zip (340 g) ofrece la mejor entrada por precio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de pesos reales, potencia y tiempos de ebullición en la gama Jetboil",
+    "headers": [
+      "Modelo Jetboil",
+      "Peso Real (Sistema)",
+      "Capacidad Olla",
+      "Tiempo 500 ml",
+      "Regulador / Piezo",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Jetboil Stash",
+        "200 g",
+        "0,8 L (Titanio/Alu)",
+        "2 min 30 s",
+        "No / No",
+        "Ultralight y trekking largo"
+      ],
+      [
+        "Jetboil Flash",
+        "371 g",
+        "1,0 L (FluxRing)",
+        "1 min 40 s",
+        "No / Sí (botón)",
+        "Velocidad pura y café rápido"
+      ],
+      [
+        "Jetboil Zip",
+        "340 g",
+        "0,8 L (FluxRing)",
+        "2 min 30 s",
+        "No / No",
+        "Presupuesto ajustado 1 persona"
+      ],
+      [
+        "Jetboil MiniMo",
+        "415 g",
+        "1,0 L (Ancha)",
+        "2 min 15 s",
+        "Sí (frío) / Sí",
+        "Cocinar a fuego lento y nieve"
+      ],
+      [
+        "Jetboil MightyMo",
+        "95 g (solo quemador)",
+        "Sin olla incluida",
+        "3 min 00 s (olla std)",
+        "Sí (frío) / Sí",
+        "Cocinar en grupo con sartenes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jetboil Stash",
+      "badge": "Mejor Ultraligero de la Marca",
+      "bestFor": "Senderistas ultraligeros que quieren eficiencia FluxRing sin cargar casi 400 gramos",
+      "weightGrams": "200 g",
+      "capacityOrSpec": "0,8 litros · Quemador de titanio",
+      "materialOrTech": "Titanio + Aluminio anodizado con FluxRing",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Peso total completo (olla + tapa + quemador): 200 g",
+        "El quemador independiente pesa solo 60 g",
+        "Aloja un cartucho de gas de 100 g y un Mini Bic en su interior",
+        "Tapa con asa integrada y pico vertedor preciso"
+      ],
+      "pros": [
+        "45 % más ligero que el Jetboil Flash manteniendo el intercambiador FluxRing",
+        "Permite usar otras ollas o sartenes al no llevar anclaje propietario",
+        "Ahorra combustible de forma notable en travesías de más de 5 días"
+      ],
+      "cons": [
+        "Sin encendido piezoeléctrico ni funda térmica de neopreno",
+        "No incluye regulador de presión para temperaturas muy bajo cero"
+      ],
+      "analysis": "El Jetboil Stash supuso el salto definitivo de la marca hacia el público ultraligero. Al separar el quemador de titanio (60 gramos) de la olla de 0,8 litros con aletas FluxRing (140 gramos), elimina el peso de la funda de neopreno, el mecanismo de bloqueo metálico y el piezoeléctrico. En ruta, tarda unos 2 minutos y 30 segundos en hervir medio litro de agua consumiendo apenas 5 gramos de gas por hervido. Además, al carecer de bloqueo mecánico entre quemador y olla, puedes colocar encima una sartén ligera si un día decides cocinar de verdad. Es la compra más equilibrada si cuentas cada gramo pero no quieres renunciar a la estabilidad térmica frente al viento que ofrece el intercambiador.",
+      "queryES": "jetboil stash hornillo ultraligero",
+      "queryUS": "jetboil stash cooking system"
+    },
+    {
+      "name": "Jetboil Flash",
+      "badge": "Más Rápido y Popular",
+      "bestFor": "Quienes solo hierven agua para liofilizados o café y buscan máxima rapidez",
+      "weightGrams": "371 g",
+      "capacityOrSpec": "1,0 litro · 9.000 BTU",
+      "materialOrTech": "Aluminio FluxRing · Funda neopreno termocromática",
+      "priceRange": "120–145 €/$",
+      "keySpecs": [
+        "Hierve 500 ml de agua en apenas 100 segundos",
+        "Indicador de temperatura en la funda que cambia de color",
+        "Encendido piezoeléctrico por botón integrado",
+        "Incluye soporte trípode estabilizador para el cartucho"
+      ],
+      "pros": [
+        "Velocidad de ebullición líder en condiciones de viento moderado",
+        "La funda aislante permite coger la olla hirviendo sin quemarse",
+        "Todo el sistema queda bloqueado con un giro, ideal en repisas estrechas"
+      ],
+      "cons": [
+        "La válvula todo-o-nada dificulta cocinar a fuego lento sin quemar la base",
+        "Sus 371 g resultan pesados para mochilas ultraligeras de un solo usuario"
+      ],
+      "analysis": "El Jetboil Flash es el modelo icónico que popularizó las cocinas integradas en montaña gracias a su capacidad para poner medio litro de agua a hervir en 100 segundos. Su vaso alto de 1 litro encaja directamente sobre el quemador mediante un giro de bayoneta, creando un bloque sólido imposible de volcar por accidente cuando cocinas dentro del vestíbulo de la tienda. La funda de neopreno con logotipo termocromático cambia de color a naranja cuando el agua alcanza el punto de ebullición, evitando tener que destapar continuamente y perder calor. Su única limitación real es la falta de control fino de llama: está pensado para hervir agua a máxima potencia para comida liofilizada, café o sopas instantáneas, no para guisar.",
+      "queryES": "jetboil flash sistema coccion",
+      "queryUS": "jetboil flash cooking system"
+    },
+    {
+      "name": "Jetboil Zip",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Senderistas en solitario que buscan la eficiencia Jetboil al menor coste",
+      "weightGrams": "340 g",
+      "capacityOrSpec": "0,8 litros · 4.500 BTU",
+      "materialOrTech": "Aluminio FluxRing · Funda neopreno básica",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Peso real sin trípode estabilizador: 340 gramos",
+        "Volumen compacto de 0,8 litros para raciones individuales",
+        "Funda aislante con asa de cinta resistente",
+        "Tapa inferior que funciona como taza medidora y cuenco"
+      ],
+      "pros": [
+        "Entre 30 y 40 euros más barato que el Flash con la misma tecnología FluxRing",
+        "Más compacto en altura dentro de mochilas de 30–35 litros",
+        "Sin piezoeléctrico propenso a averías tras años de uso"
+      ],
+      "cons": [
+        "Menor potencia que el Flash (2 min 30 s por 500 ml)",
+        "El control de llama sigue siendo básico para cocinar alimentos sólidos"
+      ],
+      "analysis": "El Jetboil Zip aplica la misma lógica de eficiencia térmica del Flash en un envase más pequeño, económico y ligeramente más liviano (340 g). Al prescindir del encendido piezoeléctrico y del indicador de color en la funda, elimina componentes que encarecen el producto y reduce puntos de fallo en altitud. Su vaso de 0,8 litros tiene la capacidad justa para hidratar cualquier sobre liofilizado comercial y preparar una bebida caliente sin desperdiciar volumen en la mochila. Aunque tarda unos 50 segundos más que el Flash en hervir medio litro, esa menor potencia hace que el consumo de gas sea todavía más contenido y facilita controlar ligeramente mejor el hervor antes de que rebose.",
+      "queryES": "jetboil zip hornillo camping",
+      "queryUS": "jetboil zip cooking system"
+    },
+    {
+      "name": "Jetboil MightyMo",
+      "badge": "Mejor Regulación y Versatilidad",
+      "bestFor": "Travesías con frío intenso o quienes cocinan con ollas anchas en grupo",
+      "weightGrams": "95 g",
+      "capacityOrSpec": "10.000 BTU · Regulador hasta -6 °C",
+      "materialOrTech": "Acero y latón · Válvula regulada de 4 vueltas",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Peso mínimo del quemador plegado: 95 gramos",
+        "Válvula reguladora que mantiene presión constante en frío",
+        "Control micrométrico de cuatro vueltas para fuego lento",
+        "Cuatro patas dentadas de gran apertura para ollas de 1 a 3 litros"
+      ],
+      "pros": [
+        "Permite cocinar pasta, arroces y guisos reales sin quemar el fondo",
+        "Rendimiento muy superior cuando el cartucho de gas está casi vacío o frío",
+        "Compatible con cualquier olla o sartén estándar del mercado"
+      ],
+      "cons": [
+        "No incluye olla ni vaso propio en el paquete base",
+        "Sin paravientos integrado, por lo que requiere protegerlo del aire"
+      ],
+      "analysis": "A diferencia del Flash o el Zip, el Jetboil MightyMo es un quemador abierto tradicional de 95 gramos que hereda la excelente válvula regulada de la serie MiniMo. Mientras otros hornillos pierden fuerza drásticamente a medida que se enfría el cartucho o baja del tercio de capacidad, el regulador interno del MightyMo compensa la caída de presión y entrega una llama estable hasta temperaturas cercanas a -6 °C. Su mando de alambre permite girar cuatro vueltas completas para ajustar desde un fuego mínimo casi imperceptible hasta 10.000 BTU a plena potencia. Es la opción ideal si compartes comida con otra persona, usas ollas anchas de titanio o necesitas cocinar ingredientes frescos en ruta.",
+      "queryES": "jetboil mightymo hornillo regulado",
+      "queryUS": "jetboil mightymo backpacking stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-fluxring-por-que-ahorra-gas",
+      "heading": "Cómo funciona el sistema FluxRing y cuánto gas ahorra realmente",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja competitiva de Jetboil frente a un hornillo convencional de araña reside en las aletas metálicas plegadas soldadas bajo la base de sus ollas, denominadas FluxRing. En una olla lisa normal, gran parte del calor de la llama escapa por los laterales en lugar de transferirse al agua.",
+        "El intercambiador FluxRing atrapa ese flujo térmico y multiplica la superficie de contacto, elevando la eficiencia energética por encima del 70 % frente al 35–40 % de un conjunto tradicional. En la práctica, esto significa que un cartucho pequeño de 100 gramos de gas rinde para hervir entre 10 y 12 litros de agua en lugar de 6 u 8."
+      ],
+      "bullets": [
+        "En travesías de 7 a 10 días, puedes llevar un cartucho de 100 g en vez de uno de 230 g, ahorrando 180 g de peso bruto.",
+        "El anillo protector inferior actúa también como paravientos parcial alrededor del quemador.",
+        "Reduce drásticamente el tiempo de exposición al frío mientras esperas la cena."
+      ],
+      "callout": {
+        "label": "Dato de consumo real",
+        "text": "Un Jetboil con FluxRing consume entre 4,5 y 5,5 gramos de gas por cada 500 ml de agua hervida en condiciones normales."
+      }
+    },
+    {
+      "id": "sistema-integrado-vs-hornillo-modular",
+      "heading": "Sistema integrado (Flash/Zip) frente a modular (Stash/MightyMo)",
+      "level": 2,
+      "paragraphs": [
+        "Los sistemas integrados como el Flash o el Zip fijan la olla al quemador mediante un cierre de bayoneta. Esto permite incluso colgar el hornillo del techo del vestíbulo o apoyarlo en terrenos irregulares sin riesgo de que la olla resbale y derrame agua hirviendo.",
+        "Por el contrario, los modelos modulares como el Stash o el MightyMo permiten separar completamente quemador y recipiente. Aunque pierdes el bloqueo mecánico, ganas la libertad de usar tu propia taza de titanio o compartir una olla de 2 litros en salidas en pareja."
+      ],
+      "bullets": [
+        "Integrado: máxima seguridad antivuelco y menor sensibilidad al viento lateral.",
+        "Modular: menor peso total (desde 200 g en el Stash) y compatibilidad universal con cualquier menaje."
+      ]
+    },
+    {
+      "id": "que-cabe-dentro-de-cada-olla-jetboil",
+      "heading": "Qué cabe dentro de la olla para optimizar el volumen en mochila",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes de toda la serie Jetboil es la integración de volumen: el recipiente hace de estuche rígido para el resto del equipo de cocina. Tanto en el Stash (0,8 L) como en el Zip (0,8 L) y el Flash (1,0 L), cabe perfectamente un cartucho estándar de 100 gramos junto al quemador y un mechero Mini Bic.",
+        "Si utilizas el soporte trípode estabilizador naranja, este se pliega en plano bajo la tapa superior en los modelos Flash y Zip. En el Stash, la tapa incluye un hueco específico para encajar el Mini Bic y evitar ruidos metálicos al caminar."
+      ],
+      "bullets": [
+        "Cartucho de 100 g: cabe dentro de Stash, Zip, Flash y MiniMo.",
+        "Cartucho de 230 g: no cabe dentro de ninguno de los vasos estándar de 0,8 L o 1 L.",
+        "Introduce un paño de cocina fino o media bayeta para eliminar el tintineo metálico."
+      ]
+    },
+    {
+      "id": "regulacion-de-llama-en-frio-extremo",
+      "heading": "El papel del regulador de presión por debajo de 0 °C",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos básicos sin regulador (Flash, Zip y Stash) dependen directamente de la presión interna del cartucho de gas. Cuando la temperatura ambiente cae cerca de 0 °C o el cartucho está por debajo de la mitad, la llama pierde fuerza de forma visible.",
+        "Si haces alpinismo invernal o duermes habitualmente por encima de 2.500 metros con heladas nocturnas, modelos regulados como el Jetboil MightyMo o el MiniMo mantienen un caudal constante hasta -6 °C sin necesidad de calentar la bombona entre las manos."
+      ],
+      "bullets": [
+        "Sin regulador: ideales para 3 estaciones (primavera, verano y otoño).",
+        "Con regulador: recomendables para nieve, alta montaña y cocinado a fuego lento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál Jetboil comprar según tu estilo de travesía",
+    "paragraphs": [
+      "Si tu prioridad absoluta es el peso base y caminas con mochila ligera, el Jetboil Stash de 200 gramos es la única opción de la marca capaz de competir cara a cara con los conjuntos ultraligeros de titanio, manteniendo un consumo mínimo de gas gracias al FluxRing.",
+      "Para salidas de fin de semana, grupos de dos personas o campamentos base donde buscas hervir agua en minuto y medio con solo pulsar un botón, el Jetboil Flash ofrece la experiencia más cómoda y rápida. Si buscas gastar menos con idéntico rendimiento térmico, el Zip cumple exactamente la misma función en formato de 0,8 litros, mientras que el MightyMo es la elección obligada si cocinas recetas elaboradas con sartén o acampas bajo cero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa realmente el Jetboil Stash frente a un BRS-3000T + olla de titanio?",
+      "answer": "Un hornillo BRS-3000T (25 g) con olla de titanio de 750 ml (95 g) suma 120 gramos, es decir, 80 gramos menos que el Jetboil Stash (200 g). Sin embargo, el Stash ahorra alrededor de un 35 % de gas, por lo que en rutas de más de cinco días sin reabastecimiento el peso total con combustible se iguala."
+    },
+    {
+      "question": "¿Se puede derretir nieve con un Jetboil Flash o Zip?",
+      "answer": "Sí, pero debes extremar la precaución añadiendo siempre un poco de agua líquida en el fondo antes de echar la nieve. Si derrites nieve seca a máxima potencia, el calor intenso puede dañar o desoldar las aletas de aluminio del sistema FluxRing en pocos minutos."
+    },
+    {
+      "question": "¿Los cartuchos de gas de rosca universales sirven en todos los Jetboil?",
+      "answer": "Sí, todos los hornillos Jetboil utilizan la rosca estándar internacional EN417 (Lindal), compatible con cartuchos de marcas como MSR, Primus, Optimus, Decathlon Forclaz y la propia Jetboil. No son compatibles con cartuchos de punción ni con el sistema de bayoneta Campingaz."
+    },
+    {
+      "question": "¿Merece la pena comprar el accesorio de prensa de café para Jetboil?",
+      "answer": "La prensa de café pesa unos 36 gramos extra y cabe desmontada dentro del vaso. Si eres muy cafetero y sueles hacer rutas cortas resulta práctica, pero para senderismo ultraligero es más ligero y limpio llevar café molido en bolsitas de filtro individual o café soluble de especialidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

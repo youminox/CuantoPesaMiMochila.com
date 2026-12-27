@@ -1,0 +1,239 @@
+{
+  "id": 285,
+  "slug": "brs-3000t-vs-msr-pocketrocket-2",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "BRS-3000T (25 g) vs MSR PocketRocket 2 (73 g): Comparativa",
+  "metaDescription": "¿Compensa ahorrar 48 gramos y 35 euros con el BRS-3000T o merece la pena la fiabilidad y estabilidad del MSR PocketRocket 2?",
+  "primaryKeyword": "brs 3000t vs msr pocketrocket 2",
+  "secondaryKeywords": [
+    "brs 3000t vs msr pocketrocket 2",
+    "brs 3000t vs msr pocketrocket 2 amazon",
+    "BRS-3000T peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para brs 3000t vs msr pocketrocket 2 comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "BRS-3000T",
+    "MSR PocketRocket 2"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "25 g vs 73 g",
+    "idealCapacityOrRange": "2700W vs 2400W (hervir 0,5L – 1L)",
+    "recommendedFor": "Cocina ultraligera 1–2 personas",
+    "weightRuleTip": "El BRS-3000T ahorra 48 g, pero gasta más gas con viento",
+    "keyAlert": "Evita usar el BRS-3000T a máxima potencia prolongada con ollas anchas para no doblar sus patas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1848,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BRS-3000T (25 g) gana para senderismo ultraligero en clima benigno y ollas estrechas de 550–750 ml donde solo hierves agua y ahorras 48 gramos y más de 35 euros. El MSR PocketRocket 2 (73 g) es muy superior en estabilidad, control de llama, resistencia al viento y durabilidad para rutas largas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: BRS-3000T frente a MSR PocketRocket 2 y alternativa con regulador",
+    "headers": [
+      "Modelo / Parámetro",
+      "Peso Real",
+      "Potencia y Hervido (1L)",
+      "Estabilidad y Viento",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "BRS-3000T Titanio",
+        "25 g",
+        "2700 W · ~3 min 20 s (sin viento)",
+        "Baja · Muy sensible a brisas",
+        "Ultraligero minimalista, solo hervir 500 ml"
+      ],
+      [
+        "MSR PocketRocket 2",
+        "73 g",
+        "2400 W · ~3 min 30 s",
+        "Alta · Cortavientos WindClip integrado",
+        "Trekking de varios días, ollas de 0,75L a 1,5L"
+      ],
+      [
+        "Soto WindMaster (Alternativa)",
+        "67 g (4Flex)",
+        "3260 W · ~2 min 40 s",
+        "Sobresaliente · Regulador de presión",
+        "Alta montaña, frío bajo cero y viento fuerte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BRS-3000T Hornillo Ultraligero de Titanio",
+      "badge": "Rey del Peso y Precio",
+      "bestFor": "Senderistas ultraligeros que solo hierven 400–600 ml de agua en tazas de titanio estrechas",
+      "weightGrams": "25 g",
+      "capacityOrSpec": "2700 W · Plegado 37 x 52 mm",
+      "materialOrTech": "Aleación de titanio + válvula de latón/aluminio",
+      "priceRange": "15–20 €/$",
+      "keySpecs": [
+        "Peso real de 25 gramos (cabe dentro de una taza de 450 ml junto a un cartucho de 100 g)",
+        "Potencia nominal de 2700 W con llama concentrada tipo soplete",
+        "Tres soportes desplegables de titanio para ollas pequeñas",
+        "Rosca estándar Lindal EN417 compatible con cartuchos de gas de montaña"
+      ],
+      "pros": [
+        "Imbatible en báscula: ahorra 48 gramos frente al MSR PocketRocket 2",
+        "Precio mínimo en Amazon (en torno a 16–19 euros)",
+        "Ocupa literalmente el espacio de un pulgar dentro del cazo"
+      ],
+      "cons": [
+        "Muy sensible al viento: sin pantalla cortavientos puede duplicar el consumo de gas",
+        "Soportes pequeños e inestables con ollas de más de 900 ml; riesgo de deformación a fuego máximo prolongado"
+      ],
+      "analysis": "El BRS-3000T es probablemente el artículo con mejor relación gramos-por-euro de todo el equipamiento ultraligero en Amazon. Con 25 gramos reales en báscula y un tamaño plegado diminuto, permite montar una cocina completa de menos de 130 gramos junto a una taza de titanio de 550–750 ml. Sin embargo, esa ligereza extrema exige conocer sus límites. Sus tres patas son cortas y dejan un diámetro de apoyo reducido, pensado para tazas estrechas y un máximo de medio litro de agua. Además, la llama sale muy vertical y estrecha, creando un punto caliente en el centro del cazo —lo que dificulta cocinar guisos sin quemar el fondo— y sufriendo mucho con cualquier racha de aire. Si lo usas a potencia media (donde es más eficiente) y protegido detrás de una roca o mochila, cumple de sobra para café y liofilizados en salidas de fin de semana.",
+      "queryES": "BRS 3000T hornillo titanio ultraligero",
+      "queryUS": "BRS 3000T ultralight titanium stove"
+    },
+    {
+      "name": "MSR PocketRocket 2",
+      "badge": "Ganador en Fiabilidad y Control",
+      "bestFor": "Travesías de varios días, cocinado real en olla y condiciones de montaña cambiantes",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "2400 W · Plegado 51 x 51 x 89 mm",
+      "materialOrTech": "Acero inoxidable y aluminio · Cortavientos WindClip",
+      "priceRange": "50–60 €/$",
+      "keySpecs": [
+        "Peso de 73 g sin la caja rígida roja (105 g con caja)",
+        "Soportes dentados plegables aptos para ollas de hasta 1,5 litros",
+        "Sistema WindClip de tres deflectores que protege la llama del viento",
+        "Válvula de precisión para cocinar a fuego lento sin quemar comida"
+      ],
+      "pros": [
+        "Estabilidad muy superior gracias a sus brazos largos y dentados",
+        "Control fino de la llama para hervir pasta o preparar salsas sin pegarse",
+        "Construcción robusta con control de calidad estricto y larga vida útil"
+      ],
+      "cons": [
+        "Pesa 48 gramos más que el BRS-3000T y cuesta casi el triple",
+        "No incluye piezoeléctrico ni regulador de presión para temperaturas bajo cero"
+      ],
+      "analysis": "El MSR PocketRocket 2 pesa 73 gramos (si dejas en casa su estuche rígido de plástico, que añade otros 32 gramos), casi el triple que el BRS-3000T, pero basta encenderlo una noche con brisa en collado para entender por qué sigue siendo el estándar en travesías largas. Sus deflectores WindClip dividen el quemador en tres secciones protegidas, manteniendo la llama estable sin necesidad de cargar pantallas de aluminio adicionales. Sus brazos se abren mucho más que los del BRS, permitiendo apoyar con seguridad una olla de 1 litro llena para dos personas sin miedo a que vuelque la cena. A nivel de válvula, el ajuste progresivo permite pasar de un hervido rápido a un fuego lento real, algo prácticamente imposible en el BRS-3000T. En rutas de más de cinco días, la mejor eficiencia térmica del MSR ahorra suficiente gas como para compensar parte de esos 48 gramos extra.",
+      "queryES": "MSR PocketRocket 2 hornillo gas",
+      "queryUS": "MSR PocketRocket 2 ultralight backpacking stove"
+    },
+    {
+      "name": "Soto WindMaster con Soporte 4Flex",
+      "badge": "Mejor con Viento Fuerte y Frío",
+      "bestFor": "Alta montaña, inviernos suaves y quienes buscan regulador de presión",
+      "weightGrams": "67 g (con 4Flex)",
+      "capacityOrSpec": "3260 W · Quemador cóncavo",
+      "materialOrTech": "Acero inoxidable · Regulador Micro Regulator",
+      "priceRange": "75–90 €/$",
+      "keySpecs": [
+        "Peso de 67 g con soporte TriFlex o 87 g con soporte 4Flex de 4 patas",
+        "Quemador cóncavo empotrado que actúa como cortavientos natural",
+        "Micro regulador de presión que mantiene potencia constante con poco gas o frío",
+        "Encendedor piezoeléctrico integrado y protegido en el vástago"
+      ],
+      "pros": [
+        "Rinde donde tanto el BRS como el PocketRocket 2 pierden potencia por viento o frío",
+        "Piezoeléctrico fiable integrado que evita depender solo de un mechero húmedo"
+      ],
+      "cons": [
+        "Precio elevado y soporte desmontable que conviene no perder entre la hierba",
+        "Algo más voluminoso al guardar si no desmontas el cabezal"
+      ],
+      "analysis": "Si dudas entre el BRS-3000T y el PocketRocket 2 porque planeas dormir por encima de los 2.000 metros o con viento habitual, el Soto WindMaster es el salto lógico. Su quemador cóncavo queda pegado a la base de la olla, reduciendo drásticamente la pérdida de calor lateral, y su regulador interno mantiene un caudal estable incluso cuando el cartucho está a la mitad o hace 2 °C al amanecer. Con el soporte TriFlex marca unos 67 gramos —menos que el MSR PocketRocket 2— aunque con el soporte de cuatro patas (4Flex) sube a 87 gramos a cambio de una estabilidad excelente.",
+      "queryES": "Soto WindMaster hornillo camping",
+      "queryUS": "Soto WindMaster stove with 4Flex"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-peso-real-y-volumen-en-olla",
+      "heading": "48 gramos de diferencia: qué cambia dentro de tu kit de cocina",
+      "level": 2,
+      "paragraphs": [
+        "Sobre la báscula, el BRS-3000T detiene la cifra en 25 gramos frente a los 73 gramos del MSR PocketRocket 2 (sin contar la funda de tela de 3 g del BRS ni la caja roja de 32 g del MSR). Ahorrar 48 gramos en un solo elemento es una cifra atractiva cuando buscas bajar tu peso base de los 5 kilos.",
+        "Además del peso, el volumen cuenta. El BRS-3000T es tan pequeño que cabe dentro de una taza de titanio de 450 ml junto a un cartucho de gas de 100 g y un mini mechero BIC. El MSR PocketRocket 2 necesita al menos una olla de 750 ml o 900 ml para alojar todo el conjunto en el interior sin que la tapa quede levantada."
+      ],
+      "bullets": [
+        "Kit mínimo con BRS-3000T + taza 550 ml + mechero: ~105 g (sin gas)",
+        "Kit clásico con MSR PocketRocket 2 + olla 750 ml + mechero: ~190 g (sin gas)",
+        "Diferencia de volumen: el MSR es casi el doble de alto plegado (8,9 cm frente a 5,2 cm)"
+      ]
+    },
+    {
+      "id": "consumo-gas-y-rendimiento-con-viento",
+      "heading": "Consumo real de gas y comportamiento frente al viento",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el ahorro de peso del BRS-3000T puede volverse en su contra en rutas largas. Al carecer de deflectores de viento y tener una llama estrecha que sale proyectada hacia arriba, una simple brisa de 10 km/h desvía el calor fuera del fondo del cazo. En pruebas de campo, hervir 500 ml de agua con brisa moderada puede consumir entre 12 y 16 gramos de gas en el BRS, frente a los 7–9 gramos del MSR PocketRocket 2.",
+        "En una salida de dos días con un cartucho de 100 g te da igual gastar 4 gramos extra por comida. Pero en una travesía de una semana sin reabastecimiento, el MSR te permite estirar un cartucho pequeño donde el BRS te obligaría a cargar un cartucho mediano de 230 g (que suma 160 g más de peso total entre envase y combustible)."
+      ],
+      "callout": {
+        "label": "Truco de eficiencia",
+        "text": "Con el BRS-3000T nunca abras la válvula al 100%: a dos tercios de potencia transfiere mejor el calor a ollas estrechas y reduces el gasto de gas hasta un 25%."
+      }
+    },
+    {
+      "id": "estabilidad-patas-y-control-de-llama",
+      "heading": "Estabilidad de los soportes y control de fuego lento",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro de apoyo del BRS-3000T es de apenas 8,5 cm desplegado. Funciona bien con tazas individuales de 550 a 750 ml llenas hasta la mitad, pero resulta nervioso con ollas anchas de más de 1 litro. Además, existe un problema documentado en lotes económicos: si lo pones a máxima potencia durante más de 5 minutos seguidos bajo una olla ancha, el calor reflejado hacia abajo puede ablandar y doblar ligeramente los brazos de titanio fino.",
+        "El MSR PocketRocket 2 abre sus brazos dentados hasta unos 12 cm y soporta sin problemas cazos de 1,5 litros. Su válvula metálica tiene un recorrido más largo y preciso, permitiéndote bajar la llama al mínimo para hidratar cuscús, cocinar pasta o derretir queso sin socarrar el fondo de titanio."
+      ],
+      "bullets": [
+        "BRS-3000T: ideal para hervir agua (sobres liofilizados, café, avena)",
+        "MSR PocketRocket 2: apto tanto para hervir como para cocinar comida real en ruta",
+        "Control de calidad: MSR prueba individualmente cada quemador antes de salir de fábrica"
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-brs-o-msr",
+      "heading": "Veredicto: ¿ahorrar 48 gramos o apostar por el PocketRocket 2?",
+      "level": 2,
+      "paragraphs": [
+        "Compra el BRS-3000T si sales mayoritariamente en primavera y verano, acampas en zonas resguardadas, usas una taza individual de 550–750 ml y tu cocina se reduce a hervir agua. Por menos de 20 euros es casi imposible conseguir un ahorro de peso tan grande por euro invertido.",
+        "Compra el MSR PocketRocket 2 si haces travesías de varios días en montaña abierta, cocinas para dos personas con una olla de 1 litro o no quieres arriesgarte a que una pata cedida o una válvula imprecisa te arruinen una cena caliente tras 25 kilómetros de ruta."
+      ],
+      "bullets": [
+        "Mejor para presupuesto ajustado y salidas de 1–3 días: BRS-3000T",
+        "Mejor para travesías largas, viento moderado y uso intensivo: MSR PocketRocket 2",
+        "Mejor para alta montaña y frío intenso: Soto WindMaster"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un hornillo de rosca EN417",
+    "paragraphs": [
+      "Tanto el BRS-3000T como el MSR PocketRocket 2 utilizan rosca estándar Lindal (EN417), compatible con los cartuchos de gas roscados de Primus, MSR, Jetboil, Coleman o Decathlon. No sirven para cartuchos sin rosca tipo Campingaz CV (Easy Clic) ni para botellas perforables, salvo usando un adaptador que añadiría más peso que el propio hornillo.",
+      "Fíjate también en el diámetro de tu olla: si usas una taza estrecha de 450 ml (9,5 cm de diámetro), las patas del BRS encajan mejor en el centro, mientras que en una olla ancha de 13–14 cm de diámetro el MSR ofrece una base mucho más segura sobre suelo irregular."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es peligroso usar el BRS-3000T con ollas grandes?",
+      "answer": "No es recomendable usarlo con ollas de más de 1 litro o sartenes anchas. El diámetro reducido de sus patas facilita el vuelco y el calor reflejado por bases anchas a máxima potencia puede deformar los soportes de titanio."
+    },
+    {
+      "question": "¿El MSR PocketRocket 2 incluye encendedor piezoeléctrico?",
+      "answer": "No, el PocketRocket 2 requiere mechero o ferrocerio. Si buscas encendido integrado en un modelo de la misma marca, tendrías que ir al MSR PocketRocket Deluxe (83 g), que además incorpora regulador de presión."
+    },
+    {
+      "question": "¿Cuántos gramos de gas necesito por día con estos hornillos?",
+      "answer": "En condiciones normales (agua a 10–15 °C y sin viento fuerte), calcula unos 12–15 g de gas al día para dos hervidos de 400 ml (desayuno y cena). Un cartucho pequeño de 100 g suele rendir entre 6 y 7 días de uso individual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

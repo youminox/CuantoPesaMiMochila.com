@@ -1,0 +1,291 @@
+{
+  "id": 196,
+  "slug": "mejores-tiendas-campana-ultraligeras-1-persona",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Mejores Tiendas de Campaña Ultraligeras de 1 Persona",
+  "metaDescription": "Refugios individuales por debajo de 1.3 kg para travesías en solitario: Naturehike Cloud Up 1, Vik 1, Ferrino Lightent 1 Pro y MSR Hubba NX.",
+  "primaryKeyword": "mejores tiendas campana 1 persona ultraligeras",
+  "secondaryKeywords": [
+    "mejores tiendas campana 1 persona ultraligeras",
+    "mejores tiendas campana 1 persona ultraligeras amazon",
+    "Naturehike Cloud Up 1 peso",
+    "comparativa tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para mejores tiendas campana 1 persona ultraligeras comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Naturehike Cloud Up 1",
+    "Naturehike Vik 1",
+    "Ferrino Lightent 1 Pro",
+    "MSR Hubba NX 1"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "980 g – 1.48 kg",
+    "idealCapacityOrRange": "1 persona · 2,000–4,000 mm",
+    "recommendedFor": "Travesías en solitario 3 estaciones",
+    "weightRuleTip": "Separa varillas y tela para repartir el volumen en la mochila",
+    "keyAlert": "Revisa siempre el peso completo (con piquetas y vientos), no solo el peso mínimo de ficha"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "10 min de lectura",
+  "wordCount": 1984,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores tiendas de campaña ultraligeras de 1 persona pesan entre 980 gramos y 1.45 kg en báscula real. Modelos como la Naturehike Vik 1 o la MSR Hubba NX 1 destacan por su ligereza y resistencia al viento, mientras que la Cloud Up 1 ofrece el mejor equilibrio entre precio, impermeabilidad y facilidad de montaje.",
+  "comparisonTable": {
+    "caption": "Comparativa de tiendas de campaña ultraligeras individuales en Amazon",
+    "headers": [
+      "Modelo",
+      "Peso Completo Real",
+      "Impermeabilidad",
+      "Material / Varillas",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Naturehike Vik 1 (15D)",
+        "1,060 g (sin faldón)",
+        "2,000 mm (techo/suelo)",
+        "Nylon 15D siliconado · Aluminio 7001",
+        "Travesía rápida minimalista"
+      ],
+      [
+        "Naturehike Cloud Up 1 (20D)",
+        "1,480 g (con footprint)",
+        "4,000 mm (Nylon 20D)",
+        "Nylon 20D siliconado · Aluminio 7001",
+        "Mejor relación calidad-precio"
+      ],
+      [
+        "MSR Hubba NX 1",
+        "1,290 g",
+        "1,200 mm techo / 3,000 mm suelo",
+        "Nylon Ripstop 20D · DAC Featherlite",
+        "Uso intensivo y alta montaña"
+      ],
+      [
+        "Ferrino Lightent 1 Pro",
+        "1,500 g",
+        "3,000 mm techo / 8,000 mm suelo",
+        "Poliéster Ripstop 70D reciclado · Alu 7001",
+        "Viento fuerte y suelos abrasivos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 1 (Versión Nylon 20D)",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Senderistas que buscan un refugio fiable por debajo de 1.5 kg sin gastar 400 €",
+      "weightGrams": "1,480 g completa (1,210 g sin footprint)",
+      "capacityOrSpec": "1 persona · 4,000 mm columna agua",
+      "materialOrTech": "Nylon 20D siliconado · Varillas Aluminio 7001",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Estructura semiautoportante con varilla en Y",
+        "Incluye protector de suelo (footprint) de serie",
+        "Entrada frontal con vestíbulo para mochila",
+        "Tamaño empaquetado de 45 × 12 cm"
+      ],
+      "pros": [
+        "Excelente resistencia a lluvia intensa gracias a sus 4,000 mm",
+        "Doble capa que reduce la condensación interior frente a monocapas",
+        "Viene lista para montar con piquetas ligeras y footprint incluido"
+      ],
+      "cons": [
+        "Entrada frontal algo incómoda si llueve al entrar o salir",
+        "Altura interior justa para personas de más de 1.85 m"
+      ],
+      "analysis": "La Naturehike Cloud Up 1 en su versión de nailon 20D (evita la versión 210T de poliéster si buscas bajar peso) se ha consolidado como la puerta de entrada más lógica al vivac ultraligero. En báscula marca unos 1,210 g con lo imprescindible para dormir, y sube a 1,480 g si sumas el protector de suelo incluido y la bolsa de transporte. Su diseño en Y aguanta sorprendentemente bien rachas laterales cuando tensas los vientos posteriores, y la doble capa separa la malla mosquitera del techo húmedo. Aunque entrar por los pies exige algo de práctica, su durabilidad real y precio en Amazon superan a muchos modelos que duplican su coste.",
+      "queryES": "naturehike cloud up 1 20d",
+      "queryUS": "naturehike cloud up 1 person 20d"
+    },
+    {
+      "name": "Naturehike Vik 1 (15D)",
+      "badge": "Más Ligera y Compacta",
+      "bestFor": "Rutas largas y trekking rápido donde cada 100 gramos cuentan",
+      "weightGrams": "1,060 g completa",
+      "capacityOrSpec": "1 persona · Monocapa con puerta lateral",
+      "materialOrTech": "Nylon 15D siliconado · Aluminio 7001",
+      "priceRange": "145–175 €/$",
+      "keySpecs": [
+        "Peso mínimo de ruta cercano a 930 g",
+        "Entrada lateral amplia con pequeño ábside",
+        "Tejido 15D ultrafino con costuras termoselladas",
+        "Se monta en menos de 3 minutos"
+      ],
+      "pros": [
+        "Peso por debajo del kilo en configuración minimalista",
+        "Puerta lateral mucho más cómoda que una entrada frontal",
+        "Ocupa apenas 3 litros comprimida dentro de la mochila"
+      ],
+      "cons": [
+        "Al ser monocapa, genera condensación en noches húmedas y frías",
+        "Tejido 15D delicado frente a zarzas o rocas afiladas"
+      ],
+      "analysis": "Si tu prioridad absoluta es bajar el peso base de la mochila por debajo de los 5 kilos, la Naturehike Vik 1 recorta casi 400 gramos respecto a la Cloud Up 1. Su arquitectura monocapa con puerta lateral ofrece una sensación de amplitud mucho mejor para sentarse o cocinar bajo el alero que las tiendas de entrada frontal. Sin embargo, exige elegir bien el emplazamiento de acampada: en valles cerrados junto a ríos o noches sin viento, la condensación aparecerá en la cara interna del techo. Llevando una bayeta de microfibra de 15 gramos para secar las paredes por la mañana, es una compañera rapidísima para travesías de verano y otoño.",
+      "queryES": "naturehike vik 1 tienda ultraligera",
+      "queryUS": "naturehike vik 1 ultralight tent"
+    },
+    {
+      "name": "MSR Hubba NX 1",
+      "badge": "Referencia Profesional",
+      "bestFor": "Travesías exigentes de varios meses y montañeros que priorizan habitabilidad",
+      "weightGrams": "1,290 g completa (1,120 g mínima)",
+      "capacityOrSpec": "1 persona · Doble techo y entrada lateral",
+      "materialOrTech": "Nylon 20D/30D Ripstop · Varillas DAC Featherlite",
+      "priceRange": "390–460 €/$",
+      "keySpecs": [
+        "Paredes casi verticales para máximo espacio interior",
+        "Varillas DAC Featherlite NFL de altísima resiliencia",
+        "Canalón StayDry en la puerta para evitar goteos",
+        "Bolsa de compresión lateral muy fácil de guardar"
+      ],
+      "pros": [
+        "Habitabilidad superior: puedes sentarte cómodamente sin tocar el techo",
+        "Calidad de acabados, cremalleras y costuras de referencia",
+        "Ventilación cruzada muy eficaz contra la condensación"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas asiáticas",
+        "Columna de agua de 1,200 mm en techo (funciona bien, pero exige cuidar el DWR)"
+      ],
+      "analysis": "La MSR Hubba NX 1 sigue siendo el estándar contra el que se comparan todas las tiendas individuales autoportantes. Aunque su peso completo de 1,290 gramos ya no es el más bajo del mercado, compensa cada gramo con una geometría de varillas DAC que maximiza el espacio vertical para los hombros y la cabeza. Su vestíbulo lateral permite guardar botas y mochila de 50 litros sin bloquear la salida, y la puerta incorpora un borde canalizado que evita que el agua caiga dentro al abrir la cremallera bajo lluvia. Es la elección más sólida si planeas acumular decenas de noches al año en terrenos variados.",
+      "queryES": "msr hubba nx 1 tienda",
+      "queryUS": "msr hubba nx 1 person tent"
+    },
+    {
+      "name": "Ferrino Lightent 1 Pro",
+      "badge": "Mejor Resistencia a Viento y Suelo",
+      "bestFor": "Alta montaña expuesta, Pirineos, Patagonia o terrenos rocosos",
+      "weightGrams": "1,500 g completa",
+      "capacityOrSpec": "1 persona · Túnel / semiautoportante",
+      "materialOrTech": "Poliéster Ripstop 70D reciclado · Aluminio 7001",
+      "priceRange": "185–230 €/$",
+      "keySpecs": [
+        "Suelo reforzado con 8,000 mm de impermeabilidad",
+        "Montaje externo primero: no mojas el interior bajo lluvia",
+        "Perfil bajo aerodinámico frente a rachas fuertes",
+        "Tejido ignífugo con costuras termoselladas"
+      ],
+      "pros": [
+        "Se monta el doble techo primero, ideal si llueve al llegar",
+        "Suelo de 8,000 mm que resiste piedras sin necesitar footprint extra",
+        "Muy estable cuando el viento supera los 50 km/h"
+      ],
+      "cons": [
+        "No es autoportante: exige clavar piquetas sí o sí",
+        "Altura interior baja (75 cm), pensada solo para dormir"
+      ],
+      "analysis": "La Ferrino Lightent 1 Pro sacrifica la comodidad de sentarse erguido a cambio de una resistencia estructural y una impermeabilidad de suelo difíciles de igualar por 1.5 kilos. Su perfil de túnel bajo corta el viento de montaña con mucha más soltura que las cúpulas altas, y sus varillas exteriores permiten montarla bajo un aguacero sin que entre ni una gota en la habitación interior. Al contar con un suelo de 70D y 8,000 mm de columna de agua, puedes prescindir del protector inferior en terrenos normales, compensando parte de su peso en báscula frente a modelos más frágiles.",
+      "queryES": "ferrino lightent 1 pro",
+      "queryUS": "ferrino lightent 1 pro tent"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autoportante-vs-no-autoportante-1p",
+      "heading": "Autoportante, semiautoportante o de túnel: qué estructura conviene en 1 persona",
+      "level": 2,
+      "paragraphs": [
+        "Una tienda autoportante se mantiene en pie únicamente con sus varillas, lo que permite moverla de sitio antes de clavar piquetas o acampar sobre plataformas de madera y roca sólida donde las piquetas no entran. Modelos como la MSR Hubba NX 1 entran en esta categoría, aunque siempre debes anclar el vestíbulo y los vientos si hay previsión de brisa.",
+        "Las semiautoportantes (como la Cloud Up 1) usan una varilla en Y que sostiene el cuerpo principal pero necesita dos piquetas en los pies para abrir la anchura trasera. Por último, las tiendas de túnel o bastones dependen totalmente de la tensión de las piquetas, pero ofrecen mejor relación peso-resistencia al viento."
+      ],
+      "bullets": [
+        "Autoportante: máxima facilidad en terrenos duros o rocosos.",
+        "Semiautoportante: ahorra entre 120 y 200 g de varilla manteniendo buena estabilidad.",
+        "Túnel / Bastones: la opción más ligera si ya caminas con bastones de trekking."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Incluso en tiendas autoportantes, lleva al menos 6 piquetas de aluminio en Y (unos 70 g en total). Una racha nocturna inesperada puede arrastrar una tienda vacía sin anclar en segundos."
+      }
+    },
+    {
+      "id": "doble-techo-vs-monocapa",
+      "heading": "Doble techo frente a monocapa: cómo evitar despertarte con el saco mojado",
+      "level": 2,
+      "paragraphs": [
+        "Las tiendas monocapa eliminan la habitación interior de malla para recortar entre 300 y 450 gramos. Sin embargo, el vapor de agua que exhalamos al respirar durante ocho horas choca directamente contra la pared fría del techo exterior y se condensa en gotitas.",
+        "En una tienda individual estrecha, basta con rozar la pared al darte la vuelta para mojar los pies o la capucha del saco de plumón. Por eso, si sueles acampar en climas húmedos, bosques cerrados o cerca de lagos, una tienda de doble capa sigue siendo la opción más segura para descansar seco."
+      ],
+      "bullets": [
+        "Doble techo: la malla interior frena el contacto directo con la condensación.",
+        "Monocapa: exige buena ventilación cruzada y evitar hondonadas húmedas.",
+        "Truco práctico: deja siempre una rendija abierta en la parte alta de la puerta para evacuar humedad."
+      ],
+      "callout": null
+    },
+    {
+      "id": "peso-minimo-vs-peso-real-bascula",
+      "heading": "La trampa del peso mínimo en la ficha técnica de las tiendas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas marcas anuncian un 'trail weight' o peso mínimo que incluye únicamente techo, habitación y varillas, dejando fuera las piquetas, los vientos reflectantes, las bolsas de transporte y el protector de suelo. Esa diferencia suele sumar entre 180 y 350 gramos reales.",
+        "Para comparar modelos con honestidad, fija siempre tu atención en el peso empaquetado completo y decide de antemano qué piezas vas a sustituir. Cambiar piquetas pesadas de acero por piquetas ultraligeras de titanio o aluminio y dejar el footprint en casa si el suelo es de hierba blanda puede ahorrarte 250 gramos sin gastar apenas dinero."
+      ],
+      "bullets": [
+        "Peso mínimo: solo cuerpo, doble techo y varillas.",
+        "Peso completo: todo lo que viene en la caja, incluyendo fundas y piquetas.",
+        "Peso real optimizado: eliminando bolsas redundantes y cambiando piquetas."
+      ],
+      "callout": {
+        "label": "Consejo de empaque",
+        "text": "Guarda las varillas en un lateral exterior de la mochila y comprime la tela dentro del compartimento principal. Así la tienda ocupa la mitad y se adapta a los huecos."
+      }
+    },
+    {
+      "id": "ancho-interior-esterilla-equipaje",
+      "heading": "Medidas reales: comprueba si cabe tu esterilla y tu mochila",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas individuales, cada centímetro de anchura marca la diferencia entre dormir relajado o sentir claustrofobia. Una esterilla estándar mide 51 cm de ancho, pero los modelos cómodos tipo 'wide' alcanzan los 63–65 cm. Si la tienda mide 80 cm en la zona de los pies, apenas te quedará margen lateral.",
+        "Revisa también la longitud útil del suelo: si mides más de 1.82 m y usas una esterilla hinchable de 7 cm de grosor, tus pies o la cabeza tocarán los extremos inclinados de tiendas cortas de 205 cm, transfiriendo humedad al saco."
+      ],
+      "bullets": [
+        "Ancho mínimo recomendable en hombros: 85–95 cm.",
+        "Largo mínimo para tallas > 1.80 m: 215–220 cm.",
+        "Profundidad de vestíbulo útil: al menos 55–65 cm para botas y mochila."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la tienda de 1 persona adecuada para tu tipo de ruta",
+    "paragraphs": [
+      "El equilibrio ideal entre ligereza, precio y habitabilidad depende de cuántas noches al año duermas en montaña y del clima habitual de tu zona. Para salidas de fin de semana y primeras travesías de tres estaciones sin presupuesto desorbitado, la Naturehike Cloud Up 1 en versión 20D ofrece una impermeabilidad sobresaliente y doble techo por debajo de 1.5 kg. Si ya dominas la gestión de la condensación y buscas velocidad, la Vik 1 te deja rondando el kilo exacto.",
+      "Por el contrario, quienes acumulan largas travesías en solitario por alta montaña o terrenos exigentes encontrarán en la MSR Hubba NX 1 una comodidad interior y una durabilidad muy superiores, mientras que la Ferrino Lightent 1 Pro brilla cuando el viento y los suelos abrasivos de piedra mandan en la ruta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor comprar una tienda de 1 persona o una de 2 personas para ir solo?",
+      "answer": "Si priorizas bajar de 1.3 kg y el presupuesto es ajustado, la de 1 persona ahorra entre 300 y 500 gramos y ocupa menos en la mochila. Si mides más de 1.85 m, viajas con perro o quieres meter la mochila dentro cuando llueve mucho, una de 2 personas ultraligera suele resultar más cómoda."
+    },
+    {
+      "question": "¿Realmente hace falta llevar protector de suelo (footprint)?",
+      "answer": "Depende del grosor del suelo de tu tienda. En suelos finos de 15D o 20D es muy recomendable sobre roca, arena gruesa o espinos. Si acampas sobre pradera limpia o tienes un suelo de 70D como el de la Ferrino, puedes dejarlo en casa y ahorrar 180 gramos."
+    },
+    {
+      "question": "¿Qué columna de agua mínima necesita una tienda de trekking?",
+      "answer": "Para lluvia moderada a fuerte en tres estaciones, busca al menos 1,500–2,000 mm en el doble techo (las telas de nailon siliconado aguantan más presión real que el poliéster con la misma cifra) y un mínimo de 3,000 mm en el suelo para evitar filtraciones al arrodillarte."
+    },
+    {
+      "question": "¿Caben las tiendas de 1 persona dentro de una mochila de 35 o 40 litros?",
+      "answer": "Sí, sin problema, especialmente si separas el saco de varillas (que mide unos 40–45 cm de largo y puede ir en un bolsillo lateral exterior) de la tela comprimida, que apenas ocupa entre 3 y 4.5 litros dentro del cuerpo principal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 235,
+  "slug": "gafas-sol-proteccion-solar-montana-formato-ligero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Protección Solar y Gafas Categoría 3-4 en Formato Ultraligero",
+  "metaDescription": "Por qué la radiación UV sube un 10% cada 1.000 m de altitud y cómo llevar crema y labial SPF 50 en menos de 45 gramos.",
+  "primaryKeyword": "crema solar gafas montana formato viaje ligero",
+  "secondaryKeywords": [
+    "crema solar gafas montana formato viaje ligero",
+    "crema solar gafas montana formato viaje ligero senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"crema solar gafas montana formato viaje ligero\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Julbo Camino M/L Categoría 3-4",
+    "ISDIN Fusion Water Magic Stick SPF 50"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "65 g – 105 g (kit completo)",
+    "idealCapacityOrRange": "SPF 50+ · Cat. 3 o 4 UV400",
+    "recommendedFor": "Alta montaña, neveros y rutas expuestas",
+    "weightRuleTip": "Reenvasar en goteros de 15–20 ml",
+    "keyAlert": "La nieve refleja hasta el 80% de la radiación UV; nunca uses categoría 4 para conducir al volver"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1616,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un kit de protección solar ultraligero para montaña pesa entre 65 y 95 gramos en total. Basta con combinar unas gafas de sol de categoría 3 o 4 (22–28 g), un bote reenvasado de 20 ml de crema SPF 50+ (28 g) y un protector labial SPF 50 (15 g), prescindiendo de envases comerciales voluminosos de 200 ml.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso: kit solar convencional frente a configuración ultraligera para 3 días",
+    "headers": [
+      "Elemento del kit",
+      "Formato comercial estándar",
+      "Formato ultraligero optimizado",
+      "Ahorro en báscula"
+    ],
+    "rows": [
+      [
+        "Crema solar SPF 50+",
+        "Bote 150 ml (185 g)",
+        "Gotero LDPE 20 ml reenvasado (28 g)",
+        "-157 g"
+      ],
+      [
+        "Protector labial SPF 50",
+        "Stick doble con tapón grueso (22 g)",
+        "Stick compacto o mini bálsamo (12 g)",
+        "-10 g"
+      ],
+      [
+        "Gafas de sol montaña",
+        "Montura pesada + funda rígida (145 g)",
+        "Gafas Cat. 3/4 + bolsa microfibra (32 g)",
+        "-113 g"
+      ],
+      [
+        "Total kit completo",
+        "352 gramos en la mochila",
+        "72 gramos en bolsillo superior",
+        "-280 gramos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Julbo Camino (Lentes Spectron 3 o 4)",
+      "badge": "Referencia en Montaña",
+      "bestFor": "Senderismo alpino, glaciares y crestas expuestas",
+      "weightGrams": "25 g",
+      "capacityOrSpec": "Categoría 3 o 4 · 100% UV",
+      "materialOrTech": "Policarbonato Spectron · Protectores laterales extraíbles",
+      "priceRange": "55–85 €/$",
+      "keySpecs": [
+        "Peso verificado sin funda de 25 gramos",
+        "Protectores laterales desmontables contra reflejos",
+        "Varillas curvas ergonómicas que no resbalan con sudor",
+        "Disponible en Categoría 3 (polivalente) y 4 (alta montaña)"
+      ],
+      "pros": [
+        "Cobertura lateral real que evita la fotoqueratitis en neveros",
+        "Muy ligeras sobre el puente nasal tras 8 horas de marcha",
+        "Lentes de policarbonato resistentes a impactos de grava o ramas"
+      ],
+      "cons": [
+        "La versión Categoría 4 está prohibida para conducir vehículos",
+        "Sin tratamiento fotocromático en la versión Spectron básica"
+      ],
+      "analysis": "Las Julbo Camino resuelven el equilibrio entre protección ocular severa y ligereza en báscula. Con apenas 25 gramos reales, incorporan protectores laterales extraíbles que bloquean la radiación lateral cuando caminas sobre nieve o roca caliza clara. Si tus rutas no superan los 3.000 metros ni pisan glaciares continuos, la lente Spectron 3CF ofrece mayor versatilidad para zonas de bosque y sombrío. Para travesías alpinas puras, la Categoría 4 filtra hasta el 95% de la luz visible sin fatigar la vista.",
+      "queryES": "julbo camino gafas montaña categoria 3 4",
+      "queryUS": "julbo camino mountain sunglasses category 3 4"
+    },
+    {
+      "name": "ISDIN Fotoprotector Fusion Water Magic / Stick SPF 50",
+      "badge": "Formato Compacto Sin Residuos",
+      "bestFor": "Aplicación rápida en ruta sin manchar las manos",
+      "weightGrams": "42 g (stick completo)",
+      "capacityOrSpec": "SPF 50 UVA/UVB · Resistente al sudor",
+      "materialOrTech": "Fórmula ultraligera Wet Skin / Barra sólida",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Envase sólido en barra sin riesgo de derrame en el morral",
+        "No pica en los ojos al sudar en subidas exigentes",
+        "Se aplica directo en nariz, pómulos y orejas sin ensuciar dedos",
+        "Alta resistencia al agua y fricción"
+      ],
+      "pros": [
+        "Cero fugas por cambios de presión en altitud o vuelos",
+        "Permite reaplicar sin perder agarre en los bastones de trekking",
+        "Textura ligera que no obstruye el poro con polvo del camino"
+      ],
+      "cons": [
+        "Menos económico por mililitro que un bote familiar reenvasado",
+        "En días de calor extremo conviene guardarlo lejos del sol directo"
+      ],
+      "analysis": "Para quienes prefieren no reenvasar líquidos o caminan con bastones constantemente, un stick facial sólido de alto SPF resuelve dos problemas de golpe: evita derrames dentro del bolsillo superior de la mochila y mantiene las manos limpias para sujetar empuñaduras o consultar el mapa. Además, su formato compacto cabe en el bolsillo del cinturón lumbar para reaplicar cada dos horas sin detener la marcha.",
+      "queryES": "isdin protector solar stick spf 50 montaña",
+      "queryUS": "sunscreen stick spf 50 hiking compact"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aumenta-radiacion-uv-altitud",
+      "heading": "Por qué la altitud multiplica el riesgo solar aunque haga frío",
+      "level": 2,
+      "paragraphs": [
+        "En montaña, el termómetro engaña. A 2.500 metros de altitud puedes caminar con una brisa fresca de 8 °C mientras tu piel y tus ojos reciben una carga de radiación ultravioleta muy superior a la de una playa a mediodía. La atmósfera es más delgada y filtra menos rayos UV: por cada 1.000 metros que asciendes, la intensidad ultravioleta aumenta aproximadamente entre un 10% y un 12%.",
+        "A ese factor atmosférico se suma el albedo de la superficie. Mientras la hierba o el bosque oscuro apenas reflejan entre un 3% y un 5% de la radiación, la roca granítica clara devuelve cerca del 25% y la nieve fresca o los neveros de primavera disparan el reflejo hasta el 80%. En la práctica, recibes radiación directa desde arriba y radiación rebotada desde abajo hacia la barbilla, debajo de la nariz y dentro de los ojos."
+      ],
+      "bullets": [
+        "A 3.000 m de altitud recibes alrededor de un 30–35% más de radiación UV que a nivel del mar.",
+        "La nieve vieja y el hielo reflejan entre el 50% y el 80% de los rayos solares.",
+        "Las nubes finas de altura dejan pasar hasta el 80% de la radiación UV aunque oculten el disco solar."
+      ],
+      "callout": {
+        "label": "Dato crítico",
+        "text": "La fotoqueratitis (ceguera de la nieve) aparece entre 6 y 12 horas después de la exposición; no avisa mientras caminas."
+      }
+    },
+    {
+      "id": "categoria-3-vs-categoria-4-gafas",
+      "heading": "Gafas categoría 3 vs categoría 4: cuál llevar según tu ruta",
+      "level": 2,
+      "paragraphs": [
+        "Las gafas urbanas suelen ser de categoría 2 o 3 sin cobertura lateral, dejando pasar luz reflejada por los huecos entre la montura y la sien. Para senderismo por debajo de 2.800 metros en verano, bosque mediterráneo o travesías de media montaña, unas gafas de categoría 3 (transmiten entre el 8% y el 18% de la luz visible) ofrecen el mejor compromiso entre protección y nitidez al entrar en zonas sombrías.",
+        "La categoría 4 (solo deja pasar entre el 3% y el 8% de la luz) está pensada para glaciares, alta montaña invernal y neveros extensos durante horas. Su inconveniente es que oscurece demasiado en barrancos o senderos arbolados y está legalmente prohibida para conducir. Si buscas una sola gafa ligera para todo el año, unas categoría 3 con protectores laterales desmontables o unas fotocromáticas 2–4 cubren el 90% de los escenarios sin duplicar peso."
+      ],
+      "bullets": [
+        "Categoría 3: ideal para trekking estival, crestas rocosas y rutas mixtas con bosque.",
+        "Categoría 4: obligatoria en nieve continua, glaciares y ascensiones por encima de 3.000 m.",
+        "Funda rígida vs microfibra: cambiar una funda rígida (95 g) por una bolsa de microfibra (8 g) y guardar las gafas dentro de la gorra al descansar ahorra casi 90 gramos."
+      ]
+    },
+    {
+      "id": "como-reenvasar-crema-solar-menos-45-gramos",
+      "heading": "Cómo llevar crema y labial SPF 50 en menos de 45 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Cargar un envase comercial de crema solar de 150 o 200 ml en una ruta de fin de semana es uno de los errores de peso más comunes en el botiquín o bolsa de aseo. Para cubrir rostro, cuello, orejas y dorsos de las manos durante una jornada completa bastan unos 5 a 6 ml de producto, repartidos en tres aplicaciones.",
+        "Para rutas de 2 a 4 días, reenvasa la crema fluida en un bote cuentagotas o tubo de polietileno blando (LDPE) de 20 ml. Vacío pesa unos 6 gramos; lleno ronda los 26–28 gramos. Añade un protector labial SPF 50 de formato estrecho (12–15 g) y tendrás cobertura completa por debajo de los 45 gramos totales. Si la ruta dura una semana, lleva un bote de 30 ml y evita las cremas con base de zinc muy espesa si el gotero tiene boquilla estrecha."
+      ],
+      "bullets": [
+        "Calcula 6 ml por día para rostro, cuello y manos si caminas con manga larga.",
+        "Etiqueta el gotero con rotulador permanente para no confundirlo con jabón biodegradable o aceite.",
+        "Usa una gorra con visera o sombrero ligero (40–55 g): reduce a la mitad la zona que necesita crema en frente y cuero cabelludo."
+      ]
+    },
+    {
+      "id": "zonas-olvidadas-y-proteccion-textil",
+      "heading": "Zonas olvidadas y cómo la ropa UPF reduce el peso en crema",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un buen protector, la mitad de las quemaduras en trekking ocurren en puntos mal cubiertos: parte posterior de las orejas, nuca, comisura de los labios, dorso de las manos al sujetar bastones y la parte trasera de las pantorrillas cuando se camina en pantalón corto. En alta montaña, la radiación reflejada quema también la base de las fosas nasales.",
+        "La estrategia más ligera para reducir el consumo diario de crema no es llevar más mililitros, sino usar protección física. Una camiseta técnica de manga larga transpirable con factor UPF 50+ (alrededor de 130–160 g) y un tubular ligero de cuello (35 g) eliminan la necesidad de embadurnar brazos y nuca varias veces al día, evitando que el sudor mezclado con crema atraiga polvo e insectos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de cerrar la mochila",
+    "paragraphs": [
+      "Antes de salir, verifica dos datos en la etiqueta de tus gafas: el marcado CE y el filtro UV400 (protección 100% frente a UVA y UVB), ya que una lente oscura sin filtro UV dilata la pupila y agrava el daño en la retina. Comprueba también que las patillas no presionen detrás de las orejas cuando lleves cinta de gorra o capucha.",
+      "Respecto a la crema, revisa la fecha de apertura (PAO de 12 meses): los filtros químicos pierden eficacia tras un verano guardados en el coche o en un trastero caluroso. Guarda el gotero reenvasado y el labial dentro de una pequeña bolsa zip transparente en el bolsillo superior de la mochila para tenerlos siempre a mano en cada parada de hidratación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta crema solar necesito realmente para un trekking de 3 días?",
+      "answer": "Si caminas con camiseta de manga larga y gorra, solo necesitas cubrir rostro, orejas, cuello y dorso de las manos. Con tres aplicaciones diarias de unos 2 ml cada una, un bote reenvasado de 20 ml (unos 28 gramos lleno) es más que suficiente para 3 días completos de ruta."
+    },
+    {
+      "question": "¿Puedo usar gafas polarizadas en montaña con nieve?",
+      "answer": "Sí eliminan el deslumbramiento horizontal, pero tienen una pega técnica en terrenos helados: pueden ocultar el brillo característico de las placas de hielo vivo y dificultar la lectura de pantallas LCD de relojes GPS o teléfonos. En alta montaña invernal suelen preferirse lentes de categoría 3 o 4 sin polarizar."
+    },
+    {
+      "question": "¿Qué pesa menos: llevar gorra o llevar más crema solar?",
+      "answer": "Una gorra ultraligera de trail pesa entre 38 y 55 gramos y protege de forma permanente frente, ojos y cuero cabelludo sin agotarse ni manchar. En rutas de más de dos días, la combinación de gorra ligera más un gotero de 20 ml pesa menos y protege mejor que depender solo de un bote grande de crema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "lana-merina-vs-poliester-tecnico-trekking-peso"
+  ]
+}

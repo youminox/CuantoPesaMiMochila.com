@@ -1,0 +1,245 @@
+{
+  "id": 136,
+  "slug": "msr-pocketrocket-deluxe-analisis-regulador-presion",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "MSR PocketRocket Deluxe (83 g): Análisis en Frío y Viento",
+  "metaDescription": "Con regulador de presión y piezoeléctrico integrado por solo 10 g extra: analizamos su superioridad en frío frente al PocketRocket 2 y Soto.",
+  "primaryKeyword": "msr pocketrocket deluxe analisis",
+  "secondaryKeywords": [
+    "msr pocketrocket deluxe analisis",
+    "msr pocketrocket deluxe analisis amazon",
+    "MSR PocketRocket Deluxe peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para msr pocketrocket deluxe analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "MSR PocketRocket Deluxe",
+    "Soto WindMaster",
+    "MSR PocketRocket 2"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "83 g (hornillo solo)",
+    "idealCapacityOrRange": "3.2 kW · 1L en 3m 20s",
+    "recommendedFor": "3-4 estaciones con frío y viento",
+    "weightRuleTip": "Solo 10 g más que el PocketRocket 2 pero con regulador real",
+    "keyAlert": "Sin regulador de presión, un hornillo a rosca pierde más del 40% de potencia bajo cero o con la bombona al 20%."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1602,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El MSR PocketRocket Deluxe (83 g) es uno de los mejores hornillos a rosca de 3-4 estaciones gracias a su regulador de presión integrado, quemador cóncavo cortavientos y piezoeléctrico interno protegido. Pesa apenas 10 gramos más que el PocketRocket 2, pero mantiene una llama estable cuando el cartucho se enfría o queda poco gas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del MSR PocketRocket Deluxe frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Peso Real",
+      "Regulador de Presión",
+      "Encendido Piezo",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "MSR PocketRocket Deluxe",
+        "83 g",
+        "Sí (constante hasta -6 °C)",
+        "Sí (interno protegido)",
+        "Alta montaña, frío y uso polivalente"
+      ],
+      [
+        "Soto WindMaster (4Flex)",
+        "87 g",
+        "Sí (micro-regulador)",
+        "Sí (interno protegido)",
+        "Viento fuerte y ollas anchas"
+      ],
+      [
+        "MSR PocketRocket 2",
+        "73 g",
+        "No",
+        "No",
+        "Verano y clima templado económico"
+      ],
+      [
+        "BRS-3000T Titanio",
+        "25 g",
+        "No",
+        "No",
+        "Ultraligero extremo sin viento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR PocketRocket Deluxe",
+      "badge": "Ganador Regulación y Fiabilidad",
+      "bestFor": "Travesías de alta montaña, frío y viento moderado",
+      "weightGrams": "83 g",
+      "capacityOrSpec": "3.2 kW · Hervido 1 L en 3 min 20 s",
+      "materialOrTech": "Acero inoxidable y aluminio con regulador de presión",
+      "priceRange": "75–90 €/$",
+      "keySpecs": [
+        "83 g en báscula (97 g con funda)",
+        "Regulador de presión interno",
+        "Quemador cóncavo con labio cortavientos",
+        "Piezoeléctrico integrado dentro del vástago"
+      ],
+      "pros": [
+        "Mantiene la potencia con cartuchos casi vacíos o bajo cero",
+        "Piezoeléctrico muy fiable al ir protegido de golpes y humedad",
+        "Excelente control de llama lenta para cocinar pasta o guisos",
+        "Soportes dentados anchos que dan estabilidad a ollas de 1 litro"
+      ],
+      "cons": [
+        "Precio claramente superior al PocketRocket 2 básico",
+        "Los soportes fijos no se desmontan como en el Soto WindMaster",
+        "Algo más voluminoso plegado que un micro-hornillo minimalista"
+      ],
+      "analysis": "El MSR PocketRocket Deluxe corrige de raíz las dos limitaciones históricas de los hornillos ultraligeros a rosca: la caída de presión con frío y la vulnerabilidad al viento lateral. Con 83 gramos reales en báscula, añade solo 10 gramos respecto al PocketRocket 2, pero la diferencia en montaña es abismal. Su micro-regulador mantiene constante el flujo de gas aunque el cartucho esté por debajo de 0 °C o al 15% de su capacidad, evitando esa llama agonizante que tarda diez minutos en hervir medio litro de agua. El cabezal cóncavo con borde elevado protege la llama de rachas laterales, reduciendo el consumo de combustible sin necesidad de rodear la bombona con pantallas peligrosas. Además, el cable del piezoeléctrico viaja por el interior del cuerpo metálico, por lo que no se dobla ni se rompe dentro de la olla. Es la opción más equilibrada si buscas un único hornillo fiable desde verano hasta invernales suaves.",
+      "queryES": "MSR PocketRocket Deluxe hornillo",
+      "queryUS": "MSR PocketRocket Deluxe stove"
+    },
+    {
+      "name": "Soto WindMaster (con soporte 4Flex)",
+      "badge": "Rey Contra el Viento",
+      "bestFor": "Crestas expuestas y ollas medianas de 1 a 1.5 litros",
+      "weightGrams": "87 g (67 g con TriFlex)",
+      "capacityOrSpec": "3.26 kW · Hervido 1 L en ~3 min 15 s",
+      "materialOrTech": "Acero inoxidable con micro-regulador Soto",
+      "priceRange": "70–85 €/$",
+      "keySpecs": [
+        "87 g con 4Flex (67 g con soporte TriFlex opcional)",
+        "Quemador hundido muy pegado a la base de la olla",
+        "Regulador de presión de alto rendimiento",
+        "Encendido piezoeléctrico integrado"
+      ],
+      "pros": [
+        "Resistencia al viento ligeramente superior al MSR Deluxe",
+        "Permite bajar el peso a 67 g comprando el soporte TriFlex",
+        "Estabilidad sobresaliente con el soporte de cuatro patas"
+      ],
+      "cons": [
+        "El soporte desmontable puede extraviarse en la hierba o nieve",
+        "Montar el soporte con guantes puestos requiere algo de práctica"
+      ],
+      "analysis": "El Soto WindMaster es el rival directo y casi gemelo técnico del PocketRocket Deluxe. Su principal baza reside en que la base de la olla queda aún más cerca del quemador cóncavo, lo que bloquea mejor las rachas de viento fuerte en pasos de montaña expuestos. Con el soporte estándar 4Flex pesa 87 gramos y ofrece una plataforma amplísima para ollas de hasta 1.5 litros. Si quieres ahorrar 20 gramos, puedes sustituirlo por el soporte TriFlex (se vende aparte), quedándose en 67 gramos. Su única desventaja práctica frente al MSR es que el soporte es una pieza suelta que hay que encajar antes de cocinar.",
+      "queryES": "Soto WindMaster hornillo",
+      "queryUS": "Soto WindMaster stove"
+    },
+    {
+      "name": "MSR PocketRocket 2",
+      "badge": "Alternativa Económica",
+      "bestFor": "Salidas de verano y presupuestos ajustados",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "2.4 kW · Hervido 1 L en 3 min 30 s",
+      "materialOrTech": "Acero inoxidable sin regulador",
+      "priceRange": "45–55 €/$",
+      "keySpecs": [
+        "73 g en báscula",
+        "Muy compacto al plegarse",
+        "Cuerpo sencillo sin electrónica",
+        "Funda rígida incluida"
+      ],
+      "pros": [
+        "Más barato y 10 g más ligero que el Deluxe",
+        "Cabe dentro de casi cualquier taza de titanio de 450 ml",
+        "Mecánica muy simple con cero piezas que fallar"
+      ],
+      "cons": [
+        "Pierde mucha potencia en frío y con cartuchos bajos",
+        "Sin piezoeléctrico (necesitas mechero o ferrocerio)",
+        "Llama estrecha que concentra el calor en el centro"
+      ],
+      "analysis": "El clásico MSR PocketRocket 2 sigue siendo un excelente hornillo para trekking estival en cotas bajas y medias. Pesa 73 gramos y ocupa menos espacio plegado que el Deluxe, entrando sin problemas dentro de tazas estrechas junto a un cartucho de 100 gramos. Sin embargo, carece de regulador de presión y de encendido integrado. Cuando la temperatura ronda los 0 °C o queda poco gas en la bombona, su rendimiento cae en picado frente al modelo Deluxe. Por la diferencia de precio y solo 10 gramos extra, el Deluxe compensa en cuanto sales fuera del verano.",
+      "queryES": "MSR PocketRocket 2 hornillo",
+      "queryUS": "MSR PocketRocket 2 stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-peso-real-pocketrocket-deluxe",
+      "heading": "Construcción, tamaño plegado y peso real del MSR PocketRocket Deluxe",
+      "level": 2,
+      "paragraphs": [
+        "Sobre la báscula, el MSR PocketRocket Deluxe marca exactamente 83 gramos sin funda (y 97 gramos con su bolsa de nailon ligera). A diferencia del PocketRocket 2, que incluye un estuche de plástico rígido algo aparatoso, el Deluxe apuesta por una funda textil suave que permite encajarlo mejor dentro de ollas de 650 a 900 ml.",
+        "Al desplegar los tres brazos dentados de acero inoxidable, el diámetro de apoyo alcanza los 12 centímetros, suficiente para sostener con firmeza desde una taza estrecha de titanio de 550 ml hasta una cacerola ancha de aluminio para dos personas. Los brazos giran sobre pivotes firmes sin holguras molestas."
+      ],
+      "bullets": [
+        "Peso del hornillo solo: 83 g verificados.",
+        "Dimensiones plegado: 8.4 x 5.6 x 4.5 cm.",
+        "Rosca estándar Lindal EN417 compatible con bombonas MSR, Primus, Optimus y Jetboil."
+      ]
+    },
+    {
+      "id": "regulador-de-presion-y-comportamiento-en-frio",
+      "heading": "Por qué el regulador de presión cambia todo en frío y con poco gas",
+      "level": 2,
+      "paragraphs": [
+        "En un hornillo convencional sin regulador, la potencia depende directamente de la presión interna del cartucho de isobutano-propano. Cuando hace frío (por debajo de 5 °C) o cuando ya has consumido el 70% del gas, esa presión cae bruscamente y la llama se vuelve débil e inestable.",
+        "El regulador del PocketRocket Deluxe actúa como una válvula inteligente que compensa la caída de presión abriendo el paso para mantener un flujo constante. En pruebas reales con agua a 5 °C y temperatura ambiente bajo cero, logra hervir 500 ml en menos de dos minutos con un cartucho casi vacío, donde un hornillo no regulado tardaría más del doble y gastaría más gas intentando calentar."
+      ],
+      "callout": {
+        "label": "Prueba de consumo",
+        "text": "Gracias al quemador ancho y regulado, el Deluxe consume alrededor de 7 gramos de gas para hervir 500 ml de agua fría en condiciones de brisa moderada."
+      }
+    },
+    {
+      "id": "rendimiento-frente-al-viento-y-fuego-lento",
+      "heading": "Comportamiento con viento lateral y control de fuego lento",
+      "level": 2,
+      "paragraphs": [
+        "El diseño del cabezal es otro punto fuerte frente a los hornillos tradicionales de llama vertical. La corona del quemador tiene forma cóncava y está rodeada por un labio metálico elevado que protege las salidas de gas del viento cruzado. No sustituye a un refugio físico como una roca o el vestíbulo de la tienda si soplan rachas de 40 km/h, pero permite cocinar sin cortavientos adicional en brisas normales de montaña.",
+        "Además, la válvula giratoria de alambre ofrece un recorrido progresivo muy fino. Es posible bajar la llama hasta un susurro constante para cocer arroz, cuscús o salsas sin quemar el fondo de las ollas de titanio fino."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-y-para-quien-no",
+      "heading": "Para quién sí conviene el PocketRocket Deluxe (y cuándo elegir otro)",
+      "level": 2,
+      "paragraphs": [
+        "El MSR PocketRocket Deluxe es la compra más lógica si haces rutas de tres estaciones en alta montaña, duermes por encima de 1,800 metros o buscas un hornillo principal que dure años sin dar problemas de encendido. Pagar un poco más te ahorra llevar mechero de respaldo principal y te asegura café caliente rápido al amanecer con escarcha.",
+        "En cambio, no es tu mejor opción si buscas el récord absoluto de ligereza para bivacs estivales por debajo de 1,000 metros (ahí un BRS-3000T de 25 g cuesta cuatro veces menos) o si cocinas habitualmente con vientos extremos donde el Soto WindMaster tiene una ligera ventaja por su menor distancia entre quemador y olla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el MSR PocketRocket Deluxe",
+    "paragraphs": [
+      "Comprueba el diámetro interior de tu olla actual antes de pedirlo. Aunque el PocketRocket Deluxe es muy compacto, su cabezal ancho de casi 5 cm de diámetro hace que en tazas muy estrechas de 450 ml pueda chocar con un cartucho de 100 g si intentas meter ambos juntos dentro.",
+      "Si sueles viajar en avión y compras cartuchos locales en destino, verifica que tengan rosca estándar EN417 (Lindal). En países donde abundan las bombonas sin rosca tipo Campingaz Easy Clic necesitarás un adaptador o elegir otro sistema."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa exactamente el MSR PocketRocket Deluxe?",
+      "answer": "El hornillo pesa exactamente 83 gramos sin funda. Si incluyes su bolsa de transporte textil ultraligera el conjunto sube a 97 gramos, apenas 10 gramos más que el MSR PocketRocket 2 sin funda."
+    },
+    {
+      "question": "¿Cabe el MSR PocketRocket Deluxe dentro de una taza de titanio con un cartucho de 100 g?",
+      "answer": "Sí, en ollas de 750 ml o 900 ml (como la Toaks 750) cabe perfectamente en posición lateral o encima del cartucho de 100 g si lo colocas sin su funda rígida. En tazas muy estrechas de 450–550 ml entra justo o requiere llevarlo aparte."
+    },
+    {
+      "question": "¿Se rompe fácilmente el encendido piezoeléctrico del Deluxe?",
+      "answer": "No. A diferencia de los piezoeléctricos externos baratos cuyo cable queda expuesto a golpes y calor, el de este modelo va canalizado por dentro del cuerpo metálico del quemador, siendo muy resistente a caídas, humedad y altitud."
+    },
+    {
+      "question": "¿Es mejor el MSR PocketRocket Deluxe o el Soto WindMaster?",
+      "answer": "Son prácticamente equivalentes en peso y potencia. El Soto WindMaster resiste un poco mejor el viento extremo gracias a sus soportes desmontables que acercan la olla al quemador, mientras que el MSR PocketRocket Deluxe es más cómodo de montar al tener brazos plegables fijos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

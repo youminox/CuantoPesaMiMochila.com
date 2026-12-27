@@ -1,0 +1,235 @@
+{
+  "id": 40,
+  "slug": "que-capacidad-litros-mochila-elegir-segun-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-senderismo-trekking",
+  "title": "Qué Capacidad de Mochila Elegir (20L, 30L, 40L, 50L, 65L)",
+  "metaDescription": "Tabla comparativa de litros recomendados según duración, estación y tipo de alojamiento para evitar comprar una mochila demasiado grande.",
+  "primaryKeyword": "que capacidad litros mochila trekking elegir",
+  "secondaryKeywords": [
+    "que capacidad litros mochila trekking elegir",
+    "que capacidad litros mochila trekking elegir senderismo",
+    "peso mochila mochilas senderismo trekking"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que capacidad litros mochila trekking elegir\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Osprey Talon 22",
+    "Osprey Exos 48"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "650 g – 1.75 kg según litraje",
+    "idealCapacityOrRange": "20L (1 día) a 65L (expedición)",
+    "recommendedFor": "Senderismo de jornada, Camino y alta montaña",
+    "weightRuleTip": "Más litros = más peso vacío y tentación de llenar",
+    "keyAlert": "Una mochila de 40L bien optimizada cubre el 90 % de las rutas de varios días"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1589,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige 18–25 litros para rutas de 1 día en verano o refugio guardado; 30–40 litros para el Camino de Santiago, fin de semana o travesías ultraligeras de 3–5 días; 45–55 litros para autosuficiencia de 3 estaciones con tienda y cocina; y 60–65 litros solo para rutas invernales o expediciones largas.",
+  "comparisonTable": {
+    "caption": "Capacidad en litros recomendada según duración, estación, alojamiento y peso vacío típico",
+    "headers": [
+      "Litraje",
+      "Duración Ideal",
+      "Alojamiento / Estación",
+      "Peso Mochila Vacía",
+      "Peso Total Típico"
+    ],
+    "rows": [
+      [
+        "18L – 24L",
+        "1 día (jornada)",
+        "Sin pernocta · Primavera/Verano",
+        "600 g – 950 g",
+        "3.5 kg – 5.5 kg"
+      ],
+      [
+        "28L – 34L",
+        "1 día invierno o 2 días refugio",
+        "Albergue / Refugio · 3 estaciones",
+        "850 g – 1.35 kg",
+        "5.0 kg – 7.5 kg"
+      ],
+      [
+        "38L – 45L",
+        "3 a 7+ días (Camino o trekking)",
+        "Albergue o vivac ultraligero",
+        "900 g – 1.50 kg",
+        "6.5 kg – 9.5 kg"
+      ],
+      [
+        "48L – 55L",
+        "3 a 7 días en autosuficiencia",
+        "Tienda de campaña + cocina · 3 estaciones",
+        "1.10 kg – 1.75 kg",
+        "9.5 kg – 13.0 kg"
+      ],
+      [
+        "60L – 70L",
+        "5+ días invierno o gran volumen",
+        "Nieve, crampones y saco voluminoso",
+        "1.70 kg – 2.30 kg",
+        "13.0 kg – 18.0 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Osprey Talon 22",
+      "badge": "Estándar de 1 Día",
+      "bestFor": "Rutas rápidas de jornada completa y cumbres de verano",
+      "weightGrams": "900 g",
+      "capacityOrSpec": "22 litros",
+      "materialOrTech": "Nylon 100D x 210D reciclado · AirScape",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Respaldo AirScape ventilado de espuma troquelada",
+        "Portabastones Stow-on-the-Go en marcha",
+        "Bolsillos elásticos en cinturón lumbar",
+        "Compatible con bolsa de hidratación externa"
+      ],
+      "pros": [
+        "Cuerpo muy ceñido que no rebota al acelerar el paso",
+        "Permite llevar 2 L de agua, chubasquero y capas sin ir holgada",
+        "Regulación de longitud de torso en un formato compacto"
+      ],
+      "cons": [
+        "Justa si necesitas crampones o ropa invernal gruesa",
+        "El bolsillo frontal elástico cede con carga voluminosa"
+      ],
+      "analysis": "La Osprey Talon 22 ilustra a la perfección por qué no necesitas una mochila de 35 litros para salir un día al monte. Con sus 22 litros reales bien compartimentados, caben sin apreturas un cortavientos, un forro fino, botiquín, comida para toda la jornada y 2 litros de agua. Al no sobrar tela ni volumen vacío, la carga queda pegada al centro de gravedad de la espalda y el conjunto pesa apenas 900 gramos en báscula, evitando el clásico error de llevar media casa por si acaso.",
+      "queryES": "Osprey Talon 22 mochila senderismo",
+      "queryUS": "Osprey Talon 22 hiking backpack"
+    },
+    {
+      "name": "Osprey Exos 48",
+      "badge": "Autosuficiencia Ligera",
+      "bestFor": "Travesías de 3 a 6 días con tienda, saco y cocina",
+      "weightGrams": "1210 g",
+      "capacityOrSpec": "48 litros",
+      "materialOrTech": "Nylon Ripstop 100D · Malla AirSpeed",
+      "priceRange": "185–225 €/$",
+      "keySpecs": [
+        "Chasis perimetral LightWire de aluminio",
+        "Seta superior desmontable (-110 g)",
+        "Cinturón lumbar ligero con bolsillos con cremallera",
+        "Capacidad real de carga hasta 13–14 kg"
+      ],
+      "pros": [
+        "Ahorra entre 600 y 900 g frente a mochilas clásicas de 50 L",
+        "Excelente ventilación dorsal en travesías veraniegas",
+        "Bolsillos laterales profundos accesibles en marcha"
+      ],
+      "cons": [
+        "No diseñada para cargas pesadas superiores a 15 kg",
+        "Tejido 100D más delicado ante roces bruscos en granito"
+      ],
+      "analysis": "La Osprey Exos 48 es el punto dulce para quienes hacen trekking de varios días con tienda de campaña sin caer en los 2,2 kg de las mochilas expedicionarias. Sus 48 litros alojan sin problemas una tienda ultraligera de 1,2 kg, un saco de plumón compacto, esterilla hinchable, hornillo y comida para cuatro jornadas. Si además retiras la tapa superior para rutas de fin de semana, reduces el peso en báscula por debajo de 1,1 kg y mantienes una ventilación dorsal muy superior a la de las mochilas sin armazón.",
+      "queryES": "Osprey Exos 48 mochila ultraligera",
+      "queryUS": "Osprey Exos 48 ultralight backpack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ley-de-parkinson-en-la-mochila",
+      "heading": "Por qué comprar litros de más dispara siempre el peso en báscula",
+      "level": 2,
+      "paragraphs": [
+        "En montaña se cumple a rajatabla la ley de Parkinson: el equipo que metes en tu mochila se expande hasta ocupar todo el volumen disponible. Si compras una mochila de 65 litros para una ruta de cuatro días en albergues, acabarás rellenando los huecos libres con mudas extra, calzado innecesario y accesorios que jamás usarás.",
+        "Además del efecto psicológico, el propio tejido tiene un coste directo en gramos. Pasar de una mochila de 38 litros a una de 65 litros con chasis reforzado suele sumar entre 650 gramos y 1,1 kilogramos de peso muerto antes incluso de meter la primera botella de agua."
+      ],
+      "bullets": [
+        "Cada 10 litros extra en mochilas convencionales añaden entre 200 y 350 g de tejido, correas y varillas.",
+        "Una mochila medio vacía baila en la espalda, pierde estabilidad lateral y obliga a apretar en exceso las cintas de compresión.",
+        "El volumen real importa más que el número comercial: algunas marcas miden solo el cuerpo principal y otras incluyen bolsillos externos."
+      ],
+      "callout": {
+        "label": "Regla de volumen compacto",
+        "text": "Calcula el volumen que necesitas hoy con tu equipo actual y elige la mochila más pequeña donde quepa todo sin forzar cremalleras."
+      }
+    },
+    {
+      "id": "rutas-de-un-dia-20l-vs-30l",
+      "heading": "Rutas de 1 día: cuándo bastan 20L y cuándo subir a 30L",
+      "level": 2,
+      "paragraphs": [
+        "Para senderismo de una sola jornada entre primavera y otoño, una mochila de 18 a 24 litros es más que suficiente. En ese espacio caben cómodamente dos litros de agua, capa impermeable, cortavientos o polar fino, comida, botiquín básico, frontal y móvil.",
+        "Solo conviene subir al rango de 28 a 34 litros si haces rutas invernales en alta montaña —donde necesitas espacio para chaqueta de plumas gruesa, guantes de repuesto, termo y crampones— o si cargas material compartido de escalada, fotografía pesada o equipo de niños."
+      ],
+      "bullets": [
+        "20L verano: ideal para mantener el peso total por debajo de 4,5 kg y moverte ágil.",
+        "30L invierno o refugio: permite llevar saco sábana, muda térmica y piolet o crampones sin colgar cosas por fuera.",
+        "Evita llevar botellas o chaquetas colgando de mosquetones exteriores: balancean en cada paso y se enganchan en ramas."
+      ]
+    },
+    {
+      "id": "camino-de-santiago-y-travesias-sin-tienda",
+      "heading": "Camino de Santiago y travesías en refugio: el reino de los 35L–40L",
+      "level": 2,
+      "paragraphs": [
+        "Quienes caminan el Camino de Santiago o hacen rutas tipo Carros de Foc y Alta Ruta en refugios guardados cometen un error clásico al comprar mochilas de 50 o 60 litros. Al no transportar tienda de campaña, esterilla ni hornillo, el volumen real del equipo necesario rara vez supera los 32–36 litros.",
+        "Una mochila de 35 a 40 litros te obliga a llevar la ropa justa (dos mudas técnicas y una de descanso), cabe como equipaje de mano en la mayoría de aerolíneas y mantiene el peso base entre 5 y 6,5 kg. Ese ahorro de volumen se traduce directamente en menos ampollas y menor fatiga articular."
+      ],
+      "bullets": [
+        "Capacidad 35–40L: suficiente incluso en primavera u otoño añadiendo chaqueta ligera de fibra o plumón.",
+        "Aprovecha los bolsillos laterales elásticos para el agua y el frontal de malla para la capa de lluvia húmeda.",
+        "Si superas los 40 litros en albergues, revisa tu lista: casi seguro llevas duplicados o artículos 'por si acaso'."
+      ]
+    },
+    {
+      "id": "autosuficiencia-con-tienda-45l-vs-65l",
+      "heading": "Autosuficiencia con tienda de campaña: 45L–50L frente a 60L–65L",
+      "level": 2,
+      "paragraphs": [
+        "Cuando duermes en tienda de campaña y cocinas en ruta, los tres grandes elementos —refugio, saco de dormir y esterilla— dictan el litraje. Si usas equipo moderno compacto (saco de plumón de 600–800 g, esterilla hinchable y tienda ultraligera), una mochila de 45 a 50 litros cubre travesías de hasta una semana en tres estaciones.",
+        "Reserva las mochilas de 60 a 65 litros exclusivamente para dos escenarios concretos: rutas invernales con saco de -10 °C y ropa gruesa de expedición, o travesías muy remotas de 8 a 12 días sin puntos de reabastecimiento donde la comida ocupa entre 15 y 20 litros por sí sola."
+      ],
+      "bullets": [
+        "Saco sintético económico: ocupa hasta 10–12 litros comprimido; un saco de plumón equivalente baja a 4–5 litros.",
+        "Si llevas comida para más de 5 días, mide primero el volumen de los desayunos y cenas deshidratadas antes de elegir mochila.",
+        "Comprueba la carga máxima recomendada del fabricante: una 50L ultraligera sufre por encima de 14 kg, mientras una 65L clásica aguanta 18–20 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Método práctico para calcular tus litros antes de comprar",
+    "paragraphs": [
+      "Reúne encima de la cama todo el material que planeas llevar en tu próxima ruta objetivo, mételo en una caja de cartón rectangular y mide el alto, ancho y largo que ocupa en centímetros. Multiplica esas tres medidas y divide entre 1.000 para obtener los litros reales de tu equipo.",
+      "Suma un margen del 10–15 % para comida y aire entre bultos: si tu equipo mide 36 litros, busca una mochila de 40 litros, nunca de 55. Comprar por volumen real medido en casa evita devoluciones y te garantiza empezar el camino con los gramos justos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una mochila de 40 litros para una semana entera de trekking?",
+      "answer": "Sí, perfectamente si duermes en refugios o albergues, o si haces vivac con equipo ultraligero compacto (saco de plumón, esterilla hinchable y refugio ligero). La ropa no aumenta por caminar más días, ya que se lava en ruta; lo único que varía el volumen es la comida para jornadas sin pueblos."
+    },
+    {
+      "question": "¿Qué capacidad de mochila cabe como equipaje de mano en un avión?",
+      "answer": "La mayoría de mochilas de 32 a 40 litros cumplen las medidas estándar de cabina (aproximadamente 55 x 40 x 20 cm) si no llenas en exceso la tapa superior. A partir de 45–50 litros el chasis rígido suele superar los 56–62 cm de altura y tendrás que facturarla."
+    },
+    {
+      "question": "¿Es mejor comprar una mochila de 50L y comprimirla para salidas de 1 día?",
+      "answer": "No es recomendable. Aunque las cinchas de compresión reducen el volumen lateral, el respaldo largo, el cinturón lumbar ancho y el peso en vacío de una 50L (1,4 a 1,8 kg) resultan incómodos y excesivos para llevar apenas 4 kg en una excursión de pocas horas."
+    },
+    {
+      "question": "¿Los bolsillos exteriores cuentan en los litros totales de la mochila?",
+      "answer": "Depende del fabricante. Normativas como la ASTM miden únicamente el compartimento principal y los bolsillos cerrados con cremallera, excluyendo la malla elástica exterior. Sin embargo, algunas marcas comerciales suman todo, por lo que dos mochilas etiquetadas como 40L pueden tener hasta 6 litros de diferencia real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-trekking-senderismo-calidad-precio",
+    "mejores-mochilas-camino-de-santiago-35-40-litros",
+    "osprey-talon-22-analisis-peso-opiniones",
+    "osprey-atmos-ag-65-analisis-anti-gravity"
+  ]
+}

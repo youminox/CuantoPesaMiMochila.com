@@ -1,0 +1,213 @@
+{
+  "id": 214,
+  "slug": "hervir-agua-montana-cuanto-tiempo-altitud",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Cuánto Tiempo Hervir Agua en Montaña Según la Altitud",
+  "metaDescription": "Desmontamos mitos de 10 minutos desperdiciando gas: basta 1 minuto de ebullición (3 min por encima de 2.000 m).",
+  "primaryKeyword": "cuanto tiempo hervir agua en montana para potabilizar",
+  "secondaryKeywords": [
+    "cuanto tiempo hervir agua en montana para potabilizar",
+    "cuanto tiempo hervir agua en montana para potabilizar senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuanto tiempo hervir agua en montana para potabilizar\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Sawyer Squeeze Filtro Agua",
+    "BRS-3000T Hornillo Titanio 25 g"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "Filtro 57–85 g vs Gas extra 15–30 g/litro",
+    "idealCapacityOrRange": "1 min (< 2.000 m) · 3 min (> 2.000 m)",
+    "recommendedFor": "Potabilización segura sin desperdiciar combustible",
+    "weightRuleTip": "Hervir 10 minutos consume hasta 3 veces más gas",
+    "keyAlert": "La mayoría de bacterias y virus mueren antes de llegar a 100 °C; prolongar el hervor solo evapora agua y gasta tu bombona."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1448,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para potabilizar agua en montaña de forma segura basta mantenerla en ebullición fuerte durante 1 minuto por debajo de los 2.000 metros de altitud, y 3 minutos por encima de los 2.000 metros (según guías de los CDC y la OMS). Hervir durante 10 minutos es un mito obsoleto que desperdicia gas y peso en la mochila.",
+  "comparisonTable": {
+    "caption": "Temperatura de ebullición, tiempo recomendado y consumo de gas según altitud",
+    "headers": [
+      "Altitud en Montaña",
+      "Punto de Ebullición",
+      "Tiempo de Hervor Seguro",
+      "Gas Consumido (1 L)",
+      "Alternativa Ligera"
+    ],
+    "rows": [
+      [
+        "Nivel del mar (0 m)",
+        "100.0 °C",
+        "1 minuto",
+        "~14 – 16 g de gas",
+        "Filtro de fibra hueca (57–85 g)"
+      ],
+      [
+        "1.500 metros",
+        "94.9 °C",
+        "1 minuto",
+        "~15 – 17 g de gas",
+        "Filtro o pastillas de dióxido de cloro"
+      ],
+      [
+        "2.000 – 3.000 metros",
+        "93.2 – 89.8 °C",
+        "3 minutos",
+        "~20 – 24 g de gas",
+        "Filtro + hervido breve si hay virus"
+      ],
+      [
+        "4.000 metros",
+        "86.4 °C",
+        "3 minutos (ebullición viva)",
+        "~24 – 28 g de gas",
+        "Funda térmica o quemador regulado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sawyer Squeeze Filtro de Agua Portátil",
+      "badge": "Ahorro de Gas en Ruta",
+      "bestFor": "Senderistas que quieren potabilizar litros diarios sin gastar combustible ni esperar a que enfríe el agua",
+      "weightGrams": "85 g (solo filtro)",
+      "capacityOrSpec": "0.1 micras absolutas · Hasta 378,000 litros",
+      "materialOrTech": "Membrana de fibra hueca · Rosca 28 mm",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Elimina el 99.9999 % de bacterias (E. coli, Salmonella) y protozoos (Giardia)",
+        "Se enrosca directamente en botellas de plástico estándar de 28 mm",
+        "Caudal rápido superior al de filtros compactos tipo Mini",
+        "Incluye jeringa de retrolavado para recuperar flujo en ruta"
+      ],
+      "pros": [
+        "Potabiliza 1 litro en menos de 60 segundos sin encender el hornillo",
+        "Ahorra llevar bombonas de gas extra en travesías de varios días",
+        "Agua fresca lista para beber al instante sin esperar 20 minutos a que enfríe"
+      ],
+      "cons": [
+        "No filtra virus ni metales pesados (aunque los virus son raros en alta montaña)",
+        "Si se congela con agua dentro, las fibras internas se rompen y pierde eficacia"
+      ],
+      "analysis": "Cuando calculas el peso total de tu mochila en una travesía de cuatro o cinco días, depender exclusivamente de hervir agua con hornillo dispara el consumo de gas. Cada litro hervido durante tres minutos en altura consume entre 20 y 25 gramos de combustible, obligándote a cargar una bombona de 230 g o incluso una de 450 g solo para hidratarte. El Sawyer Squeeze pesa 85 gramos y te permite beber agua fría al instante directamente del arroyo sin gastar un gramo de gas. Solo debes protegerlo dentro del saco de dormir si hiela por la noche. Para viajes internacionales con riesgo viral, siempre puedes combinarlo o recurrir al hervor breve.",
+      "queryES": "Sawyer Squeeze filtro agua",
+      "queryUS": "Sawyer Squeeze Water Filtration System"
+    },
+    {
+      "name": "BRS-3000T Hornillo Titanio Ultraligero",
+      "badge": "Hornillo Mínimo (25 g)",
+      "bestFor": "Quienes prefieren hervir agua para infusiones, comidas y potabilización puntual con mínimo peso",
+      "weightGrams": "25 g",
+      "capacityOrSpec": "2.700 W · Rosca Lindal estándar",
+      "materialOrTech": "Aleación de titanio y acero",
+      "priceRange": "17–24 €/$",
+      "keySpecs": [
+        "Tamaño diminuto que cabe dentro de cualquier taza de 450 ml",
+        "Hierve 500 ml de agua en unos 2 minutos y 45 segundos sin viento",
+        "Soportes plegables aptos para ollas individuales de 550 a 900 ml",
+        "Regulación de llama sencilla mediante alambre abatible"
+      ],
+      "pros": [
+        "Peso casi imperceptible de 25 gramos en el kit de cocina",
+        "Muy económico frente a hornillos regulados de marca",
+        "Ideal como respaldo de emergencia para hervir agua en altura"
+      ],
+      "cons": [
+        "Muy sensible al viento: requiere paravientos ligero o abrigo natural",
+        "Pierde eficiencia a bajas temperaturas al no tener regulador de presión"
+      ],
+      "analysis": "Si tu estrategia en montaña incluye derretir nieve o hervir agua en refugios no guardados sin cargar un sistema pesado, el BRS-3000T es el quemador más ligero que puedes llevar encima. Sus 25 gramos permiten preparar café, cenas liofilizadas y potabilizar agua sospechosa si olvidaste las pastillas o se congeló tu filtro. Eso sí, al no ser un hornillo regulado, conviene protegerlo bien con una pantalla paravientos de aluminio (sin rodear la bombona para no sobrecalentarla) y respetar los tiempos reales de 1 a 3 minutos de ebullición para no agotar un cartucho pequeño de 100 gramos antes de terminar la ruta.",
+      "queryES": "BRS 3000T hornillo titanio",
+      "queryUS": "BRS 3000T Ultralight Stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-basta-un-minuto-de-ebullicion",
+      "heading": "Por qué basta 1 minuto de ebullición (y no 10)",
+      "level": 2,
+      "paragraphs": [
+        "El viejo consejo de hervir el agua de montaña durante 10 o 15 minutos proviene de manuales antiguos pensados para márgenes de error extremos, cuando no existían datos microbiológicos precisos. En realidad, los patógenos presentes en el agua —protozoos como Giardia, bacterias como E. coli y virus entéricos— mueren por desnaturalización térmica mucho antes de alcanzar los 100 °C.",
+        "De hecho, la pasteurización elimina la gran mayoría de estos microorganismos alrededor de los 65–75 °C en cuestión de minutos. Cuando el agua alcanza un hervor franco (burbujas grandes rompiendo constantemente en la superficie), ya ha pasado varios minutos por encima de los 70 °C mientras se calentaba, por lo que mantener ese hervor vivo durante 60 segundos garantiza la potabilización."
+      ],
+      "bullets": [
+        "Protozoos (Giardia, Cryptosporidium): mueren casi al instante por encima de 70 °C.",
+        "Bacterias (Campylobacter, Salmonella, E. coli): inactivadas por debajo de 85 °C en menos de un minuto.",
+        "Virus (Hepatitis A, Norovirus): requieren superar los 85–90 °C durante 1 a 3 minutos."
+      ],
+      "callout": {
+        "label": "Ahorro directo en mochila",
+        "text": "Bajar de 10 minutos a 1–3 minutos de ebullición reduce tu gasto de gas por litro a menos de la mitad, permitiéndote llevar cartuchos de 100 g en lugar de 230 g."
+      }
+    },
+    {
+      "id": "efecto-de-la-altitud-en-la-ebullicion",
+      "heading": "Cómo afecta la altitud a la temperatura real del agua",
+      "level": 2,
+      "paragraphs": [
+        "A medida que asciendes en montaña, la presión atmosférica disminuye y el agua necesita menos energía para pasar a estado gaseoso. A nivel del mar hierve a 100 °C, pero a 2.000 metros lo hace a unos 93.2 °C y a 4.000 metros apenas alcanza los 86.4 °C.",
+        "Como la temperatura máxima del agua hirviendo es menor en alta montaña, los Centros para el Control y la Prevención de Enfermedades (CDC) recomiendan ampliar el tiempo de ebullición de 1 minuto a 3 minutos cuando superas los 2.000 metros de altitud. Incluso a 5.000 metros (83 °C), tres minutos de hervor continuo siguen siendo suficientes para inactivar patógenos."
+      ]
+    },
+    {
+      "id": "agua-turbia-o-con-sedimentos",
+      "heading": "Qué hacer si el agua está turbia o tiene sedimentos",
+      "level": 2,
+      "paragraphs": [
+        "Hervir mata los organismos vivos, pero no elimina barro, arena ni restos vegetales, ni tampoco neutraliza contaminantes químicos o metales pesados procedentes de minas o agricultura intensiva.",
+        "Si el agua del arroyo baja turbia tras una tormenta, déjala reposar 15 minutos en una botella o fíltrala primero a través de un pañuelo Buff o un filtro de café de papel antes de hervirla. Así evitarás que las partículas sólidas protejan esporas o dejen posos desagradables en tu cazo de titanio."
+      ]
+    },
+    {
+      "id": "cuando-conviene-filtrar-en-lugar-de-hervir",
+      "heading": "Cuándo conviene filtrar en lugar de gastar gas",
+      "level": 2,
+      "paragraphs": [
+        "Si bebes tres litros de agua al día caminando en verano y potabilizas todo hirviendo, necesitarás unos 50 a 70 gramos de gas diarios solo para hidratarte, además de esperar a que el agua se enfríe antes de poder rellenar tus botellas blandas o cantimploras.",
+        "En la mayoría de travesías de montaña, la estrategia más ligera consiste en usar un filtro de fibra hueca (55–85 g) o pastillas potabilizadoras para el agua de marcha, reservando el hornillo únicamente para la cena caliente, el café matutino o situaciones de emergencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para potabilizar con el mínimo peso",
+    "paragraphs": [
+      "Si vas a potabilizar hirviendo, usa siempre la tapa de la olla: acelera la llegada a ebullición un 25 % y ahorra varios gramos de gas en cada uso. Cuenta el minuto (o tres minutos por encima de 2.000 m) desde que veas burbujas grandes y constantes, no desde los primeros hilos de burbujitas en el fondo.",
+      "Para rutas de más de dos días donde el peso del combustible empieza a notarse, añade un filtro ligero como el Sawyer Squeeze o Katadyn BeFree: con 60–85 gramos en el bolsillo lateral resolverás toda tu hidratación diaria en segundos sin tocar tu reserva de gas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Debo contar el minuto desde que salen burbujas pequeñas en el fondo?",
+      "answer": "No. Las burbujas pequeñas pegadas al metal aparecen alrededor de los 70–80 °C. Debes empezar a contar el minuto (o los 3 minutos en altura) cuando el agua alcanza una ebullición franca y continua en toda la superficie."
+    },
+    {
+      "question": "¿Hervir el agua elimina metales pesados o pesticidas de ganadería?",
+      "answer": "No. Al contrario: al evaporar parte del agua pura, la concentración de metales pesados, nitratos o químicos disueltos aumenta ligeramente. Evita captar agua río abajo de explotaciones mineras o zonas con fuerte presencia de ganado sin filtrar."
+    },
+    {
+      "question": "¿Puedo hervir agua directamente dentro de una taza de titanio de pared simple?",
+      "answer": "Sí, las tazas de titanio de pared simple resisten perfectamente el fuego del hornillo. Nunca intentes hervir agua en tazas térmicas de doble pared, ya que el aire atrapado entre capas puede expandirse y reventar la soldadura."
+    },
+    {
+      "question": "¿Cuánta agua puedo hervir con un cartucho de gas pequeño de 100 gramos?",
+      "answer": "Con un hornillo eficiente, tapando la olla y usando paravientos, un cartucho de 100 g permite hervir entre 5 y 7 litros de agua manteniendo 1 minuto de ebullición, dependiendo de la temperatura inicial del agua y el viento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

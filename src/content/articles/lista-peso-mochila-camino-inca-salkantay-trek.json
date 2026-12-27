@@ -1,0 +1,231 @@
+{
+  "id": 110,
+  "slug": "lista-peso-mochila-camino-inca-salkantay-trek",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Lista y Peso de Mochila para Camino Inca y Salkantay Trek",
+  "metaDescription": "Cómo adaptarte a pasos de 4.600 m en Perú respetando el límite de peso de porteadores y manteniendo ligera tu mochila de día.",
+  "primaryKeyword": "que llevar mochila camino inca salkantay peso",
+  "secondaryKeywords": [
+    "que llevar mochila camino inca salkantay peso",
+    "que llevar mochila camino inca salkantay peso senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que llevar mochila camino inca salkantay peso\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Osprey Talon 22",
+    "Osprey Sirrus 24",
+    "Sawyer Squeeze"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "4,5 kg – 6 kg (mochila de día) + 6–7 kg (petate)",
+    "idealCapacityOrRange": "22L – 30L día / Hasta 4.630 m s. n. m.",
+    "recommendedFor": "Camino Inca Clásico (4 días) y Salkantay Trek (4–5 días)",
+    "weightRuleTip": "Respeta el tope de 6–7 kg en el petate del porteador",
+    "keyAlert": "A 4.200 m cada kilo extra en la espalda reduce tu cadencia un 15 % por la hipoxia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1722,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el Camino Inca o el Salkantay Trek debes dividir tu equipaje: una mochila de día de 22 a 30 litros con 4,5 a 6 kg totales (agua, capas térmicas, chubasquero y botiquín) y un petate de hasta 6 o 7 kg para porteadores o arrieros. Si vas sin porteadores en Salkantay, no superes los 11 kg.",
+  "comparisonTable": {
+    "caption": "Distribución real de peso por modalidad en los Andes peruanos",
+    "headers": [
+      "Modalidad de ruta",
+      "Mochila de día",
+      "Petate porteador / mula",
+      "Peso total cargado",
+      "Capacidad recomendada"
+    ],
+    "rows": [
+      [
+        "Camino Inca con agencia (4 días)",
+        "4,5 – 5,8 kg",
+        "6 kg máx. (incluye saco)",
+        "4,5 – 5,8 kg en espalda",
+        "22 – 28 litros"
+      ],
+      [
+        "Salkantay Trek con arrieros (5 días)",
+        "4,8 – 6,2 kg",
+        "5 – 7 kg máx.",
+        "4,8 – 6,2 kg en espalda",
+        "24 – 32 litros"
+      ],
+      [
+        "Salkantay por libre autosuficiente",
+        "Mochila única",
+        "No aplica",
+        "9,5 – 11,5 kg (con comida)",
+        "45 – 55 litros"
+      ],
+      [
+        "Camino Inca Corto (2 días)",
+        "3,5 – 4,5 kg",
+        "No aplica",
+        "3,5 – 4,5 kg en espalda",
+        "18 – 24 litros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Osprey Talon 22",
+      "badge": "Mochila de día ideal",
+      "bestFor": "Senderistas con porteador en Camino Inca o Salkantay",
+      "weightGrams": "900 g",
+      "capacityOrSpec": "22 litros",
+      "materialOrTech": "Nylon 100D x 210D reciclado · Espalda AirScape",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Respaldo ventilado AirScape moldeado por inyección",
+        "Portabastones Stow-on-the-Go accesible en marcha",
+        "Bolsillo frontal elástico para capa impermeable mojada",
+        "Compartimento externo para bolsa de hidratación"
+      ],
+      "pros": [
+        "Cinturón lumbar envolvente que estabiliza 5–6 kg en escalones incas",
+        "Permite guardar los bastones sin quitarte la mochila al usar las manos",
+        "Peso contenido por debajo del kilo con gran durabilidad"
+      ],
+      "cons": [
+        "No incluye funda de lluvia integrada (hay que comprarla aparte)",
+        "Justa de volumen si llevas cámara réflex grande además de plumas"
+      ],
+      "analysis": "La Osprey Talon 22 encaja a la perfección como mochila de ataque para cruzar Warmiwañusca (4.215 m) o el Abra Salkantay (4.630 m). Su sistema Stow-on-the-Go resulta especialmente práctico en los empinados peldaños de piedra del Camino Inca, donde necesitas recoger los bastones con frecuencia para apoyar las manos o hacer fotos sin detener al grupo. Con 900 gramos reales y un cinturón lumbar con bolsillos de cremallera para sales de rehidratación, hojas de coca o protector labial, distribuye con solvencia los 5 kg habituales de agua, comida del día y capas térmicas.",
+      "queryES": "Osprey Talon 22 mochila senderismo",
+      "queryUS": "Osprey Talon 22 hiking backpack"
+    },
+    {
+      "name": "Sawyer Squeeze",
+      "badge": "Ahorro de peso en agua",
+      "bestFor": "Evitar cargar 3 litros de agua y prescindir de pastillas",
+      "weightGrams": "85 g",
+      "capacityOrSpec": "0,1 micras · Rosca estándar 28 mm",
+      "materialOrTech": "Fibra hueca · Hasta 378.000 litros",
+      "priceRange": "40–50 €/$",
+      "keySpecs": [
+        "Filtra el 99,99999 % de bacterias y protozoos (Giardia)",
+        "Compatible con botellas PET estándar de agua mineral",
+        "Flujo rápido sin bombeo mecánico pesado",
+        "Incluye jeringa de retrolavado para mantenimiento"
+      ],
+      "pros": [
+        "Reduce a la mitad el agua cargada si rellenas en arroyos de deshielo",
+        "Sin sabor químico a cloro o dióxido frente a las pastillas",
+        "Pesa apenas 85 gramos y cabe en un bolsillo lateral"
+      ],
+      "cons": [
+        "No filtra virus ni metales pesados (en zonas ganaderas combina con hervido)",
+        "Debes dormir con el filtro dentro del saco si hay heladas nocturnas"
+      ],
+      "analysis": "En rutas como Salkantay existen numerosos puntos de agua procedentes de glaciares, pero el paso de ganado obliga a potabilizar siempre. Llevar un Sawyer Squeeze de 85 gramos te permite salir del campamento con solo 1 litro (1 kg) en lugar de cargar 2,5 litros desde primera hora, ahorrando 1,5 kg en las subidas más duras. Es vital recordar que si el filtro se congela a 4.000 metros las fibras internas se fracturan y deja de ser seguro: guárdalo en una bolsa hermética dentro de tu saco de dormir cada noche.",
+      "queryES": "Sawyer Squeeze filtro agua trekking",
+      "queryUS": "Sawyer Squeeze water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-peso-camino-inca-vs-salkantay",
+      "heading": "Camino Inca vs. Salkantay: cómo cambian los límites de peso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas rutas culminan en Machu Picchu y comparten el rigor de los Andes peruanos, su logística de carga es distinta. En el Camino Inca Clásico el acceso está estrictamente regulado por el Ministerio de Cultura y es obligatorio contratar agencia con porteadores. Por ley, los porteadores cargan un máximo regulado entre equipo común y personal, por lo que las agencias asignan a cada viajero una bolsa petate con un límite estricto de 6 a 7 kg —y dentro de esa cifra suele incluirse tu saco de dormir (1 a 1,4 kg) y la esterilla (400 a 600 g)—.",
+        "En el Salkantay Trek el transporte del equipaje principal suele hacerse en mulas o caballos hasta el tercer día, con topes similares de 5 a 7 kg por persona, aunque también es posible recorrerlo por libre cargando tienda, hornillo y víveres. En ambos casos, todo lo que necesites entre el desayuno y el campamento de tarde viajará sobre tus propios hombros."
+      ],
+      "bullets": [
+        "En Camino Inca los controles de pesaje en el km 82 son reales: si tu petate pasa de 7 kg te harán sacar cosas para tu mochila de día.",
+        "En Salkantay las temperaturas nocturnas cerca de Soraypampa bajan de -5 °C en temporada seca (mayo-septiembre), exigiendo más abrigo que en el valle húmedo.",
+        "Llevar bastones con punteras de goma es obligatorio en el Camino Inca para no erosionar los empedrados históricos."
+      ],
+      "callout": {
+        "label": "Dato de altitud",
+        "text": "Por encima de los 3.800 metros la capacidad aeróbica cae en torno a un 20-25 %. Cada kilogramo innecesario en tu espalda se siente como dos kilos al nivel del mar."
+      }
+    },
+    {
+      "id": "desglose-mochila-dia-4-5-kg",
+      "heading": "Qué meter en la mochila de día (objetivo 4,5 a 5,8 kg)",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual de quien viaja a Cusco es llenar una mochila de 35 litros con ropa de repuesto «por si acaso» cuando ya tiene un petate esperándole en el campamento. Tu mochila de día solo debe contener lo imprescindible para afrontar cambios bruscos de tiempo, hidratación, energía y emergencias médicas.",
+        "El agua representa la mayor partida de peso: 1,5 litros (1,5 kg) suelen bastar por etapa si el equipo de cocina hierve agua en el almuerzo o si usas un filtro portátil en arroyos altos. Añade una chaqueta impermeable ligera (250–350 g), un plumífero compresible para las paradas en el abra (280–380 g), guantes finos, gorro, crema solar, snacks y un botiquín minimalista."
+      ],
+      "bullets": [
+        "Agua (1,5 L): 1.500 g (reduce a 1 L si rellenas al mediodía).",
+        "Capa impermeable + pantalón de lluvia ligero: 450 g en conjunto.",
+        "Plumas ligero + gorro y guantes finos: 400 g.",
+        "Snacks (frutos secos, geles, barritas): 350 g por jornada.",
+        "Botiquín, frontal, powerbank 10.000 mAh, pasaporte y funda de lluvia: 650 g.",
+        "Mochila vacía (22–28 L): 850–1.000 g."
+      ]
+    },
+    {
+      "id": "como-optimizar-petate-porteador",
+      "heading": "Cómo cuadrar el petate de 6 kg para el porteador",
+      "level": 2,
+      "paragraphs": [
+        "Si la agencia incluye saco de dormir y esterilla en tu cupo de 6 o 7 kg, estos dos elementos consumirán alrededor de 1,8 kg (o hasta 2,5 kg si alquilas material básico sintético en Cusco). Eso deja entre 4 y 4,5 kg netos para tu ropa de cuatro o cinco días y tu bolsa de aseo.",
+        "La clave para no pasarte es evitar el algodón (vaqueros, sudaderas pesadas) y repetir prendas técnicas de lana merino o poliéster tratado. Dos camisetas térmicas de manga larga, una de manga corta, un pantalón de trekking convertible, un forro polar ligero para dormir, tres pares de calcetines de trekking y ropa interior técnica suman menos de 1,6 kg."
+      ],
+      "bullets": [
+        "Sustituye los botes grandes de gel o crema por envases de 30 ml (ahorras 250 g).",
+        "Usa toalla de microfibra tamaño M (90 g) en lugar de toalla de baño.",
+        "Deja la ropa limpia de ciudad en la consigna del hotel en Cusco; no la subas a la montaña."
+      ]
+    },
+    {
+      "id": "errores-comunes-peso-andes",
+      "heading": "Errores de peso que arruinan la subida al Abra Salkantay",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es llevar calzado demasiado pesado sin haberlo domado. Unas botas de alta montaña de cuero rígido de 1,6 kg el par fatigarán tus cuádriceps en los miles de escalones del tercer día del Camino Inca; unas botas ligeras de media caña o zapatillas de trail con buen taqueado (700–1.000 g el par) ofrecen mejor agilidad en roca húmeda.",
+        "El segundo error es duplicar electrónica: cargar ordenador portátil, drones (están terminantemente prohibidos en el Camino Inca y Machu Picchu), dos cámaras y baterías externas de 20.000 mAh añade más de 1,5 kg muertos. Un teléfono moderno en modo avión con batería externa de 10.000 mAh (180 g) cubre sobradamente 4 días de fotografía."
+      ],
+      "callout": {
+        "label": "Regla de oro en Perú",
+        "text": "Pesa el petate y la mochila de día en tu hotel de Cusco la tarde anterior con una báscula digital de mano. Descartar 1 kg antes de salir equivale a ganar una hora de margen en el paso alto."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios para elegir tu mochila andina sin pasarte de gramos",
+    "paragraphs": [
+      "Si vas con porteadores o mulas, prioriza mochilas de 22 a 30 litros cuyo peso en vacío no supere 1 kg. Busca bolsillos laterales profundos para botellas de 1 litro —que no se caigan al agacharte— y un cinturón lumbar con espuma transpirable que ayude a descargar los hombros cuando subes escalones muy altos.",
+      "Si planeas hacer el Salkantay por libre cargando tienda, saco de -5 °C y hornillo, necesitarás una mochila de 45 a 55 litros con bastidor interno de aluminio (1,1 a 1,6 kg). Asegúrate de que tu peso base sin agua ni comida no exceda los 6,5 kg para que, tras sumar 2 litros de agua y 4 días de víveres, tu espalda no soporte más de 11–12 kg en los 4.630 metros del abra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso máximo puede llevar mi mochila en el Camino Inca?",
+      "answer": "En tu mochila de día no hay un límite legal estricto, pero se recomienda no superar los 5 o 6 kg para caminar cómodo en altitud. Además, recuerda que el ingreso a Machu Picchu prohíbe mochilas mayores de 40 x 35 x 20 cm (unos 25 litros) salvo permisos especiales."
+    },
+    {
+      "question": "¿El límite de 6 o 7 kg del porteador incluye el saco de dormir?",
+      "answer": "En la mayoría de agencias del Camino Inca sí incluye el saco de dormir y la esterilla (que juntos pesan unos 1,8 a 2,3 kg), dejándote unos 4 a 4,5 kg libres para ropa y aseo. Confirma este punto exacto con tu operador antes de viajar."
+    },
+    {
+      "question": "¿Qué mochila de litros es mejor para Salkantay con agencia?",
+      "answer": "Una mochila de 24 a 30 litros es el punto óptimo. Te permite llevar cómodamente 2 litros de agua, chaqueta de plumas, impermeable, comida de marcha, cámara y botiquín sin que quede abultada ni te haga sudar en exceso al bajar hacia la ceja de selva."
+    },
+    {
+      "question": "¿Es obligatorio llevar punteras de goma en los bastones?",
+      "answer": "Sí, en el Camino Inca es obligatorio por normativa de conservación llevar tacos de goma cubriendo las puntas metálicas para evitar dañar las calzadas incas originales. Lleva un par de repuesto (30 g) porque suelen desgastarse o perderse en el barro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

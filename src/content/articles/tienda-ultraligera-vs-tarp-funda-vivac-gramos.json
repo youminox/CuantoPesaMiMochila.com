@@ -1,0 +1,225 @@
+{
+  "id": 115,
+  "slug": "tienda-ultraligera-vs-tarp-funda-vivac-gramos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Tienda Ultraligera vs Tarp + Vivac: Duelo de Gramos y Clima",
+  "metaDescription": "Tabla honesta de ahorro de peso (500–900 g) frente a protección contra mosquitos, lluvia lateral y curva de aprendizaje.",
+  "primaryKeyword": "tienda campana vs tarp y funda vivac",
+  "secondaryKeywords": [
+    "tienda campana vs tarp y funda vivac",
+    "tienda campana vs tarp y funda vivac senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"tienda campana vs tarp y funda vivac\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "420 g – 1.15 kg",
+    "idealCapacityOrRange": "1 persona · 3 estaciones",
+    "recommendedFor": "Trekking ultraligero y alta montaña",
+    "weightRuleTip": "Ahorra 400–700 g solo si dominas nudos y terreno",
+    "keyAlert": "Una funda de vivac sin tarp no ventila bajo lluvia continua y genera condensación severa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1608,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar una tienda ultraligera de 1 kg por un tarp con funda de vivac ahorra entre 450 y 700 gramos reales, pero exige saber tensar vientos con bastones y elegir campamento protegido. Bajo lluvia lateral, viento cambiante o plagas de mosquitos, la tienda cerrada sigue ofreciendo mayor margen de seguridad y descanso.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso real, protección y habitabilidad: Tienda ultraligera vs Tarp + Vivac",
+    "headers": [
+      "Sistema de refugio",
+      "Peso Real",
+      "Protección lluvia y viento",
+      "Control de insectos",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Tienda ultraligera 1P (varillas)",
+        "950 g – 1.35 kg",
+        "Alta (360° cerrada)",
+        "Total (malla interior)",
+        "Rutas húmedas y principiantes"
+      ],
+      [
+        "Tienda de bastones (monocapa/doble)",
+        "650 g – 900 g",
+        "Media-Alta (según tensado)",
+        "Total (malla integrada)",
+        "Thru-hikers y terreno alpino"
+      ],
+      [
+        "Tarp Silnylon 3x2 m + Vivac transpirable",
+        "520 g – 750 g",
+        "Media (vulnerable a ráfagas)",
+        "Parcial (solo cabeza cerrada)",
+        "Senderistas con técnica de nudos"
+      ],
+      [
+        "Tarp Dyneema + Vivac ultraligero",
+        "320 g – 480 g",
+        "Media (requiere buena orientación)",
+        "Parcial o nula sin mosquitera",
+        "Fastpacking y clima estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DD Hammocks SuperLight Tarp 3x2.9 m",
+      "badge": "Referencia Tarp Ligero",
+      "bestFor": "Quienes buscan máxima versatilidad de montaje con bastones por debajo de 500 gramos",
+      "weightGrams": "460 g (solo lona)",
+      "capacityOrSpec": "3 x 2,9 m · 19 puntos de anclaje",
+      "materialOrTech": "Nylon Ripstop 3000 mm PU",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "19 puntos de tensado reforzados",
+        "Columna de agua de 3.000 mm",
+        "Peso de lona 460 g (sin piquetas)",
+        "Múltiples configuraciones (A-frame, diamante, refugio bajo)"
+      ],
+      "pros": [
+        "Espacio cubierto enorme para cocinar bajo techo cuando llueve",
+        "Muy resistente a desgarros en los bucles perimetrales",
+        "Ocupa el volumen de una botella pequeña dentro de la mochila"
+      ],
+      "cons": [
+        "Necesitas comprar piquetas ligeras y cordino aparte para no subir el peso",
+        "Exige práctica previa para montarlo tenso con viento fuerte"
+      ],
+      "analysis": "El DD Hammocks SuperLight Tarp es una de las puertas de entrada más sensatas al mundo del refugio minimalista sin gastar fortunas en Dyneema. Con 460 gramos para la lona y cerca de 580 gramos sumando cordino Dyneema y ocho piquetas de aluminio, ofrece una superficie de 3 por 2,9 metros que permite cerrar casi por completo un lateral en configuración de media pirámide. Combinado con una funda de vivac ligera, reduce el peso base frente a una tienda de campaña tradicional en unos 500 gramos reales, manteniendo margen para cocinar fuera del saco en tardes lluviosas.",
+      "queryES": "DD Hammocks SuperLight Tarp",
+      "queryUS": "DD Hammocks SuperLight Tarp"
+    },
+    {
+      "name": "Outdoor Research Helium Bivy",
+      "badge": "Funda de Vivac Fiable",
+      "bestFor": "Dormir bajo tarp o cielo abierto con protección real contra salpicaduras y mosquitos",
+      "weightGrams": "448 g",
+      "capacityOrSpec": "1 persona · varilla en capucha",
+      "materialOrTech": "Pertex Shield Diamond Fuse 30D",
+      "priceRange": "170–220 €/$",
+      "keySpecs": [
+        "Peso completo 448 g con varilla Delrin",
+        "Tejido Pertex Shield impermeable y transpirable",
+        "Malla mosquitera integrada en la abertura",
+        "Suelo de nylon 40D laminado TPU"
+      ],
+      "pros": [
+        "La varilla superior separa la tela de la cara y mejora el confort",
+        "Bloquea insectos por completo gracias a la malla frontal",
+        "Resiste viento directo y rocío intenso mucho mejor que un vivac sin estructura"
+      ],
+      "cons": [
+        "Si sumas un tarp de 400 g te acercas al peso de una tienda de bastones",
+        "En noches muy húmedas y sin brisa sigue acumulando algo de condensación"
+      ],
+      "analysis": "La Outdoor Research Helium Bivy resuelve el mayor problema de las fundas de vivac clásicas: la sensación de claustrofobia y la tela pegada al rostro. Su pequeña varilla superior crea un volumen respirable con malla antimoscas, mientras el tejido Pertex Shield Diamond Fuse aguanta abrasión contra roca y suelo húmedo. Con 448 gramos en báscula, funciona de maravilla en rutas rápidas de alta montaña o combinada con un tarp minimalista cuando el parte meteorológico anuncia tormentas nocturnas.",
+      "queryES": "Outdoor Research Helium Bivy",
+      "queryUS": "Outdoor Research Helium Bivy"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-en-la-bascula-y-en-la-mochila",
+      "heading": "Diferencia real en la báscula: ¿cuántos gramos ahorras de verdad?",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel, pasar de una tienda de campaña ultraligera a un tarp parece un recorte drástico. Sin embargo, cuando pesas cada componente por separado en casa, la cuenta cambia. Una carpa autoportante ligera de una plaza ronda entre 950 y 1.250 gramos completa, incluyendo suelo, doble techo, varillas y piquetas.",
+        "Un conjunto de tarp de silnylon (380–460 g), ocho piquetas de titanio o aluminio (80 g), cordinos tensores (40 g) y una funda de vivac ligera y transpirable (220–450 g) se sitúa entre 720 y 1.030 gramos. El ahorro real suele estar entre 250 y 500 gramos, salvo que uses un tarp de Dyneema de 180 g y prescindas de vivac impermeable usando solo una malla ligera contra insectos."
+      ],
+      "bullets": [
+        "Tarp + vivac impermeable robusto: suele empatar en peso con una tienda de bastones tipo Lanshan 1.",
+        "Tarp + bivy de tela DWR ultraligera (180 g): aquí sí bajas a 550–650 g totales.",
+        "Ahorro de volumen: el tarp se comprime en cualquier hueco y no lleva varillas rígidas largas."
+      ],
+      "callout": {
+        "label": "Dato de báscula",
+        "text": "Si tu funda de vivac pesa más de 450 g y tu tarp supera los 450 g, cargas casi lo mismo que una tienda monocapa cerrada de 850 g con mucha menos habitabilidad."
+      }
+    },
+    {
+      "id": "proteccion-ante-lluvia-lateral-viento-y-condensacion",
+      "heading": "Lluvia lateral, viento cambiante y gestión de la condensación",
+      "level": 2,
+      "paragraphs": [
+        "Una tienda de campaña cerrada te perdona errores de orientación. Aunque el viento gire de madrugada a 180 grados, el doble techo mantiene la lluvia fuera del saco de dormir y el suelo tipo bañera frena las escorrentías del terreno.",
+        "Con un tarp abierto en forma de A-frame, una racha lateral acompañada de agua puede mojar el pie o la cabeza del saco si no bajaste los laterales casi hasta el suelo. Por eso muchos senderistas experimentados llevan funda de vivac: el tarp para la lluvia directa desde arriba y el vivac bloquea salpicaduras, viento frío y suelo húmedo. A cambio, dormir encerrado en un vivac impermeable eleva el riesgo de condensación interna si el aire exterior está saturado."
+      ],
+      "bullets": [
+        "Configuración media pirámide (half-pyramid): cierra tres lados contra el viento y deja uno para entrar.",
+        "Suelo impermeable (tyvek o polycro de 50 g): imprescindible si usas un bivy sin bañera gruesa.",
+        "Nunca cierres la cremallera del vivac hasta arriba si estás bajo un tarp; deja entrar aire fresco."
+      ]
+    },
+    {
+      "id": "mosquitos-garrapatas-y-descanso-psicologico",
+      "heading": "Mosquitos, garrapatas y el factor psicológico al caer la noche",
+      "level": 2,
+      "paragraphs": [
+        "En verano de alta montaña, bosques húmedos o zonas cercanas a lagos, los insectos deciden si duermes ocho horas o pasas la noche en vela. Una tienda ultraligera integra una cabina completa de malla fina donde puedes cambiarte de ropa, leer el mapa y ordenar la mochila sin picaduras.",
+        "Con tarp y funda de vivac, todo lo que ocurre fuera del saco queda expuesto. Desvestirte, cocinar o ir al baño con nubes de mosquitos resulta incómodo, y revisar garrapatas antes de entrar al saco exige disciplina. Además, en días de lluvia persistente durante varias jornadas seguidas, disponer de un vestíbulo cerrado marca la diferencia anímica."
+      ],
+      "bullets": [
+        "Malla de cabeza (head net de 15 g): complemento obligatorio si duermes con tarp sin vivac cerrado.",
+        "Cambio de ropa: en vivac debes cambiarte dentro del saco o sentado sobre la esterilla bajo el tarp.",
+        "Privacidad: en campings o zonas concurridas del Camino, la tienda ofrece intimidad total."
+      ]
+    },
+    {
+      "id": "curva-de-aprendizaje-y-seleccion-de-terreno",
+      "heading": "Curva de aprendizaje: nudos, bastones y lectura del terreno",
+      "level": 2,
+      "paragraphs": [
+        "Montar una tienda moderna lleva tres minutos incluso con manos frías y luz frontal. Tensar un tarp plano requiere conocer al menos dos nudos fiables —como el ballestrinque y el nudo tensor de camionero o Prusik—, calcular la altura exacta de tus bastones de trekking y leer la inclinación del suelo para no amanecer en un charco.",
+        "Por otro lado, en terrenos rocosos donde apenas caben las piquetas o no hay tierra blanda para clavarlas, un tarp pierde estabilidad con rapidez. En esos escenarios, utilizar piedras grandes para anclar cordinos funciona, pero exige más tiempo y experiencia que plantar una carpa autoportante."
+      ],
+      "bullets": [
+        "Practica cinco montajes distintos en un parque con viento antes de salir a travesía.",
+        "Lleva cordinos reflectantes de 2 mm para no tropezar de noche al salir del saco.",
+        "Busca micro-relieves elevados y evita hondonadas donde se acumula aire frío y agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre tienda ultraligera o tarp + vivac según tu ruta",
+    "paragraphs": [
+      "Elige tienda ultraligera (autoportante o de bastones) si haces travesías de varios días en climas húmedos como Pirineos, Picos de Europa o Patagonia, si viajas en temporada de mosquitos o si valoras llegar cansado al campamento y montar en dos minutos sin pensar en la dirección del viento.",
+      "Apuesta por el conjunto de tarp y funda de vivac si haces fastpacking, rutas de fin de semana con parte estable, acampadas discretas en bosques donde una lona verde o gris pasa desapercibida, o si buscas un refugio modular donde en noches despejadas solo extiendes el vivac para dormir mirando las estrellas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar solo funda de vivac sin tarp cuando anuncian lluvia?",
+      "answer": "Técnicamente puedes sobrevivir a un chaparrón nocturno dentro de una funda de vivac impermeable, pero es muy incómodo. Al cerrar la capucha, la respiración condensa humedad dentro y no tendrás espacio seco para quitarte las botas, cocinar o guardar la mochila. Para lluvia prevista, siempre acompaña el vivac con un tarp ligero."
+    },
+    {
+      "question": "¿Qué pesa menos: una tienda de bastones o un tarp con vivac?",
+      "answer": "Una tienda de bastones ultraligera de 1 persona pesa entre 650 y 850 gramos con malla completa incluida. Un tarp de silnylon más funda de vivac suele pesar entre 750 y 950 gramos. Solo ahorras peso de forma clara usando tarp sin vivac (con malla simple) o pasando a tejidos de Dyneema."
+    },
+    {
+      "question": "¿Cuántos metros debe medir un tarp para una persona?",
+      "answer": "La medida estándar más equilibrada para una persona es 3 x 1,5 metros en formato rectangular si buscas mínimo peso, o 3 x 2,4 metros si quieres margen suficiente para bajar los laterales cuando llueve de lado y tener zona cubierta para la mochila y el hornillo."
+    },
+    {
+      "question": "¿Qué esterilla necesito para dormir en funda de vivac?",
+      "answer": "Necesitas una esterilla que quepa holgadamente dentro del vivac sin comprimir el loft de tu saco de dormir en los hombros o pies, o bien colocar una esterilla fina de espuma EVA por debajo de la funda para protegerla de pinchazos y sumar aislamiento térmico frente al suelo frío."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

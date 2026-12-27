@@ -1,0 +1,210 @@
+{
+  "id": 171,
+  "slug": "chaqueta-plumas-ultraligera-vs-fibra-sintetica-abrigo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Chaqueta de Plumón Ultraligera vs Fibra Sintética en Paradas",
+  "metaDescription": "Calor por gramo en descansos y campamento frente a transpiración caminando en frío húmedo.",
+  "primaryKeyword": "chaqueta plumon vs fibra sintetica montana",
+  "secondaryKeywords": [
+    "chaqueta plumon vs fibra sintetica montana",
+    "chaqueta plumon vs fibra sintetica montana senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"chaqueta plumon vs fibra sintetica montana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike Chaqueta Plumas Ultraligera 800FP",
+    "Patagonia Nano Puff Jacket"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "220 g – 360 g",
+    "idealCapacityOrRange": "Plumón 750–850 FP vs Fibra 60–100 g/m²",
+    "recommendedFor": "Paradas técnicas, campamento y frío activo",
+    "weightRuleTip": "El plumón ahorra ~90 g de peso a igualdad térmica",
+    "keyAlert": "El plumón mojado pierde casi todo su poder aislante; la fibra mantiene calor húmeda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1382,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La chaqueta de plumón ultraligera ofrece la mejor relación calor-peso y compresibilidad para paradas, cumbres y campamento con clima seco o frío estable. La fibra sintética pesa algo más y abulta el doble en la mochila, pero conserva cerca del 80% de su capacidad térmica si se moja por sudor, niebla o lluvia ligera mientras caminas.",
+  "comparisonTable": {
+    "caption": "Plumón natural frente a fibra sintética en tercera capa de abrigo",
+    "headers": [
+      "Criterio técnico",
+      "Plumón (800 FP)",
+      "Fibra sintética (60–100 g/m²)",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Peso medio (talla M)",
+        "210 g – 280 g",
+        "310 g – 410 g",
+        "Plumón (-25% a -35% peso)"
+      ],
+      [
+        "Volumen plegado",
+        "Tamaño botella 0.75 L",
+        "Tamaño botella 1.5 L",
+        "Plumón (ocupa la mitad)"
+      ],
+      [
+        "Rendimiento con humedad",
+        "Pierde loft y tarda en secar",
+        "Mantiene calor y seca rápido",
+        "Fibra sintética"
+      ],
+      [
+        "Uso caminando en subida",
+        "Retiene demasiado sudor",
+        "Transpira mejor en movimiento",
+        "Fibra sintética"
+      ],
+      [
+        "Vida útil y compresión",
+        "10+ años sin perder loft",
+        "Pierde volumen tras 3–5 años",
+        "Plumón natural"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Chaqueta Plumas Ultraligera 800FP",
+      "badge": "Mejor Relación Calor-Peso",
+      "bestFor": "Paradas en cumbre y tardes frías de campamento en rutas de varios días",
+      "weightGrams": "235 g",
+      "capacityOrSpec": "Plumón de ganso 800 FP (80 g relleno)",
+      "materialOrTech": "Nylon 20D ripstop con tratamiento DWR",
+      "priceRange": "75–98 €/$",
+      "keySpecs": [
+        "Peso total aproximado de 235 g en talla M",
+        "Relleno de 800 Fill Power (90% plumón / 10% pluma)",
+        "Se guarda en su propia bolsa de compresión de 12 x 20 cm",
+        "Tejido exterior 20D resistente al viento ligero"
+      ],
+      "pros": [
+        "Ahorra entre 100 y 150 gramos respecto a una chaqueta sintética equivalente",
+        "Ocupa poquísimo espacio en mochilas de 25 a 40 litros",
+        "Precio muy inferior al de marcas alpinas tradicionales con similar Fill Power"
+      ],
+      "cons": [
+        "El tejido 20D requiere cuidado frente a rocas abrasivas o zarzas",
+        "No incluye capucha en la versión básica ligera"
+      ],
+      "analysis": "Para quienes buscan reducir el peso base de la mochila sin gastar doscientos euros, esta chaqueta de Naturehike demuestra por qué el plumón de 800 Fill Power sigue imbatible en paradas. Con apenas 235 gramos en báscula, aporta un colchón térmico inmediato al llegar al refugio o al detenerte a comer en un collado ventoso. Su capacidad de compresión permite llevarla en el bolsillo superior de la mochila sin robar sitio a la comida o al saco de dormir. Eso sí, conviene guardarla dentro de una bolsa estanca cuando llueve y evitar usarla en subidas exigentes donde el sudor acabaría apelmazando el relleno.",
+      "queryES": "Naturehike chaqueta plumas 800fp ultraligera",
+      "queryUS": "Naturehike 800fp ultralight down jacket"
+    },
+    {
+      "name": "Patagonia Nano Puff Jacket",
+      "badge": "Referencia Fibra Húmeda",
+      "bestFor": "Senderismo en climas húmedos, niebla persistente y actividad en frío",
+      "weightGrams": "337 g",
+      "capacityOrSpec": "PrimaLoft Gold Eco 60 g/m²",
+      "materialOrTech": "Poliéster reciclado 20D ripstop con DWR",
+      "priceRange": "180–230 €/$",
+      "keySpecs": [
+        "Peso verificado de 337 g en talla M masculina",
+        "Aislamiento sintético PrimaLoft Gold de 60 g/m²",
+        "Conserva el 98% de su eficacia térmica incluso húmeda",
+        "Bolsillo pectoral interior que funciona como bolsa de transporte"
+      ],
+      "pros": [
+        "No colapsa si te sorprende la llovizna o sudas bajo un chubasquero",
+        "Secado extremadamente rápido al viento o con el calor corporal",
+        "Muy duradera frente a roces con las hombreras de la mochila"
+      ],
+      "cons": [
+        "Pesa unos 100 gramos más y abulta el doble que un plumón de 800 FP",
+        "En frío estático bajo cero abriga menos que un plumón de peso equivalente"
+      ],
+      "analysis": "La Patagonia Nano Puff es un ejemplo claro de cuándo compensa asumir cien gramos extra en la báscula. Si caminas por la Cordillera Cantábrica, Pirineos atlánticos, Escocia o la Patagonia sur, donde la humedad ambiental y el viento frío son constantes, la fibra PrimaLoft Gold te evita el drama de quedarte sin aislamiento cuando la condensación aparece dentro de tu capa impermeable. Además, tolera mucho mejor que el plumón ser usada en movimiento durante mañanas gélidas sin retener tanta humedad interna, y su exterior resiste mejor el desgaste diario.",
+      "queryES": "Patagonia Nano Puff chaqueta",
+      "queryUS": "Patagonia Nano Puff jacket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-calor-por-gramo-en-paradas",
+      "heading": "Por qué el plumón gana en la báscula cuando estás quieto",
+      "level": 2,
+      "paragraphs": [
+        "Ningún tejido fabrica calor; lo único que hace una chaqueta es atrapar aire quieto alrededor de tu torso para frenar la pérdida térmica. Los racimos tridimensionales del plumón de ganso o pato logran atrapar más volumen de aire por cada gramo de material que cualquier fibra artificial creada hasta la fecha.",
+        "Cuando llegas a una cumbre tras una subida fuerte, tu cuerpo pasa de generar cientos de vatios de calor a enfriarse en cuestión de tres minutos. En ese escenario estático, una chaqueta de plumón de 240 gramos con 800 Fill Power crea un microclima cálido al instante y cabe en un rincón diminuto de tu mochila cuando reanudas la marcha."
+      ],
+      "bullets": [
+        "Fill Power 700–750: gama media, buena relación precio-calor, algo más pesada.",
+        "Fill Power 800–850: estándar ultraligero ideal para mochilas de menos de 40 litros.",
+        "Fill Power 900+: máximo ahorro de peso, aunque tejidos exteriores muy delicados (7D–10D)."
+      ],
+      "callout": {
+        "label": "Regla de campamento",
+        "text": "Si solo vas a ponerte la chaqueta en paradas breves, refugios y al montar la tienda por la tarde, el plumón te ahorra entre 90 g y 140 g frente a la fibra con el mismo abrigo."
+      }
+    },
+    {
+      "id": "transpiracion-y-frio-humedo-en-marcha",
+      "heading": "El talón de Aquiles del plumón: humedad, sudor y lluvia",
+      "level": 2,
+      "paragraphs": [
+        "El problema aparece en cuanto el agua entra en la ecuación. Cuando los filamentos del plumón se mojan —ya sea por lluvia que cala, niebla espesa o tu propio sudor atrapado bajo un cortavientos—, se apelmazan entre sí, pierden el volumen de aire atrapado y dejan de aislar prácticamente de golpe.",
+        "Aunque existen plumones tratados con repelentes hidrófugos (DWR), estos tratamientos solo retrasan la absorción durante lloviznas breves o condensación ligera. Si prevés caminar con la chaqueta puesta bajo frío húmedo o en travesías de varios días sin posibilidad de secar equipo al sol, la fibra sintética (como PrimaLoft Gold, Coreloft o Climashield Apex) sigue aislando aunque esté empapada y se seca con tu propio calor corporal en menos de una hora."
+      ]
+    },
+    {
+      "id": "durabilidad-y-lavado-a-largo-plazo",
+      "heading": "Compresión repetida y vida útil real de cada relleno",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle poco mencionado al comparar fichas técnicas es cómo envejecen ambos materiales dentro de una mochila apretada. Los filamentos sintéticos sufren fatiga mecánica cada vez que los comprimes con fuerza en una bolsa pequeña; tras tres o cuatro temporadas intensas de trekking, una chaqueta de fibra puede perder entre un 15% y un 25% de su espesor original.",
+        "Por el contrario, el plumón natural recupera su volumen durante más de una década si lo guardas holgado en casa —colgado en una percha, nunca comprimido en su funda— y lo lavas cada cierto tiempo con jabón específico para pluma sin suavizantes."
+      ]
+    },
+    {
+      "id": "como-combinar-ambas-en-sistema-capas",
+      "heading": "Cómo encajar la chaqueta de abrigo en tu sistema de 3 capas",
+      "level": 2,
+      "paragraphs": [
+        "En senderismo dinámico, el error más común es salir caminando a primera hora con la chaqueta de plumón puesta. A los diez minutos empezarás a sudar y humedecerás el relleno desde dentro. La combinación más eficiente consiste en caminar con una camiseta técnica de lana merina o poliéster y un forro polar ligero tipo rejilla (o un cortavientos transpirable de 90 gramos).",
+        "De este modo, la chaqueta térmica queda reservada exclusivamente para los momentos de inactividad. Si vas a enfrentar un clima muy húmedo o lluvias continuas de varios días, cambia el plumón por una fibra sintética de 60 a 80 g/m² y combínala con un chubasquero impermeable transpirable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre plumón o fibra según tu ruta",
+    "paragraphs": [
+      "Elige plumón ultraligero (750–850 FP) si buscas minimizar gramos y volumen en la mochila, haces rutas en climas secos, mediterráneos o de alta montaña estable, y utilizas la chaqueta sobre todo en paradas y al caer la tarde.",
+      "Elige fibra sintética (60–100 g/m²) si sueles moverte en zonas costeras húmedas, bosques con niebla persistente, travesías invernales donde transpiras mucho o si necesitas una prenda todoterreno que puedas lavar en cualquier lavadora sin preocuparte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de relleno de plumón necesito para paradas en tres estaciones?",
+      "answer": "Para primavera, verano y otoño en montaña media o alta, un relleno de entre 60 y 90 gramos de plumón de 800 Fill Power (peso total de chaqueta de 220 a 280 gramos) es suficiente para paradas y tardes entre 0 °C y 10 °C."
+    },
+    {
+      "question": "¿Puedo caminar con una chaqueta de fibra sintética bajo la lluvia?",
+      "answer": "No directamente, porque el tejido exterior solo lleva un tratamiento repelente ligero (DWR) que acaba calando. Sin embargo, si la llevas debajo de un chubasquero y entra algo de humedad o sudor, la fibra seguirá abrigando mucho mejor que el plumón."
+    },
+    {
+      "question": "¿Es mejor una chaqueta de plumón con capucha o sin capucha?",
+      "answer": "La capucha añade unos 30 a 45 gramos al peso total, pero aporta un extra térmico enorme en cumbres ventosas y te permite usar un saco de dormir más ligero o tipo quilt por la noche sin pasar frío en la cabeza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "lana-merina-vs-poliester-tecnico-trekking-peso"
+  ]
+}

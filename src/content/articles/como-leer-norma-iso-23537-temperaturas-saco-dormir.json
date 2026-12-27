@@ -1,0 +1,221 @@
+{
+  "id": 42,
+  "slug": "como-leer-norma-iso-23537-temperaturas-saco-dormir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Norma ISO 23537 en Sacos de Dormir: Confort, Límite y Extrema",
+  "metaDescription": "Aprende a elegir la temperatura real de tu saco según tu metabolismo y no pasar frío fiándote de la cifra extrema del fabricante.",
+  "primaryKeyword": "norma iso 23537 temperatura confort limite saco dormir",
+  "secondaryKeywords": [
+    "norma iso 23537 temperatura confort limite saco dormir",
+    "norma iso 23537 temperatura confort limite saco dormir senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"norma iso 23537 temperatura confort limite saco dormir\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Sea to Summit Spark SpII",
+    "Naturehike CW280"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "450 g – 1.25 kg según rango térmico",
+    "idealCapacityOrRange": "Confort vs Límite (ISO 23537-1)",
+    "recommendedFor": "Vivac, refugios y trekking de 3 estaciones",
+    "weightRuleTip": "Elige por Tª Confort, no por Extrema",
+    "keyAlert": "La norma asume que duermes sobre una esterilla con Valor R ≥ 4.8"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1547,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La norma ISO 23537 mide tres rangos en laboratorio con maniquí térmico sobre una esterilla aislante: Temperatura de Confort (sueño placentero para persona friolera o mujer estándar), Temperatura Límite (sueño sin temblores en posición fetal para hombre estándar) y Temperatura Extrema (solo supervivencia contra hipotermia durante 6 horas). Nunca compres un saco guiándote por la cifra extrema.",
+  "comparisonTable": {
+    "caption": "Significado real de los tres rangos térmicos de la norma ISO 23537-1",
+    "headers": [
+      "Rango ISO 23537",
+      "Perfil de Referencia",
+      "Sensación Nocturna Real",
+      "Uso Recomendado",
+      "Error Común de Compra"
+    ],
+    "rows": [
+      [
+        "Temperatura de Confort",
+        "Mujer estándar (25 años, 60 kg)",
+        "Descanso relajado sin sensación de frío",
+        "Referencia principal para la mayoría",
+        "Ignorarla por ser la cifra más alta"
+      ],
+      [
+        "Temperatura Límite",
+        "Hombre estándar (25 años, 70 kg)",
+        "Postura fetal sin llegar a tiritar",
+        "Solo personas calurosas con buen aislante",
+        "Usarla si eres friolero o duermes mal"
+      ],
+      [
+        "Temperatura Extrema",
+        "Mujer estándar en riesgo térmico",
+        "Frío intenso, sin sueño, riesgo tras 6 h",
+        "Emergencia pura; jamás para planificar",
+        "Creer que un saco 'extremo -10 °C' sirve para nieve"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sea to Summit Spark SpII",
+      "badge": "Estándar ISO Certificado",
+      "bestFor": "Travesías de 3 estaciones con peso mínimo",
+      "weightGrams": "505 g",
+      "capacityOrSpec": "Confort 4 °C / Límite -2 °C (ISO 23537)",
+      "materialOrTech": "Plumón de ganso 850+ cuin RDS · Nylon 7D/10D",
+      "priceRange": "330–390 €/$",
+      "keySpecs": [
+        "Rango térmico certificado bajo ISO 23537-1",
+        "Tratamiento hidrofóbico Ultra-Dry Down",
+        "Cremallera lateral YKK de un tercio",
+        "Volumen comprimido cercano a 2,5 litros"
+      ],
+      "pros": [
+        "Relación calor-peso de referencia con solo medio kilo",
+        "Cifras térmicas fiables verificadas en laboratorio",
+        "Capucha anatómica que sella muy bien el calor"
+      ],
+      "cons": [
+        "Corte estrecho tipo momia poco cómodo para moverse",
+        "Precio elevado frente a marcas chinas"
+      ],
+      "analysis": "El Sea to Summit Spark SpII es un ejemplo transparente de cómo interpretar la norma ISO 23537 en la práctica. Con 505 gramos totales, declara una Temperatura de Confort de 4 °C, Límite de -2 °C y Extrema de -18 °C. Si solo miras el -18 °C del catálogo podrías pensar que sirve para alta montaña invernal, cuando en realidad es un saco ideal para primavera, verano en altitud y principios de otoño. Gracias a su plumón 850+ cuin mantiene el loft sin añadir volumen en la mochila.",
+      "queryES": "Sea to Summit Spark SpII saco dormir",
+      "queryUS": "Sea to Summit Spark SpII sleeping bag"
+    },
+    {
+      "name": "Naturehike CW280",
+      "badge": "Ligero para Verano y Refugio",
+      "bestFor": "Rutas cálidas, Camino de Santiago y albergues",
+      "weightGrams": "570 g",
+      "capacityOrSpec": "Confort 11 °C / Límite 6 °C",
+      "materialOrTech": "Plumón de ganso 800 cuin · Nylon 15D",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "280 g de plumón 800 cuin (90/10)",
+        "Cremallera completa que permite abrirlo como edredón",
+        "Se guarda en bolsa de 12 x 26 cm",
+        "Costura pasante ultraligera"
+      ],
+      "pros": [
+        "Excelente relación peso-precio por debajo de 600 g",
+        "Muy versátil como manta en noches templadas",
+        "Apenas ocupa espacio en mochilas de 35 L"
+      ],
+      "cons": [
+        "No apto para noches por debajo de 8–10 °C reales",
+        "Sin collarín térmico interior en el cuello"
+      ],
+      "analysis": "Conocer la norma ISO 23537 evita errores clásicos al comprar sacos económicos como el Naturehike CW280. Sus 570 gramos y plumón 800 cuin lo convierten en una opción sobresaliente para verano en montaña media o refugios, donde las mínimas rondan los 10–14 °C. Sin embargo, su temperatura de confort real ronda los 11 °C: si lo llevas a un vivac a 2.000 metros en septiembre con mínimas de 2 °C pasarás frío, por mucho que algunas fichas comerciales destaquen cifras optimistas.",
+      "queryES": "Naturehike CW280 saco dormir plumon",
+      "queryUS": "Naturehike CW280 down sleeping bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-realmente-la-norma-iso-23537",
+      "heading": "Qué es la norma ISO 23537 (y qué cambió respecto a la EN 13537)",
+      "level": 2,
+      "paragraphs": [
+        "La norma ISO 23537-1 (que sustituyó y unificó en 2016 a la antigua EN 13537 europea) es el estándar internacional que obliga a testar los sacos de dormir en cámara climática con un maniquí térmico segmentado. De este modo, un 'saco de 0 °C' de una marca alemana debería aislar igual que uno de una marca estadounidense.",
+        "Durante el ensayo, el maniquí lleva una capa base térmica fina (camiseta y mallas largas) más calcetines, y descansa dentro de una cámara sin viento sobre una esterilla de laboratorio muy aislante. Es fundamental entender esto: la prueba no evalúa el frío que sube desde el suelo si tú usas una esterilla fina de verano."
+      ],
+      "bullets": [
+        "Esterilla usada en la prueba ISO: Valor R aproximado de 4,8 a 5,0 (equivalente a una esterilla de 4 estaciones).",
+        "Vestimenta del maniquí: primera capa técnica completa, nunca desnudo ni con chaqueta de plumas.",
+        "Los sacos de expedición por debajo de -25 °C suelen quedar fuera del alcance estándar de esta norma."
+      ],
+      "callout": {
+        "label": "Dato clave de aislante",
+        "text": "Si compras un saco Confort 0 °C pero duermes sobre una esterilla de espuma de Valor R 1.5, perderás calor por la espalda como si estuvieras en un saco de +8 °C."
+      }
+    },
+    {
+      "id": "diferencia-confort-limite-y-extrema",
+      "heading": "Confort, Límite y Extrema: cuál mirar según cómo duermes",
+      "level": 2,
+      "paragraphs": [
+        "Las etiquetas muestran tres números que generan mucha confusión comercial. La Temperatura de Confort indica el frío mínimo al que una mujer estándar puede dormir relajada con los brazos estirados durante ocho horas sin despertarse por frío. Es la cifra más honesta y segura para la mayoría de senderistas, independientemente de su sexo.",
+        "La Temperatura Límite corresponde a un hombre estándar encogido en posición fetal para conservar calor sin llegar a temblar. Por último, la Temperatura Extrema es una cifra de supervivencia médica para evitar hipotermia durante seis horas; en ese punto no dormirás en absoluto y sufrirás tiritonas continuas."
+      ],
+      "bullets": [
+        "Mujeres y personas frioleras: elige siempre un saco cuya Temperatura de Confort sea igual o inferior a la mínima prevista.",
+        "Personas calurosas con buena esterilla: puedes guiarte por un punto intermedio entre Confort y Límite.",
+        "Ignora la Temperatura Extrema: solo sirve como parámetro de laboratorio y es el mayor gancho de marketing en sacos baratos."
+      ]
+    },
+    {
+      "id": "factores-reales-que-alteran-el-rango-en-montana",
+      "heading": "Cinco factores reales que cambian la temperatura de tu saco en ruta",
+      "level": 2,
+      "paragraphs": [
+        "Una cámara climática es un entorno perfecto que rara vez existe en el monte. El cansancio acumulado tras caminar ocho horas, la deshidratación o acostarse con el estómago vacío reducen la producción de calor metabólico entre 3 °C y 5 °C respecto al ensayo teórico.",
+        "Además, la humedad ambiental, las corrientes de aire si duermes bajo un tarp abierto, o entrar al saco con ropa húmeda por el sudor degradan de inmediato el aislamiento. A la inversa, cenar caliente antes de dormir, llevar un gorro fino y cerrar bien el collarín térmico del saco te permiten ganar varios grados reales."
+      ],
+      "bullets": [
+        "Margen de seguridad recomendado: resta al menos 4 °C o 5 °C a la mínima nocturna prevista en tu zona.",
+        "La altura engaña: en verano a 2.200 metros es habitual amanecer a 2 °C aunque en el valle haga 20 °C.",
+        "Un saco sábana de seda o térmico añade entre 1 °C y 3 °C extra por apenas 110–140 gramos."
+      ]
+    },
+    {
+      "id": "relacion-entre-temperatura-y-peso-en-la-mochila",
+      "heading": "Cómo equilibrar temperatura y gramos sin pasarte de peso",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un saco excesivamente cálido 'por si acaso' penaliza tanto en peso como en volumen dentro de la mochila. Pasar de un saco de Confort +5 °C a uno de Confort -5 °C suele añadir entre 350 y 550 gramos de relleno y duplicar el espacio necesario en la base del morral.",
+        "La estrategia más ligera consiste en ajustar el saco al 80 % de tus salidas (habitualmente un Confort entre 0 °C y +5 °C para tres estaciones en España y Andes medios) y complementar las noches puntuales más frías durmiendo con la chaqueta de plumón que ya llevas en la mochila."
+      ],
+      "bullets": [
+        "Saco 3 estaciones en plumón 800+ cuin (Confort 0 °C a 4 °C): entre 500 g y 780 g totales.",
+        "Mismo rango térmico en fibra sintética: entre 1.050 g y 1.400 g totales.",
+        "Si un saco sin certificado ISO promete -10 °C pesando 700 gramos y costando 50 €, desconfía por completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar tu próximo saco de dormir",
+    "paragraphs": [
+      "Busca siempre el sello explícito 'ISO 23537' o 'EN 13537' en la ficha técnica del fabricante. Si una marca solo publica una temperatura única ('hasta -5 °C') sin desglosar Confort, Límite y Extrema, es muy probable que esté usando su cifra extrema o una estimación propia sin ensayo de laboratorio.",
+      "Comprueba también que tu esterilla tenga un Valor R acorde al saco elegido: para un saco Confort 0 °C necesitarás al menos un R 3.0–3.5 si quieres sentir el calor que promete la etiqueta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué pasé frío en mi saco si la temperatura exterior estaba dentro del rango límite?",
+      "answer": "Las tres causas más frecuentes son usar una esterilla con Valor R demasiado bajo (por debajo de 2.5 en suelo frío), acostarse cansado y deshidratado sin cenar algo caliente, o no ajustar el cordón de la capucha y el collarín cervical dejando escapar el aire caliente por los hombros."
+    },
+    {
+      "question": "¿Las bolsas de dormir para mujer tienen la misma norma ISO 23537?",
+      "answer": "Sí, se testan con el mismo protocolo de laboratorio, pero los modelos específicos para mujer suelen tener una longitud algo menor (alrededor de 170–175 cm), más espacio en caderas y un extra de relleno en la zona de los pies y el torso para alcanzar antes la Temperatura de Confort."
+    },
+    {
+      "question": "¿Los quilts o edredones ultraligeros tienen certificado ISO 23537?",
+      "answer": "La gran mayoría de quilts sin espalda no cuentan con certificado ISO 23537 oficial porque la norma exige un saco cerrado con capucha para medir al maniquí. Por eso las marcas especializadas suelen indicar una 'temperatura estimada de confort' asumiendo que el usuario los combina con gorro y esterilla aislante."
+    },
+    {
+      "question": "¿La temperatura del saco empeora con los años?",
+      "answer": "Sí, especialmente en sacos de fibra sintética que pierden volumen tras decenas de compresiones en la mochila, bajando entre 3 °C y 5 °C su capacidad térmica en pocos años. Un saco de plumón bien cuidado y guardado descomprimido en casa mantiene casi intacto su rango ISO durante más de una década."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

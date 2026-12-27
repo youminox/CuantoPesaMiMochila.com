@@ -1,0 +1,196 @@
+{
+  "id": 267,
+  "slug": "manta-termica-emergencia-como-usarla-bien-55g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Manta Térmica de Emergencia (55 g): Lado Plateado vs Dorado",
+  "metaDescription": "Cómo retener calor corporal ante hipotermia, proteger del sol extremo y por qué jamás debe faltar en tu botiquín.",
+  "primaryKeyword": "como usar manta termica emergencia lado dorado plateado",
+  "secondaryKeywords": [
+    "como usar manta termica emergencia lado dorado plateado",
+    "como usar manta termica emergencia lado dorado plateado senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como usar manta termica emergencia lado dorado plateado\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "SOL Emergency Blanket",
+    "Lifesystems Thermal Blanket"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "50 g – 85 g",
+    "idealCapacityOrRange": "Refleja hasta el 80-90 % del calor radiante",
+    "recommendedFor": "Botiquín obligatorio en cualquier salida de montaña",
+    "weightRuleTip": "55 g que pueden salvar una vida en parada imprevista",
+    "keyAlert": "No aísla del suelo frío por sí sola: pon siempre una mochila o esterilla debajo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para combatir el frío y la hipotermia, coloca el lado plateado hacia el cuerpo y el dorado hacia afuera: la cara plateada refleja hasta el 90 % de tu calor corporal radiante mientras el dorado absorbe la radiación solar y facilita ser visto en rescates. Para protegerte de insolación extrema, invierte el orden dejando el plateado hacia el sol.",
+  "comparisonTable": {
+    "caption": "Guía rápida de orientación de la manta térmica de emergencia",
+    "headers": [
+      "Situación en Montaña",
+      "Lado hacia el Cuerpo",
+      "Lado hacia el Exterior",
+      "Efecto Físico Principal",
+      "Complemento Recomendado"
+    ],
+    "rows": [
+      [
+        "Hipotermia / Frío / Viento",
+        "Plateado",
+        "Dorado",
+        "Refleja calor corporal y corta viento",
+        "Aislar del suelo con mochila"
+      ],
+      [
+        "Golpe de calor / Sol extremo",
+        "Dorado",
+        "Plateado",
+        "Rebota radiación solar exterior",
+        "Dejar espacio ventilado (toldo)"
+      ],
+      [
+        "Señalización aérea / Rescate",
+        "Plateado",
+        "Dorado o Plateado",
+        "Máximo contraste en nieve o bosque",
+        "Sujetar esquinas con piedras"
+      ],
+      [
+        "Refugio / Bajo tienda húmeda",
+        "Plateado arriba",
+        "Dorado al suelo",
+        "Barrera impermeable contra humedad",
+        "Usar cinta si hace viento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SOL Emergency Blanket",
+      "badge": "Manta Reutilizable Resistente",
+      "bestFor": "Senderistas que buscan una manta de emergencia que no se desgarre al primer uso",
+      "weightGrams": "82 g",
+      "capacityOrSpec": "142 × 213 cm · Polietileno metalizado al vacío",
+      "materialOrTech": "Polietileno Heatsheets silencioso y resistente al desgarro",
+      "priceRange": "8–12 €/$",
+      "keySpecs": [
+        "No se deshilacha ni se rompe en tiras si recibe un pinchazo",
+        "Material mucho más silencioso que el Mylar clásico",
+        "Color exterior naranja de alta visibilidad para rescates",
+        "Plegable y reutilizable varias veces en ruta"
+      ],
+      "pros": [
+        "Resistencia mecánica muy superior a las mantas baratas de farmacia",
+        "Se puede usar como toldo o lona de emergencia sin rasgarse con el viento",
+        "Apenas 25 gramos más pesada que una desechable de 55 g"
+      ],
+      "cons": [
+        "Algo más voluminosa al volver a doblarla que una de un solo uso",
+        "Cuesta el doble que una manta Mylar básica"
+      ],
+      "analysis": "Las mantas térmicas baratas de Mylar (50–55 g) cumplen su función una vez, pero si una racha de viento las engancha en una roca o rama se rasgan de punta a punta en segundos. La SOL Emergency Blanket sustituye el Mylar quebradizo por polietileno metalizado flexible. Aunque sube a 82 gramos, soporta vientos fuertes, no hace un ruido ensordecedor al moverse y puede reutilizarse tras una práctica o un vivac imprevisto. Además, su cara exterior naranja intenso ofrece un contraste inmediato sobre nieve, roca gris o bosque denso si necesitas ser localizado por un helicóptero de rescate.",
+      "queryES": "SOL Emergency Blanket",
+      "queryUS": "SOL Emergency Blanket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-lado-plateado-vs-dorado",
+      "heading": "Lado plateado vs lado dorado: la lógica física sin confusiones",
+      "level": 2,
+      "paragraphs": [
+        "La confusión entre qué cara va hacia dentro y cuál hacia fuera es el error más común cuando alguien abre una manta térmica bajo presión o con las manos entumecidas por el frío. Para no dudar jamás, recuerda un principio sencillo: la superficie plateada funciona como un espejo térmico.",
+        "Cuando tienes frío o riesgo de hipotermia, necesitas que el espejo mire hacia ti para que tu propio calor infrarrojo rebote de vuelta al cuerpo. Al mismo tiempo, la cara dorada queda hacia el exterior para captar cualquier rayo de sol disponible y destacar visualmente sobre roca o nieve."
+      ],
+      "bullets": [
+        "Frío = Plateado por dentro (retiene calor interno).",
+        "Calor extremo = Plateado por fuera (rebota el sol como un parasol de coche).",
+        "Si tu manta es plateada por ambas caras, ambas reflejan por igual."
+      ]
+    },
+    {
+      "id": "por-que-no-calienta-por-si-sola",
+      "heading": "Por qué una manta térmica no genera calor ni aísla del suelo",
+      "level": 2,
+      "paragraphs": [
+        "Una lámina de apenas 55 gramos no es un saco de dormir ni un radiador: no produce energía térmica, sino que frena dos vías concretas de pérdida de calor: la radiación y la convección (el viento). Sin embargo, tiene un punto débil enorme frente a la conducción térmica.",
+        "Si envuelves a un herido con una manta térmica y lo tumbas directamente sobre tierra húmeda o nieve, el frío del suelo atravesará el plástico fino en cuestión de segundos. En cualquier parada de emergencia es obligatorio interponer aislante debajo de la espalda y la cadera antes de envolver."
+      ],
+      "bullets": [
+        "Vacía la mochila y úsala bajo el torso o las piernas del herido.",
+        "Añade ramas secas, chaquetas dobladas, cuerda o cualquier esterilla disponible.",
+        "Envuelve con cuidado dejando una pequeña abertura para respirar y evitar condensación excesiva."
+      ],
+      "callout": {
+        "label": "Error crítico",
+        "text": "Envolver demasiado apretado sobre ropa mojada sin ventilación acumula sudor y puede empeorar el enfriamiento si no se seca primero."
+      }
+    },
+    {
+      "id": "usos-secundarios-en-emergencia",
+      "heading": "Cuatro usos extra que justifican sus 55 gramos en el botiquín",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de envolver a una persona con escalofríos tras una torcedura de tobillo, una manta térmica bien aprovechada resuelve varios imprevistos en montaña. Su impermeabilidad total la convierte en un recurso polivalente cuando el tiempo cambia de golpe.",
+        "Como toldo improvisado atado a dos bastones de trekking o ramas, crea una sombra fresca instantánea en zonas desérticas o alta montaña sin árboles donde alguien sufra síntomas de golpe de calor. También sirve para proteger un saco de dormir de goteras en refugios deteriorados."
+      ],
+      "bullets": [
+        "Poncho cortavientos de emergencia sobre la mochila y los hombros en crestas expuestas.",
+        "Reflector de calor detrás de un pequeño fuego de emergencia o junto a una vela en vivac.",
+        "Recogedor de agua de lluvia canalizando las cuatro esquinas hacia una botella."
+      ]
+    },
+    {
+      "id": "mylar-desechable-vs-saco-vivac-bivy",
+      "heading": "¿Manta clásica de 55 g o saco de vivac térmico de 110 g?",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones de viento fuerte en aristas o collados, mantener una manta plana cerrada alrededor del cuerpo resulta difícil y agotador porque el aire entra constantemente por las rendijas. En rutas invernales o salidas en solitario, merece la pena valorar dar el salto a un saco de vivac de emergencia (bivy).",
+        "Un bivy de polietileno metalizado pesa unos 105–120 gramos —apenas 55 gramos más que una manta plana— pero viene termosellado en forma de saco. Eliminas las corrientes de aire inferiores y puedes meterte dentro con toda tu ropa puesta en diez segundos."
+      ],
+      "bullets": [
+        "Manta plana (55 g): Ideal para rutas diurnas de verano, trail running y botiquín urbano.",
+        "Bivy de emergencia (110 g): Recomendado para alta montaña, invierno y travesías solitarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo llevar y revisar la manta térmica en tu mochila",
+    "paragraphs": [
+      "Nunca guardes la manta térmica en el fondo de la mochila enterrada bajo el saco o la ropa de repuesto. Si alguien sufre una caída o hipotermia repentina, debes poder acceder a ella en menos de veinte segundos desde un bolsillo exterior o la tapa superior.",
+      "Revisa su envoltorio al inicio de cada temporada: el roce continuo con llaves o mosquetones puede perforar las bolsas finas de plástico y hacer que la lámina pierda parte de su recubrimiento metálico por humedad. Si alguna vez la abres en una salida, sustitúyela por una nueva o pásate a un modelo reutilizable tipo SOL."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo dura el efecto de una manta térmica de emergencia?",
+      "answer": "Mientras permanezca intacta y sin humedad interior excesiva, sigue reflejando calor indefinidamente. Sin embargo, tras unas horas de uso continuo en frío intenso empieza a condensar sudor por dentro, por lo que es una herramienta de estabilización mientras llega ayuda o mejoras el refugio."
+    },
+    {
+      "question": "¿Se puede usar una manta térmica sobre una persona mojada?",
+      "answer": "Sí, es mejor que no llevar nada porque corta el viento, pero si es posible conviene retirar primero la ropa exterior empapada o poner una capa seca debajo. Si la envuelves directamente sobre ropa calada, el agua sigue robando calor por conducción."
+    },
+    {
+      "question": "¿Por qué algunas mantas térmicas son plateadas por los dos lados?",
+      "answer": "Las mantas de doble cara plateada o plateada/naranja reflejan exactamente igual por ambos lados. El color dorado exterior de los modelos bicolor clásicos cumple una función de absorción solar leve y visibilidad frente a rescatadores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "lana-merina-vs-poliester-tecnico-trekking-peso"
+  ]
+}

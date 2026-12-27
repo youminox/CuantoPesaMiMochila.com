@@ -1,0 +1,223 @@
+{
+  "id": 62,
+  "slug": "lista-peso-mochila-camino-santiago-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Lista y Peso de Mochila para el Camino de Santiago en Invierno",
+  "metaDescription": "Cómo equiparte para lluvia y frío en el Camino de Santiago entre noviembre y marzo manteniendo la mochila por debajo de 7.5 kg.",
+  "primaryKeyword": "que llevar camino de santiago invierno peso",
+  "secondaryKeywords": [
+    "equipaje camino de santiago invierno",
+    "cuanto pesa mochila camino santiago invierno",
+    "saco de dormir camino de santiago invierno",
+    "ropa lluvia camino santiago"
+  ],
+  "searchIntentSummary": "El usuario planea hacer el Camino de Santiago entre noviembre y marzo y busca un desglose realista gramo a gramo de ropa, saco de dormir y protección contra lluvia para no pasar frío ni superar los 7.5 kg totales.",
+  "amazonBrandsModels": [
+    "Deuter Futura 32",
+    "Naturehike Saco Plumas Ultraligero"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "6.3 kg – 7.5 kg cargada con agua",
+    "idealCapacityOrRange": "32 L – 40 L · Saco confort 5°C a 10°C",
+    "recommendedFor": "Peregrinos entre noviembre y marzo",
+    "weightRuleTip": "Viste por capas finas: pesan menos y secan más rápido en albergues",
+    "keyAlert": "No lleves chaquetas gruesas de algodón ni vaqueros: empapados duplican su peso y tardan días en secar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1338,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mochila optimizada para el Camino de Santiago en invierno debe pesar entre 6.3 y 7.5 kg en total (incluyendo 1 litro de agua), lo que supone apenas 1 a 1.5 kg más que en verano. La clave está en usar un sistema de tres capas técnicas de secado rápido, saco de pluma ligero para albergues fríos y doble protección impermeable.",
+  "comparisonTable": {
+    "caption": "Desglose orientativo gramo a gramo de la mochila para el Camino de Santiago en invierno",
+    "headers": [
+      "Categoría",
+      "Elementos Clave",
+      "Peso Estimado",
+      "% del Total",
+      "Consejo Clave"
+    ],
+    "rows": [
+      [
+        "Mochila y Protección",
+        "Mochila 35L + bolsa estanca interior + funda lluvia",
+        "1,450 g",
+        "21%",
+        "La bolsa interior protege mejor que la funda"
+      ],
+      [
+        "Descanso",
+        "Saco de pluma ligero (confort 5–8 °C) + funda almohada",
+        "720 g",
+        "10%",
+        "Algunos albergues de invierno no tienen calefacción alta"
+      ],
+      [
+        "Ropa en Mochila",
+        "Mudas térmicas, plumífero ligero, gorro, guantes, 2 calcetines",
+        "1,650 g",
+        "24%",
+        "Lana merino o sintético; cero algodón"
+      ],
+      [
+        "Lluvia",
+        "Chaqueta impermeable 2.5/3 capas + pantalón lluvia + polainas",
+        "680 g",
+        "10%",
+        "Indispensable frente a viento y lluvia lateral"
+      ],
+      [
+        "Aseo, Botiquín y Electrónica",
+        "Toalla microfibra, gel sólido, tiritas, frontal, cargador",
+        "850 g",
+        "12%",
+        "El frontal es obligatorio al amanecer tardío"
+      ],
+      [
+        "Agua y Comida",
+        "1 L de agua + frutos secos/barritas de emergencia",
+        "1,500 g",
+        "22%",
+        "En invierno hay menos bares abiertos; lleva reserva"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Deuter Futura 32",
+      "badge": "Mochila Recomendada Invierno",
+      "bestFor": "Peregrinos de invierno que buscan funda de lluvia integrada y 32 L robustos",
+      "weightGrams": "1.44 kg",
+      "capacityOrSpec": "32 litros",
+      "materialOrTech": "Poliamida 210D / PES 600D · Red Aircomfort",
+      "priceRange": "135–165 € / $",
+      "keySpecs": [
+        "Cubremochilas impermeable incluido en la base",
+        "Compartimento inferior separado para saco o ropa húmeda",
+        "Bastidor de acero elástico muy estable",
+        "Enganches para bastones de trekking"
+      ],
+      "pros": [
+        "Capacidad exacta para no cargar volumen de más en invierno",
+        "Acceso inferior útil para separar prendas mojadas",
+        "Excelente soporte lumbar en etapas largas"
+      ],
+      "cons": [
+        "Pesa algo más que mochilas ultraligeras sin funda"
+      ],
+      "analysis": "En invierno el volumen del equipaje crece ligeramente por el saco de dormir algo más cálido y la chaqueta de plumas, por lo que una mochila de 32 a 38 litros como la Deuter Futura 32 encaja a la perfección. Incluye funda de lluvia integrada para chubascos continuos y un compartimento inferior separado ideal para aislar el saco del resto de prendas húmedas. Sus 1.44 kg en báscula te permiten mantener el peso total por debajo de los 7.5 kg sin sacrificar comodidad lumbar.",
+      "queryES": "deuter futura 32 mochila",
+      "queryUS": "deuter futura 32 backpack"
+    },
+    {
+      "name": "Naturehike Saco Plumas Ultraligero",
+      "badge": "Descanso Compacto",
+      "bestFor": "Albergues fríos entre noviembre y marzo sin cargar 1.5 kg de fibra",
+      "weightGrams": "570 g – 680 g",
+      "capacityOrSpec": "Pluma 800 FP · Confort ~5 °C",
+      "materialOrTech": "Nylon 20D ripstop con plumón hidrofóbico",
+      "priceRange": "95–135 € / $",
+      "keySpecs": [
+        "Se comprime al tamaño de una botella de 1.5 L",
+        "Relación calor-peso muy superior a sacos sintéticos baratos",
+        "Cremallera completa convertible en edredón",
+        "Bolsa de compresión incluida"
+      ],
+      "pros": [
+        "Ahorra entre 600 y 900 gramos frente a un saco sintético de invierno",
+        "Ocupa muy poco espacio dentro de mochilas de 32–35 L",
+        "Abriga de sobra en albergues con calefacción tenue"
+      ],
+      "cons": [
+        "Requiere bolsa estanca para no mojarse si llueve fuerte"
+      ],
+      "analysis": "Uno de los errores que más dispara el peso en el Camino de invierno es llevar un saco de fibra grueso de 1.5 kg por miedo al frío. Un saco de plumón compacto de unos 600 gramos con temperatura de confort en torno a 5 °C ofrece abrigo de sobra dentro de albergues (donde rara vez baja de 12–15 °C) y libera casi un kilo completo en tu espalda.",
+      "queryES": "naturehike saco de dormir plumas ultraligero",
+      "queryUS": "naturehike ultralight down sleeping bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-peso-camino-invierno",
+      "heading": "Por qué tu mochila de invierno no debe pesar el doble que en verano",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que hacer el Camino de Santiago entre noviembre y marzo obliga a cargar 10 o 12 kilos. En realidad, la gran mayoría de los elementos de invierno los llevas puestos encima mientras caminas (botas, pantalones de trekking, camiseta térmica, forro polar y cortavientos), por lo que no cuentan como peso dentro de la mochila.",
+        "Lo único que realmente añade gramos al interior de tu bolsa respecto al verano es un saco de dormir algo más cálido (+300 g), un plumífero ligero para las tardes (+300 g), guantes, gorro y un pantalón impermeable (+250 g). Todo ello suma poco más de un kilogramo."
+      ],
+      "callout": {
+        "label": "Alerta de albergues",
+        "text": "Muchos albergues municipales y bares rurales cierran entre noviembre y febrero. Lleva siempre frontal (amanece pasadas las 8:00) y algo de comida energética para tramos largos."
+      }
+    },
+    {
+      "id": "sistema-tres-capas-secado-rapido",
+      "heading": "El sistema de tres capas que ahorra kilos y seca en una noche",
+      "level": 2,
+      "paragraphs": [
+        "En invierno la humedad es tu mayor enemiga, tanto por la lluvia exterior como por el sudor en las subidas. Olvida el algodón y las sudaderas gruesas: si se mojan, pesan el doble y no secan en un albergue hasta el día siguiente.",
+        "Apuesta por dos camisetas térmicas de lana merino o poliéster (una puesta y otra seca), un forro polar fino o chaqueta de fibra ligera como segunda capa, y una membrana impermeable transpirable por fuera. Para las paradas y las tardes en el pueblo, añade un plumífero ligero compresible de unos 280 gramos."
+      ],
+      "bullets": [
+        "Capa 1 (pegada al cuerpo): camiseta térmica manga larga (160–200 g).",
+        "Capa 2 (aislamiento en marcha): forro polar fino o micropolar (250–300 g).",
+        "Capa 3 (escudo exterior): chaqueta impermeable con costuras termoselladas (300–380 g).",
+        "Capa extra en parada: chaleco o chaqueta de plumas compresible (250–320 g)."
+      ]
+    },
+    {
+      "id": "proteccion-lluvia-pies-y-mochila",
+      "heading": "Cómo proteger mochila y pies en temporales de lluvia y barro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llueve de lado con viento en zonas expuestas como O Cebreiro o los páramos de Castilla, la funda exterior de la mochila no basta: el agua se cuela entre tu espalda y los tirantes. Forra siempre el interior de la mochila con una bolsa estanca grande o una bolsa de basura gruesa donde metas el saco y la ropa seca.",
+        "Para tus piernas y pies, combina pantalón impermeable sobre las mallas o pantalones de trekking con calcetines de lana merino de grosor medio. Evita llevar calzado de repuesto pesado: unas chanclas ligeras de goma EVA de 180 gramos sirven para la ducha y descansar los pies en el albergue."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-equipaje-invierno",
+      "heading": "Cuatro objetos que sobran en tu mochila invernal",
+      "level": 2,
+      "paragraphs": [
+        "El miedo al frío lleva a meter cosas por si acaso que raramente se utilizan. Un segundo par de pantalones vaqueros suma 700 gramos inútiles; tres mudas completas de reserva duplican el volumen cuando puedes lavar a mano y secar junto al radiador o estufa del albergue.",
+        "Tampoco necesitas toallas de baño convencionales (una de microfibra mediana pesa 120 g) ni botes grandes de gel y champú: una pastilla de jabón sólida de 80 gramos sirve para cuerpo, pelo y lavado de ropa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de verificación final antes de cerrar la mochila",
+    "paragraphs": [
+      "Dos días antes de empezar, coloca todo el equipo sobre la cama —separando lo que llevarás puesto al salir de lo que irá dentro de la mochila— y pésalo con una báscula digital de equipaje. Si sin agua marcas 6.0 kg o menos, vas en el rango perfecto para disfrutar de las etapas invernales.",
+      "Confirma siempre por teléfono qué albergues están abiertos en la época elegida, especialmente en el Camino Francés fuera de las localidades principales o en el Camino del Norte, para ajustar cuánta comida de emergencia necesitas cargar cada mañana."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta llevar saco de dormir de 0 °C para el Camino en invierno?",
+      "answer": "No si duermes en albergues, hostales o pensiones. En la gran mayoría de alojamientos abiertos en invierno la temperatura interior se mantiene entre 14 °C y 20 °C, aunque algunos albergues públicos pueden ser algo más frescos. Un saco ligero con confort entre 5 °C y 10 °C es suficiente."
+    },
+    {
+      "question": "¿Es mejor llevar chaqueta impermeable + pantalón de lluvia o poncho?",
+      "answer": "En invierno suele haber viento fuerte en pasos de montaña y mesetas. Un poncho amplio tiende a embolsarse con el aire y deja expuestos los tobillos; la combinación de chaqueta impermeable ajustada y pantalón de lluvia ofrece mucha mejor protección térmica y comodidad."
+    },
+    {
+      "question": "¿Cuánto pesan unas botas impermeables frente a zapatillas de trail?",
+      "answer": "Unas botas de caña media con membrana impermeable pesan entre 1,000 y 1,250 g el par, frente a 600–700 g de unas zapatillas de trail. Aunque el peso en los pies cansa más que en la espalda, en invierno con charcos, barro y frío intenso la bota media o zapatilla impermeable con polainas evita que tus pies se enfríen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

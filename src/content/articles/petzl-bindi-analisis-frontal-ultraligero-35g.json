@@ -1,0 +1,244 @@
+{
+  "id": 124,
+  "slug": "petzl-bindi-analisis-frontal-ultraligero-35g",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "Petzl Bindi (35 g · 200 lm): Análisis Ultraligero Minimalista",
+  "metaDescription": "Cabe en la palma y pesa solo 35 gramos: analizamos si el Petzl Bindi basta para albergues, Camino de Santiago y rutas rápidas frente a Nitecore NU25.",
+  "primaryKeyword": "petzl bindi analisis",
+  "secondaryKeywords": [
+    "petzl bindi analisis",
+    "petzl bindi analisis amazon",
+    "Petzl Bindi peso",
+    "comparativa bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para petzl bindi analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Petzl Bindi",
+    "Nitecore NU25 UL",
+    "Petzl Tikkina"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "35 g reales",
+    "idealCapacityOrRange": "200 lúmenes · Batería 680 mAh",
+    "recommendedFor": "Albergues, Camino de Santiago y emergencia en rutas",
+    "weightRuleTip": "35 g lo convierten en luz de reserva o campamento sin lastre",
+    "keyAlert": "Sus 200 lúmenes y batería de 680 mAh quedan justos para travesías nocturnas técnicas largas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1637,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Petzl Bindi pesa solo 35 gramos, ofrece 200 lúmenes de potencia máxima y se recarga por cable USB en su batería integrada de 680 mAh. Es ideal para moverse por albergues, cocinar en campamento o afrontar imprevistos al anochecer en el Camino de Santiago, aunque queda corto frente al Nitecore NU25 UL para marchas nocturnas largas en montaña técnica.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, potencia y autonomía frente a rivales ultraligeros en Amazon",
+    "headers": [
+      "Modelo / Parámetro",
+      "Peso Real",
+      "Capacidad / Rango",
+      "Material / Tecnología",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Petzl Bindi",
+        "35 g",
+        "200 lm · 680 mAh",
+        "Cinta cordino fina · IPX4 · Micro-USB",
+        "Albergues, campamento y luz de emergencia"
+      ],
+      [
+        "Nitecore NU25 UL",
+        "45 g",
+        "400 lm · 650 mAh",
+        "Doble haz Spot+Flood · USB-C · IP66",
+        "Senderismo nocturno y ultraligero exigente"
+      ],
+      [
+        "Petzl Tikkina",
+        "92 g",
+        "300 lm · 3xAAA o Core",
+        "Cinta ancha clásica · IPX4 · Hybrid",
+        "Uso general económico y campamento familiar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Petzl Bindi",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Senderistas de día, peregrinos de albergue y mochileros que priorizan 35 g reales",
+      "weightGrams": "35 g",
+      "capacityOrSpec": "200 lúmenes · hasta 50 h en modo bajo (6 lm)",
+      "materialOrTech": "Batería integrada 680 mAh · Cinta cordino regulable · IPX4",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Peso pluma de 35 gramos verificados con cinta incluida",
+        "Tres modos blancos (6, 100 y 200 lm) más luz roja fija/estroboscópica",
+        "Bloqueo físico mediante giro del cuerpo o pulsación larga",
+        "Resistencia al agua IPX4 frente a lluvia moderada y salpicaduras"
+      ],
+      "pros": [
+        "Prácticamente invisible en el bolsillo o colgado del cuello",
+        "Luz roja muy útil para no despertar a compañeros en albergues o refugios",
+        "Cinta tipo cordino que seca al instante y no absorbe sudor"
+      ],
+      "cons": [
+        "Puerto de carga Micro-USB antiguo en la mayoría de lotes frente a USB-C",
+        "Autonomía limitada a 2 horas reales en modo máximo de 200 lúmenes"
+      ],
+      "analysis": "El Petzl Bindi nació pensado para correr por ciudad y viajar ligero, y por eso se ha convertido en un habitual de los listados de equipamiento minimalista. Con 35 gramos reales en báscula y un tamaño similar al de una caja de cerillas, cabe en cualquier rincón de la mochila sin excusas para dejarlo en casa. En ruta, su haz amplio de 100 lúmenes (3 horas de autonomía) ilumina con naturalidad un sendero sencillo o una pista forestal al atardecer, y los 6 lúmenes o la luz roja son perfectos para buscar cosas dentro de la tienda o moverse en un albergue a las cinco de la mañana. Sin embargo, conviene ser honesto con sus límites: no es un frontal para orientarse de noche en alta montaña ni para encadenar cuatro horas de descenso técnico. El puerto Micro-USB obliga a llevar un pequeño adaptador si tu powerbank y móvil ya usan USB-C.",
+      "queryES": "Petzl Bindi frontal 35g",
+      "queryUS": "Petzl Bindi ultralight headlamp"
+    },
+    {
+      "name": "Nitecore NU25 UL",
+      "badge": "Ganador Calidad-Peso en Montaña",
+      "bestFor": "Trekkings donde realmente vas a caminar de noche y buscas USB-C",
+      "weightGrams": "45 g",
+      "capacityOrSpec": "400 lúmenes · doble haz concentrado y amplio",
+      "materialOrTech": "Batería 650 mAh · USB-C · IP66",
+      "priceRange": "38–48 €/$",
+      "keySpecs": [
+        "Peso de 45 g con cinta ultraligera reflectante",
+        "Puerto USB-C moderno compatible con el cable del teléfono",
+        "Doble LED (haz largo alcance + luz de inundación cercana)",
+        "Protección IP66 superior frente a lluvia intensa y polvo"
+      ],
+      "pros": [
+        "El doble de potencia (400 lm) por solo 10 g más que el Bindi",
+        "Carga directa por USB-C sin adaptadores",
+        "Mejor alcance de haz para localizar hitos y marcas de sendero"
+      ],
+      "cons": [
+        "Algo más voluminoso sobre la frente que el diminuto Bindi",
+        "Botones pequeños que cuesta pulsar con guantes gruesos"
+      ],
+      "analysis": "Por solo 10 gramos más en la báscula y un precio habitualmente similar o inferior, el Nitecore NU25 UL es el rival más duro del Petzl Bindi. Duplica la potencia máxima hasta los 400 lúmenes, incorpora carga directa por USB-C y ofrece resistencia IP66 frente a aguaceros fuertes. Si buscas un frontal para emergencias y albergues, el Bindi resulta más compacto y refinado; pero si prevés caminar de noche con frecuencia o cruzar terrenos técnicos antes del amanecer, el NU25 UL ofrece mucha más luz por gramo.",
+      "queryES": "Nitecore NU25 UL frontal",
+      "queryUS": "Nitecore NU25 UL headlamp"
+    },
+    {
+      "name": "Petzl Tikkina",
+      "badge": "Clásico Económico",
+      "bestFor": "Senderistas ocasionales que prefieren pilas AAA intercambiables",
+      "weightGrams": "92 g",
+      "capacityOrSpec": "300 lúmenes · 3 pilas AAA o batería Core",
+      "materialOrTech": "Concepto Hybrid · Cinta lavable · IPX4",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Funciona con 3 pilas AAA incluidas o con batería recargable Core",
+        "Potencia de 300 lúmenes con un único botón sencillo",
+        "Cinta elástica ancha muy cómoda durante horas",
+        "Precio muy accesible por debajo de 25 euros"
+      ],
+      "pros": [
+        "Muy fácil de usar sin menús complicados",
+        "Posibilidad de llevar pilas de repuesto en travesías sin enchufes",
+        "Cinta ancha y suave que no se clava en la frente"
+      ],
+      "cons": [
+        "Pesa casi el triple que el Petzl Bindi (92 g frente a 35 g)",
+        "Carece de luz roja para no molestar en refugios"
+      ],
+      "analysis": "El Petzl Tikkina juega en otra liga de peso y precio, pero aparece a menudo como alternativa para quien duda si invertir más en el Bindi. Cuesta la mitad, alcanza los 300 lúmenes y permite usar pilas AAA estándar en travesías largas sin acceso a corriente. A cambio, pesa 92 gramos, ocupa bastante más espacio y prescinde de luz roja. Si cuentas cada gramo de tu mochila de fin de semana, el Bindi gana por ligereza y compacidad; si buscas un frontal barato para camping ocasional, el Tikkina cumple sobradamente.",
+      "queryES": "Petzl Tikkina frontal",
+      "queryUS": "Petzl Tikkina headlamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-peso-real-bindi",
+      "heading": "Construcción minimalista y peso real de 35 gramos del Petzl Bindi",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que el Petzl Bindi baja hasta los 35 gramos no está solo en el cuerpo de plástico compacto, sino en la sustitución de la cinta elástica ancha tradicional por un cordino fino regulable con un tensor trasero.",
+        "Ese detalle reduce a la mitad el volumen plegado y permite llevarlo cómodamente colgado del cuello sin que estorbe, o incluso girarlo hacia abajo para iluminar la mesa del refugio. La bisagra inclinable mantiene el ángulo elegido al caminar, aunque con un ajuste más ligero que el de frontales de mayor tamaño."
+      ],
+      "bullets": [
+        "Cuerpo basculante de 360 grados que permite proteger la lente girándola hacia la base.",
+        "Cordino fino que no empapa de sudor en subidas cálidas.",
+        "Batería interna de 680 mAh sellada que evita el peso de tapas y resortes de pilas."
+      ],
+      "callout": {
+        "label": "Detalle de cableado",
+        "text": "Recuerda que la mayoría de unidades del Bindi usan Micro-USB. Un pequeño adaptador de USB-C a Micro-USB pesa apenas 3 gramos y evita llevar dos cables distintos."
+      }
+    },
+    {
+      "id": "comportamiento-en-ruta-y-autonomia",
+      "heading": "Comportamiento en ruta: luz roja, albergues y sendero nocturno",
+      "level": 2,
+      "paragraphs": [
+        "En escenarios cotidianos de trekking —salir del albergue antes del alba en el Camino de Santiago, montar la tienda tras una jornada larga o leer dentro del saco— el Petzl Bindi rinde de maravilla. Su modo de 6 lúmenes dura hasta 50 horas y la luz roja evita deslumbrar al resto de la habitación.",
+        "En marcha real al aire libre, los 100 lúmenes ofrecen un haz uniforme y muy ancho a corta distancia (3 horas de autonomía), suficiente para ver raíces y piedras a 15–20 metros en caminos conocidos. Si subes a los 200 lúmenes máximos, la batería cae a unas 2 horas y empieza a perder intensidad progresivamente."
+      ],
+      "bullets": [
+        "Modo 6 lm (50 h): lectura, tienda de campaña y moverse por refugios.",
+        "Modo 100 lm (3 h): caminar por pistas forestales y senderos bien marcados.",
+        "Modo 200 lm (2 h): cruces puntuales o búsqueda de marcas en bifurcaciones."
+      ]
+    },
+    {
+      "id": "pros-y-contras-petzl-bindi",
+      "heading": "Pros y contras reales frente a la competencia ultraligera",
+      "level": 2,
+      "paragraphs": [
+        "El principal punto fuerte del Bindi es que elimina la tentación de dejar el frontal en casa en salidas de un día. Pesa menos que una barrita energética y ocupa el espacio de una nuez grande, convirtiéndose en un seguro de vida si una ruta se alarga más de lo previsto.",
+        "Sus puntos débiles son claros: la batería no es reemplazable en ruta, el puerto Micro-USB ha quedado desfasado frente al USB-C del Nitecore NU25 UL y sus 200 lúmenes no tienen regulación constante (la potencia baja conforme se descarga la batería)."
+      ],
+      "bullets": [
+        "A favor: 35 g reales, luz roja integrada, bloqueo mecánico muy fiable.",
+        "En contra: conector Micro-USB, autonomía justa para noches enteras de invierno."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-el-petzl-bindi",
+      "heading": "Para quién sí conviene el Petzl Bindi y cuándo elegir otro frontal",
+      "level": 2,
+      "paragraphs": [
+        "El Petzl Bindi es una compra acertada si haces rutas de un día y quieres una luz de emergencia ultraligera siempre en el botiquín, o si realizas el Camino de Santiago y necesitas iluminación discreta para amaneceres y literas.",
+        "Por el contrario, si practicas trail running nocturno, alpinismo o travesías donde caminarás varias horas en oscuridad total bajo lluvia intensa, te conviene dar el salto al Nitecore NU25 UL (45 g, 400 lm, USB-C) o a un frontal de mayor capacidad como el Petzl Swift RL."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu frontal ultraligero según las horas de oscuridad",
+    "paragraphs": [
+      "Antes de decidirte por un frontal de 35 gramos, evalúa cuántas horas reales vas a caminar de noche. Si tu uso es en campamento, refugio y emergencias puntuales de menos de una hora al amanecer, el Petzl Bindi cumple con un peso imbatible y una ergonomía muy limpia.",
+      "Si planeas marchas nocturnas habituales o llevas todos tus dispositivos con cable USB-C, valora si esos 10 gramos extra del Nitecore NU25 UL te compensan por duplicar los lúmenes y simplificar los cables de tu powerbank."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Petzl Bindi se carga con USB-C o Micro-USB?",
+      "answer": "El Petzl Bindi utiliza puerto de carga Micro-USB integrado en el lateral del cuerpo. Si tu teléfono y batería externa usan USB-C, puedes llevar un adaptador diminuto de USB-C a Micro-USB de apenas 3 gramos para usar un solo cable."
+    },
+    {
+      "question": "¿Basta el Petzl Bindi para hacer el Camino de Santiago?",
+      "answer": "Sí, es uno de los mejores frontales para el Camino de Santiago. Sus 35 gramos no se notan en la mochila, la luz roja es perfecta para recoger la mochila en el albergue sin despertar a nadie y sus 100–200 lúmenes iluminan de sobra caminos y pistas antes del amanecer."
+    },
+    {
+      "question": "¿Se puede usar el Petzl Bindi mientras llueve?",
+      "answer": "Cuenta con certificación IPX4, lo que significa que resiste lluvia ligera, salpicaduras y sudor sin problemas. No es sumergible y conviene evitar exponerlo a tormentas torrenciales prolongadas sin capucha."
+    },
+    {
+      "question": "¿Cómo se evita que se encienda solo dentro de la mochila?",
+      "answer": "El Bindi incluye doble sistema de seguridad: puedes girar físicamente el cuerpo del frontal hacia abajo para tapar el botón y la lente, o mantener pulsado el botón unos segundos para activar el bloqueo electrónico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

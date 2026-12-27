@@ -1,0 +1,210 @@
+{
+  "id": 234,
+  "slug": "cocinar-con-hornillo-dentro-vestibulo-tienda-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Riesgos Reales de Cocinar en el Vestíbulo de la Tienda",
+  "metaDescription": "Monóxido de carbono e inflamabilidad del nylon: normas estrictas de ventilación si te sorprende un temporal prolongado.",
+  "primaryKeyword": "peligro cocinar dentro tienda campana monoxido",
+  "secondaryKeywords": [
+    "peligro cocinar dentro tienda campana monoxido",
+    "peligro cocinar dentro tienda campana monoxido senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"peligro cocinar dentro tienda campana monoxido\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "45 g – 90 g (hornillos estables)",
+    "idealCapacityOrRange": "Ventilación cruzada obligatoria (> 30 cm)",
+    "recommendedFor": "Protocolo de emergencia en temporales",
+    "weightRuleTip": "Nunca cocines dentro si puedes evitarlo",
+    "keyAlert": "Una olla de base ancha sobre hornillo de gas dispara la emisión de monóxido de carbono (CO) inodoro en espacios cerrados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cocinar en el vestíbulo de una tienda conlleva dos peligros graves: intoxicación mortal por monóxido de carbono (CO) al quemar gas sin ventilación suficiente y riesgo de incendio instantáneo de los tejidos sintéticos (nylon o poliéster). Solo debe hacerse en emergencias con las puertas abiertas, máxima ventilación cruzada y nunca dentro del habitáculo interior.",
+  "comparisonTable": {
+    "caption": "Nivel de riesgo según tipo de hornillo y ventilación en vestíbulo",
+    "headers": [
+      "Tipo de hornillo / situación",
+      "Riesgo de CO (Monóxido)",
+      "Riesgo de incendio / vuelco",
+      "Recomendación técnica"
+    ],
+    "rows": [
+      [
+        "Hornillo de rosca compacto (tipo BRS-3000T)",
+        "Medio-alto si se cierra el vestíbulo",
+        "Muy alto (centro gravedad alto)",
+        "Evitar en vestíbulos pequeños; muy inestable"
+      ],
+      [
+        "Hornillo con tubo remoto y patas bajas",
+        "Medio con ventilación cruzada",
+        "Bajo-medio (base ancha)",
+        "El más seguro si hay temporal inevitable"
+      ],
+      [
+        "Sistema integrado con intercambiador de calor",
+        "Muy alto (enfriamiento de llama)",
+        "Medio",
+        "Prohibido en espacios poco ventilados"
+      ],
+      [
+        "Alcohol o pastillas de combustible sólido",
+        "Medio (llama poco visible)",
+        "Extremo (derrame líquido ardiendo)",
+        "Nunca usar dentro o junto a la tienda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR PocketRocket 2",
+      "badge": "Control de Llama Preciso",
+      "bestFor": "Hervir agua rápido al aire libre con ajuste fino de potencia",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "Gas isobutano-propano · 8,200 BTU",
+      "materialOrTech": "Acero inoxidable y aluminio ultraligero",
+      "priceRange": "48–58 €/$",
+      "keySpecs": [
+        "73 gramos en vacío",
+        "Soportes de olla serrados estables",
+        "Deflector WindClip contra rachas laterales",
+        "Estuche rígido incluido (32 g)"
+      ],
+      "pros": [
+        "Llama muy limpia y regulable sin llamaradas iniciales",
+        "Más estable que los microhornillos de 25 g",
+        "Ollas pequeñas de 750–900 ml asientan bien"
+      ],
+      "cons": [
+        "Sigue siendo alto al montarse sobre el cartucho",
+        "No tiene patas bajas independientes"
+      ],
+      "analysis": "Si buscas un hornillo ultraligero fiable para cocinar en ruta sin sobresaltos, el MSR PocketRocket 2 (73 g) ofrece una combustión mucho más limpia y predecible que los modelos genéricos de 25 gramos. Su regulador permite bajar la llama al mínimo sin que se apague ni escupa gas líquido, reduciendo el riesgo de llamaradas si alguna vez te ves obligado a hervir agua bajo la protección parcial de un vestíbulo abierto. Aun así, al roscarse encima del cartucho de gas, requiere siempre buscar terreno plano o enterrar ligeramente la bombona en nieve.",
+      "queryES": "msr pocketrocket 2 hornillo",
+      "queryUS": "msr pocketrocket 2 stove"
+    },
+    {
+      "name": "Fire-Maple Blade 2 Titanium",
+      "badge": "Estabilidad con Tubo Remoto",
+      "bestFor": "Cocinar en suelo irregular, nieve o vestíbulos amplios en temporal",
+      "weightGrams": "135 g",
+      "capacityOrSpec": "Tubo remoto con precalentador · Titanio",
+      "materialOrTech": "Titanio y acero inoxidable · 2,800 W",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "135 g con tres patas anchas plegables",
+        "Centro de gravedad muy bajo (menos vuelcos)",
+        "Tubo precalentador para invertir el cartucho en frío",
+        "Permite alejar la bombona de la llama"
+      ],
+      "pros": [
+        "Estabilidad incomparable frente a hornillos de rosca superior",
+        "Funciona en modo invertido bajo cero sin perder potencia",
+        "Reduce drásticamente el riesgo de volcar agua hirviendo"
+      ],
+      "cons": [
+        "Pesa el doble que un hornillo minimalista de rosca",
+        "Ocupa algo más en la olla"
+      ],
+      "analysis": "Cuando el viento o la nieve obligan a cocinar en espacios protegidos, el diseño de tubo remoto del Fire-Maple Blade 2 (135 g) aporta un margen de seguridad enorme. Al bajar la olla a pocos centímetros del suelo sobre tres patas anchas de titanio, el peligro de que un movimiento torpe dentro del vestíbulo vuelque un litro de agua hirviendo sobre tu saco de dormir desaparece casi por completo. Además, el cartucho queda alejado de la fuente de calor y puede invertirse en temperaturas negativas.",
+      "queryES": "fire maple blade 2 titanio hornillo",
+      "queryUS": "fire maple blade 2 titanium remote stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "monoxido-carbono-enemigo-invisible",
+      "heading": "El monóxido de carbono: por qué es el peligro número uno",
+      "level": 2,
+      "paragraphs": [
+        "El monóxido de carbono (CO) es un gas incoloro, inodoro y mortal que se produce cuando un combustible arde con oxígeno insuficiente o cuando la llama se enfría bruscamente al chocar contra el fondo frío de una olla metálica. En espacios cerrados sin corriente de aire, la concentración de CO puede alcanzar niveles letales en pocos minutos, provocando mareos, confusión y pérdida de conocimiento sin que notes olor alguno.",
+        "Estudios realizados en montaña demuestran que las ollas con intercambiador de calor (esas aletas metálicas en la base para hervir más rápido) disparan la producción de monóxido de carbono hasta 10 veces más que una olla convencional de base lisa, porque enfrían la llama antes de que complete la combustión."
+      ],
+      "bullets": [
+        "El CO se acumula incluso si ves la llama azul y aparentemente limpia.",
+        "Derretir nieve en una olla multiplica el tiempo de quemado y el riesgo de acumulación.",
+        "Los tejidos siliconados (silnylon) y de Dyneema son completamente impermeables al aire: no transpiran."
+      ]
+    },
+    {
+      "id": "inflamabilidad-silnylon-poliester",
+      "heading": "Inflamabilidad del nylon y riesgo de vuelco en espacios reducidos",
+      "level": 2,
+      "paragraphs": [
+        "Las tiendas de campaña ultraligeras están confeccionadas con tejidos finos de nylon 15D–20D o poliéster que se funden y prenden en cuestión de segundos al contacto con una llama o un golpe de calor radiante. A diferencia de las viejas lonas de algodón, el nylon fundido gotea como plástico ardiendo y puede sellar la cremallera de salida en segundos.",
+        "Además, un vestíbulo estándar apenas ofrece 50 a 75 centímetros de altura inclinada. Un simple roce con el codo al girar dentro del saco de dormir puede volcar un hornillo alto montado sobre el cartucho de gas, derramando agua a 100 °C sobre tu cuerpo o lanzando una llamarada directa contra el techo del doble techo."
+      ],
+      "callout": {
+        "label": "Dato crítico",
+        "text": "En Europa muchas tiendas ligeras prescinden de tratamientos ignífugos químicos para reducir peso y evitar sustancias tóxicas, por lo que arden todavía más rápido."
+      }
+    },
+    {
+      "id": "protocolo-emergencia-temporal-ventilacion",
+      "heading": "Protocolo estricto si un temporal te obliga a usar el vestíbulo",
+      "level": 2,
+      "paragraphs": [
+        "Si te sorprende una tormenta prolongada, ventisca o lluvia torrencial y necesitas hervir agua caliente para evitar la hipotermia, nunca cierres el vestíbulo por completo. Debes abrir la cremallera de la puerta exterior al menos de arriba abajo en un tercio de su recorrido y abrir también la ventilación superior o la puerta opuesta para crear corriente cruzada constante.",
+        "Coloca el hornillo lo más lejos posible de las paredes de la tienda y fuera del habitáculo interior (donde está la mosquitera). Apaga cualquier fuente de llama en cuanto rompa el hervor y mantente siempre sentado y despierto mirando el hornillo: jamás cocines tumbado dentro del saco de dormir."
+      ],
+      "bullets": [
+        "Abre dos puntos opuestos para garantizar renovación real de aire.",
+        "Usa una base rígida y nivelada (piedra plana o tabla ligera) bajo el hornillo.",
+        "Ten la puerta lista para salir rápido en caso de llamarada al encender."
+      ]
+    },
+    {
+      "id": "alternativas-seguras-dias-lluvia",
+      "heading": "Alternativas seguras en tu mochila para días de temporal",
+      "level": 2,
+      "paragraphs": [
+        "La forma más inteligente de evitar accidentes en días de lluvia intensa es planificar el menú para no depender del fuego dentro de la tienda. Llevar una comida liofilizada o cuscús que pueda rehidratarse en frío en un tarro ligero de plástico (cold soaking) te permite cenar dentro del saco con riesgo cero.",
+        "Otra opción excelente es llevar un tarp ultraligero de 200 gramos o aprovechar el alero exterior bien tensado para cocinar sentado bajo techo pero al aire libre, manteniendo la cabeza y el hornillo fuera del recinto cerrado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hornillo elegir si acampas en climas duros",
+    "paragraphs": [
+      "La regla de oro es cocinar siempre al aire libre, a un mínimo de un metro de la tienda. Si frecuentas zonas ventosas donde a veces necesitas proteger el fuego en un ábside amplio y bien abierto, prioriza un hornillo de tubo remoto con patas bajas como el Fire-Maple Blade 2 (135 g) frente a los microhornillos altos.",
+      "Evita siempre los hornillos de alcohol líquido dentro de cualquier refugio cerrado: su llama es casi invisible a la luz y un vuelco esparce líquido inflamable por todo el suelo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un hornillo Jetboil o de intercambiador dentro del vestíbulo?",
+      "answer": "Es desaconsejable. Aunque son estables, las aletas del intercambiador de calor enfrían la llama y generan concentraciones mucho más altas de monóxido de carbono que una olla normal de base lisa."
+    },
+    {
+      "question": "¿Abrir solo la ventanilla superior del vestíbulo basta para ventilar?",
+      "answer": "No es suficiente. El monóxido de carbono tiene una densidad casi idéntica a la del aire y necesita flujo cruzado real (abertura inferior y abertura superior o puerta opuesta) para evacuarse rápido."
+    },
+    {
+      "question": "¿Qué síntomas avisan de una intoxicación por monóxido de carbono en la tienda?",
+      "answer": "Dolor de cabeza sordo, mareo, náuseas, debilidad muscular repentina y confusión mental. Si notas cualquiera de estos síntomas, apaga el hornillo al instante y sal al aire libre de inmediato."
+    },
+    {
+      "question": "¿Es seguro usar una vela dentro de la tienda para quitar la humedad?",
+      "answer": "Tampoco es recomendable. Además del riesgo evidente de incendio si se cae la vela, consume oxígeno, libera hollín y genera humedad adicional como subproducto de la combustión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": 94,
+  "slug": "lista-peso-mochila-torres-del-paine-circuito-w",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Lista y Peso de Mochila para Torres del Paine (Circuito W y O)",
+  "metaDescription": "Viento patagónico de 80 km/h, lluvia horizontal y refugios vs camping: checklist real en gramos para Patagonia chilena.",
+  "primaryKeyword": "que llevar mochila torres del paine circuito w",
+  "secondaryKeywords": [
+    "que llevar mochila torres del paine circuito w",
+    "que llevar mochila torres del paine circuito w senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que llevar mochila torres del paine circuito w\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "6.5 kg (refugios) / 11.5 kg (camping)",
+    "idealCapacityOrRange": "38L–45L (refugios) / 55L–65L (autónomo)",
+    "recommendedFor": "Circuito W (4–5 días) y Circuito O (7–9 días)",
+    "weightRuleTip": "No superes 12 kg en autonomía; el viento resta equilibrio",
+    "keyAlert": "En Patagonia llueve horizontalmente: usa funda + bolsas estancas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el Circuito W de Torres del Paine necesitas entre 6 y 7.5 kg de peso total si duermes y cenas en refugios (mochila de 40 litros), o entre 11 y 13.5 kg si vas en modo camping autónomo con tienda cuatro estaciones, saco de -5 °C, comida y gas (mochila de 55–65 litros). Prioriza impermeable 3 capas y cortavientos real.",
+  "comparisonTable": {
+    "caption": "Desglose real de peso en gramos: Circuito W en Refugios vs Camping Autónomo",
+    "headers": [
+      "Categoría de equipo",
+      "Modo Refugios (Pensión)",
+      "Modo Camping Autónomo",
+      "Elemento crítico en Patagonia"
+    ],
+    "rows": [
+      [
+        "Mochila vacía",
+        "1,150 g (40 L)",
+        "1,350 – 2,100 g (55–65 L)",
+        "Funda lluvia + bolsa estanca interior"
+      ],
+      [
+        "Refugio / Tienda y descanso",
+        "250 g (saco sábana)",
+        "2,850 g (tienda resistente + saco -5 °C + esterilla R4)",
+        "Tienda con varillas de aluminio para rachas de 80 km/h"
+      ],
+      [
+        "Ropa y 3 capas",
+        "2,100 g",
+        "2,300 g",
+        "Chaqueta 3L real + guantes impermeables"
+      ],
+      [
+        "Cocina y alimentación",
+        "900 g (snacks + botella)",
+        "3,400 g (hornillo + gas + 4 días comida)",
+        "Cartucho de gas comprado en Puerto Natales"
+      ],
+      [
+        "Electrónica, higiene y bastones",
+        "1,300 g",
+        "1,450 g",
+        "Powerbank 10,000 mAh + bastones con rosetas"
+      ],
+      [
+        "PESO TOTAL EN BÁSCULA",
+        "~5.7 – 6.8 kg",
+        "~11.3 – 12.6 kg",
+        "Agua se rellena en arroyos (500 ml–1 L basta)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Patagonia Torrentshell 3L Chaqueta Impermeable",
+      "badge": "Escudo Cortavientos",
+      "bestFor": "Soportar lluvia horizontal y rachas de viento patagónicas sin calarse",
+      "weightGrams": "400 g (talla M)",
+      "capacityOrSpec": "Membrana H2No Performance Standard 3 capas",
+      "materialOrTech": "Nylon reciclado Ripstop 50D · Cremalleras axilares",
+      "priceRange": "150–190 €/$",
+      "keySpecs": [
+        "Construcción real de 3 capas más duradera que 2.5L",
+        "Cremalleras de ventilación bajo las axilas",
+        "Capucha ajustable en dos puntos con visera laminada",
+        "Se guarda en su propio bolsillo con mosquetón"
+      ],
+      "pros": [
+        "Bloquea rachas intensas sin efecto vela molesto",
+        "Resiste el roce continuo de las hombreras de una mochila cargada",
+        "Excelente relación durabilidad-precio frente a chaquetas de Gore-Tex Pro"
+      ],
+      "cons": [
+        "No es tan ultraligera como modelos minimalistas de 200 g",
+        "Tejido ligeramente rígido hasta que se doma con el uso"
+      ],
+      "analysis": "En Torres del Paine el clima cambia cuatro veces en una misma mañana y una chaqueta ligera de 2.5 capas suele calarse o romperse bajo los tirantes de la mochila. La Patagonia Torrentshell 3L pesa 400 gramos y ofrece una barrera de tres capas robusta con membrana H2No y nylon 50D capaz de frenar el viento de 80 km/h del Valle del Francés. Sus cremalleras axilares permiten evacuar calor subiendo al Mirador Base Las Torres sin tener que quitarte la prenda cada veinte minutos. Para la Patagonia austral, esos 150 gramos extra frente a un chubasquero básico marcan la diferencia entre disfrutar o pasar frío.",
+      "queryES": "patagonia torrentshell 3l chaqueta",
+      "queryUS": "patagonia torrentshell 3l jacket"
+    },
+    {
+      "name": "Osprey Exos 48 / 58 Mochila Ultraligera",
+      "badge": "Mejor Equilibrio Peso-Volumen",
+      "bestFor": "Hacer el Circuito W con tienda ligera manteniendo la carga bajo 13 kg",
+      "weightGrams": "1,280 g (modelo 48L) / 1,320 g (58L)",
+      "capacityOrSpec": "48 o 58 litros · Bastidor AirSpeed",
+      "materialOrTech": "Nylon 100D High Tenacity · Malla ventilada",
+      "priceRange": "195–240 €/$",
+      "keySpecs": [
+        "Ahorra casi 1 kg frente a mochilas tradicionales de 60L",
+        "Seta superior desmontable con cubierta FlapJacket",
+        "Bolsillos profundos en el cinturón lumbar",
+        "Chasis periférico ligero para cargas hasta 14–15 kg"
+      ],
+      "pros": [
+        "Permite completar los 75 km del W con mucha agilidad en subidas",
+        "Malla trasera muy transpirable en días despejados de verano",
+        "Bolsillo frontal elástico enorme para guardar la capa de lluvia"
+      ],
+      "cons": [
+        "No incluye funda impermeable de serie (añadir una de 90 g)",
+        "Si cargas más de 16 kg en el Circuito O, conviene una mochila más rígida"
+      ],
+      "analysis": "La Osprey Exos (48L para refugios o equipo compacto, 58L para camping autónomo) es una de las opciones más inteligentes para Torres del Paine si cuidas el peso de tu tienda y saco. Con apenas 1.32 kg en su versión de 58 litros, te ahorra casi un kilo entero respecto a mochilas clásicas de expedición, algo que tus rodillas agradecerán en la bajada del Paso John Gardner o rumbo al Campamento Chileno. Eso sí, al no traer cubremochila incluido, resulta imprescindible añadir una funda impermeable ajustada y forrar el interior con una bolsa estanca gruesa.",
+      "queryES": "osprey exos 58 mochila",
+      "queryUS": "osprey exos 58 backpack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-peso-circuito-w-vs-o",
+      "heading": "Circuito W vs Circuito O: cómo cambia tu lista en la báscula",
+      "level": 2,
+      "paragraphs": [
+        "El Circuito W recorre unos 75 kilómetros en cuatro o cinco días y cuenta con refugios con camas y pensión completa en prácticamente cada fin de etapa (Chileno, Central, Cuernos, Francés, Paine Grande y Grey). Si reservas alojamiento y comidas con meses de antelación, puedes completar la ruta con una mochila de 38–45 litros y menos de 7 kg en total.",
+        "El Circuito O rodea todo el macizo (unos 120–130 km en 7 a 9 días) añadiendo la cara norte y el exigente Paso John Gardner. Aquí los campamentos de la parte trasera son más básicos y obligan a llevar tienda, saco de dormir invernal, esterilla aislante, hornillo y comida para varios días, elevando el peso inicial a 11–13.5 kg."
+      ]
+    },
+    {
+      "id": "sistema-capas-viento-patagonico",
+      "heading": "Vestimenta en capas para rachas de 80 km/h y nieve en verano",
+      "level": 2,
+      "paragraphs": [
+        "Aunque viajes en pleno verano austral (de diciembre a febrero), en Torres del Paine pueden caer nevadas ligeras y soplar vientos que literalmente te detienen en seco. El error típico es llevar un abrigo grueso de ciudad que pesa 900 gramos y empapa al primer chubasco.",
+        "Apuesta por el sistema clásico de tres capas ligeras: camiseta técnica de lana merina (160 g), forro polar fino tipo grid fleece (260 g), chaqueta de plumas compresible para las paradas (290 g) y un buen conjunto impermeable de chaqueta 3 capas (400 g) más sobrepantalón impermeable ligero (220 g)."
+      ],
+      "bullets": [
+        "Lleva siempre un gorro térmico (45 g) y guantes impermeables o manoplas sobre guante fino (80 g).",
+        "Calzado: botas o zapatillas de trail impermeables con buena suela para granito mojado y barro.",
+        "Bastones de trekking obligatorios: ayudan a mantener el equilibrio cuando las rachas laterales empujan la mochila."
+      ]
+    },
+    {
+      "id": "agua-comida-y-normativa-fuego",
+      "heading": "Agua, gas y comida: ahorra dos kilos sin pasar hambre",
+      "level": 2,
+      "paragraphs": [
+        "Una gran ventaja de Torres del Paine es que no necesitas cargar con tres litros de agua desde la mañana. Puedes beber directamente de la mayoría de arroyos glaciares y cascadas del parque (fuera de las zonas de campamento), por lo que llevar una botella blanda de 750 ml o 1 litro basta para la marcha, ahorrando dos kilos constantes.",
+        "Recuerda que está terminantemente prohibido hacer fuego abierto y solo se permite cocinar con hornillo en las áreas habilitadas de los campamentos. Además, está prohibido volar con cartuchos de gas en el avión: tendrás que comprarlos o alquilarlos en Puerto Natales el día previo."
+      ],
+      "callout": {
+        "label": "Ahorro en Puerto Natales",
+        "text": "En Puerto Natales hay decenas de tiendas de alquiler de equipo de montaña donde puedes alquilar bastones, tiendas cuatro estaciones o hornillos si no quieres facturar maleta en el vuelo a Punta Arenas."
+      }
+    },
+    {
+      "id": "checklist-electronica-y-proteccion-lluvia",
+      "heading": "Protección contra el agua y electrónica esencial",
+      "level": 2,
+      "paragraphs": [
+        "En la Patagonia chilena la lluvia suele caer impulsada por el viento de costado, colándose entre la espalda y la funda exterior de la mochila. Forra siempre el interior de tu mochila con una bolsa estanca grande o una bolsa de basura gruesa de obra (45 g) para garantizar que el saco de dormir y la muda seca lleguen intactos.",
+        "Para la electrónica basta un powerbank de 10,000 mAh (185 g), un cable corto, un frontal ligero para el amanecer hacia Base Las Torres (65 g) y gafas de sol con protección UV3 o UV4 contra el reflejo de los glaciares."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla de oro antes de cerrar la mochila hacia Punta Arenas",
+    "paragraphs": [
+      "Pesa tu mochila completamente cargada con una báscula digital de equipaje antes de salir de casa. Si vas en modalidad de refugios y superas los 8 kg, revisa qué duplicidades llevas en ropa o neceser.",
+      "Si haces camping autónomo en el Circuito W o el Circuito O, mantén el peso total por debajo del 20 % de tu peso corporal (idealmente entre 11 y 13 kg incluyendo el primer día de comida). Cada kilo recortado te permitirá levantar la vista para disfrutar de los Cuernos del Paine en lugar de mirar únicamente tus botas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta llevar filtro de agua en el Circuito W de Torres del Paine?",
+      "answer": "La mayoría de senderistas bebe directamente de los ríos y arroyos de deshielo de montaña alejados de los campamentos sin sufrir problemas. No obstante, si eres sensible de estómago o prefieres ir sobre seguro, un filtro ultraligero como el Katadyn BeFree o Sawyer Squeeze pesa apenas 65 gramos."
+    },
+    {
+      "question": "¿Se puede hacer Torres del Paine con zapatillas de trail running o hacen falta botas?",
+      "answer": "En verano (noviembre a marzo) se puede completar el Circuito W perfectamente con zapatillas de trail running resistentes y de buena suela, sobre todo si vas ligero en refugios. Si cargas más de 12 kg en autonomía o vas en primavera/otoño con barro y nieve, unas botas de media caña dan más estabilidad."
+    },
+    {
+      "question": "¿Puedo alquilar todo el equipo de camping en Puerto Natales?",
+      "answer": "Sí, Puerto Natales tiene una oferta enorme de alquiler de tiendas resistentes al viento, sacos de plumas, esterillas, bastones y hornillos. Es una opción muy práctica si solo harás 4 días de trekking dentro de un viaje largo por Sudamérica, aunque el equipo alquilado suele pesar algo más."
+    },
+    {
+      "question": "¿Cuánto dinero en efectivo y documentación debo llevar en la mochila?",
+      "answer": "Lleva siempre tu pasaporte original y el comprobante impreso o descargado de tus reservas de CONAF y campamentos (Vértice y Las Torres), además de la tarjeta PDI de ingreso a Chile. Lleva algo de efectivo en pesos chilenos para los autobuses internos y el catamarán del Lago Pehoé."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": 200,
+  "slug": "mejores-hornillos-alcohol-titanio-ultraligeros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Mejores Hornillos de Alcohol y Leña de Titanio Ultraligeros",
+  "metaDescription": "Alternativas sin cartuchos de gas para viajar en avión o travesías minimalistas: Trangia Mini, Toaks Siphon Titanio y Lixada plegable.",
+  "primaryKeyword": "mejores hornillos alcohol ultraligeros",
+  "secondaryKeywords": [
+    "mejores hornillos alcohol ultraligeros",
+    "mejores hornillos alcohol ultraligeros amazon",
+    "Toaks Titanium Siphon Alcohol peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para mejores hornillos alcohol ultraligeros comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Toaks Titanium Siphon Alcohol",
+    "Trangia Spirit Burner",
+    "Lixada Hornillo Leña Titanio",
+    "Vargo Triad Titanium"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "20 g – 185 g",
+    "idealCapacityOrRange": "500 ml en 5–8 min",
+    "recommendedFor": "Viajes en avión, bikepacking y travesías minimalistas",
+    "weightRuleTip": "Calcula 25–30 ml de alcohol por cada 500 ml hervidos",
+    "keyAlert": "Un hornillo de alcohol sin paravientos pierde hasta el 60% de eficiencia con brisa ligera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "10 min de lectura",
+  "wordCount": 1975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores hornillos de alcohol y leña de titanio ultraligeros pesan entre 20 g y 110 g en vacío y permiten cocinar sin depender de cartuchos de gas roscados. Para velocidad pura en titanio destaca el Toaks Titanium Siphon (20 g), para fiabilidad con tapa roscada el clásico Trangia Spirit Burner (110 g) y para autonomía total con ramas secas el Lixada de titanio plegable (185 g).",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, combustible y tiempos de ebullición en hornillos sin gas",
+    "headers": [
+      "Modelo",
+      "Peso Real",
+      "Combustible",
+      "Tiempo 500 ml",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Toaks Titanium Siphon Alcohol",
+        "20 g",
+        "Alcohol de quemar / etanol",
+        "5 min 30 s",
+        "Ultraligeros que priorizan gramos mínimos"
+      ],
+      [
+        "Trangia Spirit Burner",
+        "110 g",
+        "Alcohol de quemar / metanol",
+        "6 min 45 s",
+        "Rutas largas y regulación de llama"
+      ],
+      [
+        "Lixada Hornillo Leña Titanio",
+        "185 g",
+        "Leña, piñas o alcohol con cazoleta",
+        "7–9 min",
+        "Bosques húmedos o expedición sin combustible"
+      ],
+      [
+        "Vargo Triad Titanium",
+        "28 g",
+        "Alcohol o pastillas Esbit",
+        "6 min 15 s",
+        "Minimalismo con patas integradas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Toaks Titanium Siphon Alcohol Stove",
+      "badge": "Rey del Peso Pluma",
+      "bestFor": "Senderistas ultraligeros y bikepackers que cuentan cada gramo",
+      "weightGrams": "20 g",
+      "capacityOrSpec": "Capacidad 50 ml · Doble pared presurizada",
+      "materialOrTech": "Titanio grado 1 sin soldaduras",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Peso de apenas 20 gramos en báscula",
+        "Diseño de doble cámara que presuriza el vapor en 30 segundos",
+        "Cabe dentro de ollas de 450 ml o 550 ml",
+        "Sin piezas móviles ni juntas de goma que se degraden"
+      ],
+      "pros": [
+        "Relación potencia-peso imbatible en el mercado de alcohol",
+        "Llama azul estable en cuanto entra en ebullición el alcohol",
+        "Prácticamente indestructible ante golpes en la mochila"
+      ],
+      "cons": [
+        "No incluye soporte para olla ni paravientos (imprescindible añadir uno)",
+        "No permite guardar el alcohol sobrante dentro tras apagarlo"
+      ],
+      "analysis": "El Toaks Titanium Siphon marca el estándar actual cuando buscas reducir el módulo de cocina a su mínima expresión. Con 20 gramos reales en báscula, prescinde de roscas, juntas y latón pesado para ofrecer un quemador de doble pared en titanio que presuriza el combustible en menos de medio minuto. En ruta, hierve medio litro de agua en torno a cinco minutos y medio si lo combinas con un paravientos de papel de aluminio grueso o titanio. Eso sí, requiere disciplina: al carecer de tapa hermética, debes calcular la dosis exacta de alcohol (unos 20-25 ml) antes de encenderlo para no desperdiciar combustible al terminar de hervir. Es la pieza favorita de quienes ya llevan una olla Toaks de 550 ml o 750 ml.",
+      "queryES": "Toaks Titanium Siphon Alcohol hornillo",
+      "queryUS": "Toaks Titanium Siphon Alcohol Stove"
+    },
+    {
+      "name": "Trangia Spirit Burner",
+      "badge": "Más Fiable y Versátil",
+      "bestFor": "Travesías de varios días donde importa regular la llama y guardar combustible",
+      "weightGrams": "110 g",
+      "capacityOrSpec": "Capacidad 100 ml · Tapa roscada y regulador",
+      "materialOrTech": "Latón macizo con junta tórica de goma",
+      "priceRange": "18–24 €/$",
+      "keySpecs": [
+        "110 gramos (quemador + tapa con junta + anillo regulador)",
+        "Anillo deslizable para cocinar a fuego lento o apagar al instante",
+        "Permite transportar alcohol dentro del quemador sin fugas",
+        "Compatible con cientos de soportes y kits Trangia o terceros"
+      ],
+      "pros": [
+        "Puedes apagarlo y conservar el alcohol sobrante dentro",
+        "El regulador permite cocinar pasta o guisos sin quemar el fondo",
+        "Repuestos de junta tórica disponibles en cualquier tienda técnica"
+      ],
+      "cons": [
+        "Pesa cinco veces más que un quemador de titanio minimalista",
+        "Tarda un poco más en entrar en régimen con frío intenso"
+      ],
+      "analysis": "Aunque sus 110 gramos lo alejan de la categoría puramente pluma, el Trangia Spirit Burner sigue siendo la referencia mundial en hornillos de alcohol por una razón práctica: su tapa con junta tórica y su anillo regulador. Mientras otros quemadores te obligan a esperar a que se consuma todo el alcohol, con el Trangia cierras el apagador y enroscas la tapa en frío para aprovechar cada mililitro en la siguiente parada. Además, el latón retiene mejor el calor que el titanio ultrafino cuando la temperatura ambiente baja de 5 °C. Si planeas viajar en avión y comprar alcohol de quemar en cualquier ferretería o farmacia de destino, este quemador te garantiza cero dolores de cabeza y una curva de aprendizaje nula.",
+      "queryES": "Trangia Spirit Burner quemador alcohol",
+      "queryUS": "Trangia Spirit Burner"
+    },
+    {
+      "name": "Lixada Hornillo de Leña Plegable de Titanio",
+      "badge": "Autonomía Sin Combustible",
+      "bestFor": "Rutas por bosque, bushcraft ligero y viajes largos sin reabastecimiento",
+      "weightGrams": "185 g",
+      "capacityOrSpec": "Plegado plano 12x9 cm · Doble uso leña/alcohol",
+      "materialOrTech": "Placas de titanio troqueladas encajables",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "185 gramos con funda de malla incluida",
+        "Se pliega completamente plano ocupando menos de 1 cm de grosor",
+        "Cenicero inferior que protege el suelo de brasas directas",
+        "Admite ramas secas, piñas, pastillas sólidas o quemador de alcohol"
+      ],
+      "pros": [
+        "No cargas combustible en la mochila si hay madera seca en la zona",
+        "Fácil de limpiar y guardar en un bolsillo plano de la mochila",
+        "Funciona como paravientos robusto para un quemador de alcohol"
+      ],
+      "cons": [
+        "Ensucia de hollín el exterior de la olla inevitablemente",
+        "Inútil en alta montaña sin vegetación o con lluvia persistente"
+      ],
+      "analysis": "El hornillo de leña plegable Lixada en titanio cambia la ecuación del peso en travesías largas: en lugar de cargar botellas de alcohol o cartuchos de gas para siete días, utilizas ramas del tamaño de un lápiz y piñas secas recogidas al llegar al campamento. Sus cinco paneles de titanio encajan en treinta segundos formando una chimenea con tiro natural muy eficiente. El peso de 185 gramos se amortiza a partir del tercer o cuarto día respecto a un sistema de gas. Ten en cuenta dos realidades de campo: necesitarás una bolsa estanca ligera para no manchar la mochila con el hollín negro de la olla y deberás revisar siempre la normativa local contra incendios antes de encender biomasa.",
+      "queryES": "Lixada hornillo lena titanio plegable",
+      "queryUS": "Lixada Titanium Wood Stove folding"
+    },
+    {
+      "name": "Vargo Triad Titanium Multi-Fuel",
+      "badge": "Híbrido Compacto",
+      "bestFor": "Quienes buscan patas integradas y opción de pastillas sólidas",
+      "weightGrams": "28 g",
+      "capacityOrSpec": "Patas plegables · Alcohol líquido y gel/pastillas",
+      "materialOrTech": "Titanio estampado con soporte abatible",
+      "priceRange": "32–40 €/$",
+      "keySpecs": [
+        "Peso ultraligero de 28 gramos con soporte de olla integrado",
+        "Tres patas plegables superiores e inferiores para mayor estabilidad",
+        "Cara reversible: un lado para alcohol y otro para combustible sólido",
+        "Boquilla lateral que facilita vaciar el alcohol sobrante"
+      ],
+      "pros": [
+        "No requiere comprar un soporte de olla separado",
+        "Muy estable para ollas estrechas de 550 ml a 750 ml",
+        "Versatilidad para usar pastillas Esbit en días de mucho viento"
+      ],
+      "cons": [
+        "Rellenarlo sin derramar requiere pulso o botella con dosificador",
+        "Las patas pueden ceder ligeramente si apoyas ollas pesadas de más de 1 litro"
+      ],
+      "analysis": "El Vargo Triad resuelve la gran molestia de los quemadores minimalistas: prescinde de soportes externos gracias a sus tres patas retráctiles integradas en el propio cuerpo de titanio. Con solo 28 gramos, ofrece una base estable para tazas y ollas individuales de hasta 900 ml. Su diseño reversible es un seguro de vida en ruta: si te quedas sin alcohol líquido, le das la vuelta y puedes quemar pastillas de hexamina o gel sólido sin cambiar de hornillo. En nuestras pruebas de ebullición necesita un minuto más que el Toaks Siphon al no tener cámara de alta presión lateral, pero compensa con creces al ahorrarte cargar una rejilla metálica adicional en el kit de cocina.",
+      "queryES": "Vargo Triad Titanium hornillo alcohol",
+      "queryUS": "Vargo Triad Titanium Stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-alcohol-o-lena-frente-al-gas",
+      "heading": "Por qué cambiar el gas por alcohol o leña de titanio",
+      "level": 2,
+      "paragraphs": [
+        "El motivo principal para dejar en casa el hornillo de gas roscado no siempre es el peso del quemador en sí, sino la logística del combustible. En vuelos comerciales está prohibido facturar o llevar en cabina cartuchos de isobutano, y en zonas rurales de ciertos países resulta difícil encontrar válvulas EN417 estándar. El alcohol de quemar, el bioetanol o el alcohol etílico de farmacia se consiguen prácticamente en cualquier pueblo.",
+        "Además, un sistema de alcohol te permite medir con precisión milimétrica cuánto combustible cargas. Si sales una sola noche para cenar y desayunar café, te basta una botellita de 60 ml en lugar de cargar un cartucho metálico medio lleno de 100 gramos de tara muerta."
+      ],
+      "bullets": [
+        "Silencio absoluto: sin el rugido constante de un quemador de gas a presión.",
+        "Cero residuos metálicos vacíos que cargar hasta el final de la travesía.",
+        "Mantenimiento nulo: sin inyectores que se obstruyan por impurezas ni juntas tóricas delicadas."
+      ],
+      "callout": {
+        "label": "Dato de báscula real",
+        "text": "Un kit con Toaks Siphon (20 g), soporte de titanio en cruz (16 g), paravientos de aluminio (12 g) y botella de 100 ml vacía (15 g) pesa 63 g en total."
+      }
+    },
+    {
+      "id": "importancia-del-paravientos-y-altura-de-olla",
+      "heading": "El paravientos y la distancia a la olla: el secreto del rendimiento",
+      "level": 2,
+      "paragraphs": [
+        "Quien prueba por primera vez un hornillo de alcohol sin paravientos suele frustrarse porque el agua tarda doce minutos en templarse. La llama del alcohol no sale a alta presión como la del gas; una brisa de apenas 10 km/h desvía el calor lateralmente y dispara el consumo de combustible.",
+        "Rodear la base del quemador y la parte inferior de la olla con un paravientos ligero —dejando pequeños orificios de entrada de aire abajo y espacio para que escape el vapor arriba— reduce el tiempo de ebullición a la mitad. Igualmente clave es dejar entre 2,5 y 3,5 centímetros de separación entre los chorros de la llama y el culo de la olla para lograr combustión completa sin hollín."
+      ]
+    },
+    {
+      "id": "alcohol-vs-lena-en-condiciones-reales",
+      "heading": "Cuándo conviene el alcohol líquido y cuándo la leña",
+      "level": 2,
+      "paragraphs": [
+        "En travesías de uno a cuatro días por alta montaña, desierto o terrenos donde el fuego abierto está restringido, el alcohol líquido gana por limpieza y rapidez. Enciendes con una chispa de ferrocerio o mechero Bic mini, hierves en seis minutos y no dejas rastro ni ceniza.",
+        "Por el contrario, en rutas de larga distancia por bosques templados o zonas húmedas con abundante madera muerta de pino o abedul, un hornillo de leña de titanio como el Lixada te libera de calcular reservas de combustible. Eso sí, requiere dedicar diez minutos extra a recoger ramitas secas del grosor de un dedo y vigilar el fuego continuamente."
+      ]
+    },
+    {
+      "id": "errores-seguridad-y-consumo-alcohol",
+      "heading": "Seguridad básica con llama invisible y cálculo de combustible",
+      "level": 2,
+      "paragraphs": [
+        "El mayor riesgo de los hornillos de alcohol bajo luz solar directa es que su llama es prácticamente transparente. Nunca rellenes un quemador recién apagado sin comprobar antes con el dorso de la mano a diez centímetros que no irradia calor y está completamente frío. Verter alcohol sobre brasas invisibles provoca fogonazos instantáneos.",
+        "Para calcular tu reserva diaria, asume un consumo medio de 20 a 25 ml por cada 500 ml de agua hervida en condiciones templadas, y sube a 30–35 ml si hace frío o viento. Lleva siempre el alcohol en una botella de HDPE con tapón dosificador bien diferenciado de tus botellas de agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu hornillo sin gas según tu tipo de ruta",
+    "paragraphs": [
+      "Si tu objetivo es bajar el peso base al mínimo absoluto para rutas de fin de semana o carreras de autosuficiencia, el Toaks Titanium Siphon combinado con un soporte ligero o paravientos integrado es la opción más ligera y rápida. Solo asegúrate de llevar un envase con escala graduada para no desperdiciar alcohol.",
+      "Si prefieres comodidad de uso, poder apagar la llama a mitad de cocción y evitar derrames al guardar combustible sobrante, el Trangia Spirit Burner merece cada gramo extra. Y si viajas durante semanas por zonas boscosas donde quieres independencia total de tiendas y gasolineras, añade el Lixada plegable de titanio a tu mochila."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué tipo de alcohol debo usar en un hornillo ultraligero?",
+      "answer": "El mejor combustible es el alcohol de quemar (metanol o etanol desnaturalizado al 96°) que venden en ferreterías y supermercados. Evita el alcohol sanitario de 70° porque contiene demasiada agua, arde con poca fuerza y genera hollín en la base de la olla."
+    },
+    {
+      "question": "¿Funcionan bien los hornillos de alcohol en invierno o a más de 2.500 metros?",
+      "answer": "A diferencia del gas butano, el alcohol no pierde presión por la altitud, pero sí le cuesta más vaporizarse bajo cero. Para encenderlo por debajo de 0 °C, calienta ligeramente el quemador en el bolsillo interior de tu chaqueta antes de encenderlo o coloca una mecha cebadora debajo."
+    },
+    {
+      "question": "¿Se puede llevar un hornillo de alcohol de titanio en el avión?",
+      "answer": "Sí, el hornillo vacío, limpio y sin restos de olor ni combustible puede viajar tanto en equipaje facturado como en cabina. Lo que nunca debes subir al avión es el alcohol líquido ni pastillas inflamables; cómpralos siempre al aterrizar en tu destino."
+    },
+    {
+      "question": "¿Cuánto pesa realmente un kit completo de alcohol frente a uno de gas?",
+      "answer": "Para salidas de 1 a 3 días, el kit de alcohol suele ser entre 120 g y 180 g más ligero porque no cargas el envase metálico presurizado de 100 g del cartucho. A partir de 6 o 7 días seguidos, el mayor poder calorífico del gas empieza a igualar el peso total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

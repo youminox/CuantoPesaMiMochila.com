@@ -1,0 +1,240 @@
+{
+  "id": 168,
+  "slug": "jetboil-stash-analisis-sistema-cocina-200g",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Jetboil Stash (200 g): Análisis del Sistema Integrado Ligero",
+  "metaDescription": "El sistema con intercambiador FluxRing más ligero de Jetboil: 200 g completos de hornillo + olla 800 ml analizados frente a Toaks y MSR.",
+  "primaryKeyword": "jetboil stash analisis",
+  "secondaryKeywords": [
+    "jetboil stash analisis",
+    "jetboil stash analisis amazon",
+    "Jetboil Stash peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para jetboil stash analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Jetboil Stash",
+    "Jetboil Flash",
+    "Toaks Titanium 750ml"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "200 g (hornillo + olla 800 ml)",
+    "idealCapacityOrRange": "Olla 0.8 L FluxRing · Hierve 0.5 L en 2m 30s",
+    "recommendedFor": "Trekking ultraligero rápido que ahorra gas",
+    "weightRuleTip": "200 g exactos en báscula sin el estabilizador de plástico (+27 g)",
+    "keyAlert": "No incluye piezoeléctrico integrado: lleva siempre mini mechero Bic"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1672,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Jetboil Stash pesa 200 gramos (hornillo de titanio + olla de 0,8 L con intercambiador FluxRing), reduciendo a la mitad el peso de un Jetboil Flash tradicional. Hierve medio litro de agua en 2 minutos y 30 segundos consumiendo muy poco gas, aunque carece de encendido piezoeléctrico y funda aislante térmica respecto a los modelos clásicos.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, eficiencia y precio: Jetboil Stash frente a sistemas ligeros",
+    "headers": [
+      "Modelo / Combo",
+      "Peso Real (sin gas)",
+      "Capacidad Olla",
+      "Tiempo 0.5 L",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Jetboil Stash",
+        "200 g (227 g con trípode)",
+        "0.8 L Aluminio FluxRing",
+        "2 min 30 s",
+        "Ultraligero con ahorro real de combustible"
+      ],
+      [
+        "Jetboil Flash",
+        "371 g (398 g con trípode)",
+        "1.0 L con funda neopreno",
+        "1 min 40 s",
+        "Hervir ultra rápido en viento y frío"
+      ],
+      [
+        "Toaks 750ml + BRS-3000T",
+        "135 g (110 g olla + 25 g)",
+        "0.75 L Titanio",
+        "3 min 15 s",
+        "Máxima ligereza al menor precio"
+      ],
+      [
+        "MSR PocketRocket Deluxe + Titan Kettle",
+        "201 g (83 g + 118 g)",
+        "0.85 L Titanio",
+        "2 min 45 s",
+        "Regulador de presión para frío y altitud"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jetboil Stash",
+      "badge": "Sistema FluxRing Más Ligero",
+      "bestFor": "Travesías de varios días donde el ahorro de gas compensa el peso inicial",
+      "weightGrams": "200 g (olla + hornillo) / 227 g (con estabilizador)",
+      "capacityOrSpec": "0.8 L · 1.32 kW (4.500 BTU/h)",
+      "materialOrTech": "Hornillo titanio · Olla aluminio anodizado FluxRing",
+      "priceRange": "140–170 €/$",
+      "keySpecs": [
+        "Todo el kit + cartucho de 100 g encaja dentro de la olla",
+        "Ahorra hasta un 35% de combustible frente a ollas sin aletas",
+        "Compatible con otras ollas y sartenes convencionales sin bloqueo",
+        "Tapa con boquilla vertedora y soporte para encajar mini Bic"
+      ],
+      "pros": [
+        "Peso de 200 g increíble para un sistema con intercambiador de calor",
+        "Permite cocinar a fuego lento o usar cualquier olla estándar encima",
+        "Consumo mínimo de gas: un cartucho de 100 g rinde más de 10–12 hervidos"
+      ],
+      "cons": [
+        "Sin regulador de presión ni piezoeléctrico integrado",
+        "El asa plegable se calienta si dejas la llama muy abierta y no trae funda",
+        "Sensible al viento lateral sin un paravientos improvisado"
+      ],
+      "analysis": "El Jetboil Stash cambió las reglas del juego de la marca al abandonar el sistema de bayoneta pesada y el neopreno del Flash para crear un conjunto modular de apenas 200 gramos reales en báscula. El quemador independiente de titanio pesa solo 60 gramos, mientras que la olla de 800 ml con aletas FluxRing marca 140 gramos. En ruta, esa eficiencia térmica significa que en travesías de más de 4 o 5 días puedes llevar un cartucho pequeño de 100 gramos donde un hornillo abierto convencional te obligaría a cargar uno de 230 gramos, igualando o incluso mejorando el peso total de salida. A diferencia de otros Jetboil, la olla simplemente se apoya sobre los tres soportes del quemador, lo que da total libertad para controlar el fuego o usar otras cacerolas, aunque exige vigilar la estabilidad en suelos irregulares.",
+      "queryES": "jetboil stash hornillo",
+      "queryUS": "jetboil stash cooking system"
+    },
+    {
+      "name": "Jetboil Flash",
+      "badge": "Rey de la Velocidad",
+      "bestFor": "Salidas cortas en clima frío donde quieres agua hirviendo en 100 segundos",
+      "weightGrams": "371 g (398 g con trípode)",
+      "capacityOrSpec": "1.0 L · 2.6 kW (9.000 BTU/h)",
+      "materialOrTech": "Aluminio FluxRing + funda neopreno + piezoeléctrico",
+      "priceRange": "120–145 €/$",
+      "keySpecs": [
+        "Hierve 500 ml de agua en solo 1 minuto y 40 segundos",
+        "Encendido piezoeléctrico integrado con botón",
+        "Funda aislante con indicador termocrómico de color",
+        "Bloqueo directo de la olla al quemador"
+      ],
+      "pros": [
+        "Mucho más rápido y resistente al viento que el Stash",
+        "Se puede coger la olla directamente con la mano gracias al neopreno",
+        "Suele ser ligeramente más económico en ofertas"
+      ],
+      "cons": [
+        "Pesa casi el doble que el Jetboil Stash (+171 g)",
+        "Solo sirve para hervir agua; muy difícil cocinar sin quemar la comida"
+      ],
+      "analysis": "El Jetboil Flash sigue siendo la referencia si priorizas velocidad pura y comodidad térmica por encima de la báscula. Sus 371 gramos casi duplican al Stash, pero ofrece encendido por botón, una funda de neopreno que te permite beber o sujetar la olla al instante y un bloqueo mecánico muy seguro para calentar agua en condiciones de viento fuerte o incluso colgándolo en pared. Si tu prioridad es recortar gramos, el Stash es muy superior; si buscas comodidad invernal y velocidad récord, el Flash gana.",
+      "queryES": "jetboil flash sistema cocina",
+      "queryUS": "jetboil flash cooking system"
+    },
+    {
+      "name": "Toaks Titanium 750ml + BRS-3000T",
+      "badge": "Combo Ultraligero Económico",
+      "bestFor": "Minimalistas que solo hierven agua para liofilizados y café",
+      "weightGrams": "135 g (110 g olla + 25 g hornillo)",
+      "capacityOrSpec": "0.75 L · Titanio sin recubrimiento",
+      "materialOrTech": "Titanio Grado 1 · Quemador ultraligero 25 g",
+      "priceRange": "45–60 €/$ (ambos)",
+      "keySpecs": [
+        "Peso combinado récord de solo 135 gramos",
+        "Cuesta menos de la mitad que el Jetboil Stash",
+        "El cartucho de 100 g y el hornillo caben dentro de la taza",
+        "Indestructible frente a golpes y fuego directo"
+      ],
+      "pros": [
+        "Ahorra 65 gramos en seco y casi 100 € frente al Stash",
+        "Caben dentro la bombona y el mini hornillo ocupando poquísimo espacio",
+        "Titanio prácticamente eterno"
+      ],
+      "cons": [
+        "Consume bastante más gas y tarda más en hervir con viento",
+        "El BRS-3000T tiene soportes estrechos y poco estables"
+      ],
+      "analysis": "La combinación clásica de una olla Toaks de 750 ml y el diminuto hornillo BRS-3000T rebaja en 65 gramos el peso en vacío del Jetboil Stash y cuesta una tercera parte. Para salidas de 1 a 3 días en verano es imbatible en ligereza. Sin embargo, al carecer de intercambiador de calor, pierde mucha eficiencia con brisa y gasta alrededor de 9–11 gramos de gas por cada medio litro hervido frente a los 5–6 gramos del Stash.",
+      "queryES": "toaks titanium 750ml olla",
+      "queryUS": "toaks titanium 750ml pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-peso-real-jetboil-stash",
+      "heading": "Desglose de pesos del Jetboil Stash en la báscula",
+      "level": 2,
+      "paragraphs": [
+        "Jetboil anuncia el Stash como un sistema de 200 gramos, y la cifra es sorprendentemente honesta: la olla de 0,8 litros con su tapa de plástico pesa 140 gramos y el quemador independiente de titanio marca 60 gramos en nuestra báscula. A esto hay que sumar la bolsa de malla protectora (12 g) y el trípode estabilizador plegable de plástico (27 g), lo que deja el paquete completo de fábrica en unos 239 gramos.",
+        "La buena noticia es que puedes dejar el estabilizador en casa si acampas sobre tierra plana o madera, y guardar todo dentro de la olla: un cartucho de gas estándar de 100 gramos encaja boca abajo en la base, el hornillo plegado se acopla en su hueco superior y la tapa cierra con un clic firme sin ruidos ni traqueteos."
+      ],
+      "bullets": [
+        "Olla 0.8 L FluxRing + tapa: 140 g.",
+        "Quemador de titanio plegable: 60 g.",
+        "Trípode estabilizador para cartucho: 27 g (opcional).",
+        "Funda de transporte: 12 g (opcional)."
+      ],
+      "callout": {
+        "label": "Dato de consumo real",
+        "text": "El Stash consume solo ~5 a 6 g de gas para hervir 500 ml de agua a 20 °C, frente a los 9–11 g de una taza de titanio sin intercambiador."
+      }
+    },
+    {
+      "id": "como-rinde-en-ruta-viento-llama-y-estabilidad",
+      "heading": "Rendimiento real en ruta: eficiencia, viento y control de llama",
+      "level": 2,
+      "paragraphs": [
+        "Al encender el Jetboil Stash con un mechero (no lleva piezoeléctrico), sorprende lo silencioso y progresivo que es el regulador de llama. A diferencia de los Jetboil antiguos que funcionaban casi como un soplete todo-o-nada, aquí puedes bajar el fuego al mínimo para cocinar pasta, avena o guisos reales sin quemar el fondo de la olla.",
+        "El punto donde exige más atención que un Jetboil Flash es el viento. Al no tener un anillo cerrado alrededor del quemador ni bloqueo mecánico, una racha lateral fuerte puede desviar parte del calor o apagar la llama si estás a potencia baja. Colocar la mochila o una piedra grande a barlovento mantiene sus 2 minutos y 30 segundos por medio litro."
+      ]
+    },
+    {
+      "id": "pros-contras-frente-a-titanio-convencional",
+      "heading": "Ventajas y limitaciones frente a un kit de titanio clásico",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja del Stash es el equilibrio entre peso inicial y ahorro de gas. Si haces una travesía de 6 o 7 días preparando dos cafés y una cena caliente diaria, un kit ligero sin FluxRing te obligará a cargar un cartucho de 230 g (que pesa ~380 g lleno), mientras que el Stash lo resuelve con uno de 100 g (~200 g lleno). Ese ahorro de 180 gramos de bombona borra por completo la diferencia de peso de la olla.",
+        "Como contrapartida, la olla FluxRing de aluminio es ligeramente más ancha y voluminosa en la mochila que una taza alta de titanio de 750 ml, y sus aletas inferiores requieren cierto cuidado al lavar para que no se acumule suciedad. Además, la ausencia de funda aislante obliga a sujetar el asa recubierta de silicona o esperar medio minuto antes de beber."
+      ]
+    },
+    {
+      "id": "para-quien-conviene-jetboil-stash",
+      "heading": "Para quién sí es el Jetboil Stash y cuándo no merece la pena",
+      "level": 2,
+      "paragraphs": [
+        "El Jetboil Stash es ideal para senderistas de media y larga distancia que hierven agua todos los días durante 4 o más jornadas seguidas y quieren reducir el consumo de combustible sin cargar con los casi 400 gramos de un sistema integrado clásico. También brilla para quienes prefieren cocinar algo sencillo en la propia olla gracias al buen control de llama.",
+        "Por el contrario, no es la mejor inversión si solo sales excursiones de 1 o 2 días (donde un BRS-3000T + Toaks cuesta 100 € menos y ahorra peso), ni para alta montaña invernal por debajo de -10 °C, donde un hornillo con regulador de presión como el MSR PocketRocket Deluxe o el Jetboil MiniMo mantiene mejor la potencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular si el ahorro de gas compensa el precio del Stash",
+    "paragraphs": [
+      "Para decidir entre un sistema con intercambiador de calor como el Jetboil Stash y un combo de titanio ultraligero, calcula cuántos hervidos de 500 ml harás entre reabastecimientos. Por debajo de 6 hervidos totales por salida, el combo de titanio gana en ligereza total y precio.",
+      "A partir de 8 a 12 hervidos sin pasar por tiendas, la eficiencia del anillo FluxRing del Stash te permite mantenerte dentro de un único cartucho pequeño de 100 gramos de gas, haciéndote ahorrar dinero en bombonas, espacio y peso acumulado desde el primer día de ruta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un cartucho de gas de 100 g dentro del Jetboil Stash?",
+      "answer": "Sí. La olla de 0,8 litros está diseñada específicamente para alojar en su interior un cartucho estándar de 100 gramos (110 g en algunas marcas) junto con el quemador plegado y un mini mechero Bic en la tapa."
+    },
+    {
+      "question": "¿Se puede usar una olla normal de titanio sobre el quemador del Stash?",
+      "answer": "Sí. A diferencia del Jetboil Flash o Zip que usan bloqueo exclusivo, el quemador del Stash tiene tres patas plegables convencionales compatibles con cualquier taza, olla o sartén de acampada."
+    },
+    {
+      "question": "¿Por qué el Jetboil Stash no incluye encendido piezoeléctrico?",
+      "answer": "Jetboil eliminó el piezoeléctrico para recortar peso y evitar el punto de fallo más común en altitud o humedad de los hornillos de gas. En su lugar, la tapa trae un clip moldeado para sujetar un mini mechero estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

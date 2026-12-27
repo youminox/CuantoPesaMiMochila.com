@@ -1,0 +1,229 @@
+{
+  "id": 75,
+  "slug": "espalda-malla-tensada-vs-espuma-contacto-mochila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-senderismo-trekking",
+  "title": "Espalda de Malla Tensada vs Espuma Pegada: Peso y Sudor",
+  "metaDescription": "Comparamos ventilación, centro de gravedad, volumen útil y peso extra entre sistemas como AirSpeed/Aircomfort frente a AirScape.",
+  "primaryKeyword": "espalda malla tensada vs espuma mochila trekking",
+  "secondaryKeywords": [
+    "espalda malla tensada vs espuma mochila trekking",
+    "espalda malla tensada vs espuma mochila trekking senderismo",
+    "peso mochila mochilas senderismo trekking"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"espalda malla tensada vs espuma mochila trekking\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Osprey Talon 22",
+    "Deuter AC Lite 24"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "850 g – 1.45 kg",
+    "idealCapacityOrRange": "20L – 40L / Verano vs Carga técnica",
+    "recommendedFor": "Senderismo caluroso o trekkings técnicos",
+    "weightRuleTip": "La malla tensada añade +180 a +350 g de estructura",
+    "keyAlert": "La curvatura de la malla reduce el volumen útil real en 2–4 litros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1607,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La espalda de malla tensada separa la mochila de tu cuerpo mediante un bastidor curvo, reduciendo el sudor pero añadiendo 180 a 350 gramos y alejando el centro de gravedad. La espuma de contacto pegada ahorra peso, maximiza la estabilidad en trepadas y aprovecha mejor el volumen interior, aunque ventila menos bajo sol intenso.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: respaldo de malla tensada (trampolín) vs espuma de contacto",
+    "headers": [
+      "Parámetro en ruta",
+      "Malla Tensada (Aircomfort / AirSpeed)",
+      "Espuma de Contacto (AirScape / EVA)",
+      "Impacto en báscula y marcha"
+    ],
+    "rows": [
+      [
+        "Peso estructural del respaldo",
+        "+200 g a +380 g (varilla metálica)",
+        "Base ligera (sin arco de acero)",
+        "A igualdad de litros, la espuma pesa menos"
+      ],
+      [
+        "Ventilación y sudoración",
+        "Máxima (flujo de aire 360°)",
+        "Media-baja (canales acanalados)",
+        "Malla evita espalda empapada en >25 °C"
+      ],
+      [
+        "Centro de gravedad",
+        "Desplazado 3–5 cm hacia atrás",
+        "Pegado a la columna vertebral",
+        "Espuma da más equilibrio en pasos técnicos"
+      ],
+      [
+        "Aprovechamiento del volumen",
+        "Menor (pared interior curvada)",
+        "Máximo (pared plana y recta)",
+        "Portátil o saco grande entran peor en malla"
+      ],
+      [
+        "Carga máxima cómoda",
+        "Óptima hasta 9–11 kg reales",
+        "Óptima de 6 a 16 kg según chasis",
+        "Espuma firme soporta mejor cargas pesadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Osprey Talon 22 (Espuma AirScape)",
+      "badge": "Referencia en Espuma Pegada",
+      "bestFor": "Senderismo rápido, crestas técnicas y rutas con desnivel",
+      "weightGrams": "900 g",
+      "capacityOrSpec": "22 litros",
+      "materialOrTech": "Nylon 100D x 210D reciclado · Panel AirScape",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Respaldo AirScape de espuma troquelada con malla",
+        "Centro de gravedad pegado al torso",
+        "Cinturón lumbar envolvente con bolsillos",
+        "Peso verificado en talla S/M: ~900 g"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente en trepadas y bajadas rápidas",
+        "Aprovecha al 100 % la forma interior de los 22 litros",
+        "Excelente relación peso-durabilidad para uso intensivo"
+      ],
+      "cons": [
+        "Retiene más calor en subidas prolongadas de julio y agosto",
+        "No incluye funda impermeable de serie"
+      ],
+      "analysis": "La Osprey Talon 22 demuestra por qué la espuma de contacto sigue dominando el senderismo técnico y dinámico. Su panel AirScape combina canales de espuma EVA troquelada con un recubrimiento de malla que deja circular algo de aire sin separar la carga de tu espalda. En la práctica, esto significa que cuando cargas agua, capa de lluvia y bastones, la mochila se mueve solidaria con tus caderas sin producir efecto péndulo. Frente a modelos de malla tensada de litraje similar, resulta más compacta por fuera y permite meter objetos rígidos o bolsas estancas planas sin pelear contra una pared interior curvada.",
+      "queryES": "osprey talon 22 mochila senderismo",
+      "queryUS": "osprey talon 22 hiking backpack"
+    },
+    {
+      "name": "Deuter AC Lite 24 (Malla Aircomfort)",
+      "badge": "Referencia en Malla Tensada",
+      "bestFor": "Excursiones de verano, climas húmedos y Camino de Santiago",
+      "weightGrams": "960 g",
+      "capacityOrSpec": "24 litros",
+      "materialOrTech": "Poliéster 600D / Poliamida 210D · Sistema Aircomfort",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Respaldo de malla tensada sobre marco de acero elástico",
+        "Espacio libre permanente de ventilación dorsal",
+        "Funda impermeable integrada en la base",
+        "Peso oficial de 960 g muy contenido para llevar arco"
+      ],
+      "pros": [
+        "Reduce drásticamente la humedad de la camiseta en días calurosos",
+        "Mantiene la forma rígida incluso medio vacía",
+        "Incluye cubremochilas de lluvia sin coste adicional"
+      ],
+      "cons": [
+        "La curvatura interior dificulta guardar carpetas o portátiles",
+        "Desplaza ligeramente el peso hacia atrás en terreno escarpado"
+      ],
+      "analysis": "La Deuter AC Lite 24 logra algo poco habitual en las mochilas con bastidor de trampolín: mantenerse por debajo del kilo en báscula (960 g) ofreciendo ventilación real en tres direcciones. Su marco de acero elástico mantiene la malla tensa en todo momento, evitando que el sudor se acumule entre la camiseta técnica y el tejido de la mochila. Es una opción idónea cuando caminas seis horas seguidas a pleno sol con una carga moderada de 5 a 7 kg. Eso sí, al llenar el compartimento principal notarás que el fondo hace curva hacia dentro, obligando a colocar prendas blandas al fondo para optimizar el espacio.",
+      "queryES": "deuter ac lite 24 mochila",
+      "queryUS": "deuter ac lite 24 hiking backpack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-malla-tensada-peso-real",
+      "heading": "Cómo funciona la malla tensada y cuántos gramos suma",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de malla tensada, popularizado bajo nombres como Deuter Aircomfort u Osprey AirSpeed, utiliza un marco perimetral de acero elástico o aluminio curvado en forma de arco. Entre los extremos de ese arco se tensa una red transpirable que es lo único que toca tu espalda, dejando un túnel de aire de entre 3 y 5 centímetros respecto al cuerpo principal de la mochila.",
+        "Ese confort térmico tiene un peaje directo en la báscula. El bastidor metálico más la estructura de tensión suelen añadir entre 180 y 380 gramos frente a una mochila equivalente con panel de espuma. En modelos de 24 a 35 litros, esa diferencia marca la línea entre bajar del kilogramo o acercarse al kilo y medio en vacío."
+      ],
+      "bullets": [
+        "Ventilación continua por convección incluso caminando a ritmo lento",
+        "Evita que objetos duros del interior (hornillo, cantimplora) se claven en la espalda",
+        "Penaliza el peso base entre 200 g y 350 g de media por la varilla rígida"
+      ],
+      "callout": {
+        "label": "Dato de báscula",
+        "text": "Una mochila de 30 litros con malla tensada suele pesar entre 1.25 kg y 1.50 kg, mientras que una de espuma troquelada del mismo volumen ronda los 880 g a 1.15 kg."
+      }
+    },
+    {
+      "id": "espuma-contacto-estabilidad-centro-gravedad",
+      "heading": "Espuma de contacto: centro de gravedad pegado y menor volumen perdido",
+      "level": 2,
+      "paragraphs": [
+        "Los respaldos de espuma pegada (como AirScape, Contact o paneles de EVA perforada) prescinden del arco de separación. La carga descansa directamente contra tu espalda a través de crestas de espuma recubiertas de malla abierta. Al quedar el peso pegado a la columna vertebral, el brazo de palanca que tira de tus hombros hacia atrás desaparece casi por completo.",
+        "En senderos con fuerte pendiente, pasos de piedra suelta o pequeñas trepadas, esa diferencia biomecánica se nota desde el primer kilómetro. Además, el interior del saco principal es recto y rectangular, por lo que una esterilla plegada, un saco de dormir o una bolsa de ropa ocupan exactamente el espacio previsto sin dejar huecos muertos alrededor de una curva."
+      ],
+      "bullets": [
+        "Mayor estabilidad lateral en descensos rápidos o terreno irregular",
+        "Aprovechamiento real cercano al 100 % de los litros declarados",
+        "Mejor transferencia de cargas superiores a 10–12 kg hacia el cinturón lumbar"
+      ]
+    },
+    {
+      "id": "efecto-curvatura-volumen-util-empaque",
+      "heading": "El problema oculto del arco: pérdida de litros útiles al hacer la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Quien compra por primera vez una mochila con respaldo trampolín suele sorprenderse al intentar meter el mismo equipo que cabía sin problemas en una mochila recta de igual litraje. La razón es geométrica: la malla tensada empuja la pared trasera de la bolsa hacia el centro del compartimento principal.",
+        "En mochilas de 22 a 30 litros, esa intrusión resta entre 2 y 4 litros de espacio aprovechable para objetos voluminosos. Para evitar espacios vacíos inútiles, conviene colocar primero artículos blandos y maleables (chaqueta de plumas sin bolsa de compresión, camiseta de repuesto o saco) en la zona curva más pegada al respaldo."
+      ],
+      "bullets": [
+        "Evita colocar táperes rígidos, fundas de cámara o botellas anchas contra la curva",
+        "Usa bolsas estancas blandas en lugar de organizadores rígidos",
+        "Si viajas con portátil en el Camino o escapadas, elige espuma plana"
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-sistema-clima-carga",
+      "heading": "Cuándo conviene elegir malla tensada y cuándo espuma pegada",
+      "level": 2,
+      "paragraphs": [
+        "La elección correcta depende de dos variables objetivas: el clima habitual de tus rutas y el peso total que vas a cargar. Si caminas en verano por cotas medias, zonas húmedas o etapas largas de pista ancha como el Camino de Santiago con menos de 8 kg, la malla tensada marca una diferencia enorme en comodidad y evita enfriamientos al parar por llevar la camiseta empapada.",
+        "Por el contrario, si buscas aligerar tu equipo base, practicas senderismo invernal con varias capas, haces alta montaña con pasos técnicos o superas los 11 kg de carga total, la espuma de contacto gana en control, resistencia y gramos ahorrados."
+      ],
+      "bullets": [
+        "Malla tensada: ideal para >22 °C, sudoración alta, pistas cómodas y cargas <9 kg",
+        "Espuma pegada: ideal para terreno técnico, invierno, ultraligero y cargas >10 kg",
+        "En invierno la malla crea corriente fría entre espalda y mochila al parar"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el respaldo según tu ruta y peso",
+    "paragraphs": [
+      "Antes de decidirte por un modelo concreto, pesa el equipo que sueles llevar en tu salida habitual. Si tu mochila cargada con agua y comida no supera los 7 u 8 kilogramos y priorizas llegar seco a la cima o al albergue en verano, pagar esos 250 gramos extra de una malla tensada como Aircomfort o AirSpeed compensa con creces.",
+      "Si en cambio estás construyendo un equipo ultraligero donde cada 200 gramos cuentan, o si te mueves por crestas, tarteras y nieve, apuesta por un respaldo de espuma acanalada de alta densidad. Pruébala siempre con 6–8 kg dentro: la mejor espalda es la que mantiene el peso sobre tus crestas ilíacas sin tirar de los hombros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La espalda de malla tensada evita de verdad el sudor en verano?",
+      "answer": "No elimina por completo la sudoración porque sigues haciendo esfuerzo físico, pero reduce drásticamente la condensación acumulada en la camiseta. Al circular aire entre la red y el cuerpo de la mochila, la humedad se evapora mucho más rápido y no llegas con la espalda fría ni empapada al descansar."
+    },
+    {
+      "question": "¿Por qué las mochilas ultraligeras casi nunca llevan malla tensada?",
+      "answer": "Porque tensar una malla requiere un bastidor rígido perimetral de acero o aluminio que añade entre 200 y 350 gramos al peso base. En filosofía ultraligera se prefiere usar respaldos de espuma EVA ligera o incluso la propia esterilla doblada para mantener el peso total de la mochila por debajo de 600–800 gramos."
+    },
+    {
+      "question": "¿Es mala la malla tensada para llevar mucho peso?",
+      "answer": "Con cargas por encima de 11–12 kg, el desplazamiento del centro de gravedad hacia atrás obliga al cuerpo a inclinarse ligeramente hacia delante para compensar. A partir de ese umbral, un buen chasis con espuma de contacto y varillas internas ofrece mucha mejor transferencia lumbar y menos fatiga en los hombros."
+    },
+    {
+      "question": "¿Se puede lavar bien un respaldo de malla tensada?",
+      "answer": "Sí, resulta incluso más higiénico que la espuma densa porque la malla fina seca al aire en pocos minutos tras pasar un paño húmedo con jabón neutro. Nunca metas la mochila en la lavadora ni dobles el marco metálico para guardarla, ya que podrías deformar la tensión original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-trekking-senderismo-calidad-precio",
+    "mejores-mochilas-camino-de-santiago-35-40-litros",
+    "osprey-talon-22-analisis-peso-opiniones",
+    "osprey-atmos-ag-65-analisis-anti-gravity"
+  ]
+}

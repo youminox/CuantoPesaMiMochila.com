@@ -1,0 +1,251 @@
+{
+  "id": 49,
+  "slug": "altura-exacta-bastones-trekking-llano-subida-bajada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "A Qué Altura Regular los Bastones de Trekking (Fórmula Exacta)",
+  "metaDescription": "Tabla por estatura (de 1.50 m a 1.95 m) y cuántos centímetros acortar en subida o alargar en bajadas pronunciadas.",
+  "primaryKeyword": "a que altura regular bastones de trekking",
+  "secondaryKeywords": [
+    "a que altura regular bastones de trekking",
+    "a que altura regular bastones de trekking senderismo",
+    "peso mochila bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"a que altura regular bastones de trekking\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "320 g – 520 g (el par)",
+    "idealCapacityOrRange": "100 cm – 135 cm regulables",
+    "recommendedFor": "Senderismo con desnivel y travesías",
+    "weightRuleTip": "Ángulo de 90° en codo sobre terreno llano",
+    "keyAlert": "Acorta 5–10 cm en subida fuerte y alarga 5–10 cm en descenso para proteger las rodillas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1684,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para regular tus bastones de trekking en terreno llano, multiplica tu estatura en centímetros por 0,68 y redondea al múltiplo de 5 más cercano. Al empuñarlos con calzado de montaña, tu codo debe formar exactamente un ángulo de 90 grados. En subidas pronunciadas acórtalos entre 5 y 10 cm; en bajadas largas alárgalos entre 5 y 10 cm.",
+  "comparisonTable": {
+    "caption": "Altura recomendada de bastones de trekking según estatura e inclinación del terreno",
+    "headers": [
+      "Estatura",
+      "Llano (90° codo)",
+      "Subida fuerte (-5/-10 cm)",
+      "Bajada pronunciada (+5/+10 cm)",
+      "Talla fija equivalente"
+    ],
+    "rows": [
+      [
+        "150 – 158 cm",
+        "105 cm",
+        "95 – 100 cm",
+        "110 – 115 cm",
+        "105 cm"
+      ],
+      [
+        "159 – 167 cm",
+        "110 cm",
+        "100 – 105 cm",
+        "115 – 120 cm",
+        "110 cm"
+      ],
+      [
+        "168 – 175 cm",
+        "115 cm",
+        "105 – 110 cm",
+        "120 – 125 cm",
+        "115 cm"
+      ],
+      [
+        "176 – 183 cm",
+        "120 cm",
+        "110 – 115 cm",
+        "125 – 130 cm",
+        "120 cm"
+      ],
+      [
+        "184 – 191 cm",
+        "125 cm",
+        "115 – 120 cm",
+        "130 – 135 cm",
+        "125 cm"
+      ],
+      [
+        "192 – 198 cm",
+        "130 cm",
+        "120 – 125 cm",
+        "135 – 140 cm",
+        "130 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Black Diamond Trail Trekking Poles",
+      "badge": "Referencia en Regulación",
+      "bestFor": "Senderistas que ajustan la altura con frecuencia en ruta",
+      "weightGrams": "480 g (par)",
+      "capacityOrSpec": "100 – 140 cm regulables",
+      "materialOrTech": "Aluminio 7075 · Cierres FlickLock",
+      "priceRange": "95–115 €/$",
+      "keySpecs": [
+        "Rango de ajuste 100 a 140 cm",
+        "Doble cierre externo FlickLock",
+        "Empuñadura de espuma EVA extendida",
+        "Puntas intercambiables de carburo"
+      ],
+      "pros": [
+        "Regulación en segundos incluso con guantes",
+        "Empuñadura larga para cambiar de agarre sin tocar cierres",
+        "Alta resistencia en pedreras y descensos técnicos"
+      ],
+      "cons": [
+        "Pesan 160 g más que modelos plegables de carbono",
+        "Longitud plegada de 64 cm algo larga para mochilas pequeñas"
+      ],
+      "analysis": "Los Black Diamond Trail son un estándar fiable cuando buscas ajustar la altura con precisión constante. Sus cierres externos FlickLock mantienen la tensión sin deslizarse al cargar peso en bajadas técnicas, mientras que la extensión de espuma EVA bajo el mango permite acortar el agarre en repechos cortos sin detenerte a mover los tramos. Con 480 gramos el par, priorizan la durabilidad del aluminio 7075 frente al ahorro extremo de báscula.",
+      "queryES": "black diamond trail trekking poles",
+      "queryUS": "black diamond trail trekking poles"
+    },
+    {
+      "name": "LEKI Makalu FX Carbon",
+      "badge": "Plegable Ultraligero",
+      "bestFor": "Trekkings largos con mochila ligera y cambios de pendiente",
+      "weightGrams": "508 g (par)",
+      "capacityOrSpec": "110 – 130 cm (plegado 40 cm)",
+      "materialOrTech": "Carbono PRC 1000 · Cierre Speed Lock 2 Plus",
+      "priceRange": "175–210 €/$",
+      "keySpecs": [
+        "Ajuste rápido de 110 a 130 cm",
+        "Plegado compacto en Z de 40 cm",
+        "Empuñadura ergonómica Aergon Air",
+        "Dragonera transpirable Lock Security"
+      ],
+      "pros": [
+        "Cabe dentro de casi cualquier mochila de 30 litros",
+        "Regulación de 20 cm suficiente para subida, llano y bajada",
+        "Excelente transmisión de impulso con mínimo esfuerzo de muñeca"
+      ],
+      "cons": [
+        "Precio elevado frente a opciones de aluminio",
+        "No apto para personas de menos de 1,60 m por su mínimo de 110 cm"
+      ],
+      "analysis": "El LEKI Makalu FX Carbon combina el plegado compacto tipo Z de 40 centímetros con un rango de regulación útil de 110 a 130 cm mediante cierre externo Speed Lock 2 Plus. Esa versatilidad permite llevarlos a la medida exacta en llano y modificarlos en cinco segundos ante un puerto largo o una bajada rota, manteniendo la amortiguación natural del carbono y una empuñadura muy cómoda para jornadas de ocho horas.",
+      "queryES": "leki makalu fx carbon",
+      "queryUS": "leki makalu fx carbon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-angulo-90-grados",
+      "heading": "La fórmula matemática y la prueba visual de los 90 grados",
+      "level": 2,
+      "paragraphs": [
+        "La regla más precisa para calcular tu altura base de bastones consiste en multiplicar tu estatura en centímetros por 0,68. Si mides 175 cm, el resultado es 119 cm, por lo que tu medida de partida en llano será 120 cm. Esta proporción contempla la longitud media del brazo y el grosor habitual de la suela de unas botas o zapatillas de trail.",
+        "Para verificar el cálculo sin cinta métrica, ponte de pie sobre una superficie plana con el calzado de montaña puesto, clava la punta del bastón justo delante de tus pies y sujeta la empuñadura de forma relajada. Tu antebrazo debe quedar paralelo al suelo formando un ángulo de 90 grados en el codo; si el hombro sube, el bastón está largo, y si el brazo cae demasiado, está corto."
+      ],
+      "bullets": [
+        "Mídete siempre con las zapatillas o botas que usarás en la ruta, que añaden entre 2,5 y 4 cm de altura.",
+        "Si estás entre dos medidas en bastones de longitud fija, elige la inferior para ganar agilidad en subida.",
+        "Regula los dos bastones exactamente a la misma marca numérica para evitar sobrecargas asimétricas en la espalda."
+      ],
+      "callout": {
+        "label": "Dato biomecánico",
+        "text": "Llevar los bastones 5 cm más largos de lo debido en llano eleva el trapecio en cada apoyo y provoca tensión cervical tras 10 kilómetros."
+      }
+    },
+    {
+      "id": "ajuste-en-subidas-pronunciadas",
+      "heading": "Cómo regular los bastones en subidas: acortar para empujar mejor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la pendiente supera el 10% o el 12%, mantener la longitud de llano obliga a levantar demasiado las manos, reduce la fuerza del tríceps y carga los hombros. Acortar los bastones entre 5 y 10 centímetros devuelve el codo a una posición de palanca eficiente para impulsar el cuerpo hacia arriba.",
+        "En repechos cortos o terrenos rompepiernas no merece la pena detenerse cada cinco minutos a abrir los cierres. Si tus bastones cuentan con empuñadura extendida de espuma EVA por debajo del mango principal, basta con deslizar las manos cinco o diez centímetros hacia abajo durante la trepada y volver arriba al coronar."
+      ],
+      "bullets": [
+        "Pendiente moderada (5–10%): mantén la medida de llano o baja solo un punto en la empuñadura extendida.",
+        "Pendiente fuerte (>15%): acorta los bastones 5 a 10 cm para mantener la propulsión cerca del cuerpo.",
+        "Ladera transversal (media ladera): deja el bastón del lado de la montaña 5–10 cm más corto que el del lado del valle."
+      ],
+      "callout": {
+        "label": "Consejo de uso",
+        "text": "Introduce la mano por debajo de la dragonera antes de apoyarte: así el peso recae en la cinta y no necesitas apretar el puño con fuerza."
+      }
+    },
+    {
+      "id": "ajuste-en-bajadas-y-rodillas",
+      "heading": "Alargar en descensos para descargar rodillas y cuádriceps",
+      "level": 2,
+      "paragraphs": [
+        "En bajadas largas es donde los bastones justifican cada gramo que añaden a tu equipo. Alargarlos entre 5 y 10 centímetros respecto a la medida de llano permite plantar las puntas más abajo y por delante de tus pies sin encorvar la columna hacia adelante, absorbiendo parte del impacto antes de que llegue al cartílago rotuliano.",
+        "Estudios de biomecánica en montaña demuestran que el uso correcto de dos bastones en descenso reduce hasta en un 20–25% la carga compresiva sobre las rodillas y disminuye el desgaste excéntrico de los cuádriceps. Si llevas una mochila pesada de varios días, ese alivio marca la diferencia entre terminar la etapa entero o sufrir tendinitis."
+      ],
+      "bullets": [
+        "Alarga ambos bastones 5 cm en senderos cómodos y hasta 10 cm en bajadas escalonadas muy empinadas.",
+        "Evita apoyar todo tu peso sobre una sola muñeca si la punta queda atrapada entre dos piedras.",
+        "En tramos de destrepe técnico donde necesites las manos libres, pliega los bastones y fíjalos a la mochila."
+      ],
+      "callout": {
+        "label": "Seguridad en descenso",
+        "text": "En bajadas muy técnicas saca las manos de las dragoneras: ante un tropiezo evitarás lesiones en pulgar o muñeca."
+      }
+    },
+    {
+      "id": "bastones-telescopicos-vs-longitud-fija",
+      "heading": "Telescópicos frente a longitud fija: precisión contra ligereza",
+      "level": 2,
+      "paragraphs": [
+        "Los bastones telescópicos de tres tramos permiten ajustar la altura desde 100 hasta 135 o 140 cm, lo que los convierte en la opción más versátil si caminas con mochila cargada, cambias de calzado entre verano e invierno o compartes equipo. Sus cierres externos modernos apenas añaden 40 o 60 gramos respecto a un modelo sin regulación.",
+        "Por su parte, los bastones plegables de longitud fija (habituales en trail running y senderismo ultraligero) ahorran entre 80 y 150 gramos por par al prescindir de mecanismos de bloqueo deslizante. Con ellos debes acertar al 100% con tu talla de llano y compensar los cambios de pendiente variando la posición de agarre sobre la espuma extendida."
+      ],
+      "bullets": [
+        "Si mides entre dos tallas fijas (por ejemplo 117 cm calculados), elige 115 cm si haces mucha subida o 120 cm si priorizas proteger bajadas.",
+        "Al comprar telescópicos, comprueba que los cierres externos puedan apretarse a mano o con moneda en ruta.",
+        "En terrenos nevados con rosetas anchas, el bastón suele necesitar unos 5 cm extra al hundirse ligeramente en la nieve."
+      ],
+      "callout": {
+        "label": "Consejo de báscula",
+        "text": "Un par plegable con 20 cm de ajuste pesa unos 380–510 g; uno fijo ultraligero baja a 270–330 g a cambio de perder margen de regulación."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar tus bastones antes de salir de casa",
+    "paragraphs": [
+      "Dedica cinco minutos en casa con tus botas puestas para localizar tu marca exacta en llano y memorizar los dos números de referencia para subida y bajada. Si tus bastones tienen bloqueo giratorio interno, limpia el polvo de los tubos tras cada salida húmeda para que no patinen bajo carga; si usan cierres externos de palanca, ajusta el tornillo de tensión hasta que cueste cerrar la leva con un dedo.",
+      "También conviene revisar el estado de las puntas de carburo de tungsteno y colocar tacos de goma únicamente sobre asfalto o roca lisa muy adherente. En tierra, barro y pedrera, la punta metálica desnuda ofrece un agarre muy superior y evita que el bastón resbale justo cuando estás transfiriendo peso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura ideal de bastones si mido 1,70 m?",
+      "answer": "Multiplicando 170 cm por 0,68 obtienes 115,6 cm, por lo que tu medida base en terreno llano es 115 cm. Si utilizas bastones regulables, bájalos a 105 o 110 cm en ascensos sostenidos y súbelos a 120 o 125 cm en bajadas prolongadas."
+    },
+    {
+      "question": "¿Es obligatorio usar la misma altura en ambos bastones?",
+      "answer": "En llano, subida frontal y bajada frontal sí debes llevar ambos bastones exactamente a la misma medida para mantener la simetría postural. La única excepción es caminar durante muchos kilómetros en media ladera, donde conviene acortar 5 o 10 cm el bastón que queda del lado de la pendiente superior."
+    },
+    {
+      "question": "¿Cómo sé si llevo los bastones demasiado altos o demasiado bajos?",
+      "answer": "Si notas que encoges los hombros hacia las orejas o que los codos quedan cerrados a menos de 80 grados al clavar en llano, están demasiado largos. Si en cambio inclinas el torso hacia delante para llegar al suelo o el brazo queda casi estirado, debes alargarlos."
+    },
+    {
+      "question": "¿Sirve la misma fórmula si uso bastones para montar una tienda ultraligera?",
+      "answer": "Sí, aunque muchas tiendas sin varillas exigen una altura concreta de mástil, normalmente entre 115 y 125 cm. Si tu estatura requiere 110 cm para caminar, asegúrate de elegir bastones telescópicos o con al menos 15 cm de ajuste para poder tensar bien la lona por la noche."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

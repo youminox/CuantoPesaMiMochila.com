@@ -1,0 +1,211 @@
+{
+  "id": 243,
+  "slug": "hamaca-ultraligera-vs-tienda-campana-trekking",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Hamaca Ultraligera vs Tienda en Trekking: Peso Real con Underquilt",
+  "metaDescription": "Por qué dormir en hamaca rara vez ahorra peso en montaña por encima de la línea de árboles al sumar tarp y aislante inferior.",
+  "primaryKeyword": "hamaca camping vs tienda campana senderismo",
+  "secondaryKeywords": [
+    "hamaca camping vs tienda campana senderismo",
+    "hamaca camping vs tienda campana senderismo senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"hamaca camping vs tienda campana senderismo\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "1.15 kg – 1.55 kg (kit hamaca completo)",
+    "idealCapacityOrRange": "Bosques y media montaña (< 1.800 m)",
+    "recommendedFor": "Senderistas de bosque con problemas de espalda en suelo duro",
+    "weightRuleTip": "Suma siempre hamaca + correas + mosquitera + tarp + underquilt antes de comparar",
+    "keyAlert": "Dormir en hamaca sin underquilt o esterilla por debajo de 15 °C provoca pérdida rápida de calor por la espalda."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1324,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una hamaca ultraligera rara vez pesa menos que una tienda de campaña de 1 plaza en montaña: al sumar hamaca (300 g), correas (120 g), mosquitera (150 g), toldo tarp con piquetas (420 g) y aislante inferior o underquilt (500 g), el conjunto completo ronda 1.3–1.5 kg, frente a 900 g–1.2 kg de una tienda ligera.",
+  "comparisonTable": {
+    "caption": "Desglose real en báscula: sistema completo de hamaca vs tienda ultraligera",
+    "headers": [
+      "Componente del Sistema",
+      "Sistema Hamaca Ultraligera",
+      "Tienda Campaña 1–2P Ligera",
+      "Observación Clave"
+    ],
+    "rows": [
+      [
+        "Refugio principal / tela",
+        "280–350 g (hamaca nylon)",
+        "650–950 g (tienda + varillas)",
+        "La hamaca sola parece más ligera"
+      ],
+      [
+        "Suspensión / Piquetas",
+        "120–180 g (correas árbol)",
+        "80–110 g (8–10 piquetas)",
+        "Necesitas árboles separados 3.5–5 m"
+      ],
+      [
+        "Protección lluvia / insectos",
+        "420–550 g (tarp + mosquitera)",
+        "Incluido en el peso de tienda",
+        "El tarp exige espacio amplio de anclaje"
+      ],
+      [
+        "Aislamiento inferior (0–5 °C)",
+        "480–650 g (underquilt plumón)",
+        "370–450 g (esterilla hinchable)",
+        "En hamaca el aire frío circula por debajo"
+      ],
+      [
+        "PESO TOTAL REAL",
+        "1.30 kg – 1.73 kg",
+        "1.10 kg – 1.51 kg",
+        "Empate técnico o ventaja para tienda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ENO Sub6 Ultralight Hammock",
+      "badge": "Hamaca Más Ligera",
+      "bestFor": "Vivacs en bosque estival y rutas donde buscas mínimo volumen de tela",
+      "weightGrams": "164 g (solo hamaca)",
+      "capacityOrSpec": "Soporta 136 kg · 2.67 x 1.2 m",
+      "materialOrTech": "Nylon Ripstop 30D · Mosquetones aluminio",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Peso mínimo de 164 g sin correas de suspensión",
+        "Tejido transpirable de secado rápido",
+        "Empaquetado del tamaño de una manzana",
+        "Compatible con correas Helios Ultralight (122 g extra)"
+      ],
+      "pros": [
+        "Peso pluma si la usas únicamente en verano cálido sin lluvia prevista",
+        "Permite descansar en laderas inclinadas o terrenos llenos de raíces y piedras",
+        "Montaje en menos de tres minutos entre dos troncos sanos"
+      ],
+      "cons": [
+        "El precio no incluye correas, mosquitera ni tarp impermeable",
+        "Ancho estrecho (1.2 m) que limita dormir cómodamente en diagonal"
+      ],
+      "analysis": "La ENO Sub6 demuestra por qué las cifras de catálogo de las hamacas engañan cuando se planifica una travesía real. Sus 164 gramos son espectaculares sobre la báscula, pero corresponden únicamente al paño de nylon y dos anillas. Para pernoctar en montaña necesitas añadir correas protectoras de corteza (mínimo 120 g), un tarp impermeable de 3 metros (400 g), mosquitera si hay insectos y un underquilt para no helarte de madrugada.",
+      "queryES": "ENO Sub6 hamaca ultraligera",
+      "queryUS": "ENO Sub6 ultralight hammock"
+    },
+    {
+      "name": "Naturehike Cloud Up 2 (Nylon 20D)",
+      "badge": "Referencia Tienda Ligera",
+      "bestFor": "Trekking de alta montaña por encima del límite del bosque",
+      "weightGrams": "1.45 kg (sin footprint)",
+      "capacityOrSpec": "1–2 personas · Autoportante",
+      "materialOrTech": "Nylon 20D siliconado (4.000 mm) · Aluminio 7001",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Peso de 1.45 kg (con varillas y piquetas)",
+        "Funciona en cualquier terreno: pradera, roca o nieve",
+        "Doble pared completa con mosquitera e impermeabilidad 4.000 mm",
+        "Espacio interior seco para guardar mochila y cambiarse sentado"
+      ],
+      "pros": [
+        "Total independencia de árboles: acampas donde quieras",
+        "Protección superior frente a viento lateral y ventisca nocturna",
+        "Si la compartes entre dos personas, cada una carga unos 730 g"
+      ],
+      "cons": [
+        "Exige buscar una parcela razonablemente plana y libre de piedras",
+        "En verano húmedo puede acumular algo de condensación en el techo"
+      ],
+      "analysis": "Frente a un sistema completo de hamaca, la Naturehike Cloud Up 2 pesa prácticamente lo mismo (1.45 kg) pero elimina la mayor limitación logística del vivac en hamaca: depender de dos árboles sanos separados exactamente entre 3.5 y 5 metros. En Pirineos, Picos de Europa, Alpes o los Andes por encima de los 2.000 metros, la tienda autoportante sigue siendo insustituible.",
+      "queryES": "Naturehike Cloud Up 2 20D",
+      "queryUS": "Naturehike Cloud Up 2 20D tent"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-mito-del-ahorro-de-peso-en-hamaca",
+      "heading": "El mito de que la hamaca pesa menos que una tienda",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un senderista ve una hamaca de 250 o 300 gramos en Amazon, suele pensar que acaba de encontrar el atajo definitivo para recortar un kilo a su mochila. El error está en comparar un trozo de tela sin accesorios contra una tienda completa con varillas, suelo impermeable, doble techo y mosquitera.",
+        "Al añadir los elementos indispensables para dormir seco y protegido en montaña —correas anchas para no dañar la corteza de los árboles, tarp amplio para lluvia diagonal, mosquitera y piquetas—, el refugio en hamaca ya supera los 950–1.100 gramos. Exactamente lo que pesa una tienda ultraligera de 1 plaza."
+      ],
+      "callout": {
+        "label": "Síndrome del trasero frío",
+        "text": "Tu saco de dormir queda aplastado bajo tu espalda en la hamaca. Al perder grosor el relleno comprimido y circular aire por debajo, necesitas un underquilt colgante exterior o una esterilla dentro incluso con noches de 12–15 °C."
+      }
+    },
+    {
+      "id": "el-problema-de-la-linea-de-arboles",
+      "heading": "El límite geográfico: qué pasa por encima de los árboles",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los gramos, la restricción crítica de la hamaca es el terreno. En gran parte de las cordilleras españolas y sudamericanas, los mejores campamentos de alta montaña están por encima de los 1.800–2.200 metros, donde desaparece el arbolado y solo hay praderas alpinas o pedreras.",
+        "Aunque una hamaca puede montarse en el suelo como vivac de emergencia usando los bastones para sostener el tarp, perderás comodidad, estarás expuesto a corrientes de aire y seguirás cargando correas inútiles. Si tu ruta combina valles boscosos con collados altos, la tienda ofrece tranquilidad total."
+      ],
+      "bullets": [
+        "En parques nacionales y espacios protegidos suele estar prohibido atar cuerdas o hamacas a los árboles.",
+        "En bosques de pino o encina cuesta encontrar dos troncos sanos a la distancia exacta y sin ramas secas peligrosas encima (widowmakers).",
+        "Con vientos fuertes superiores a 45 km/h, un tarp abierto deja entrar lluvia pulverizada con mucha más facilidad que una tienda cerrada."
+      ]
+    },
+    {
+      "id": "cuando-si-gana-la-hamaca-ultraligera",
+      "heading": "Cuándo merece la pena elegir hamaca frente a tienda",
+      "level": 2,
+      "paragraphs": [
+        "La hamaca brilla en escenarios concretos donde el suelo es el enemigo. En bosques muy inclinados, terrenos encharcados tras días de lluvia, selva húmeda o laderas llenas de raíces y rocas, poder colgar tu cama a medio metro del barro y las garrapatas es una ventaja enorme.",
+        "También es la mejor opción para senderistas con dolor lumbar crónico al dormir sobre esterillas finas: tumbándose ligeramente en diagonal sobre una hamaca larga (mínimo 3 metros de largo), la columna descansa casi plana y sin puntos de presión en cadera u hombros."
+      ]
+    },
+    {
+      "id": "underquilt-vs-esterilla-en-hamaca",
+      "heading": "Underquilt o esterilla dentro de la hamaca: qué pesa menos",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una esterilla hinchable ligera de 400 g (como una NeoAir XLite o similar), puedes meterla dentro de la hamaca para aislar tu espalda y evitar comprar un underquilt específico. El inconveniente es que las esterillas suelen resbalar hacia los lados al moverte dormido, dejando hombros o pies al descubierto.",
+        "Un underquilt de plumón colgado por fuera abraza la hamaca sin comprimirse y ofrece un confort térmico muy superior, pero añade entre 450 y 650 gramos extra que nunca podrás reutilizar si algún día duermes en un refugio o en el suelo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Decisión rápida según tu ruta y estilo de acampada",
+    "paragraphs": [
+      "Elige tienda de campaña ligera si haces rutas de alta montaña, travesías por encima del bosque, viajas en pareja (dividir una tienda de 1.5 kg es imbatible) o quieres la seguridad de poder acampar en cualquier pradera plana.",
+      "Elige hamaca ultraligera si caminas por bosques densos de media o baja altitud, te cuesta encontrar parcelas llanas, prefieres dormir suspendido lejos de la humedad del suelo y estás dispuesto a asumir un peso total equivalente al de una tienda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede dormir en hamaca en invierno o con frío sin underquilt?",
+      "answer": "No. Por debajo de 15 °C la brisa que pasa por debajo de la hamaca roba calor rápidamente porque el peso de tu cuerpo aplasta el saco de dormir. Necesitas obligatoriamente un underquilt colgante o una esterilla aislante en el interior."
+    },
+    {
+      "question": "¿Cuánto pesa realmente un kit completo de hamaca para 3 estaciones?",
+      "answer": "Sumando hamaca ligera (250–300 g), correas (120 g), mosquitera (150 g), tarp impermeable con piquetas (420 g) y underquilt de plumón de 0 °C (500 g), el peso real oscila entre 1.4 kg y 1.6 kg."
+    },
+    {
+      "question": "¿Qué largo de hamaca necesito para dormir recto y sin dolor de espalda?",
+      "answer": "Evita las hamacas cortas de 2.5 metros para dormir toda la noche. Busca modelos de al menos 300 a 330 cm de largo (10 a 11 pies) para poder tumbarte en diagonal y mantener el cuerpo plano."
+    },
+    {
+      "question": "¿Está permitido colgar hamacas en parques nacionales de España?",
+      "answer": "En la mayoría de parques nacionales y reservas está prohibido fijar elementos a los árboles si pueden dañar la corteza o donde la acampada está restringida. Si duermes en zonas permitidas, usa siempre correas planas de al menos 2.5 cm de ancho, nunca cuerdas finas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

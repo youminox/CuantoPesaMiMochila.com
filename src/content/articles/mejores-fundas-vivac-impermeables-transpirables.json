@@ -1,0 +1,271 @@
+{
+  "id": 224,
+  "slug": "mejores-fundas-vivac-impermeables-transpirables",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Mejores Fundas de Vivac Impermeables y Transpirables",
+  "metaDescription": "Duerme bajo las estrellas ahorrando 1.2 kg frente a una tienda: analizamos SOL Escape Bivvy, Ferrino Rider Pro y Outdoor Research Helium.",
+  "primaryKeyword": "mejores fundas vivac ultraligeras",
+  "secondaryKeywords": [
+    "mejores fundas vivac ultraligeras",
+    "mejores fundas vivac ultraligeras amazon",
+    "SOL Escape Bivvy peso",
+    "comparativa tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para mejores fundas vivac ultraligeras comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "SOL Escape Bivvy",
+    "Outdoor Research Helium Bivy",
+    "Ferrino Rider Pro Bivvy"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "241 g – 470 g",
+    "idealCapacityOrRange": "1 persona · Vivac alpino y emergencia",
+    "recommendedFor": "Alpinismo ligero, bikepacking y travesías minimalistas",
+    "weightRuleTip": "Ahorra entre 900 g y 1.5 kg frente a una tienda individual",
+    "keyAlert": "Sin transpirabilidad real, la condensación puede mojar tu saco de plumón en una noche"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "9 min de lectura",
+  "wordCount": 1847,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor funda de vivac impermeable y transpirable por equilibrio entre peso y protección real bajo lluvia es la Outdoor Research Helium Bivy (448 g con varilla facial). Si buscas gastar menos y ahorrar peso en vivacs secos o de emergencia, la SOL Escape Bivvy (241 g) es la referencia ultraligera, mientras que la Ferrino Rider Pro destaca por su robustez alpina.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, membrana y resistencia al agua en fundas de vivac",
+    "headers": [
+      "Modelo",
+      "Peso Real",
+      "Tejido / Membrana",
+      "Varilla / Mosquitera",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Outdoor Research Helium Bivy",
+        "448 g",
+        "Pertex Shield Diamond Fuse 2.5L",
+        "Sí (arco único + mosquitera)",
+        "Vivac planificado incluso con lluvia"
+      ],
+      [
+        "SOL Escape Bivvy",
+        "241 g",
+        "Polietileno hilado transpirable reflectante",
+        "No (capucha con cordón)",
+        "Vivac seco, emergencia y refuerzo térmico"
+      ],
+      [
+        "Ferrino Rider Pro Bivvy",
+        "470 g",
+        "Ripstop aluminizado / impermeable",
+        "No (cierre velcro/cremallera)",
+        "Alpinismo y emergencias en alta montaña"
+      ],
+      [
+        "Snugpak Stratosphere",
+        "1,130 g",
+        "Nylon 50D PU 5,000 mm transpirable",
+        "Sí (doble arco + mosquitera)",
+        "Vivac prolongado con clima muy adverso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Outdoor Research Helium Bivy",
+      "badge": "Mejor Impermeable Transpirable",
+      "bestFor": "Vivacs planificados en travesías donde puede llover o haber insectos",
+      "weightGrams": "448 g",
+      "capacityOrSpec": "208 × 66/48 cm · 1 persona con arco en cabeza",
+      "materialOrTech": "Pertex Shield Diamond Fuse 2.5L (30D) + suelo TPU 40D",
+      "priceRange": "180–230 €/$",
+      "keySpecs": [
+        "Peso total de 448 gramos incluyendo varilla Delrin y funda",
+        "Tejido Pertex Shield 2.5L totalmente impermeable con costuras selladas",
+        "Malla mosquitera integrada que separa la tela de la cara",
+        "Suelo reforzado con laminado TPU resistente a humedad del terreno"
+      ],
+      "pros": [
+        "La varilla única evita la sensación claustrofóbica de tener tela pegada a la cara",
+        "Aguanta lluvia real sin calar y ventila mejor que fundas sin arco",
+        "Abertura tipo almeja amplia para entrar con el saco ya extendido"
+      ],
+      "cons": [
+        "Precio elevado cercano al de algunas tiendas ultraligeras",
+        "En humedad extrema sin viento sigue generando algo de condensación interna"
+      ],
+      "analysis": "La Outdoor Research Helium Bivy es la referencia mundial cuando buscas dormir al raso sin renunciar a dormir seco si el tiempo cambia de madrugada. Su punto diferencial frente a un saco de vivac simple es el pequeño arco flexible sobre la cabeza: despega el tejido de tu cara, permite leer o mirar el móvil con mosquitera cerrada en verano y mejora muchísimo la ventilación para reducir la condensación. Fabricada en Pertex Shield Diamond Fuse 30D con suelo de 40D laminado en TPU, pesa 448 gramos completos y ocupa menos que una botella de un litro. Si haces bikepacking o travesías de varios días en montaña húmeda, es la opción más habitable y fiable sin cargar con una tienda completa.",
+      "queryES": "Outdoor Research Helium Bivy funda vivac",
+      "queryUS": "Outdoor Research Helium Bivy"
+    },
+    {
+      "name": "SOL Escape Bivvy",
+      "badge": "Mejor Ultraligera Económica",
+      "bestFor": "Vivacs con tiempo estable, mochilas minimalistas y kit de seguridad",
+      "weightGrams": "241 g",
+      "capacityOrSpec": "213 × 78 cm · Formato saco con capucha",
+      "materialOrTech": "Polietileno hilado transpirable con interior reflectante",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Peso comprobado de 241 gramos en báscula",
+        "Refleja hasta el 70% del calor corporal hacia el interior",
+        "Costuras selladas resistentes a rocío, nieve seca y viento",
+        "Cremallera lateral parcial para facilitar la entrada"
+      ],
+      "pros": [
+        "Pesa la mitad que las fundas con membrana textil y cuesta menos de la tercera parte",
+        "Suma varios grados de confort térmico si tu saco va justo",
+        "Transpira notablemente más que los bivvys de plástico aluminizado baratos"
+      ],
+      "cons": [
+        "No soporta una tormenta fuerte prolongada como una membrana 2.5L o Gore-Tex",
+        "El tejido cruje algo más al darse la vuelta que el nailon suave"
+      ],
+      "analysis": "Para el 80% de senderistas que hacen vivacs esporádicos en verano o que buscan un seguro de vida real en la mochila para rutas de un día, la SOL Escape Bivvy resulta imbatible. Con apenas 241 gramos combina resistencia al viento y al rocío nocturno con una transpirabilidad decente que evita despertar en un charco de sudor condensado, el gran defecto de las mantas térmicas cerradas. Además, su capa interna reflectante devuelve calor hacia tu saco de dormir, ganando margen en noches frescas. No es la funda para plantarse bajo un aguacero de cuatro horas en Asturias —para eso necesitas una membrana tipo Helium o un tarp—, pero en noches despejadas o como refuerzo de emergencia nadie ofrece tanto por 60 euros y 241 gramos.",
+      "queryES": "SOL Escape Bivvy funda vivac",
+      "queryUS": "SOL Escape Bivvy"
+    },
+    {
+      "name": "Ferrino Rider Pro Bivvy",
+      "badge": "Opción Alpina Robusta",
+      "bestFor": "Alta montaña, corredores invernales y vivacs de emergencia exigentes",
+      "weightGrams": "470 g",
+      "capacityOrSpec": "230 × 80/50 cm · Corte amplio",
+      "materialOrTech": "Nylon Ripstop impermeable con recubrimiento térmico",
+      "priceRange": "50–70 €/$",
+      "keySpecs": [
+        "Peso de 470 gramos con funda de compresión incluida",
+        "Longitud extra de 230 cm apta para meter botas o equipo dentro",
+        "Costuras termo-selladas resistentes a nieve y viento fuerte",
+        "Abertura superior amplia con cierre regulable"
+      ],
+      "pros": [
+        "Muy resistente a roces con roca granítica o terreno abrasivo",
+        "Precio muy contenido para su durabilidad en alta montaña",
+        "Largo generoso para personas altas o invernales"
+      ],
+      "cons": [
+        "Transpirabilidad limitada frente a membranas Pertex o Gore-Tex",
+        "Algo más pesada y voluminosa que la SOL Escape"
+      ],
+      "analysis": "La Ferrino Rider Pro es un clásico en los refugios y mochilas alpinas de Pirineos y Alpes. No intenta competir en ligereza extrema —marca 470 gramos—, sino en aguantar el maltrato de dormir sobre roca viva, hielo o nieve sin desgarrarse al primer movimiento. Su longitud de 230 cm permite guardar al fondo el calzado dentro de una bolsa para que no se congele durante la noche y deja margen de sobra para sacos voluminosos de invierno. Al ser una funda más hermética que transpirable, en noches húmedas conviene dejar la abertura facial bien ventilada y secar el saco al sol por la mañana si vas a encadenar varias jornadas.",
+      "queryES": "Ferrino Rider Pro funda vivac",
+      "queryUS": "Ferrino Rider Pro Bivy"
+    },
+    {
+      "name": "Snugpak Stratosphere Bivvi",
+      "badge": "Máxima Protección Climática",
+      "bestFor": "Vivacs largos con mal tiempo donde se prioriza espacio interior",
+      "weightGrams": "1,130 g",
+      "capacityOrSpec": "230 × 80 cm · Micro-refugio con doble varilla",
+      "materialOrTech": "Nylon 50D Ripstop con membrana transpirable 5,000 mm y suelo 8,000 mm",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "Peso de 1,130 g incluyendo varillas de aluminio y piquetas",
+        "Doble arco de aluminio que crea una cámara de aire amplia sobre torso y cara",
+        "Mosquitera enrollable y ventilación trasera de malla",
+        "Columna de agua de 5,000 mm arriba y 8,000 mm en el suelo"
+      ],
+      "pros": [
+        "Habitable incluso bajo lluvia continua sin tocar el tejido con la cara",
+        "Materiales muy gruesos y duraderos para uso intensivo"
+      ],
+      "cons": [
+        "Pesa más de un kilo, acercándose al peso de tiendas individuales ultraligeras",
+        "Volumen plegado superior al de cualquier funda sin varillas"
+      ],
+      "analysis": "La Snugpak Stratosphere juega en la frontera entre una funda de vivac y una tienda unipersonal minimalista. Con 1,130 gramos no es una pieza ultraligera —de hecho pesa lo mismo que algunas tiendas de un bastón—, pero ofrece una resistencia al viento y a la lluvia que las fundas simples no pueden igualar gracias a sus dos varillas de aluminio, su suelo de 8,000 mm y su ventilación trasera. Es una gran aliada para observación de fauna, clima británico o salidas donde sabes que va a llover y quieres perfil ultrabajo imposible de volcar por el viento.",
+      "queryES": "Snugpak Stratosphere funda vivac",
+      "queryUS": "Snugpak Stratosphere Bivvi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "impermeabilidad-vs-transpirabilidad-condensacion",
+      "heading": "El dilema real del vivac: impermeabilidad frente a condensación interna",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo humano libera entre 200 y 400 mililitros de vapor de agua cada noche mientras duerme. Si te metes dentro de una funda de vivac completamente impermeable pero sin capacidad de transpiración, esa humedad choca contra la tela fría exterior y se convierte en agua líquida justo encima de tu saco de dormir.",
+        "En una sola noche de emergencia no pasa nada grave, pero en travesías de tres o cuatro días un saco de plumón mojado por condensación pierde su capacidad térmica. Por eso las membranas microporosas como Pertex Shield o tejidos hilados transpirables marcan una diferencia real frente a bolsas impermeables cerradas."
+      ],
+      "bullets": [
+        "Nunca metas la boca dentro de la funda al respirar: multiplica la humedad interior.",
+        "Ventila el saco 15 minutos al sol o al aire seco mientras desayunas.",
+        "Si duermes bajo árboles, reduces drásticamente el rocío radiativo nocturno."
+      ],
+      "callout": {
+        "label": "Consejo de campamento",
+        "text": "Una funda con arco en la cabeza mantiene la tela separada del saco y crea un efecto chimenea que evacua el vapor mucho mejor."
+      }
+    },
+    {
+      "id": "funda-vivac-sola-vs-combinada-con-tarp",
+      "heading": "Funda de vivac sola o combinada con un tarp ultraligero",
+      "level": 2,
+      "paragraphs": [
+        "Dormir dentro de una funda de vivac bajo lluvia intensa es posible con modelos como la OR Helium, pero cambiarte de ropa, cenar o entrar mojado en el saco sigue siendo incómodo. Por eso muchos senderistas ultraligeros prefieren combinar una funda ligera repelente al agua (como la SOL Escape de 241 g) con un tarp de silnylon de 300–350 gramos.",
+        "El conjunto suma menos de 600 gramos, te da un techo seco para cocinar o quitarte las botas fuera del saco y evita que la lluvia golpee directamente tu cara durante toda la noche."
+      ],
+      "bullets": [
+        "Vivac seco de 1 noche: funda ligera sola (240–450 g).",
+        "Travesía con riesgo de tormentas: funda ligera + tarp tensado con bastones.",
+        "Alpinismo en repisa estrecha donde no cabe tienda: funda impermeable con arco o robusta."
+      ],
+      "callout": null
+    },
+    {
+      "id": "resistencia-suelo-y-cuidado-cremalleras",
+      "heading": "Resistencia del suelo y cuidado de las costuras en terreno rocoso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando duermes sin tienda, la funda de vivac roza directamente con tierra, arena, pinocha y piedras pequeñas. Revisa que la parte inferior tenga al menos 40D de grosor o un laminado resistente; en terrenos muy abrasivos puedes colocar la esterilla de espuma por debajo de la funda en lugar de por dentro para protegerla.",
+        "Mantén las cremalleras limpias de arena antes de cerrarlas y guarda siempre la funda completamente seca al volver a casa para evitar que la humedad degrade los termosellados."
+      ],
+      "bullets": [
+        "Esterilla de espuma debajo de la funda = protección extra contra pinchazos y roces.",
+        "Esterilla hinchable mejor dentro de la funda para que no resbale ni se pinche.",
+        "Lleva un par de parches de Tenacious Tape en el botiquín por si hay enganchones."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué funda de vivac elegir según tu presupuesto y clima",
+    "paragraphs": [
+      "Define primero si vas a usar la funda como refugio principal bajo cualquier clima o como cubierta ligera para noches despejadas y emergencias. Si quieres dormir tranquilo incluso si entra un frente húmedo de madrugada y valoras no sentir la tela pegada a la cara, la Outdoor Research Helium Bivy merece la inversión.",
+      "Si estás empezando en el vivac ligero, caminas en verano con cielos estables o buscas un respaldo de seguridad para la mochila que apenas ocupe sitio, la SOL Escape Bivvy te ofrece la mejor relación gramos-precio del mercado. Y si tu terreno habitual es roca invernal dura, la Ferrino Rider Pro aguantará años de trato exigente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La esterilla va por dentro o por fuera de la funda de vivac?",
+      "answer": "Si usas esterilla hinchable ligera, métela dentro de la funda para protegerla de espinas y evitar que te resbales fuera del saco durante la noche (asegúrate de que la funda sea suficientemente ancha). Si usas esterilla de espuma cerrada, puedes ponerla por fuera debajo de la funda para ganar espacio interior."
+    },
+    {
+      "question": "¿Cuántos grados de calor añade una funda de vivac?",
+      "answer": "Por el mero hecho de cortar el viento y retener una capa de aire estancado alrededor del saco, una funda de vivac suele sumar entre 3 °C y 5 °C de confort térmico efectivo. Los modelos reflectantes como el SOL Escape pueden aportar un par de grados adicionales en condiciones secas."
+    },
+    {
+      "question": "¿Se puede usar una funda de vivac sin saco de dormir en verano?",
+      "answer": "Solo en noches muy cálidas por encima de 18–20 °C o en situaciones de emergencia. Al no tener relleno aislante propio, en cuanto baje la temperatura de madrugada sentirás frío por contacto, especialmente si no llevas una esterilla aislante debajo."
+    },
+    {
+      "question": "¿Merece la pena una funda de vivac de más de 1 kilo frente a una tienda ultraligera?",
+      "answer": "Por encima de 1 kilogramo pierdes la principal ventaja de peso del vivac frente a tiendas de un bastón o modelos como la Naturehike Cloud Up 1. Solo compensa si necesitas un perfil muy bajo en zonas de viento extremo o repisas diminutas donde no se pueden clavar vientos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

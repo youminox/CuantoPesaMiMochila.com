@@ -1,0 +1,252 @@
+{
+  "id": 300,
+  "slug": "jetboil-flash-vs-msr-windburner",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Jetboil Flash vs MSR WindBurner: Sistemas de Cocina Rápida",
+  "metaDescription": "Velocidad récord de ebullición de Jetboil frente a la resistencia total al viento de quemador radiante del MSR WindBurner en alta montaña.",
+  "primaryKeyword": "jetboil flash vs msr windburner",
+  "secondaryKeywords": [
+    "jetboil flash vs msr windburner",
+    "jetboil flash vs msr windburner amazon",
+    "Jetboil Flash peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para jetboil flash vs msr windburner comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Jetboil Flash",
+    "MSR WindBurner"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "371 g – 433 g (sin gas)",
+    "idealCapacityOrRange": "1.0 L · Sistema integrado de hervido",
+    "recommendedFor": "Liofilizados, café rápido y alta montaña",
+    "weightRuleTip": "Todo cabe dentro de la olla incluido el cartucho de 100 g",
+    "keyAlert": "MSR WindBurner tiene regulador de presión y quemador radiante anti-viento; Jetboil Flash es más rápido sin viento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1661,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Jetboil Flash (371 g) hierve medio litro de agua en apenas 100 segundos sin viento, pesa 62 g menos, incluye encendido piezoeléctrico y cuesta bastante menos. El MSR WindBurner (433 g) gana claramente en alta montaña ventosa y frío gracias a su quemador radiante cerrado y regulador de presión constante.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Jetboil Flash (1.0 L) frente a MSR WindBurner Personal (1.0 L)",
+    "headers": [
+      "Especificación",
+      "Jetboil Flash",
+      "MSR WindBurner Personal",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Peso mínimo (quemador + olla)",
+        "371 g (400 g con trípode)",
+        "433 g (465 g con trípode)",
+        "Jetboil (-62 g)"
+      ],
+      [
+        "Tipo de quemador",
+        "Llama abierta con intercambiador FluxRing",
+        "Quemador radiante cerrado + regulador de presión",
+        "MSR en viento y frío"
+      ],
+      [
+        "Tiempo de ebullición (500 ml)",
+        "~1 min 40 seg (en calma)",
+        "~2 min 30 seg (estable con viento)",
+        "Jetboil en calma / MSR con viento"
+      ],
+      [
+        "Encendido integrado",
+        "Piezoeléctrico de botón",
+        "No (requiere mechero o ferrocerio)",
+        "Jetboil"
+      ],
+      [
+        "Indicador de temperatura",
+        "Funda de neopreno que cambia de color",
+        "No",
+        "Jetboil"
+      ],
+      [
+        "Precio aproximado en Amazon",
+        "125–155 €/$",
+        "175–215 €/$",
+        "Jetboil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jetboil Flash (1.0 L)",
+      "badge": "Más Ligero y Rápido",
+      "bestFor": "Tres estaciones, liofilizados rápidos y campamentos resguardados",
+      "weightGrams": "371 g (sistema) + 27 g (trípode)",
+      "capacityOrSpec": "1.0 litro · Hervido en 100 s",
+      "materialOrTech": "Aluminio anodizado + intercambiador FluxRing + Piezoeléctrico",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Sistema todo en uno que guarda quemador y cartucho de 100 g dentro de la olla",
+        "Encendedor piezoeléctrico integrado para no depender siempre del mechero",
+        "Funda térmica con indicador visual naranja cuando el agua alcanza el hervor",
+        "Taza inferior que protege el intercambiador y sirve como bol o medidor"
+      ],
+      "pros": [
+        "Pesa 62 gramos menos que el MSR WindBurner y ocupa algo menos de altura",
+        "Velocidad récord de ebullición en condiciones de calma o brisa suave",
+        "Incluye encendido piezoeléctrico y funda indicadora muy práctica"
+      ],
+      "cons": [
+        "Sin regulador de presión: pierde potencia cuando hace frío o queda poco gas",
+        "La llama abierta sufre mucho si sopla viento fuerte sin paravientos"
+      ],
+      "analysis": "El Jetboil Flash es sinónimo de café caliente o cena liofilizada en tiempo récord. Con 371 gramos reales para olla y quemador, hierve medio litro de agua en alrededor de 1 minuto y 40 segundos gracias a su intercambiador de calor FluxRing. Su ergonomía brilla en salidas de fin de semana y tres estaciones: pulsas el botón piezoeléctrico, observas cómo la funda lateral se vuelve naranja y apagas el gas. Todo el conjunto, incluido un cartucho estándar de 100 gramos, queda guardado en el interior sin ruidos. Su limitación aparece por encima de los 2,500 metros o con rachas de viento fuerte, donde su llama abierta sin regulador pierde eficiencia y exige buscar un abrigo tras una roca.",
+      "queryES": "Jetboil Flash sistema cocina",
+      "queryUS": "Jetboil Flash cooking system"
+    },
+    {
+      "name": "MSR WindBurner Personal (1.0 L)",
+      "badge": "Rey en Alta Montaña y Viento",
+      "bestFor": "Alpinismo, crestas expuestas, invierno y climas fríos",
+      "weightGrams": "433 g (sistema) + 32 g (trípode)",
+      "capacityOrSpec": "1.0 litro · Regulador de presión integrado",
+      "materialOrTech": "Aluminio + Quemador radiante cerrado anti-viento",
+      "priceRange": "175–215 €/$",
+      "keySpecs": [
+        "Quemador radiante 100% protegido dentro de la base de la olla",
+        "Regulador de presión que mantiene la potencia constante con frío o cartucho casi vacío",
+        "Intercambiador de calor sellado que maximiza el rendimiento por gramo de gas",
+        "Funda aislante con asa textil cómoda para verter sin quemarse"
+      ],
+      "pros": [
+        "Funciona sin pestañear bajo rachas de viento de 40 km/h sin paravientos",
+        "Consumo de gas extremadamente estable incluso cerca de 0°C",
+        "Construcción muy sólida pensada para expediciones duras"
+      ],
+      "cons": [
+        "Pesa 62 gramos más y cuesta unos 50 euros más que el Jetboil Flash",
+        "Carece de encendido piezoeléctrico integrado y tarda algo más en calmar"
+      ],
+      "analysis": "El MSR WindBurner no compite por ser el más rápido en el jardín de casa, sino por garantizar agua hirviendo cuando el tiempo en montaña se vuelve hostil. Su tecnología de quemador radiante elimina la llama abierta tradicional y encaja la olla herméticamente sobre la cabeza del quemador, tomando el aire primario desde el interior. Incluso bajo viento racheado en un collado, el agua hierve en torno a 2 minutos y medio sin desperdiciar gas. Además, su regulador de presión interno compensa la caída de temperatura cuando el cartucho se enfría o se está agotando. Aunque pesa 433 gramos y te obliga a llevar un mechero o ferrocerio al prescindir de piezoeléctrico, es la herramienta más fiable para montaña invernal.",
+      "queryES": "MSR WindBurner hornillo",
+      "queryUS": "MSR WindBurner stove system"
+    },
+    {
+      "name": "Jetboil MiniMo (alternativa regulada)",
+      "badge": "Alternativa para Cocinar Realmente",
+      "bestFor": "Quienes buscan regulación de llama para cocinar pasta o salsas sin quemar",
+      "weightGrams": "415 g",
+      "capacityOrSpec": "1.0 litro ancho · Válvula reguladora",
+      "materialOrTech": "Aluminio anodizado + Regulador de presión + Asas metálicas",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Olla más ancha y baja que facilita comer directamente con cuchara corta",
+        "Control de llama preciso a fuego lento para no quemar comida espesa",
+        "Incluye regulador de presión para rendir hasta -6°C"
+      ],
+      "pros": [
+        "Control de llama muy superior tanto al Flash como al WindBurner",
+        "Incluye piezoeléctrico y asas rígidas plegables muy cómodas"
+      ],
+      "cons": [
+        "Volumen más ancho en la mochila y precio intermedio-alto"
+      ],
+      "analysis": "Si quieres la fiabilidad con frío del regulador de presión de MSR pero sin renunciar al encendido piezoeléctrico de Jetboil, el Jetboil MiniMo es el punto medio perfecto. Su olla ancha permite cocinar guisos suaves a fuego lento sin pegar la comida al fondo, algo casi imposible en el Flash o el WindBurner.",
+      "queryES": "Jetboil MiniMo hornillo",
+      "queryUS": "Jetboil MiniMo cooking system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "llama-abierta-vs-quemador-radiante",
+      "heading": "Llama abierta FluxRing frente a quemador radiante cerrado",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia fundamental entre ambos sistemas reside en cómo transfieren el calor. El Jetboil Flash utiliza un quemador convencional de llama abierta situado muy cerca de las aletas FluxRing de la base de la olla. En condiciones de calma, esa llama concentra toda su energía en segundos y bate récords de velocidad.",
+        "El MSR WindBurner sustituye la llama visible por una malla metálica radiante que se pone al rojo vivo y queda completamente encerrada dentro del faldón inferior de la olla. Al no haber llama expuesta, las rachas de viento laterales no pueden desviar el calor ni apagar el hornillo, logrando una eficiencia energética superior en crestas, glaciares o costas ventosas."
+      ],
+      "bullets": [
+        "Con viento de 25 km/h sin protección, el Jetboil Flash duplica su tiempo de hervido y gasta mucho más gas.",
+        "El MSR WindBurner mantiene prácticamente el mismo consumo de gas con viento que dentro de un refugio."
+      ],
+      "callout": {
+        "label": "Seguridad y monóxido",
+        "text": "Los sistemas con intercambiador de calor tipo FluxRing o quemador radiante generan más monóxido de carbono que un hornillo abierto clásico. Nunca los uses dentro de una tienda de campaña cerrada; cocina siempre en el exterior o en un vestíbulo bien ventilado."
+      }
+    },
+    {
+      "id": "regulador-de-presion-y-rendimiento-en-frio",
+      "heading": "Por qué importa el regulador de presión cuando baja la temperatura",
+      "level": 2,
+      "paragraphs": [
+        "A medida que consumes gas de un cartucho o desciende la temperatura ambiente cerca de los 0°C, la presión interna del isobutano cae. El Jetboil Flash carece de regulador de presión (el modelo regulado de la marca es el MiniMo o Stash), por lo que notarás que tarda bastante más en hervir cuando el bote está frío o al final de la semana.",
+        "El MSR WindBurner integra un regulador mecánico que dosifica la presión de salida de forma constante desde el primer hervor hasta que el cartucho se queda prácticamente vacío. Si derrites nieve en invierno o desayunas a 2,800 metros al amanecer, esa constancia marca una diferencia notable."
+      ],
+      "bullets": [
+        "Jetboil Flash: óptimo entre 5°C y 30°C con cartuchos estándar de isobutano/propano.",
+        "MSR WindBurner: rendimiento sólido incluso por debajo de 0°C."
+      ]
+    },
+    {
+      "id": "peso-volumen-y-compatibilidad-en-mochila",
+      "heading": "Peso en báscula, empaquetado y facilidad de uso",
+      "level": 2,
+      "paragraphs": [
+        "En la báscula, el Jetboil Flash ahorra 62 gramos frente al MSR WindBurner (371 g frente a 433 g sin trípode). Además, el Flash incluye un encendedor piezoeléctrico integrado y una funda térmica que cambia de color cuando el agua hierve, ahorrándote destapar la olla para comprobarlo.",
+        "Por su parte, el MSR WindBurner exige llevar un mechero Bic o un ferrocerio para encender la malla radiante (algo recomendable de todos modos en montaña, ya que los piezoeléctricos pueden fallar con humedad o altitud). En ambos sistemas, un cartucho pequeño de 100 gramos cabe perfectamente dentro de la olla junto al quemador."
+      ],
+      "bullets": [
+        "Ninguno de los dos es un sistema ultraligero purista (para eso existen hornillos de titanio de 25 g + taza de 80 g).",
+        "Ambos están diseñados para hervir agua rápido para café, sopas o bolsas liofilizadas, no para freír ni guisar."
+      ]
+    },
+    {
+      "id": "ahorro-de-gas-en-travesias-largas",
+      "heading": "Consumo real de combustible: ¿cuántos hervidos da un cartucho?",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a sus intercambiadores de calor con aletas, tanto el Jetboil Flash como el MSR WindBurner consumen aproximadamente la mitad de gas que un hornillo convencional sin paravientos. Con un cartucho pequeño de 100 gramos puedes hervir entre 10 y 12 litros de agua en condiciones normales.",
+        "Esto significa que en travesías de 5 a 7 días donde solo necesitas hervir agua para desayunar y cenar, compensas parcialmente los 400 gramos de peso del sistema al evitar cargar un cartucho grande de 230 gramos."
+      ],
+      "bullets": [
+        "500 ml de agua hirviendo consumen entre 4.5 g y 6 g de gas en ambos modelos.",
+        "Recuerda que puedes comprar soportes de olla opcionales en ambas marcas para usar sartenes normales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir: Jetboil Flash o MSR WindBurner",
+    "paragraphs": [
+      "Compra el Jetboil Flash si haces rutas de tres estaciones, campamentos en bosque o media montaña y valoras la máxima rapidez, el encendido con un clic, el ahorro de 62 gramos y un precio en Amazon unos 50 euros más bajo.",
+      "Elige el MSR WindBurner si tus salidas transcurren por alta montaña ventosa, crestas sin refugio o rutas invernales donde un hornillo convencional se apaga. Su quemador radiante cerrado y su regulador de presión ofrecen una fiabilidad insuperable bajo mal tiempo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede cocinar pasta o arroz directamente dentro del Jetboil Flash o MSR WindBurner?",
+      "answer": "Se puede, pero no es lo ideal en ninguno de los dos. Ambos están calibrados para hervir agua a máxima potencia y tienden a pegar alimentos espesos en el fondo si no remueves sin parar. Lo más práctico es hervir agua y rehidratar comida liofilizada o pasta instantánea en su bolsa o con el fuego apagado."
+    },
+    {
+      "question": "¿Qué cartuchos de gas son compatibles con Jetboil y MSR?",
+      "answer": "Ambos modelos utilizan la rosca universal EN417 (Lindal) de mezcla isobutano-propano que venden marcas como Primus, MSR, Jetboil o Coleman en tiendas de montaña y Decathlon. No son compatibles con cartuchos de válvula sin rosca tipo Campingaz Easy Clic."
+    },
+    {
+      "question": "¿Cuánto peso ahorras llevando un hornillo ultraligero frente a estos sistemas?",
+      "answer": "Un hornillo de titanio de 25 g (como el BRS-3000T) junto a una taza de titanio de 750 ml (95 g) pesa unos 120 g en total, ahorrando entre 250 y 310 gramos respecto a Jetboil o MSR. A cambio, hierves mucho más lento y gastas más gas si hace viento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

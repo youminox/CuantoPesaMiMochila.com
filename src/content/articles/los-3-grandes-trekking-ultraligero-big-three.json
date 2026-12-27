@@ -1,0 +1,217 @@
+{
+  "id": 63,
+  "slug": "los-3-grandes-trekking-ultraligero-big-three",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Los 3 Grandes del Trekking (Big Three): Dónde Cortar 3 Kilos",
+  "metaDescription": "Por qué mochila, sistema de sueño y refugio deciden el 65% de tu peso base y en qué orden conviene renovarlos primero.",
+  "primaryKeyword": "los 3 grandes trekking ultraligero big three",
+  "secondaryKeywords": [
+    "los 3 grandes trekking ultraligero big three",
+    "los 3 grandes trekking ultraligero big three senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"los 3 grandes trekking ultraligero big three\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike Cloud Up 2 20D",
+    "Therm-a-Rest NeoAir XLite NXT"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "2.2 kg – 3.2 kg (Big Three ultraligero)",
+    "idealCapacityOrRange": "55–70% del peso base total",
+    "recommendedFor": "Travesías de varios días con vivac o acampada",
+    "weightRuleTip": "Renueva primero refugio y saco, y la mochila al final",
+    "keyAlert": "Comprar primero una mochila ultraligera de 800 g antes de aligerar el resto arruina la comodidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los 3 Grandes (Big Three) del trekking son la mochila, el refugio (tienda o tarp) y el sistema de sueño (saco/quilt más esterilla). Juntos representan entre el 55% y el 70% de tu peso base. Sustituir modelos convencionales por versiones ligeras permite recortar entre 2.5 y 3.5 kilos de golpe sin renunciar a seguridad.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso real: equipo convencional vs Big Three optimizado (ahorro de 3.25 kg)",
+    "headers": [
+      "Componente del Big Three",
+      "Equipo convencional",
+      "Equipo ligero equilibrado",
+      "Equipo ultraligero",
+      "Ahorro potencial"
+    ],
+    "rows": [
+      [
+        "1. Refugio (tienda 1–2P)",
+        "2,450 g (varillas fibra/aluminio grueso)",
+        "1,350 g (nylon 20D + aluminio)",
+        "650 – 950 g (sin varillas / bastones)",
+        "Hasta 1,800 g"
+      ],
+      [
+        "2. Sistema de sueño (saco + esterilla)",
+        "1,950 g (saco sintético + aislante pesado)",
+        "1,150 g (pluma 800FP + XLite)",
+        "850 g (quilt + esterilla R-4.5)",
+        "Hasta 1,100 g"
+      ],
+      [
+        "3. Mochila (45–55 litros)",
+        "1,900 g (armazón robusto 60L)",
+        "1,050 g (Exos / similar 48L)",
+        "550 – 800 g (sin armazón / Dyneema)",
+        "Hasta 1,350 g"
+      ],
+      [
+        "TOTAL BIG THREE",
+        "6,300 g (6.3 kg)",
+        "3,550 g (3.55 kg)",
+        "2,050 – 2,600 g",
+        "-2.75 a -4.25 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 2 20D",
+      "badge": "Mejor Recorte Calidad-Precio",
+      "bestFor": "Bajar de 2.5 kg a 1.4 kg en tienda sin gastar 500 €",
+      "weightGrams": "1,400 g",
+      "capacityOrSpec": "2 plazas · Nylon 20D siliconado",
+      "materialOrTech": "Varillas aluminio 7001 + columna 4000 mm",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Peso mínimo sin piquetas extra: ~1,400 g",
+        "Tejido ripstop 20D impermeable",
+        "Autoportante rápida de montar",
+        "Incluye huella protectora (footprint)"
+      ],
+      "pros": [
+        "Recorta más de 1 kg frente a tiendas económicas de 2.5–3 kg",
+        "Precio muy accesible para dar el salto al equipo ligero",
+        "Resiste bien viento moderado y lluvia continua"
+      ],
+      "cons": [
+        "Ábside frontal estrecho para cocinar dentro si llueve",
+        "Las piquetas de serie pueden doblarse en suelo muy pedregoso"
+      ],
+      "analysis": "La Naturehike Cloud Up 2 en versión Nylon 20D (atención a elegir 20D y no la 210T, que pesa 400 g más) es la puerta de entrada más rentable para atacar el primer gran bloque del Big Three. Si vienes de una tienda básica de acampada de 2.6 kg, cambiar a este modelo supone eliminar 1.2 kilogramos de un plumazo por menos de 170 euros. Sigue siendo autoportante y fácil de montar para quien no quiere depender aún de tiendas con bastones de trekking.",
+      "queryES": "Naturehike Cloud Up 2 20D tienda campaña ultraligera",
+      "queryUS": "Naturehike Cloud Up 2 20D ultralight tent"
+    },
+    {
+      "name": "Therm-a-Rest NeoAir XLite NXT",
+      "badge": "Referencia en Sistema de Sueño",
+      "bestFor": "Ahorrar 300–500 g manteniendo aislamiento R-4.5 todo el año",
+      "weightGrams": "370 g",
+      "capacityOrSpec": "183 x 51 x 7.6 cm · Valor R 4.5",
+      "materialOrTech": "Construcción Triangular Core Matrix silenciosa",
+      "priceRange": "185–225 €/$",
+      "keySpecs": [
+        "Peso verificado talla Regular: 370 g",
+        "Valor R 4.5 válido hasta nieve ligera",
+        "Grosor de 7.6 cm muy cómodo de lado",
+        "Ocupa el tamaño de una botella de 1 litro"
+      ],
+      "pros": [
+        "Relación aislamiento-peso difícil de igualar en el mercado",
+        "La versión NXT reduce un 83% el ruido de plástico al moverse",
+        "Libera muchísimo volumen dentro de mochilas de 40–48 L"
+      ],
+      "cons": [
+        "Precio elevado frente a colchonetas chinas o de espuma",
+        "Requiere cuidado con espinas y llevar kit de parches"
+      ],
+      "analysis": "La Therm-a-Rest NeoAir XLite NXT ataca el segundo pilar del Big Three: peso y volumen del descanso. Con 370 gramos y un valor R de 4.5, sustituye tanto a las esterillas autoinflables de 850 g como a la combinación clásica de espuma más colchoneta de verano. Además de ahorrar medio kilo en la báscula, reduce a una cuarta parte el espacio ocupado, lo que más adelante te permitirá pasar a una mochila más pequeña y ligera.",
+      "queryES": "Therm-a-Rest NeoAir XLite NXT esterilla",
+      "queryUS": "Therm-a-Rest NeoAir XLite NXT sleeping pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-los-3-grandes-y-por-que-mandan-en-la-bascula",
+      "heading": "Qué son los 3 Grandes y por qué deciden el 65% de tu peso base",
+      "level": 2,
+      "paragraphs": [
+        "En senderismo de larga distancia se llama peso base a todo lo que cargas en la mochila excluyendo consumibles (agua, comida y combustible). Si quieres bajar de los 10–12 kg habituales a un rango cómodo de 5 a 7 kg, limar 20 gramos cortando el mango del cepillo de dientes no sirve de nada mientras cargues una tienda de 2.6 kg.",
+        "Los 3 Grandes —refugio, sistema de sueño (saco o quilt más esterilla) y la propia mochila— suman entre el 55% y el 70% de ese peso base. Invertir aquí produce recortes de kilos enteros, no de gramos sueltos."
+      ],
+      "bullets": [
+        "Refugio: tienda de campaña, tarp o vivac con sus piquetas.",
+        "Sistema de sueño: saco de dormir o quilt de pluma + esterilla aislante.",
+        "Mochila: estructura, tejido y cinturón necesarios para transportar todo lo anterior."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Nunca compres la mochila ultraligera al principio: cómprala al final, cuando ya sepas el volumen y peso real de tu nuevo equipo."
+      }
+    },
+    {
+      "id": "en-que-orden-conviene-renovar-cada-pieza",
+      "heading": "En qué orden exacto conviene renovar tu equipo para no tirar el dinero",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al iniciarse en el trekking ligero es comprar primero una mochila sin armazón de 600 gramos. Si luego intentas meter dentro una tienda voluminosa de 2.5 kg y un saco sintético de 1.5 kg, la mochila reventará por las costuras y te destrozará los hombros.",
+        "El orden lógico es empezar por lo que más pesa y más bulto ocupa: primero el refugio, después el saco de pluma y la esterilla compacta, y por último la mochila. Al reducir primero el volumen del saco y la tienda, pasarás de necesitar 65 litros a ir holgado con 45 litros."
+      ],
+      "bullets": [
+        "Paso 1 (Refugio): pasar de 2.5 kg a 1.1–1.4 kg ahorra más de 1 kilo por euro invertido.",
+        "Paso 2 (Sueño): cambiar saco sintético de 1.4 kg por pluma 800FP de 700 g + esterilla ligera ahorra otro kilo y la mitad del volumen.",
+        "Paso 3 (Mochila): con el equipo ya compacto y por debajo de 6 kg base, bajas de una mochila de 2 kg a una de 900–1,050 g."
+      ]
+    },
+    {
+      "id": "cuanto-cuesta-recortar-cada-kilo-real",
+      "heading": "Coste por gramo ahorrado: dónde está el punto dulce",
+      "level": 2,
+      "paragraphs": [
+        "Bajar los primeros tres kilos del Big Three suele ser sorprendentemente rentable. Pasar de material básico pesado (6.3 kg entre los tres elementos) a un equipo ligero equilibrado (3.3–3.6 kg) cuesta mucho menos que intentar bajar luego de 3.3 kg a 2.0 kg.",
+        "A partir de cierto umbral —como pasar de nylon 20D a tejidos Dyneema (DCF) o sacos de pluma 950FP—, cada 100 gramos extra ahorrados pueden costar más de 150 euros. Para el 90% de los senderistas, quedarse en un Big Three de unos 3 kilos totales ofrece el mejor equilibrio entre precio, durabilidad y confort en montaña."
+      ]
+    },
+    {
+      "id": "el-cuarto-gran-elemento-que-nadie-mide",
+      "heading": "El cuarto elemento invisible: lo que llevas por si acaso",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un Big Three optimizado de 3.2 kg, muchos mochileros terminan cargando 9 kg de peso base porque rellenan los huecos con ropa duplicada, hornillos enormes y electrónica innecesaria. Pesar cada objeto en una báscula de cocina y anotarlo en una hoja de cálculo revela rápidamente dónde se esconden esos dos kilos extra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Plan de acción paso a paso para bajar de 6 kilos base",
+    "paragraphs": [
+      "Antes de comprar nada, vacía tu mochila actual sobre la cama y pesa por separado tu tienda con piquetas, tu saco con bolsa de compresión, tu esterilla y la mochila vacía. Suma esos cuatro números: si superan los 4.5 kg, tienes un margen enorme de mejora.",
+      "Empieza atacando la pieza que más peso exceda respecto a la tabla de arriba. Si tu tienda ya pesa menos de 1.4 kg pero tu saco sintético pesa 1.6 kg y ocupa medio compartimento, prioriza un buen saco o quilt de pluma 800FP antes que cambiar de mochila."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el peso objetivo ideal para el Big Three en trekking de 3 estaciones?",
+      "answer": "Un objetivo muy equilibrado y cómodo sin irse a precios extremos es situar los 3 Grandes entre 3.0 y 3.5 kg en total: unos 1.2–1.4 kg de tienda, 1.0–1.1 kg entre saco y esterilla, y 0.9–1.0 kg de mochila. Con eso tendrás un peso base total de 5.5 a 6.5 kg."
+    },
+    {
+      "question": "¿Es mejor ahorrar peso en un saco de pluma o en una tienda más ligera?",
+      "answer": "Depende de tu punto de partida, pero por lo general la tienda ofrece un recorte mayor en gramos por cada euro gastado. Además, en verano una tienda ligera de 1.3 kg te acompaña en todas las salidas, mientras que un saco muy caro solo muestra su ventaja cuando hace frío."
+    },
+    {
+      "question": "¿Pierdo resistencia o seguridad al bajar a materiales de 20D o menos?",
+      "answer": "Los tejidos de nylon ripstop 20D actuales resisten perfectamente lluvia y viento de montaña si tensas bien los vientos y limpias el suelo de piedras afiladas antes de plantar la tienda. Solo requieren evitar arrastrar la mochila sobre roca áspera o guardar cosas punzantes sin funda."
+    },
+    {
+      "question": "¿Debo cambiar a una mochila sin armazón para ser ultraligero?",
+      "answer": "No es obligatorio. Las mochilas sin armazón solo resultan cómodas cuando tu carga total con agua y comida rara vez supera los 7–8 kg. Una mochila ligera con marco de aluminio fino de 950 a 1,100 gramos reparte mucho mejor el peso en etapas largas con mucha agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

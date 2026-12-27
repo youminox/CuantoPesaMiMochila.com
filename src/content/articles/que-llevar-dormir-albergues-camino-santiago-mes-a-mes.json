@@ -1,0 +1,215 @@
+{
+  "id": 146,
+  "slug": "que-llevar-dormir-albergues-camino-santiago-mes-a-mes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Saco Ligero o Saco Sábana en Albergues del Camino de Santiago",
+  "metaDescription": "Calendario mes a mes según calefacción de albergues públicos, mantas disponibles y cómo ahorrar 400 gramos entre junio y septiembre.",
+  "primaryKeyword": "saco de dormir o sabana camino de santiago",
+  "secondaryKeywords": [
+    "saco de dormir o sabana camino de santiago",
+    "saco de dormir o sabana camino de santiago senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"saco de dormir o sabana camino de santiago\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "160 g (saco sábana) – 650 g (saco ligero)",
+    "idealCapacityOrRange": "15 °C confort (jun–sep) / 5–10 °C confort (oct–abr)",
+    "recommendedFor": "Peregrinos en albergues públicos, parroquiales y privados",
+    "weightRuleTip": "Ahorras entre 350 g y 500 g eligiendo solo saco sábana de junio a septiembre",
+    "keyAlert": "Muchos albergues municipales retiraron las mantas compartidas por higiene; no cuentes con ellas fuera de temporada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1633,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre junio y septiembre basta con un saco sábana de seda o algodón fino (130–220 g) en la mayoría de albergues del Camino de Santiago, ahorrando hasta 450 g frente a un saco completo. En primavera, otoño e invierno conviene llevar un saco ligero con confort de 8 °C a 12 °C (480–680 g).",
+  "comparisonTable": {
+    "caption": "Qué llevar para dormir en albergues del Camino de Santiago mes a mes",
+    "headers": [
+      "Época del Año",
+      "Temperatura en Albergue",
+      "Equipamiento Recomendado",
+      "Peso Aproximado",
+      "Nota Práctica"
+    ],
+    "rows": [
+      [
+        "Junio – Septiembre",
+        "20 °C a 27 °C",
+        "Saco sábana (seda, Coolmax o algodón fino)",
+        "130 g – 230 g",
+        "Suficiente con ropa interior o malla fina si refresca en Galicia"
+      ],
+      [
+        "Mayo y Octubre",
+        "14 °C a 19 °C",
+        "Saco ultraligero 12 °C–15 °C o sábana + capa térmica",
+        "420 g – 580 g",
+        "Calefacción irregular según provincia y altitud"
+      ],
+      [
+        "Marzo – Abril",
+        "10 °C a 16 °C",
+        "Saco ligero de plumón o fibra (confort 8 °C–10 °C)",
+        "500 g – 700 g",
+        "Noches frías en Navarra, Burgos, León y O Cebreiro"
+      ],
+      [
+        "Noviembre – Febrero",
+        "8 °C a 15 °C",
+        "Saco 5 °C–8 °C confort + saco sábana interior",
+        "680 g – 900 g",
+        "Muchos albergues públicos cierran; otros apagan calefacción de noche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sea to Summit Silk-Cotton Travel Liner (Rectangular)",
+      "badge": "Estándar de Verano Ultraligero",
+      "bestFor": "Peregrinos de junio a septiembre que buscan higiene y mínimo peso sin pasar calor",
+      "weightGrams": "142 g",
+      "capacityOrSpec": "185 x 92 cm · Mezcla seda y algodón",
+      "materialOrTech": "30% seda / 70% algodón transpirable · Lavable a máquina",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Peso: 142 g con bolsa de compresión incluida",
+        "Formato rectangular con abertura para almohada",
+        "Secado rápido tras lavado en albergue",
+        "Tratamiento de costuras reforzadas"
+      ],
+      "pros": [
+        "Recorta unos 400 g frente a llevar un saco de dormir convencional",
+        "Aísla por completo del colchón y la funda desechable de papel",
+        "Ocupa el tamaño de un puño dentro de la mochila"
+      ],
+      "cons": [
+        "No aporta retención térmica si duermes en una habitación fría sin manta",
+        "Más caro que un saco sábana básico de poliéster o algodón grueso"
+      ],
+      "analysis": "Para recorrer el Camino Francés, Portugués o del Norte en verano, este saco sábana híbrido resuelve el dilema entre higiene y peso. La mezcla de seda y algodón evita la sensación pegajosa de los tejidos sintéticos baratos en habitaciones con 20 literas y poca ventilación, manteniendo el conjunto en apenas 142 gramos. Además, incorpora un bolsillo integrado para meter la almohada del albergue, un detalle muy útil porque las fundas desechables de papel suelen romperse o moverse durante la noche.",
+      "queryES": "sea to summit saco sabana seda algodon",
+      "queryUS": "sea to summit silk cotton travel liner"
+    },
+    {
+      "name": "Naturehike CW280 Saco de Plumón Ultraligero",
+      "badge": "Mejor Opción Entretiempo",
+      "bestFor": "Peregrinos de marzo a mayo y de octubre a noviembre que necesitan abrigo real sin cargar 1 kg",
+      "weightGrams": "570 g",
+      "capacityOrSpec": "Confort 11 °C · Límite 6 °C",
+      "materialOrTech": "Plumón de ganso 800 FP (280 g) · Nylon 20D",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Peso total: ~570 g verificados",
+        "Relleno de plumón 800 cuin de alta compresibilidad",
+        "Cremallera completa que permite abrirlo como edredón",
+        "Volumen comprimido muy reducido (aprox. 12 x 26 cm)"
+      ],
+      "pros": [
+        "Se abre por completo como manta si el albergue tiene la calefacción alta",
+        "Pesa la mitad que un saco económico de fibra sintética",
+        "Aporta margen térmico de sobra en puertos como O Cebreiro o Cruz de Ferro"
+      ],
+      "cons": [
+        "No conviene lavarlo en lavadoras de albergue durante la ruta; requiere saco sábana fino dentro",
+        "En julio y agosto resulta excesivo para casi toda la península"
+      ],
+      "analysis": "Cuando caminas en primavera u otoño, el mayor error es cargar un saco grueso de 1.1 kg pensando en el frío de la mañana y terminar sudando en habitaciones cerradas. El Naturehike CW280 pesa unos 570 g y funciona como edredón abierto gracias a su cremallera lateral e inferior continua. Si el albergue está caldeado lo usas abierto por encima de tu ropa de dormir; si duermes en una nave antigua sin radiadores en León o Galicia, lo cierras y mantienes el confort térmico sin añadir peso innecesario a tus hombros.",
+      "queryES": "naturehike cw280 saco dormir plumon",
+      "queryUS": "naturehike cw280 down sleeping bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "realidad-de-los-albergues-calefaccion-y-mantas",
+      "heading": "La realidad de los albergues: calefacción, mantas y sábanas desechables",
+      "level": 2,
+      "paragraphs": [
+        "Quien planifica su primer Camino suele imaginar los albergues como refugios de montaña helados o como hoteles con edredón. La realidad está en un punto intermedio muy concreto: casi todos los albergues públicos y privados entregan un juego desechable de sábana bajera y funda de almohada de tejido no tejido, pero no proporcionan sábana encimera ni manta de forma garantizada.",
+        "Desde los cambios sanitarios de los últimos años, muchos albergues municipales retiraron las mantas comunitarias o las reservan bajo petición en meses fríos. Además, la calefacción en dormitorios compartidos suele apagarse entre las 23:00 y las 6:00 de la mañana, provocando un descenso de 4 °C a 6 °C justo antes del amanecer, sobre todo en zonas de meseta y alta montaña gallega."
+      ],
+      "bullets": [
+        "Albergues privados y hoteles rurales: suelen incluir ropa de cama completa; con un saco sábana higiénico basta todo el año.",
+        "Albergues municipales y parroquiales: sábana bajera desechable casi siempre; mantas escasas o inexistentes en verano.",
+        "Ventilación compartida: en dormitorios de 16 a 40 plazas la temperatura interior sube varios grados por el calor corporal en verano."
+      ]
+    },
+    {
+      "id": "verano-junio-a-septiembre-ahorrar-400-gramos",
+      "heading": "De junio a septiembre: cómo ahorrar 400 gramos con solo un saco sábana",
+      "level": 2,
+      "paragraphs": [
+        "Entre mediados de junio y mediados de septiembre, llevar un saco de dormir relleno de fibra o plumón en el Camino Francés, Portugués o Vía de la Plata es cargar peso muerto en el 95 % de las etapas. La temperatura nocturna dentro de los dormitorios rara vez baja de 20 °C, y la mayoría de peregrinos termina durmiendo encima del saco abierto.",
+        "Sustituir un saco ligero de 550 g por un saco sábana de seda, algodón fino o tejido Coolmax de 140 a 220 g recorta de golpe entre 330 y 410 gramos y libera casi tres litros de volumen en el fondo de la mochila. Si tocas una noche fresca tras una tormenta en Roncesvalles o en O Cebreiro, basta con dormir con tus mallas largas y la camiseta térmica o el forro polar que ya llevas en el equipaje."
+      ],
+      "callout": {
+        "label": "Regla de peso en ruta",
+        "text": "En verano, tu sistema de descanso completo (saco sábana + tapones para los oídos + antifaz) no debería superar los 220 gramos en báscula."
+      }
+    },
+    {
+      "id": "primavera-otono-e-invierno-cuando-es-obligatorio-el-saco",
+      "heading": "Primavera, otoño e invierno: cuándo el saco ligero es obligatorio",
+      "level": 2,
+      "paragraphs": [
+        "De noviembre a abril el escenario cambia por completo. Muchos albergues pequeños cierran y los que permanecen abiertos en edificios antiguos de piedra mantienen temperaturas nocturnas de entre 10 °C y 15 °C. Dormir solo con un saco sábana en esas condiciones garantiza pasar frío y descansar mal antes de caminar 25 kilómetros.",
+        "En estos meses, el equilibrio óptimo es un saco ultraligero de plumón o fibra con temperatura de confort entre 8 °C y 12 °C y un peso de 480 a 680 gramos. Conviene elegir un modelo con cremallera completa tipo L para poder abrirlo totalmente como edredón si te toca un albergue privado con radiadores encendidos."
+      ],
+      "bullets": [
+        "Tramos más fríos incluso en mayo y octubre: Roncesvalles, Montes de Oca, Cruz de Ferro y O Cebreiro.",
+        "Humedad del Camino del Norte y Camino Primitivo: la humedad costera y de montaña aumenta la sensación de frío nocturno.",
+        "Combinación ganadora en entretiempo: saco ligero de ~550 g + saco sábana fino de 140 g para proteger el relleno del sudor."
+      ]
+    },
+    {
+      "id": "materiales-de-saco-sabana-seda-algodon-o-sintetico",
+      "heading": "Qué material elegir en un saco sábana: seda, algodón o microfibra",
+      "level": 2,
+      "paragraphs": [
+        "No todos los sacos sábana pesan ni transpiran igual. El algodón convencional es agradable al tacto y barato, pero pesa entre 320 y 400 gramos y tarda horas en secarse si lo lavas en el albergue en un día nublado. La seda natural pesa apenas 120 a 160 gramos, aporta un ligero plus térmico y seca en dos horas al aire, aunque su precio es más alto y requiere lavado delicado.",
+        "La alternativa intermedia más equilibrada para presupuestos ajustados es la mezcla de seda y algodón o el poliéster técnico tipo Coolmax (160–240 g). Ambos resisten lavados frecuentes en lavadora compartida sin encoger ni engancharse con los velcros de la mochila."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista rápida para acertar según tus fechas de salida",
+    "paragraphs": [
+      "Antes de cerrar la mochila, revisa la previsión de mínimas nocturnas de las etapas de montaña de tu ruta (especialmente Navarra, Burgos, León y entrada a Galicia). Si la mínima exterior supera los 13 °C y duermes bajo techo, un saco sábana combinado con tu ropa térmica de repuesto cubre cualquier imprevisto.",
+      "Si viajas entre octubre y abril, prioriza un saco comprimible de 500 a 650 gramos antes que uno económico de supermercado de 1.2 kilos: ahorrarás más de medio kilo diario sobre tus rodillas y ganarás espacio para llevar chubasquero y capas secas sin apretar la carga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dormir solo con un saco sábana en mayo o septiembre?",
+      "answer": "En mayo suele refrescar bastante en la Meseta y en los puertos de montaña, por lo que es arriesgado ir solo con saco sábana si duermes en albergues municipales sin calefacción. En septiembre las temperaturas interiores suelen ser más templadas, aunque en la segunda mitad del mes conviene llevar mallas y camiseta térmica para dormir."
+    },
+    {
+      "question": "¿Qué formato de saco sábana es mejor: momia o rectangular?",
+      "answer": "Para albergues es mucho más cómodo el formato rectangular (unos 185 x 90 cm) porque te permite mover las piernas con libertad sobre el colchón y sacar un pie si hace calor. El formato momia solo compensa si vas a usarlo dentro de un saco de dormir estrecho en alta montaña."
+    },
+    {
+      "question": "¿Sirve un saco de dormir de 15 °C de Decathlon para el Camino?",
+      "answer": "Un saco económico de 15 °C suele pesar entre 650 y 850 gramos y ocupa bastante volumen. Cumple bien en primavera u otoño suave si ya lo tienes en casa, pero en verano sobra por completo y para uso frecuente compensa invertir en un saco de plumón ligero de ~550 g o un saco sábana de ~150 g."
+    },
+    {
+      "question": "¿Es necesario llevar funda de almohada aparte?",
+      "answer": "La mayoría de albergues entrega una funda desechable de papel junto a la bajera. Aun así, muchos sacos sábana de viaje (como los de Sea to Summit o Cocoon) incluyen un bolsillo superior donde encajar la almohada entera, evitando el ruido del papel al moverte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

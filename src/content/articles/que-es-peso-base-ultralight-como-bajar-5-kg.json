@@ -1,0 +1,219 @@
+{
+  "id": 36,
+  "slug": "que-es-peso-base-ultralight-como-bajar-5-kg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Qué Es el Peso Base (Base Weight) y Cómo Bajar de 5 kg",
+  "metaDescription": "Aprende a diferenciar Peso Base, Consumibles y Skin-Out Weight y sigue el método paso a paso para pasar a equipo ultraligero real.",
+  "primaryKeyword": "que es el peso base senderismo ultraligero",
+  "secondaryKeywords": [
+    "base weight senderismo significado",
+    "diferencia peso base y skin out weight",
+    "como bajar peso base de 5 kg",
+    "tres grandes senderismo ultraligero"
+  ],
+  "searchIntentSummary": "El usuario quiere entender qué significa exactamente el Peso Base (Base Weight) en el senderismo ultraligero, qué categorías existen y qué cambios concretos permiten bajar de los 5 kg.",
+  "amazonBrandsModels": [
+    "Naturehike Cloud Up 2 20D",
+    "Therm-a-Rest NeoAir XLite NXT"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "< 4.5 kg (Ultraligero) · 4.5–7.5 kg (Ligero)",
+    "idealCapacityOrRange": "35L – 50L · Travesías de varios días con acampada",
+    "recommendedFor": "Senderistas de larga distancia y travesías autónomas",
+    "weightRuleTip": "Peso Base = Mochila cargada MENOS agua, comida y combustible",
+    "keyAlert": "No intentes bajar de 5 kg cambiando una mochila de 2 kg si tus 'Tres Grandes' siguen pesando 5 kilos entre tienda, saco y esterilla."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Peso Base (Base Weight) es el peso total de tu mochila con todo el equipo necesario para una travesía, excluyendo los consumibles (agua, comida y combustible) y la ropa que llevas puesta. En la comunidad técnica, se considera senderismo ultraligero (UL) cuando este Peso Base es inferior a 4.5 kg (10 lb), y ligero por debajo de 7–8 kg.",
+  "comparisonTable": {
+    "caption": "Clasificación estándar de peso en trekking y desglose de los Tres Grandes",
+    "headers": [
+      "Categoría de senderismo",
+      "Peso Base (en seco)",
+      "Mochila típica",
+      "Tienda / Refugio",
+      "Saco + Esterilla"
+    ],
+    "rows": [
+      [
+        "Tradicional / Convencional",
+        "> 9.0 kg (20+ lb)",
+        "1.9 – 2.5 kg (65 L)",
+        "2.2 – 3.0 kg",
+        "1.5 kg + 0.85 kg"
+      ],
+      [
+        "Ligero (Lightweight)",
+        "4.5 – 9.0 kg (10–20 lb)",
+        "1.0 – 1.5 kg (45–55 L)",
+        "1.1 – 1.6 kg",
+        "0.85 kg + 0.50 kg"
+      ],
+      [
+        "Ultraligero (Ultralight)",
+        "< 4.5 kg (< 10 lb)",
+        "0.45 – 0.95 kg (35–45 L)",
+        "0.45 – 0.95 kg",
+        "0.55 kg + 0.37 kg"
+      ],
+      [
+        "Superultraligero (SUL)",
+        "< 2.3 kg (< 5 lb)",
+        "0.25 – 0.45 kg (25–35 L)",
+        "Tarp 0.22 kg",
+        "Quilt 0.40 kg + espuma 0.15 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 2 (Versión 20D)",
+      "badge": "Entrada Ultraligera",
+      "bestFor": "Recortar más de 1 kg en tu refugio sin gastar 600 € en Dyneema",
+      "weightGrams": "1,480 g (mínimo sin piquetas extra: ~1,260 g)",
+      "capacityOrSpec": "2 plazas (amplia para 1 persona + equipo)",
+      "materialOrTech": "Nylon siliconado 20D · Varillas aluminio 7001",
+      "priceRange": "135–175 €/$",
+      "keySpecs": [
+        "Impermeabilidad de 4,000 mm en doble techo",
+        "Estructura autoportante en Y de montaje rápido",
+        "Incluye footprint protector y vientos reflectantes",
+        "Volumen plegado de 40 x 13 cm"
+      ],
+      "pros": [
+        "Relación gramos/euro difícil de igualar para pasar a equipo ligero",
+        "Soporta lluvia continua y viento moderado si se tensan los vientos",
+        "Permite montar solo el doble techo con footprint en modo ultraligero"
+      ],
+      "cons": [
+        "Entrada frontal única menos cómoda para dos personas que una puerta lateral",
+        "El tejido 20D exige limpiar piedras del suelo antes de montar"
+      ],
+      "analysis": "Cuando un senderista quiere bajar su peso base de 10 kg a menos de 5 kg, el primer muro suele ser la tienda de campaña tradicional de 2.6 kg. La Naturehike Cloud Up 2 en tejido 20D demuestra que no hace falta hipotecarse para reducir ese bloque a la mitad: baja de golpe más de un kilo respecto a una tienda de iniciación y te permite comprobar si el formato compacto encaja con tus travesías de tres estaciones.",
+      "queryES": "Naturehike Cloud Up 2 20D tienda ultraligera",
+      "queryUS": "Naturehike Cloud Up 2 20D ultralight tent"
+    },
+    {
+      "name": "Therm-a-Rest NeoAir XLite NXT",
+      "badge": "Referencia Mundial UL",
+      "bestFor": "Aislamiento de 4 estaciones en el mínimo peso y volumen del mercado",
+      "weightGrams": "370 g (talla Regular)",
+      "capacityOrSpec": "Valor R 4.5 · Grosor 7.6 cm",
+      "materialOrTech": "Nylon 30D Ripstop · Tecnología ThermaCapture",
+      "priceRange": "195–230 €/$",
+      "keySpecs": [
+        "Valor R 4.5 apto desde verano hasta noches bajo cero",
+        "83% más silenciosa que la generación anterior",
+        "Válvula WingLock de inflado y desinflado rápido",
+        "Plegada ocupa lo mismo que una botella de 1 litro"
+      ],
+      "pros": [
+        "Mejor relación aislamiento-peso del sector trekking",
+        "7.6 cm de grosor muy cómodos para dormir de lado",
+        "Ahorra entre 350 y 500 g frente a esterillas hinchables económicas"
+      ],
+      "cons": [
+        "Precio elevado si estás empezando",
+        "Requiere cuidado frente a espinas o chispas de hornillo"
+      ],
+      "analysis": "En el cálculo del peso base, la esterilla suele ser el componente más subestimado. Muchos cargan aislantes de 750 g con un Valor R pobre de 1.8. La Therm-a-Rest NeoAir XLite NXT condensa un aislamiento térmico real de 4.5 (suficiente para nieve ligera) en apenas 370 gramos, permitiendo además usar sacos de dormir más ligeros porque no pierdes calor por la espalda.",
+      "queryES": "Therm-a-Rest NeoAir XLite NXT esterilla",
+      "queryUS": "Therm-a-Rest NeoAir XLite NXT sleeping pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-base-consumibles-y-skin-out-weight",
+      "heading": "Peso Base, Consumibles y Skin-Out Weight: las 3 métricas que debes conocer",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has visto hojas de cálculo en LighterPack o en nuestra calculadora de mochila, habrás notado que no todo se mete en el mismo saco. El estándar internacional divide tu carga en tres cifras complementarias para poder comparar equipos de forma justa independientemente de si una ruta dura dos días o diez.",
+        "El Peso Base (Base Weight) agrupa todo lo que permanece constante en tu mochila: refugio, saco, esterilla, ropa de repuesto, cocina, electrónica y botiquín. Los Consumibles (Consumable Weight) suman el agua, la comida y el gas del hornillo, que disminuyen con cada kilómetro. Por último, el Peso Total en Ruta (Pack Weight) es Base + Consumibles, mientras que el Skin-Out Weight (FSO) incluye además la ropa, el calzado y los bastones que llevas puestos."
+      ],
+      "bullets": [
+        "Ejemplo real: 4.8 kg Peso Base + 2.5 kg Consumibles (1.5 L agua + 1 kg comida) = 7.3 kg Pack Weight.",
+        "¿Por qué se excluye el agua del Peso Base? Porque una persona en el desierto carga 4 litros y otra en los Alpes carga 0.5 L; excluirlo permite comparar equipos con objetividad."
+      ]
+    },
+    {
+      "id": "la-regla-de-los-tres-grandes-big-three",
+      "heading": "Los 'Tres Grandes' (Big Three): donde se gana o se pierde el partido",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al intentar pasar a ultraligero es empezar recortando el mango del cepillo de dientes para ahorrar 8 gramos mientras cargas una tienda de 2.4 kg, una mochila de 2.1 kg y un saco sintético de 1.5 kg. Esos tres bloques —mochila, sistema de refugio y sistema de descanso (saco + esterilla)— reciben el nombre de 'Big Three' o 'Big Four' y suelen representar entre el 60% y el 70% de todo tu peso base.",
+        "Para bajar de 5 kg reales en tres estaciones con acampada, tus Cuatro Grandes deben sumar como máximo unos 3.0 a 3.3 kg en total. Si logras dejar tu refugio por debajo de 1 kg, tu saco/quilt en torno a 600 g, tu esterilla en 380 g y tu mochila en 850 g, ya sumas 2.83 kg y te quedan casi 2 kilos completos para ropa, cocina, electrónica e higiene."
+      ],
+      "callout": {
+        "label": "Orden correcto de renovación",
+        "text": "Compra la mochila ultraligera al final de tu transición. Si compras primero una mochila sin bastidor de 500 g pero sigues metiendo 12 kg de equipo pesado, te destrozará los hombros."
+      }
+    },
+    {
+      "id": "estrategia-para-bajar-de-5-kg-paso-a-paso",
+      "heading": "Método paso a paso para bajar tu Peso Base por debajo de los 5 kg",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de un equipo convencional a un peso base sub-5 kg no ocurre en una tarde ni consiste en sufrir frío en la montaña. Se trata de sustituir funciones redundantes por soluciones polivalentes y más eficientes.",
+        "Empieza pesando cada objeto por separado en una báscula de cocina con precisión de 1 gramo y anótalo en una hoja de cálculo. Al visualizar los porcentajes por categoría, detectarás de inmediato dónde está el lastre real de tu mochila."
+      ],
+      "bullets": [
+        "1. Elimina el 'por si acaso': si no has usado un objeto en tus últimas tres rutas, sácalo de la lista.",
+        "2. Pasa de doble techo pesado a tiendas de trekking pole (sujetas con tus propios bastones) de 600–900 g.",
+        "3. Cambia el saco momia ancho por un quilt (edredón de plumón 800+ cuin) que elimina la tela y relleno aplastado bajo tu espalda.",
+        "4. Simplifica la cocina: sustituye el set de 3 cacerolas por una sola taza de titanio de 650–750 ml y un hornillo de 25–45 g."
+      ]
+    },
+    {
+      "id": "limites-del-ultraligero-seguridad-ante-todo",
+      "heading": "Cuándo NO obsesionarse con bajar de 4.5 kg",
+      "level": 2,
+      "paragraphs": [
+        "El peso base es una herramienta de confort y prevención de lesiones, nunca una competición peligrosa. En alta montaña invernal, travesías con crampones, rutas con nieve o expediciones de clima severo, bajar de 5 kg compromete tu margen de seguridad térmica y estructural.",
+        "Un peso base de 5.5 a 6.5 kg con un buen refugio resistente al viento y un saco holgado suele ser el punto dulce para el 80% de los senderistas europeos y latinoamericanos que priorizan dormir bien y caminar rápido sin asumir riesgos innecesarios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si tu equipo actual está listo para el salto ultraligero",
+    "paragraphs": [
+      "Antes de comprar nada nuevo, realiza un inventario completo de tu última travesía. Separa los elementos en cuatro montones físicos en el suelo: Tres Grandes, Ropa, Cocina/Agua y Varios (electrónica, higiene, botiquín). Pesa cada montón por separado.",
+      "Si tu montón de Varios pesa más de 1.2 kg, ahí tienes tu primera victoria gratuita recortando duplicados y envases grandes. Si tus Tres Grandes superan los 4.5 kg, céntrate en renovar primero la tienda o el saco de dormir, que es donde cada euro invertido ahorra más gramos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los bastones de trekking cuentan dentro del Peso Base?",
+      "answer": "Depende de cómo los uses. Según la convención más extendida, si caminas con ellos todo el día en las manos se contabilizan en el 'Worn Weight' (peso llevado encima/puesto) y no en el Peso Base. Solo se incluyen en el Peso Base si planeas llevarlos atados a la mochila durante tramos largos."
+    },
+    {
+      "question": "¿Es obligatorio usar lona (tarp) sin suelo para bajar de 5 kg?",
+      "answer": "No. Hoy en día existen tiendas cerradas con mosquitera completa y suelo impermeable de doble pared o pared simple híbrida que pesan entre 550 y 950 gramos. Puedes alcanzar un peso base de 4.2 kg durmiendo totalmente protegido de mosquitos, viento y lluvia sin necesidad de usar un tarp abierto."
+    },
+    {
+      "question": "¿La ropa que llevo en la mochila cuenta en el Peso Base?",
+      "answer": "Sí. Toda prenda de repuesto, capa de lluvia (chubasquero) o chaqueta de abrigo (plumífero) que vaya guardada dentro de la mochila forma parte del Peso Base. Únicamente queda fuera la muda exacta con la que empiezas a caminar esa mañana."
+    },
+    {
+      "question": "¿Cuánto cuesta aproximadamente montar un equipo sub-5 kg desde cero?",
+      "answer": "Si eliges con cabeza combinando marcas de excelente relación calidad-peso (como Naturehike, 3F UL Gear o Decathlon en capas ligeras) con algún componente clave de gama media-alta en saco o esterilla, puedes lograr un peso base de 4.8 kg por unos 650–850 €. Con materiales exóticos como Dyneema la cifra supera los 1,800 €."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

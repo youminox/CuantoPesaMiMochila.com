@@ -1,0 +1,229 @@
+{
+  "id": 131,
+  "slug": "como-montar-tienda-con-viento-fuerte-montana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Cómo Montar y Orientar tu Tienda con Viento Fuerte en Montaña",
+  "metaDescription": "Orientación aerodinámica, ángulo de piquetas a 45°, anclaje con rocas ('little rock big rock') y tensado de vientos clave.",
+  "primaryKeyword": "como acampar con viento fuerte tienda campana",
+  "secondaryKeywords": [
+    "como acampar con viento fuerte tienda campana",
+    "como acampar con viento fuerte tienda campana senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como acampar con viento fuerte tienda campana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "12 g – 18 g por piqueta Y/V",
+    "idealCapacityOrRange": "Ángulo 45° + vientos extra 2 mm",
+    "recommendedFor": "Crestas, collados y alta montaña",
+    "weightRuleTip": "Lleva 2 piquetas de refuerzo en mochila",
+    "keyAlert": "Nunca claves piquetas verticales ni sueltes la tienda antes de anclar barlovento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1672,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar tu tienda con viento fuerte, orienta la parte más estrecha y baja de perfil hacia la dirección del viento dominante, nunca una puerta abierta. Clava primero las esquinas de barlovento con piquetas en Y inclinadas a 45 grados antes de insertar las varillas, refuerza el anclaje con el método de doble roca y tensa todos los vientos perimetrales.",
+  "comparisonTable": {
+    "caption": "Resistencia de piquetas y accesorios de anclaje frente a rachas fuertes",
+    "headers": [
+      "Elemento / Parámetro",
+      "Peso Real",
+      "Capacidad de Agarre",
+      "Terreno Recomendado",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Piqueta perfil Y (aluminio 7075, 18 cm)",
+        "13 g – 15 g/u",
+        "Muy alta (3 caras de fricción)",
+        "Tierra compacta, pradera alpina",
+        "Esquinas principales y vientos"
+      ],
+      [
+        "Piqueta perfil V (aluminio)",
+        "11 g – 14 g/u",
+        "Alta en suelos blandos",
+        "Turba, hierba húmeda, arena",
+        "Puntos secundarios y vientos"
+      ],
+      [
+        "Piqueta de alambre / aguja titanio",
+        "6 g – 8 g/u",
+        "Baja (gira con rachas)",
+        "Suelo duro sin viento fuerte",
+        "Solo clima estable o refuerzo"
+      ],
+      [
+        "Cordino Dyneema / reflectante 2 mm (10 m)",
+        "28 g",
+        "Carga de rotura > 150 kg",
+        "Anclaje a rocas, árboles y piquetas",
+        "Vientos extra en alta montaña"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR Groundhog Piquetas de Aluminio en Y (Pack de 6)",
+      "badge": "Referencia contra Viento",
+      "bestFor": "Anclaje fiable en suelos alpinos y praderas expuestas a rachas",
+      "weightGrams": "84 g (14 g/u)",
+      "capacityOrSpec": "19 cm de longitud · Aluminio serie 7075",
+      "materialOrTech": "Sección en Y con muesca superior y cordino extractor",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Diseño en Y de tres aristas que evita que la piqueta rote",
+        "Aluminio 7075 aeroespacial resistente a golpes con piedras",
+        "Cabezal con muesca profunda para que no resbale el viento",
+        "Peso contenido de 14 gramos por unidad"
+      ],
+      "pros": [
+        "Agarre muy superior frente a piquetas cilíndricas de serie",
+        "No se doblan fácilmente al clavar en terreno pedregoso",
+        "Fáciles de extraer tirando del lazo reflectante"
+      ],
+      "cons": [
+        "Pesan el doble que una piqueta fina de alambre de titanio",
+        "En arena suelta o nieve profunda requieren anclaje enterrado en T"
+      ],
+      "analysis": "Cambiar las piquetas finas de serie por unas MSR Groundhog de aluminio 7075 es la mejora de seguridad más barata y efectiva que puedes hacer en una tienda ultraligera. Con 14 gramos por unidad, su perfil en Y muerde el terreno en tres planos distintos e impide que la tensión lateral de las rachas haga girar o escupir la piqueta durante la noche. Cuando el viento supera los 50 km/h, la diferencia entre dormir tranquilo o salir en ropa interior a re-clavar una esquina suele estar precisamente en usar piquetas largas de 19 cm en lugar de agujas cortas de 6 gramos.",
+      "queryES": "MSR Groundhog piquetas tienda campana",
+      "queryUS": "MSR Groundhog tent stakes"
+    },
+    {
+      "name": "Naturehike Piquetas Aluminio Perfil Y (Pack de 10)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Renovar todas las piquetas de tu tienda con poco presupuesto",
+      "weightGrams": "130 g (13 g/u)",
+      "capacityOrSpec": "18 cm de longitud · Aluminio 7075",
+      "materialOrTech": "Perfil en Y anodizado con cordino reflectante",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Incluye 10 unidades para cubrir esquinas y todos los vientos",
+        "Peso verificado de unos 13 g por piqueta",
+        "Cabezal visible en color vivo o anodizado",
+        "Bolsa de transporte ligera incluida"
+      ],
+      "pros": [
+        "Coste muy inferior al pack original de marcas americanas",
+        "Permite llevar 2 unidades extra por solo 26 gramos",
+        "Suficientemente rígidas para uso en tres estaciones"
+      ],
+      "cons": [
+        "El anodizado se raya rápido en suelos con grava granítica",
+        "Cabezal algo más blando si se golpea directamente con piedra pesada"
+      ],
+      "analysis": "Si tu tienda económica incluye piquetas de alambre o aluminio blando que se doblan al primer intento, el pack de 10 unidades en Y de Naturehike ofrece un rendimiento sorprendentemente cercano al de las Groundhog por la mitad de precio. Al traer diez piezas de 13 gramos cada una, te permite anclar las cuatro esquinas, los ábsides y todos los vientos superiores sin quedarte corto ni mezclar sistemas. Conviene siempre golpearlas con la palma protegida o una piedra plana en ángulo de 45 grados para no mellar la cabeza.",
+      "queryES": "Naturehike piquetas aluminio Y",
+      "queryUS": "Naturehike aluminum Y tent stakes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eleccion-emplazamiento-y-orientacion",
+      "heading": "Orientación aerodinámica y lectura del terreno antes de abrir la funda",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar la tienda de la mochila, dedica tres minutos a buscar abrigo natural sin caer en trampas peligrosas. Un grupo de rocas grandes, un desnivel del terreno o una depresión suave reducen la velocidad del viento a ras de suelo hasta en un 40 %, pero evita hondonadas cerradas donde pueda acumularse agua si además llueve.",
+        "Orienta la tienda enfrentando su parte más baja, estrecha y afilada hacia la dirección de la que sopla el viento (barlovento). En tiendas tipo túnel o semigeodésicas de una puerta, la parte trasera suele ofrecer el mejor perfil aerodinámico; evita siempre que la cremallera de acceso quede de cara al vendaval para que no entre agua ni haga efecto paracaídas al abrir."
+      ],
+      "bullets": [
+        "Coloca el extremo más bajo y estrecho mirando directamente al viento",
+        "Evita acampar bajo árboles viejos con ramas muertas cuando haya rachas fuertes",
+        "Si el viento cambia en montaña, prioriza la orientación de la brisa descendente nocturna"
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Nunca dejes una tienda ligera sin piquetas ni varillas montadas suelta en el suelo: una racha de 45 km/h puede arrastrarla ladera abajo en dos segundos."
+      }
+    },
+    {
+      "id": "secuencia-montaje-sin-que-vuele",
+      "heading": "Secuencia de montaje: ancla primero, levanta después",
+      "level": 2,
+      "paragraphs": [
+        "El error más común con viento fuerte es armar primero el habitáculo y las varillas en el aire antes de clavar nada. En cuanto la tela coge volumen, actúa como una vela difícil de controlar y puede partir una varilla de aluminio o carbono antes de tocar el suelo.",
+        "Extiende primero el suelo o el doble techo si tu tienda permite montaje exterior primero, y clava inmediatamente las dos esquinas de barlovento. Solo cuando la parte trasera esté firmemente anclada al terreno, introduce las varillas, levanta la estructura manteniendo la tensión con una mano y clava las esquinas de sotavento."
+      ],
+      "bullets": [
+        "Clava las 2 esquinas de cara al viento antes de armar las varillas",
+        "Si montas en pareja, una persona sujeta el cruce superior de varillas mientras la otra clava",
+        "En tiendas no autoportantes de bastón, clava las 4 esquinas antes de elevar el mástil"
+      ]
+    },
+    {
+      "id": "angulo-piquetas-y-metodo-doble-roca",
+      "heading": "Ángulo a 45 grados y el método 'little rock, big rock'",
+      "level": 2,
+      "paragraphs": [
+        "Una piqueta clavada verticalmente a 90 grados sale despedida hacia arriba en cuanto el viento tira del viento tensor. Clávala siempre inclinada a unos 45 grados apuntando hacia la tienda (de modo que la parte superior apunte en sentido contrario a la fuerza de tracción), formando un ángulo recto aproximado con el cordino del viento.",
+        "Cuando el suelo es pura laja de piedra o tierra suelta donde la piqueta no agarra, aplica la técnica alpina 'little rock, big rock': pasa un bucle del viento alrededor de una piedra pequeña o mediana que haga de tope, y coloca encima una roca grande y pesada que presione el cordino contra el suelo sin rozar bordes cortantes."
+      ],
+      "bullets": [
+        "Inclina la piqueta 45° respecto al suelo para multiplicar la resistencia al arrancamiento",
+        "Usa el método de piedra pequeña + piedra grande sobre terreno rocoso sin tierra",
+        "Si pones una piedra encima de una piqueta en tierra, asegúrate de que no corte el cordino"
+      ],
+      "callout": {
+        "label": "Tip de cordino",
+        "text": "Lleva 4 tramos extra de cordino reflectante de 2 metros (apenas 15 g en total) para rodear rocas cuando el suelo impida clavar piquetas."
+      }
+    },
+    {
+      "id": "tensado-de-vientos-y-reajuste-nocturno",
+      "heading": "Vientos secundarios, faldones y reajuste antes de dormir",
+      "level": 2,
+      "paragraphs": [
+        "Los puntos de anclaje intermedios situados en las costuras de las varillas existen precisamente para los días de viento. Ténsalos en línea recta con la dirección de la varilla que sujetan; esto impide que el arco de aluminio flecte hacia dentro y golpee tu cara durante la madrugada.",
+        "Si tu tienda tiene tejidos de silnylon (nailon siliconado), recuerda que este material absorbe algo de humedad nocturna y se destensa ligeramente al cabo de una hora. Sal un momento antes de acostarte o tras los primeros veinte minutos de lluvia para dar un último ajuste a los tensores y evitar el molesto aleteo de la tela."
+      ],
+      "bullets": [
+        "Usa todos los puntos de viento en las varillas del lado de barlovento",
+        "Baja las pestañas o cierra las ventilaciones inferiores si entra polvo o ventisca",
+        "Revisa y re-tensa los cordinos tras 30 minutos de humedad si tu techo es de silnylon"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo preparar tu kit de tienda para noches ventosas sin disparar el peso",
+    "paragraphs": [
+      "No hace falta cargar una tienda expedición de 3.5 kilos para soportar rachas de 50 o 60 km/h en verano y otoño; muchas tiendas de trekking de 1.1 a 1.6 kg aguantan perfectamente si se refuerza su sistema de anclaje. El punto débil de la mayoría de modelos económicos no es la tela, sino unas piquetas cortas y la ausencia de cordinos en los puntos medios de las varillas.",
+      "Invierte en cuatro o seis piquetas en Y de 18–19 cm para las esquinas y los vientos principales (unos 55–85 g en total) y añade cuatro vientos de cordino fino de 2 mm con microtensores. Por menos de 100 gramos totales en tu mochila ganarás una estabilidad estructural muy superior en collados y cimas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado debo orientar la puerta de la tienda si hay viento fuerte?",
+      "answer": "Debes orientar la puerta hacia sotavento, es decir, en el lado opuesto al que sopla el viento. De este modo el cuerpo más bajo y aerodinámico de la tienda recibe el impacto directo de las rachas y podrás abrir la cremallera para salir o ventilar sin que el viento infle el interior."
+    },
+    {
+      "question": "¿Cuántas piquetas extra conviene llevar en travesías de montaña?",
+      "answer": "Lleva siempre al menos 2 piquetas de repuesto en perfil Y o V (unos 26–30 gramos adicionales) además de las necesarias para esquinas y vientos principales. En montaña es habitual doblar una piqueta contra una raíz oculta o perder una entre la hierba alta al desmontar de madrugada."
+    },
+    {
+      "question": "¿Es mejor una tienda de varillas o de bastones de trekking con viento fuerte?",
+      "answer": "Ambos sistemas resisten bien si se orientan y tensan correctamente, aunque una tienda con varillas cruzadas de aluminio DAC o 7001 suele tolerar mejor cambios bruscos de dirección del viento. Las tiendas tipo pirámide con bastón de trekking son muy aerodinámicas si sus piquetas principales tienen agarre sólido."
+    },
+    {
+      "question": "¿Qué hago si el viento empieza a doblar demasiado las varillas por la noche?",
+      "answer": "Sal a comprobar de inmediato los vientos del lado de barlovento y añade un cordino desde el punto medio de la varilla hasta una piqueta clavada o una roca pesada. Si la racha supera el límite de la tienda, también puedes reforzar temporalmente el interior apoyando un bastón de trekking o tu mochila contra el techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

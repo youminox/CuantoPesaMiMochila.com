@@ -1,0 +1,214 @@
+{
+  "id": 238,
+  "slug": "como-repartir-peso-equipo-compartido-pareja-grupo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Cómo Repartir el Peso Compartido al Caminar en Pareja o Grupo",
+  "metaDescription": "División justa de tienda, cocina, filtro y botiquín para bajar 1.2–1.8 kg por persona equilibrando la carga según el peso corporal.",
+  "primaryKeyword": "como repartir peso mochila trekking pareja",
+  "secondaryKeywords": [
+    "como repartir peso mochila trekking pareja",
+    "como repartir peso mochila trekking pareja senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como repartir peso mochila trekking pareja\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike Cloud Up 2 (Tienda 2P divisible)",
+    "Etekcity Báscula Digital Equipaje 50 kg"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "1.2 kg – 1.8 kg menos por persona",
+    "idealCapacityOrRange": "Proporción 55/45 o según peso corporal",
+    "recommendedFor": "Parejas, cordadas y grupos de 3–4 senderistas",
+    "weightRuleTip": "Divide la tienda por piezas (techo vs varillas)",
+    "keyAlert": "Nunca dejes todo el sistema de agua o el fuego en una sola mochila si el grupo puede separarse en ruta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1474,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Caminar en pareja permite reducir entre 1,2 y 1,8 kg el peso base de cada mochila al eliminar duplicidades en tienda, hornillo, filtro de agua y botiquín. El reparto justo consiste en dividir la tienda por componentes (habitación/doble techo frente a varillas/piquetas) y ajustar la carga total proporcionalmente al peso corporal o capacidad física de cada integrante.",
+  "comparisonTable": {
+    "caption": "Ejemplo real de reparto equilibrado de equipo común para 2 personas (ahorro de 1.45 kg por persona frente a ir solo)",
+    "headers": [
+      "Módulo de equipo común",
+      "Peso Total",
+      "Persona A (ej. 78 kg)",
+      "Persona B (ej. 60 kg)"
+    ],
+    "rows": [
+      [
+        "Tienda 2 plazas (1.650 g)",
+        "1.650 g",
+        "Doble techo + habitación (1.020 g)",
+        "Varillas + piquetas + suelo (630 g)"
+      ],
+      [
+        "Cocina y combustible",
+        "490 g",
+        "Cartucho gas 230g lleno (380 g)",
+        "Hornillo + olla titanio 750ml (110 g)"
+      ],
+      [
+        "Agua y filtrado",
+        "180 g",
+        "Filtro Sawyer + bolsa sucia (115 g)",
+        "Pastillas reserva + esponja (65 g)"
+      ],
+      [
+        "Botiquín, electrónica y reparación",
+        "460 g",
+        "Powerbank 10.000 mAh + cable (210 g)",
+        "Botiquín común + kit parches (250 g)"
+      ],
+      [
+        "Total equipo compartido",
+        "2.780 g",
+        "1.725 g (62% del común)",
+        "1.055 g (38% del común)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 2 (20D Siliconada)",
+      "badge": "Fácil de Dividir en Pareja",
+      "bestFor": "Parejas que buscan dividir techo y varillas por debajo de 900 g/persona",
+      "weightGrams": "1.450 g (sin piquetas/suelo) · ~1.750 g completa",
+      "capacityOrSpec": "2 plazas · 210 x 125 cm · 4000 mm",
+      "materialOrTech": "Nylon 20D siliconado + varillas aluminio 7001",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Se separa fácilmente en 3 módulos independientes",
+        "Varillas en bolsa propia de ~420 g fáciles de llevar fuera de la mochila",
+        "Doble techo e interior suman unos 1.030 g juntos",
+        "Buen equilibrio entre espacio para dos y peso por cabeza"
+      ],
+      "pros": [
+        "Al dividirla, cada senderista carga menos de 900 g de refugio",
+        "Tejido 20D resistente a lluvia moderada y viento",
+        "Sencilla de montar en menos de 4 minutos entre dos personas"
+      ],
+      "cons": [
+        "Una sola puerta frontal exige coordinar las salidas nocturnas",
+        "Espacio interior justo para dos esterillas anchas de 63 cm"
+      ],
+      "analysis": "La Naturehike Cloud Up 2 es un ejemplo claro de cómo una tienda de dos plazas bien diseñada multiplica la eficiencia al caminar en pareja. Mientras un solo caminante tendría que cargar sus 1,75 kg completos, en pareja uno transporta el cuerpo textil (alrededor de 1 kg) y el otro guarda las varillas de aluminio, piquetas y el protector de suelo en el bolsillo lateral externo (unos 720 g). De este modo, ambos disfrutan de un refugio cerrado doble capa por el peso de un tarp individual.",
+      "queryES": "naturehike cloud up 2 20d tienda campaña",
+      "queryUS": "naturehike cloud up 2 20d tent"
+    },
+    {
+      "name": "Etekcity Báscula Digital de Equipaje (50 kg)",
+      "badge": "Control de Reparto",
+      "bestFor": "Verificar el peso exacto de ambas mochilas antes de salir",
+      "weightGrams": "90 g (en casa)",
+      "capacityOrSpec": "Capacidad 50 kg · Precisión 10–50 g",
+      "materialOrTech": "Sensor digital con gancho y correa de nylon",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Lectura rápida con bloqueo de peso estable",
+        "Permite comprobar porcentajes respecto al peso corporal",
+        "Función tara para restar bolsas estancas o fundas",
+        "Pantalla retroiluminada fácil de leer"
+      ],
+      "pros": [
+        "Elimina discusiones subjetivas sobre qué mochila pesa más",
+        "Ayuda a detectar desequilibrios antes de empezar una ruta larga",
+        "Muy económica y útil también para vuelos"
+      ],
+      "cons": [
+        "Solo sirve para pesar en casa antes de partir, no se lleva en ruta",
+        "Precisión algo menor en objetos sueltos por debajo de 100 g"
+      ],
+      "analysis": "La percepción de peso al levantar dos mochilas con la mano suele engañar porque el volumen y la altura de las correas alteran la sensación. Colgar ambas mochilas ya cargadas con agua y comida de una báscula digital de mano como la Etekcity permite ajustar el reparto en segundos hasta clavar la proporción deseada respecto al peso corporal de cada caminante.",
+      "queryES": "etekcity bascula digital equipaje 50kg",
+      "queryUS": "etekcity digital luggage scale 50kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-porcentaje-corporal-no-50-50",
+      "heading": "Por qué el reparto 50/50 suele ser injusto: usa la proporción corporal",
+      "level": 2,
+      "paragraphs": [
+        "Dividir el equipo compartido exactamente a la mitad en gramos rara vez es lo más justo ni lo más eficiente para el ritmo del grupo. Si una persona pesa 82 kg y la otra 56 kg, cargar 9 kg en cada espalda supone llevar el 11% del peso corporal para la primera y más del 16% para la segunda. Al cabo de tres horas de subida, esa diferencia frena al grupo entero.",
+        "La fórmula práctica más equilibrada consiste en sumar el equipo común y repartirlo de forma que ambos terminen con un porcentaje similar respecto a su propio peso corporal (habitualmente entre el 14% y el 18% con agua y comida incluidas). En la mayoría de las parejas con distinta envergadura, eso se traduce en un reparto cercano al 60/40 en el equipo compartido."
+      ],
+      "bullets": [
+        "Calcula primero el equipo individual de cada uno (mochila, saco, esterilla, ropa).",
+        "Pesa el bloque común (tienda, cocina, botiquín, electrónica, filtro).",
+        "Asigna piezas de equipo común hasta igualar el porcentaje sobre el peso corporal de cada persona."
+      ]
+    },
+    {
+      "id": "como-dividir-tienda-sin-deformarla",
+      "heading": "Cómo dividir una tienda de campaña en dos o tres mochilas",
+      "level": 2,
+      "paragraphs": [
+        "La tienda es el elemento más pesado y voluminoso del equipo compartido. Para dividirla bien, nunca intentes meter toda la tienda en una mochila y compensar con latas de comida en la otra: el volumen desigual hará que una mochila sea incómoda de ajustar. Lo ideal es separar la tienda por sus piezas naturales.",
+        "Una persona lleva la habitación interior y el doble techo (suelen representar el 60% del peso y van muy comprimibles dentro de una bolsa estanca o en el fondo de la mochila), mientras la otra carga el juego de varillas, las piquetas y el footprint o suelo protector (40% del peso, alargados y fáciles de encajar en un bolsillo lateral exterior). Si la tienda amanece mojada por lluvia o condensación, quien lleva el doble techo puede guardarlo en la malla elástica exterior para no mojar el saco."
+      ],
+      "callout": {
+        "label": "Seguridad básica",
+        "text": "Si camináis por terreno técnico o con visibilidad reducida, no pongáis todo el refugio en una sola mochila: si alguien se retrasa o pierde el contacto, el otro tendría al menos el doble techo o las piquetas."
+      }
+    },
+    {
+      "id": "que-duplicar-por-seguridad-y-que-compartir",
+      "heading": "Qué se comparte al 100% y qué conviene duplicar por seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar peso compartiendo material tiene un límite claro: la autonomía mínima en caso de separación accidental. Elementos como la tienda, la olla, el hornillo, el filtro principal de agua, la pasta de dientes, el jabón biodegradable y el cargador de pared o powerbank de gran capacidad se comparten sin problemas.",
+        "Sin embargo, cada caminante debe llevar siempre en su propia mochila su ropa de abrigo e impermeable, su frontal (o al menos uno de reserva), su silbato, un mechero mini (12 g) y al menos un par de pastillas potabilizadoras (4 g) junto con una manta térmica de emergencia (50 g). Duplicar esos 70 gramos de seguridad evita situaciones críticas si uno de los dos se adelanta en un cruce."
+      ],
+      "bullets": [
+        "Se comparte: tienda, cocina completa, filtro principal, botiquín de curas, crema solar y powerbank.",
+        "Individual obligatorio: frontal, chubasquero, capa térmica, agua propia, manta térmica y 2 pastillas potabilizadoras."
+      ]
+    },
+    {
+      "id": "reparto-en-grupos-de-tres-o-cuatro",
+      "heading": "Ajustes cuando camináis en grupos de tres o cuatro personas",
+      "level": 2,
+      "paragraphs": [
+        "En grupos de tres o cuatro senderistas el ahorro de peso por persona se dispara aún más, pero aumenta el riesgo de desorganización en el campamento. Conviene asignar responsables fijos para toda la travesía: quien lleva el botiquín sabe dónde está cada venda, quien lleva la cocina controla el nivel de gas restante y quien lleva las varillas no las olvida en el refugio.",
+        "En grupos de cuatro, suele ser más rápido y ligero llevar dos tiendas de dos plazas divididas por parejas que una sola tienda pesada de cuatro plazas, ya que encontrar terreno llano para montar una tienda grande en alta montaña resulta mucho más difícil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Protocolo de 3 pasos el día antes de salir",
+    "paragraphs": [
+      "Extiende todo el equipo común sobre el suelo del salón antes de guardar nada. Veréis de un vistazo qué habéis duplicado por costumbre (dos tubos de pasta dental, dos navajas multiusos, dos botes grandes de crema solar) y podréis dejar la mitad en casa.",
+      "Una vez asignados los módulos, pesad ambas mochilas listas con el agua del primer tramo incluida. Si la diferencia supera el 2% respecto al peso corporal de cada uno, mueve el cartucho de gas o la bolsa de comida común de una mochila a la otra hasta equilibrar el esfuerzo de la jornada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso se ahorra realmente al ir en pareja frente a ir solo?",
+      "answer": "Al dividir una tienda de dos plazas (1.600 g frente a una individual de 1.150 g) y compartir hornillo, olla, gas, filtro, botiquín y electrónica, cada persona reduce su peso base entre 1,2 y 1,8 kilogramos respecto a una salida en solitario."
+    },
+    {
+      "question": "¿Quién debe llevar la comida compartida en ruta?",
+      "answer": "La comida común (pasta, arroz liofilizado, frutos secos para cenar) es el elemento ideal para equilibrar diferencias de peso porque disminuye cada día. Conviene asignarla a la persona que lleva menos volumen ocupado o repartir las cenas por días para que ambas mochilas se aligeren al mismo ritmo."
+    },
+    {
+      "question": "¿Es buena idea llevar una sola botella de agua o filtro para dos?",
+      "answer": "El filtro se comparte sin problema, pero cada persona debe llevar sus propios envases para transportar al menos 1 a 1,5 litros de agua limpia según el calor y las fuentes disponibles. Así cada uno regula su ritmo de hidratación sin depender de pedir la botella al compañero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

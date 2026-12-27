@@ -1,0 +1,213 @@
+{
+  "id": 46,
+  "slug": "tienda-autoportante-vs-bastones-trekking-peso-viento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Tienda Autoportante vs Tienda con Bastones: Peso y Viento",
+  "metaDescription": "Comparamos facilidad de montaje en roca, estabilidad en tormenta y ahorro de 500–800 gramos entre ambos diseños de refugio.",
+  "primaryKeyword": "tienda autoportante vs tienda con bastones trekking",
+  "secondaryKeywords": [
+    "tienda autoportante vs tienda con bastones trekking",
+    "tienda autoportante vs tienda con bastones trekking senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"tienda autoportante vs tienda con bastones trekking\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike Cloud Up 2",
+    "3F UL Gear Lanshan 2"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "760 g – 1.85 kg",
+    "idealCapacityOrRange": "Ahorro de 500–800 g sin varillas",
+    "recommendedFor": "Trekking de montaña y rutas de varios días",
+    "weightRuleTip": "Si ya caminas con bastones, eliminar las varillas recorta medio kilo",
+    "keyAlert": "Una tienda con bastones depende al 100 % de poder clavar piquetas firmes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tienda con bastones de trekking ahorra entre 500 y 800 gramos frente a una autoportante al eliminar las varillas de aluminio, siempre que ya camines con bastones. Sin embargo, las autoportantes se montan en segundos sobre roca o plataformas de madera y resisten mejor la carga de nieve y vientos cambiantes sin depender tanto de un tensado perfecto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: tienda autoportante con varillas frente a tienda con bastones de trekking",
+    "headers": [
+      "Parámetro técnico",
+      "Tienda autoportante (varillas)",
+      "Tienda con bastones (no autoportante)"
+    ],
+    "rows": [
+      [
+        "Peso habitual (1–2 plazas)",
+        "1.35 – 2.10 kg",
+        "720 g – 1.15 kg"
+      ],
+      [
+        "Número mínimo de piquetas",
+        "0 para mantenerse en pie (4–8 con viento)",
+        "6 a 10 piquetas obligatorias para sostenerse"
+      ],
+      [
+        "Montaje sobre roca o tarima",
+        "Muy fácil (basta lastrar esquinas con piedras)",
+        "Complejo (exige atar vientos a rocas grandes)"
+      ],
+      [
+        "Resistencia al viento fuerte",
+        "Alta en domos geodésicos/cruzados",
+        "Muy alta en piramidales bien piqueteadas"
+      ],
+      [
+        "Carga de nieve húmeda",
+        "Aceptable por arco de varillas",
+        "Baja en techos planos; buena en pirámides altas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "3F UL Gear Lanshan 2 (Tienda con Bastones)",
+      "badge": "Referencia Ultraligera con Bastones",
+      "bestFor": "Senderistas que ya usan bastones y priorizan bajar de 1.1 kg",
+      "weightGrams": "1,060 g",
+      "capacityOrSpec": "2 plazas · Doble pared · 2 bastones (120–125 cm)",
+      "materialOrTech": "Nylon 15D siliconado (2000 mm / 5000 mm suelo)",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "1,060 g (cuerpo + doble techo) sin contar bastones",
+        "Requiere dos bastones regulados a 120–125 cm",
+        "Doble puerta y doble vestíbulo amplio",
+        "Volumen plegado compacto de 30 x 15 cm"
+      ],
+      "pros": [
+        "Ahorra unos 700 g respecto a tiendas autoportantes de precio similar",
+        "Excelente ventilación cruzada con sus dos puertas opuestas",
+        "Perfil piramidal muy aerodinámico si se orienta bien al viento"
+      ],
+      "cons": [
+        "Necesita terreno donde clavar al menos 6 piquetas con firmeza",
+        "Exige curva de aprendizaje en los primeros 3 o 4 montajes"
+      ],
+      "analysis": "La 3F UL Gear Lanshan 2 demuestra por qué las tiendas con bastones dominan el trekking ultraligero. Al usar tus dos bastones como mástiles, ofrece espacio para dos personas y doble vestíbulo en poco más de un kilo, a cambio de buscar suelos firmes donde clavar piquetas.",
+      "queryES": "3F UL Gear Lanshan 2 tienda ultraligera",
+      "queryUS": "3F UL Gear Lanshan 2 trekking pole tent"
+    },
+    {
+      "name": "Naturehike Cloud Up 2 (Semiautoportante)",
+      "badge": "Referencia Autoportante Ligera",
+      "bestFor": "Terreno rocoso, acampada rápida y principiantes en vivac",
+      "weightGrams": "1,750 g",
+      "capacityOrSpec": "2 plazas · Varillas Aluminio 7001 · 1 puerta",
+      "materialOrTech": "Nylon 20D siliconado (4000 mm)",
+      "priceRange": "125–160 €/$",
+      "keySpecs": [
+        "1,450 g peso mínimo (sin piquetas ni footprint)",
+        "1,750 g peso completo en báscula con accesorios",
+        "Estructura en Y de aluminio 7001 fácil de montar",
+        "Incluye suelo protector (footprint) de fábrica"
+      ],
+      "pros": [
+        "Se mantiene en pie sola para sacudir arena o moverla de sitio",
+        "Montaje intuitivo incluso de noche o bajo lluvia intensa",
+        "Permite acampar en canchales de piedra atando solo los vientos"
+      ],
+      "cons": [
+        "Añade unos 650–700 g extra frente a diseños con bastones",
+        "Entrada única frontal menos cómoda para dos adultos"
+      ],
+      "analysis": "La Naturehike Cloud Up 2 refleja la comodidad de las tiendas con varillas propias. Pesa unos 700 gramos más que la Lanshan 2, pero permite acampar en collados pedregosos sin depender de ocho piquetas y se levanta en tres minutos incluso de noche.",
+      "queryES": "Naturehike Cloud Up 2 20D tienda",
+      "queryUS": "Naturehike Cloud Up 2 20D tent"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ahorro-real-de-peso-en-la-bascula",
+      "heading": "El ahorro real en la báscula: ¿siempre compensa quitar varillas?",
+      "level": 2,
+      "paragraphs": [
+        "Un juego de varillas de aluminio pesa entre 380 y 550 gramos más ojales y refuerzos. Si ya caminas con bastones, usarlos como mástiles elimina esa duplicidad de carga en tu mochila.",
+        "Si nunca usas bastones y tendrías que llevar mástiles específicos aparte, el ahorro real cae. La ventaja de peso solo existe cuando los bastones cumplen doble función."
+      ],
+      "bullets": [
+        "Ahorro neto caminando con bastones: entre 500 y 800 gramos menos en la mochila.",
+        "Ahorro de volumen: sin varillas de 40–45 cm rígidas, la tienda cabe horizontalmente dentro de mochilas de 35 L.",
+        "Fiabilidad mecánica: un bastón roto puede improvisarse con una rama o cinta americana; una varilla partida exige férula."
+      ],
+      "callout": {
+        "label": "Regla práctica",
+        "text": "Si usas bastones todos los días de ruta, una tienda con bastones es la forma más barata de recortar 600 gramos de golpe."
+      }
+    },
+    {
+      "id": "comportamiento-en-viento-fuerte-y-tormenta",
+      "heading": "Estabilidad ante el viento fuerte: geometría frente a tensión",
+      "level": 2,
+      "paragraphs": [
+        "Muchas autoportantes ultraligeras de varillas finas se doblan bajo rachas de 60 km/h si faltan vientos tensados. Una pirámide con bastón robusto desvía muy bien el viento gracias a sus paredes inclinadas.",
+        "El punto débil de la tienda con bastones aparece cuando la lluvia reblandece el terreno y una piqueta principal cede."
+      ],
+      "bullets": [
+        "En suelo blando, arenoso o encharcado, refuerza las piquetas principales colocando piedras pesadas encima.",
+        "Las autoportantes con varillas cruzadas (tipo domo) soportan mejor los cambios bruscos de dirección del viento durante la noche.",
+        "Nunca dejes una tienda con bastones montada con el mínimo de piquetas si hay previsión de rachas superiores a 45 km/h."
+      ]
+    },
+    {
+      "id": "terreno-rocoso-y-plataformas-de-madera",
+      "heading": "El factor terreno: roca pura, alta montaña y refugios",
+      "level": 2,
+      "paragraphs": [
+        "En el Pirineo, Picos de Europa o los Andes es habitual tener que plantar la tienda sobre lajas de granito, gleras o pequeñas plataformas de madera junto a refugios guardados. En esos escenarios, una tienda no autoportante con bastones se convierte en un rompecabezas que exige usar la técnica de 'piedra grande, piedra pequeña' (atar cada viento a rocas pesadas).",
+        "Con una autoportante, simplemente encajas las varillas, colocas dos mochilas o unas piedras en las esquinas interiores para que no salga volando mientras montas el resto, y en cinco minutos estás dentro. Si tu destino combina terrenos duros, suelos compactados de camping o bosques con muchas raíces, la comodidad de montaje de una autoportante pesa más en la balanza que esos 500 gramos extra."
+      ]
+    },
+    {
+      "id": "espacio-interior-y-paredes-inclinadas",
+      "heading": "Espacio habitable y contacto con paredes húmedas",
+      "level": 2,
+      "paragraphs": [
+        "Las varillas curvas de una tienda autoportante empujan las paredes hacia afuera, creando laterales casi verticales. Esto permite que dos personas de 1.85 m se sienten dentro sin rozar el techo con la cabeza y evita que el saco de dormir toque la lona húmeda en los pies.",
+        "Las tiendas con bastones suelen tener paredes más inclinadas desde los extremos hacia el pico central. Si mides más de 1.80 m, debes comprobar la longitud útil real y la altura en los extremos; de lo contrario, el pie del saco acabará rozando la tela exterior cubierta de condensación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre autoportante y bastones según tu perfil",
+    "paragraphs": [
+      "Elige una tienda con bastones si ya caminas habitualmente con dos bastones, buscas bajar tu peso base por debajo de los 5 o 6 kilos y sueles acampar en praderas, bosques o terreno de tierra donde las piquetas agarran sin esfuerzo.",
+      "Elige una tienda autoportante o semiautoportante si acampas con frecuencia en alta montaña rocosa, haces rutas en zonas con nieve húmeda, compartes tienda con alguien que prefiere rapidez sin complicaciones o no llevas bastones de trekking en tu equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede montar una tienda con bastones sobre piedra si no hay tierra?",
+      "answer": "Sí, pero requiere bastante más tiempo. Tendrás que usar el método de 'big rock, little rock': enrollar el cordino del viento en una piedra pequeña y bloquearla debajo de una roca grande y pesada. En viento fuerte, este anclaje exige revisarlo bien para que no se deslice."
+    },
+    {
+      "question": "¿Qué pasa si se me rompe un bastón en ruta y mi tienda depende de él?",
+      "answer": "Si se dobla o parte un tramo, puedes entablillarlo con una piqueta gruesa y cinta americana, o sustituirlo temporalmente por una rama recta y resistente de la altura adecuada. En refugios o zonas sin árboles, también es posible atar el pico superior a una roca alta o árbol cercano si el diseño lo permite."
+    },
+    {
+      "question": "¿Qué altura deben tener los bastones para montar este tipo de tiendas?",
+      "answer": "La mayoría de tiendas con bastones del mercado se regulan entre 115 cm y 130 cm (lo habitual son 120–125 cm). Si usas bastones de longitud fija (no telescópicos) de 110 cm, tendrás que añadir un extensor de aluminio ligero o elevar la base con una piedra plana."
+    },
+    {
+      "question": "¿Una tienda semiautoportante es un buen término medio?",
+      "answer": "Sí. Modelos como la Big Agnes Tiger Wall o la Naturehike Cloud Up 2 ahorran peso quitando una varilla trasera, manteniendo la estructura principal rígida y exigiendo solo dos o cuatro piquetas para tensar los pies. Son muy buena opción para reducir peso sin perder facilidad de montaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "como-evitar-condensacion-tienda-campana-ultraligera"
+  ]
+}

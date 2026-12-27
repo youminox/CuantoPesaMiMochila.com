@@ -1,0 +1,229 @@
+{
+  "id": 59,
+  "slug": "lana-merina-vs-poliester-tecnico-trekking-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Lana Merina vs Poliéster Técnico: Olor, Secado y Gramaje",
+  "metaDescription": "Por qué 2 camisetas de merino pesan menos que 4 sintéticas en rutas de varios días y cuándo conviene mezcla merino-nylon.",
+  "primaryKeyword": "lana merina vs poliester senderismo diferencias",
+  "secondaryKeywords": [
+    "lana merina vs poliester senderismo diferencias",
+    "lana merina vs poliester senderismo diferencias senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"lana merina vs poliester senderismo diferencias\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Icebreaker Merino 150 Tech Lite",
+    "Patagonia Capilene Cool Daily"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "115 g – 175 g por camiseta",
+    "idealCapacityOrRange": "120–150 g/m² verano · 200 g/m² entretiempo",
+    "recommendedFor": "Trekking varios días y alta sudoración",
+    "weightRuleTip": "2 merino (300 g) sustituyen a 4 sintéticas (520 g)",
+    "keyAlert": "El merino 100% retiene más agua al secar; busca mezcla con 13–17% nylon"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1562,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lana merina supera al poliéster técnico en rutas de varios días porque resiste hasta cinco o seis jornadas sin generar mal olor, permitiendo llevar solo dos camisetas (unos 300 g totales) en lugar de cuatro sintéticas. El poliéster gana en secado ultrarrápido, durabilidad ante roces y menor peso en excursiones de un día.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica en báscula: lana merina 150 g/m² vs mezcla merino-nylon vs poliéster técnico",
+    "headers": [
+      "Parámetro en ruta",
+      "Lana Merina 100% (150 g/m²)",
+      "Mezcla Merino-Nylon (87/13%)",
+      "Poliéster Técnico (115–130 g)",
+      "Impacto en la mochila"
+    ],
+    "rows": [
+      [
+        "Peso medio camiseta talla M",
+        "145 – 165 g",
+        "135 – 155 g",
+        "110 – 135 g",
+        "Sintético ahorra 25–35 g por prenda"
+      ],
+      [
+        "Días de uso sin olor",
+        "4 a 6 días seguidos",
+        "4 a 5 días seguidos",
+        "1 a 2 días máximo",
+        "Merino reduce mudas en travesías largas"
+      ],
+      [
+        "Tiempo de secado al aire",
+        "Lento (60–90 min)",
+        "Medio (40–60 min)",
+        "Muy rápido (15–25 min)",
+        "Poliéster evita enfriamiento tras lluvia"
+      ],
+      [
+        "Resistencia a mochila pesada",
+        "Media-baja (se perfora)",
+        "Alta (núcleo de nylon)",
+        "Muy alta",
+        "Nylon evita agujeros bajo las hombreras"
+      ],
+      [
+        "Abrigo si está húmeda",
+        "Mantiene ~70% calor",
+        "Mantiene ~65% calor",
+        "Fría al tacto con viento",
+        "Merino aporta margen térmico en alta montaña"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Icebreaker Merino 150 Tech Lite II",
+      "badge": "Referencia en Travesías",
+      "bestFor": "Camino de Santiago y trekkings de 4+ días sin lavar a diario",
+      "weightGrams": "152 g",
+      "capacityOrSpec": "150 g/m² · 100% merino 18.9 micras",
+      "materialOrTech": "Lana merina ultrafina reguladora térmica",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Peso verificado talla M: 152 g",
+        "Costuras desplazadas en hombros",
+        "Fibra de 18.9 micras sin picor",
+        "Control natural de olor bacteriano"
+      ],
+      "pros": [
+        "Permite encadenar cuatro o cinco etapas sin olor penetrante",
+        "Regula la temperatura tanto en mañanas frías como a mediodía",
+        "Costuras adelantadas que reducen rozaduras con los tirantes"
+      ],
+      "cons": [
+        "Tarda más en secar tras un chaparrón o lavado en albergue",
+        "Menor resistencia a la abrasión que el poliéster o las mezclas"
+      ],
+      "analysis": "La Icebreaker 150 Tech Lite II demuestra por qué la lana merina transforma el peso total de una mochila en rutas largas. Aunque en báscula marca 152 g —unos 30 g más que una camiseta sintética ligera—, su verdadera ventaja aparece al tercer día de ruta: no huele y no exige llevar cuatro prendas de repuesto. Sus costuras desplazadas en los hombros protegen la zona de mayor fricción bajo las hombreras, y sus 18.9 micras resultan suaves sobre piel sensible incluso con sudor intenso.",
+      "queryES": "Icebreaker Merino 150 Tech Lite camiseta hombre mujer",
+      "queryUS": "Icebreaker Merino 150 Tech Lite t-shirt"
+    },
+    {
+      "name": "Patagonia Capilene Cool Daily",
+      "badge": "Mejor Secado Ultrarrápido",
+      "bestFor": "Senderismo estival intenso, trail y rutas de 1–2 días",
+      "weightGrams": "128 g",
+      "capacityOrSpec": "125 g/m² · Poliéster reciclado",
+      "materialOrTech": "Tejido MiDori bioSoft con control HeiQ Pure",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Peso verificado talla M: 128 g",
+        "Secado en menos de 20 minutos al viento",
+        "Tratamiento antiolor HeiQ Pure",
+        "50–100% poliéster reciclado elástico"
+      ],
+      "pros": [
+        "Seca casi sobre la marcha cuando paras en un collado ventoso",
+        "No se deforma ni sufre perforaciones por la hebilla del cinturón",
+        "Tacto fresco y ligero en ascensos con calor húmedo"
+      ],
+      "cons": [
+        "Tras dos jornadas seguidas acumula olor en las axilas aunque tenga tratamiento",
+        "Si se empapa y cae la temperatura, transmite sensación fría con brisa"
+      ],
+      "analysis": "La Patagonia Capilene Cool Daily representa el estándar de poliéster técnico bien resuelto: 128 g de peso real, elasticidad cómoda y una velocidad de evaporación que la lana merina no puede igualar. En excursiones de un día, salidas con mucho desnivel bajo el sol o terrenos húmedos donde lavas la camiseta cada noche y necesitas que esté seca al amanecer, resulta imbatible. Su tratamiento antiolor alarga un día extra la frescura frente a camisetas baratas, aunque sigue lejos del rendimiento natural del merino.",
+      "queryES": "Patagonia Capilene Cool Daily camiseta trekking",
+      "queryUS": "Patagonia Capilene Cool Daily shirt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-merino-reduce-el-peso-total-en-travesias",
+      "heading": "Por qué dos camisetas de merino pesan menos que cuatro sintéticas",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar prenda contra prenda sobre una báscula de precisión, el poliéster técnico gana siempre por entre 20 y 40 gramos. Sin embargo, el cálculo real en la mochila cambia radicalmente cuando la travesía supera las tres jornadas sin lavadora.",
+        "La fibra sintética es hidrófoba y oleófila: repele el agua, pero atrapa los lípidos corporales que alimentan a las bacterias responsables del mal olor. Por eso muchos senderistas cargan tres o cuatro camisetas sintéticas para una semana (480 a 560 g), mientras que con dos prendas de lana merina de 150 g/m² (300 g en total) alternando una puesta y otra aireándose resuelven toda la ruta ahorrando 200 gramos netos."
+      ],
+      "bullets": [
+        "La queratina de la lana merina bloquea la proliferación bacteriana sin tratamientos químicos que se pierden con los lavados.",
+        "Airear la camiseta merina durante la noche en el refugio o bajo el avance de la tienda elimina casi por completo el olor residual.",
+        "En rutas de 1 o 2 días, donde solo llevas una camiseta puesta y quizá un repuesto seco, el poliéster sigue siendo la opción más ligera."
+      ],
+      "callout": {
+        "label": "Dato de báscula",
+        "text": "Sustituir 4 camisetas sintéticas de 130 g (520 g) por 2 de merino de 150 g (300 g) libera 220 g y casi un litro de volumen en la mochila."
+      }
+    },
+    {
+      "id": "velocidad-de-secado-y-gestion-del-sudor",
+      "heading": "Velocidad de secado y gestión térmica cuando sudas cuesta arriba",
+      "level": 2,
+      "paragraphs": [
+        "El poliéster no absorbe agua dentro de la fibra; la mueve por capilaridad hacia la cara externa para que se evapore rápido. En ascensos exigentes con 25 °C o alta humedad ambiental, una camiseta sintética fina se seca en veinte minutos de brisa suave.",
+        "La lana merina, en cambio, absorbe hasta un 30% de su propio peso en humedad dentro del núcleo de la fibra antes de sentirse mojada al tacto. Esa propiedad es fantástica para evitar escalofríos repentinos cuando hay cambios bruscos de temperatura, pero tiene un peaje claro: si la empapas por completo o la lavas a mano por la tarde en un albergue húmedo, tardará el triple en secar que una prenda sintética."
+      ],
+      "bullets": [
+        "Poliéster 115–130 g/m²: ideal para clima cálido, humedad alta y sudoración copiosa continua.",
+        "Merino 120–150 g/m²: excelente para alta montaña en verano, entretiempo y jornadas con mañanas frías.",
+        "Merino 200–250 g/m²: pensado como primera capa térmica invernal, nunca para caminar bajo sol fuerte."
+      ]
+    },
+    {
+      "id": "mezcla-merino-nylon-cuando-compensa",
+      "heading": "Mezcla merino-nylon (Corespun): el equilibrio más inteligente",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos débiles históricos de la lana merina 100% fina (120 a 150 g/m²) es su fragilidad mecánica. El roce constante del cinturón lumbar de la mochila, las hebillas de la correa pectoral o ramas en senderos cerrados terminan abriendo pequeños agujeros cerca del abdomen o los hombros.",
+        "Para resolverlo sin renunciar al control de olor, marcas técnicas utilizan hilos con núcleo de poliamida (nylon) envuelto en lana merina —habitualmente en proporción 83–87% merino y 13–17% nylon—. Esta construcción duplica la vida útil de la prenda, acelera ligeramente el secado respecto al merino puro y mantiene el mismo gramaje bajo en torno a 135–155 gramos."
+      ],
+      "bullets": [
+        "Busca etiquetas con al menos 75–85% de lana merina si quieres conservar el efecto antiolor real.",
+        "Las mezclas con 50% poliéster y 50% merino secan rápido, pero empiezan a oler antes que el merino puro."
+      ]
+    },
+    {
+      "id": "gramaje-ideal-segun-estacion-y-duracion",
+      "heading": "Qué gramaje elegir según estación y tipo de mochila",
+      "level": 2,
+      "paragraphs": [
+        "El gramaje textil se mide en gramos por metro cuadrado (g/m²) y no debe confundirse con el peso total de la camiseta en la báscula. Para tres estaciones, una densidad de 150 g/m² en merino o 125 g/m² en poliéster ofrece la mejor relación entre transpirabilidad y resistencia.",
+        "Si cargas una mochila ultraligera de menos de 6 kg totales, puedes permitirte merino ultrafino de 120–135 g/m² porque los tirantes apenas ejercen presión abrasiva. En cambio, si llevas mochilas de 12 a 15 kg en travesías autónomas, conviene priorizar mezclas merino-nylon o poliéster técnico resistente para no destrozar una camiseta cara en dos semanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre merino y poliéster antes de preparar la mochila",
+    "paragraphs": [
+      "Elige poliéster técnico si haces rutas de un día, caminas en climas muy cálidos y húmedos, lavas la prenda cada tarde con seguridad de que seque al aire, o buscas gastar menos de 45 € por camiseta. También es la mejor opción como capa base bajo lluvia continua cuando sabes que necesitarás exprimirla y secarla con el calor corporal.",
+      "Elige lana merina (preferiblemente mezcla 85% merino / 15% nylon de 150 g/m²) si vas a realizar el Camino de Santiago, trekkings de tres a diez días, vivacs en alta montaña con mañanas gélidas o viajes donde reducir el número de mudas ahorra cientos de gramos reales en la báscula."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos días seguidos se puede usar una camiseta de lana merina sin lavar?",
+      "answer": "En condiciones normales de senderismo, una camiseta de 150 g/m² se puede usar entre 4 y 6 días seguidos sin desprender olor molesto, siempre que la airees bien cada noche al llegar al refugio o tienda. Alternar dos camisetas en días pares e impares alarga todavía más esa frescura."
+    },
+    {
+      "question": "¿La lana merina da calor en verano o pica sobre la piel?",
+      "answer": "No pica si el diámetro de la fibra es inferior a 19 micras (la mayoría de marcas técnicas usan 17.5 a 18.9 micras). En cuanto al calor, un tejido de 120–150 g/m² transpira muy bien, aunque con más de 30 °C y humedad alta un poliéster técnico fino resulta más fresco."
+    },
+    {
+      "question": "¿Merece la pena pagar más por una mezcla merino-nylon frente al merino 100%?",
+      "answer": "Sí, especialmente si cargas mochila con cinturón lumbar o haces más de 20 días de montaña al año. Ese 13–17% de nylon evita que la tela se dé de sí y reduce drásticamente los microagujeros por roce sin penalizar el control natural del olor."
+    },
+    {
+      "question": "¿Cómo lavar una camiseta de merino en ruta para que no encoja?",
+      "answer": "Lávala a mano con agua fría o tibia y un poco de jabón neutro suave, sin frotar ni retorcer con fuerza la fibra. Escúrrela presionando suavemente con una toalla de microfibra y déjala secar en horizontal o colgada a la sombra lejos de radiadores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "como-armar-botiquin-senderismo-menos-180-gramos"
+  ]
+}

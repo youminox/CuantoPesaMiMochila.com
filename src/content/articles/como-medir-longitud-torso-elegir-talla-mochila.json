@@ -1,0 +1,223 @@
+{
+  "id": 38,
+  "slug": "como-medir-longitud-torso-elegir-talla-mochila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-senderismo-trekking",
+  "title": "Cómo Medir tu Torso para Elegir la Talla Exacta de Mochila",
+  "metaDescription": "Aprende a medir de la vértebra C7 a la cresta ilíaca en 2 minutos para que el cinturón lumbar cargue el 80% del peso sin dolor.",
+  "primaryKeyword": "como medir torso para talla mochila trekking",
+  "secondaryKeywords": [
+    "medir longitud torso mochila senderismo",
+    "vertebra c7 a cresta iliaca mochila",
+    "talla s m l mochila trekking",
+    "cinturon lumbar mochila altura correcta"
+  ],
+  "searchIntentSummary": "El usuario quiere saber cómo medir exactamente la longitud de su torso para elegir la talla correcta (S, M, L o ajuste regulable) de una mochila de trekking y evitar dolor de hombros o lumbares.",
+  "amazonBrandsModels": [
+    "Osprey Talon 22",
+    "Osprey Atmos AG 65"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "80% del peso en caderas · 20% en hombros",
+    "idealCapacityOrRange": "Torso S (< 43 cm) · M (43–51 cm) · L (> 51 cm)",
+    "recommendedFor": "Cualquier compra de mochila técnica con bastidor",
+    "weightRuleTip": "Tu estatura total NO determina la talla de tu mochila, sino tu torso",
+    "keyAlert": "Una mochila dos centímetros más larga de lo debido anula el cinturón lumbar y vuelca todo el peso sobre tus trapecios y cervicales."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1467,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la longitud de tu torso y elegir la talla de mochila, inclina la cabeza hacia delante para localizar el hueso más prominente en la base del cuello (vértebra C7) y mide con una cinta métrica flexible siguiendo la curvatura de la espalda hasta la línea imaginaria que une la parte superior de ambos huesos de la cadera (cresta ilíaca).",
+  "comparisonTable": {
+    "caption": "Equivalencia orientativa de longitud de torso y tallas estándar de mochila",
+    "headers": [
+      "Longitud de torso (cm)",
+      "Longitud (pulgadas)",
+      "Talla habitual Unisex / Hombre",
+      "Talla habitual Mujer",
+      "Ajuste recomendado"
+    ],
+    "rows": [
+      [
+        "Menos de 40 cm",
+        "< 15.5\"",
+        "XS / S",
+        "XS / S",
+        "Backpacks regulables desde 38 cm o talla XS"
+      ],
+      [
+        "40 – 45 cm",
+        "15.5\" – 17.5\"",
+        "S / S-M",
+        "S / M",
+        "Vigilar que las hombreras no queden altas"
+      ],
+      [
+        "46 – 51 cm",
+        "18\" – 20\"",
+        "M / M-L",
+        "M / L",
+        "Rango estándar más común en adultos"
+      ],
+      [
+        "52 – 56 cm",
+        "20.5\" – 22\"",
+        "L / XL",
+        "L (raro, revisar modelo)",
+        "Evitar mochilas de talla única corta"
+      ],
+      [
+        "Más de 56 cm",
+        "> 22\"",
+        "XL / Tall",
+        "Unisex XL",
+        "Modelos con espalda extensible larga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Osprey Atmos AG 65",
+      "badge": "Ajuste Preciso Multi-Talla",
+      "bestFor": "Travesías de varios días con carga media-alta donde el ajuste exacto es crítico",
+      "weightGrams": "2,090 g",
+      "capacityOrSpec": "65 litros · Disponible en tallas S/M y L/XL",
+      "materialOrTech": "Nylon reciclado 210D · Sistema Anti-Gravity 3D + ajuste dorsal",
+      "priceRange": "240–295 €/$",
+      "keySpecs": [
+        "Respaldo regulable en altura dentro de cada talla (S/M y L/XL)",
+        "Cinturón lumbar Fit-on-the-Fly extensible en longitud",
+        "Malla continua desde los hombros hasta las caderas sin puntos de presión"
+      ],
+      "pros": [
+        "Permite afinar el largo de torso milimétricamente incluso tras elegir talla",
+        "Cinturón acolchado que envuelve la cresta ilíaca con gran estabilidad",
+        "Ideal para cargas de 12 a 16 kg sin dolor cervical"
+      ],
+      "cons": [
+        "Peso elevado en vacío (más de 2 kg)",
+        "Demasiado grande para rutas de albergue o equipo ultraligero"
+      ],
+      "analysis": "La Osprey Atmos AG 65 ejemplifica por qué medir el torso marca la diferencia en una mochila técnica. A diferencia de los modelos de talla única, Osprey comercializa esta mochila en tallas diferenciadas (S/M y L/XL) y, además, incorpora una escala deslizable en la espalda para adaptar el arnés a tu medida exacta. Cuando aciertas con la talla, el sistema Anti-Gravity reparte el peso de forma uniforme sobre las caderas desde el primer paso.",
+      "queryES": "Osprey Atmos AG 65 mochila trekking",
+      "queryUS": "Osprey Atmos AG 65 backpacking pack"
+    },
+    {
+      "name": "Osprey Talon 22",
+      "badge": "Talla Exacta en Día",
+      "bestFor": "Senderismo rápido de un día con ajuste ergonómico sin bailes",
+      "weightGrams": "900 g",
+      "capacityOrSpec": "22 litros · Tallas S/M y L/XL ajustables",
+      "materialOrTech": "Nylon 100D Robic · Respaldo AirScape",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "Panel dorsal AirScape con ajuste de altura mediante velcro industrial",
+        "Cinturón lumbar envolvente con bolsillos integrados",
+        "Disponible en versión femenina (Tempest 20)"
+      ],
+      "pros": [
+        "Demuestra que incluso en 22 litros la talla de torso importa",
+        "Se pega a la espalda en descensos técnicos sin rebotar",
+        "Muy ligera para su nivel de estructura y bolsillos"
+      ],
+      "cons": [
+        "Si mides más de 53 cm de torso debes ir obligatoriamente a la talla L/XL",
+        "Sin funda de lluvia incluida de serie"
+      ],
+      "analysis": "Mucha gente cree que medir el torso solo sirve para mochilas grandes de expedición, pero usar una mochila de 22 litros demasiado corta hace que el cinturón te apriete el estómago en lugar de las caderas. La Osprey Talon 22 ofrece dos tallas reales de chasis y ajuste dorsal interno, permitiendo que tanto personas de torso corto como alto disfruten de una transferencia de carga limpia en rutas rápidas.",
+      "queryES": "Osprey Talon 22 mochila senderismo",
+      "queryUS": "Osprey Talon 22 hiking daypack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tu-estatura-no-sirve-para-elegir-mochila",
+      "heading": "Por qué tu estatura NO determina la talla de tu mochila",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más habituales al comprar una mochila por internet es elegir la talla basándose en la altura total o en la talla de camiseta. Dos personas que miden exactamente 1.78 m pueden tener proporciones óseas completamente distintas: una puede tener piernas muy largas y un torso corto de 43 cm (talla S/M), mientras que la otra puede tener piernas cortas y un torso largo de 53 cm (talla L).",
+        "La mochila solo interactúa con tu columna vertebral y tu pelvis, jamás con tus piernas. Si compras por estatura, tienes muchas probabilidades de acabar con un bastidor que no coincide con la curvatura de tu espalda."
+      ],
+      "callout": {
+        "label": "Regla biomecánica",
+        "text": "Una talla correcta permite que el cinturón lumbar abrace exactamente el hueso de la cadera mientras los tirantes rodean suavemente los hombros sin dejar huecos."
+      }
+    },
+    {
+      "id": "como-medir-el-torso-paso-a-paso-en-2-minutos",
+      "heading": "Cómo medir tu torso paso a paso en 2 minutos (con ayuda)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque puedes intentarlo frente a un espejo, la medición es mucho más fiable si te ayuda otra persona mientras permaneces erguido y relajado. Solo necesitas una cinta métrica flexible de costura (o un cordón no elástico que luego midas con un metro rígido).",
+        "Sigue exactamente estos tres puntos anatómicos para obtener una cifra real en centímetros:"
+      ],
+      "bullets": [
+        "1. Localiza la vértebra C7: baja la barbilla hacia el pecho y palpa la base trasera del cuello; el hueso más saliente es tu punto de inicio.",
+        "2. Localiza la cresta ilíaca: pon tus manos en la cintura como en jarras y presiona hacia abajo hasta notar el borde superior duro de los huesos de la cadera. Coloca tus pulgares apuntando hacia atrás, hacia la columna.",
+        "3. Mide en vertical siguiendo la espalda: vuelve a levantar la cabeza mirando al frente. Tu acompañante debe medir desde la C7 hasta el punto medio de la columna donde se cruza la línea imaginaria entre ambos pulgares."
+      ]
+    },
+    {
+      "id": "que-pasa-si-eliges-talla-demasiado-larga-o-corta",
+      "heading": "Cómo detectar si llevas una talla equivocada (larga o corta)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando te pruebas la mochila cargada con unos 6–8 kilos (nunca vacía en la tienda), el ajuste te dará pistas inmediatas. Si la mochila es demasiado corta para tu torso y colocas el cinturón sobre las caderas, las hombreras nacerán muy por debajo de la parte superior de tus hombros, tirando de ellos hacia abajo y cargando el peso sobre las clavículas.",
+        "Si por el contrario la mochila es demasiado larga, al apoyar el cinturón en la cresta ilíaca quedará un hueco de aire evidente entre la parte superior de tus hombros y las correas, haciendo que la carga baile hacia atrás y los tensores de carga pierdan su ángulo efectivo de 45 grados."
+      ],
+      "bullets": [
+        "Talla correcta: el cinturón cubre la parte superior de la cadera (el botón queda cerca del ombligo) y las hombreras envuelven el hombro desde unos 2–3 cm por debajo de la C7.",
+        "Si estás justo entre dos tallas (por ejemplo 48 cm): prueba si el modelo tiene respaldo ajustable; si no, suele funcionar mejor optar por el ajuste regulable."
+      ]
+    },
+    {
+      "id": "diferencias-entre-mochilas-de-hombre-mujer-y-unisex",
+      "heading": "Mochilas específicas de mujer vs unisex: más allá del largo de torso",
+      "level": 2,
+      "paragraphs": [
+        "Las versiones femeninas de mochilas técnicas no se limitan a ofrecer tallas de torso más cortas (normalmente de 36 a 48 cm). También modifican la anatomía del arnés para mejorar la comodidad real en ruta.",
+        "Sus hombreras suelen estar más juntas en la zona del cuello y tienen una curva en forma de S más pronunciada para evitar presionar la zona pectoral, además de contar con un cinturón lumbar ligeramente más cónico adaptado a caderas más anchas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de pagar tu mochila en tienda o por internet",
+    "paragraphs": [
+      "Una vez que tengas tu medida exacta en centímetros (por ejemplo, 47 cm), consulta siempre la tabla específica del fabricante que vas a comprar, porque la talla M de Osprey no mide exactamente lo mismo que la talla M de Deuter, Gregory o Lowe Alpine.",
+      "Si compras online, prioriza modelos con sistema de espalda regulable (como los sistemas AirScape, Anti-Gravity o VariQuick). Te darán un margen de ajuste de 5 a 8 centímetros que absorbe pequeñas imprecisiones de medición o cambios de volumen según lleves más o menos capas de ropa en invierno y verano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tamaño de la cintura también importa aparte de la longitud del torso?",
+      "answer": "Sí. Aunque la longitud del torso determina la talla del chasis, el cinturón lumbar debe poder rodear tus caderas dejando al menos 5–10 cm de margen de ajuste en las cinchas de nailon. Algunas marcas permiten intercambiar el cinturón independientemente de la talla de espalda."
+    },
+    {
+      "question": "¿Puedo medir mi torso solo si no hay nadie en casa?",
+      "answer": "Sí, aunque requiere algo más de maña. Ponte de espaldas junto a una pared o un espejo con un cordón sujeto con un dedo en la vértebra C7 y bájalos hasta la línea de los pulgares en la cadera, o haz una marca suave en la pared a la altura de ambos puntos y mide la distancia entre marcas."
+    },
+    {
+      "question": "¿Qué ocurre si mido 50 cm de torso y compro una mochila de talla única?",
+      "answer": "La mayoría de mochilas económicas de talla única están diseñadas para un torso estándar de unos 45–47 cm. Con 50 cm o más, es muy probable que el cinturón lumbar te quede alto (a la altura del abdomen) en lugar de apoyar sobre el hueso de la cadera, perdiendo eficacia."
+    },
+    {
+      "question": "¿La longitud del torso cambia con el tiempo o al adelgazar?",
+      "answer": "En adultos la estructura ósea entre la vértebra C7 y la cresta ilíaca no cambia con el peso corporal, por lo que tu talla de torso será la misma toda la vida. Lo único que varía al ganar o perder peso es la talla del cinturón lumbar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-trekking-senderismo-calidad-precio",
+    "mejores-mochilas-camino-de-santiago-35-40-litros",
+    "osprey-talon-22-analisis-peso-opiniones",
+    "osprey-atmos-ag-65-analisis-anti-gravity"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 227,
+  "slug": "como-sellar-costuras-tienda-silnylon-impermeabilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Cómo Sellar Costuras de una Tienda Silnylon o PU Paso a Paso",
+  "metaDescription": "Diferencia entre sellador de silicona y poliuretano para evitar goteras en costuras críticas tras varias temporadas.",
+  "primaryKeyword": "como sellar costuras tienda campana silicona",
+  "secondaryKeywords": [
+    "como sellar costuras tienda campana silicona",
+    "como sellar costuras tienda campana silicona senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como sellar costuras tienda campana silicona\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Gear Aid Seam Grip +SIL",
+    "Gear Aid Seam Grip +WP"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "28 g – 42 g (tubo sellador)",
+    "idealCapacityOrRange": "1 tubo rinde 1–2 tiendas",
+    "recommendedFor": "Tiendas ultraligeras silnylon, tarps y carpas PU",
+    "weightRuleTip": "El sellado añade apenas 15–25 g secos a la tienda",
+    "keyAlert": "Nunca apliques sellador de poliuretano sobre silicona pura: se despegará en tiras en cuanto llueva."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1305,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sellar costuras correctamente debes identificar el tejido de tu tienda: usa sellador de base silicona (Seam Grip +SIL) en telas silnylon por el exterior y sellador de poliuretano (Seam Grip +WP) en tejidos recubiertos de PU por el interior. Monta la tienda tensa, limpia con alcohol, aplica una capa fina con pincel y deja curar 24 horas.",
+  "comparisonTable": {
+    "caption": "Guía rápida de compatibilidad entre tejido de tienda y sellador de costuras",
+    "headers": [
+      "Tejido / Recubrimiento",
+      "Sellador Correcto",
+      "Cara de Aplicación",
+      "Tiempo de Curado",
+      "Síntoma de Error"
+    ],
+    "rows": [
+      [
+        "Silnylon (Nylon siliconado 100%)",
+        "Base silicona (Seam Grip +SIL / SilNet)",
+        "Exterior (costuras expuestas)",
+        "6–12 h tacto / 24 h total",
+        "El PU se descascara al secar"
+      ],
+      [
+        "Poliéster o Nylon PU (poliuretano)",
+        "Base uretano (Seam Grip +WP)",
+        "Interior (donde estaba la cinta)",
+        "8–12 h",
+        "La silicona no adhiere bien al PU"
+      ],
+      [
+        "Tejido mixto (Silnylon ext. / PU int.)",
+        "PU por dentro / Silicona por fuera",
+        "Según qué cara falle",
+        "12–24 h",
+        "Confundir cara mate (PU) con brillante (Sil)"
+      ],
+      [
+        "Dyneema (DCF)",
+        "Cinta adhesiva DCF específica",
+        "Interior o ambas caras",
+        "Inmediato con presión",
+        "El líquido no sustituye el pegado estructural"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gear Aid Seam Grip +SIL",
+      "badge": "Estándar Silnylon",
+      "bestFor": "Tiendas ultraligeras y tarps de nylon siliconado sin cinta termosellada",
+      "weightGrams": "42 g (tubo)",
+      "capacityOrSpec": "42 g (1.5 oz)",
+      "materialOrTech": "Sellador elastomérico de silicona",
+      "priceRange": "12–17 €/$",
+      "keySpecs": [
+        "Formulado específicamente para tejidos tratados con silicona",
+        "Un tubo sella una tienda de 2 plazas completa",
+        "Permanece flexible bajo frío y radiación UV",
+        "Incluye pincel aplicador"
+      ],
+      "pros": [
+        "Adhesión permanente sobre silnylon resbaladizo",
+        "No se vuelve quebradizo ni amarillea con los años",
+        "Permite diluirlo ligeramente con aguarrás mineral para capas ultrafinas"
+      ],
+      "cons": [
+        "Tarda hasta 24 horas en curar por completo en climas secos",
+        "No pega sobre recubrimientos de poliuretano ni Dyneema"
+      ],
+      "analysis": "Gear Aid Seam Grip +SIL (anteriormente conocido como SilNet) es el producto imprescindible cuando compras una tienda ultraligera de silnylon puro, ya que la silicona repele cualquier cinta termosellada de fábrica. Su textura densa penetra entre los hilos de la costura y forma una película elástica que acompaña la tensión de la tela bajo rachas de viento sin agrietarse.",
+      "queryES": "Gear Aid Seam Grip SIL sellador silicona",
+      "queryUS": "Gear Aid Seam Grip SIL Silicone Tent Sealant"
+    },
+    {
+      "name": "Gear Aid Seam Grip +WP",
+      "badge": "Para Tiendas PU",
+      "bestFor": "Reparar cintas termoselladas despegadas en tiendas de poliéster o nylon PU",
+      "weightGrams": "28 g (tubo)",
+      "capacityOrSpec": "28 g (1 oz)",
+      "materialOrTech": "Resina de uretano impermeable",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Compatible con Nylon PU, Poliéster PU y lonas",
+        "Sirve también para reparar pequeños desgarros y suelos",
+        "Alta resistencia a la abrasión"
+      ],
+      "pros": [
+        "Sustituye definitivamente a las cintas termoselladas viejas que se despegan",
+        "Fuerte poder adhesivo incluso en esquinas sometidas a tensión",
+        "Transparente y flexible una vez curado"
+      ],
+      "cons": [
+        "No funciona sobre tejidos siliconados por su cara externa",
+        "Si el tubo se abre y no se guarda en el congelador, se seca con el tiempo"
+      ],
+      "analysis": "Tras tres o cuatro temporadas de uso y calor acumulado, la cinta plástica interior de muchas tiendas convencionales empieza a levantarse por los bordes. Gear Aid Seam Grip +WP resuelve el problema sellando de nuevo la costura desde la cara interna de poliuretano y sirviendo además como parche líquido de emergencia para pinchazos en el suelo de la bañera.",
+      "queryES": "Gear Aid Seam Grip WP sellador tiendas",
+      "queryUS": "Gear Aid Seam Grip WP Waterproof Sealant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-tejido-silnylon-vs-pu",
+      "heading": "Cómo saber si tu tienda es de silnylon o de poliuretano (PU)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir ningún tubo, verifica qué recubrimiento tiene el doble techo de tu carpa. Muchas tiendas modernas utilizan un tejido mixto: silicona por la cara exterior (brillante y resbaladiza) para repeler el agua y poliuretano por la cara interior (ligeramente más mate o gomosa) para poder pegar cinta termosellada en fábrica.",
+        "Si tu tienda llegó nueva sin cintas plásticas en las costuras interiores y el fabricante indica 'Silnylon' por ambas caras, necesitas sellador de silicona. Si ves una cinta transparente despegándose por dentro, se trata de una cara recubierta de PU y debes usar sellador de uretano."
+      ],
+      "bullets": [
+        "Prueba del agua: en silnylon puro la gota resbala como mercurio por ambas caras.",
+        "Cinta termosellada: solo puede adherirse sobre poliuretano (PU), nunca sobre silicona pura.",
+        "Error habitual: aplicar Seam Grip +WP sobre una costura exterior de silnylon hará que se despegue como piel muerta."
+      ]
+    },
+    {
+      "id": "preparacion-montaje-limpieza",
+      "heading": "Paso 1 y 2: Montaje en tensión y limpieza de costuras",
+      "level": 2,
+      "paragraphs": [
+        "Nunca selles una tienda extendida sobre una mesa o arrugada en el suelo. Móntala completa en el jardín, patio o un parque tranquilo en un día seco y con sombra, tensando bien todos los vientos. Al estirar el tejido, los orificios microscópicos de la aguja en las costuras se abren ligeramente, permitiendo que el sellador penetre justo donde entraría la lluvia.",
+        "Limpia a lo largo de todas las costuras con un trapo limpio humedecido en alcohol isopropílico. Esto elimina restos de polvo, grasa de las manos y aceites de fabricación que impedirían la adhesión correcta del producto."
+      ],
+      "bullets": [
+        "Retira primero cualquier resto de cinta termosellada vieja que esté suelta o quebradiza.",
+        "Evita trabajar bajo sol directo intenso: el sellador curará demasiado rápido en superficie."
+      ],
+      "callout": {
+        "label": "Peso añadido real",
+        "text": "Un sellado limpio y bien estirado añade apenas entre 15 y 25 gramos al peso total de una tienda de 2 plazas una vez evaporado el disolvente."
+      }
+    },
+    {
+      "id": "aplicacion-pincel-curado",
+      "heading": "Paso 3 y 4: Aplicación fina con pincel y curado de 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Aplica el sellador directamente sobre la línea de costura usando un pincel pequeño de cerdas firmes. No hace falta dejar un cordón grueso y antiestético: basta con presionar ligeramente las cerdas para que el líquido sature los hilos y cubra 3 o 4 milímetros a cada lado de la unión. Concéntrate especialmente en la cumbrera, los puntos de anclaje de los vientos y las esquinas de la bañera del suelo.",
+        "Si sellas silnylon por fuera y quieres un acabado invisible, puedes diluir el Seam Grip +SIL en un vasito con un 20 % de aguarrás mineral (white spirit) hasta lograr la consistencia de un aceite denso. Deja la tienda montada al menos de 8 a 12 horas —idealmente 24 horas— antes de plegarla; si la guardas antes, las paredes se pegarán entre sí."
+      ],
+      "bullets": [
+        "Espolvorea un poco de talco sobre las zonas selladas antes de guardar si notas un tacto ligeramente pegajoso tras 24 horas.",
+        "Para suelos muy resbaladizos de silnylon, traza tres líneas finas de silicona por dentro para evitar que la esterilla patine de noche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo sellar tu tienda y cuánto producto necesitas",
+    "paragraphs": [
+      "Las tiendas nuevas de silnylon puro de marcas ligeras suelen venir sin sellar de fábrica o con sellado parcial; revisarlas antes de tu primer gran temporal en montaña te ahorrará pasar una noche recogiendo goteras con un trapo. En carpas con cinta PU, el mantenimiento suele ser necesario a partir de los 3 o 4 años de uso, especialmente si se han guardado en zonas cálidas.",
+      "Un solo tubo de 28 a 42 gramos alcanza de sobra para sellar todas las costuras críticas de una tienda de 1 o 2 personas. Si sobra producto en el tubo, limpia la boquilla, cierra bien el tapón y guárdalo en el congelador para que no se endurezca hasta la próxima temporada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso añade sellar las costuras de una tienda ultraligera?",
+      "answer": "Alrededor de 15 a 25 gramos una vez curado. Aunque un tubo entero pesa entre 28 y 42 gramos, parte de ese peso corresponde a disolventes volátiles que se evaporan durante el secado, y rara vez necesitas vaciar todo el envase en una sola tienda de una o dos plazas."
+    },
+    {
+      "question": "¿Puedo usar silicona normal de ferretería para sellar una tienda de campaña?",
+      "answer": "Se puede usar silicona neutra 100 % diluida con aguarrás mineral en tejidos de silnylon como solución casera económica, pero nunca uses silicona ácida (la que huele a vinagre), ya que degrada los recubrimientos. Aun así, productos específicos como Seam Grip +SIL ofrecen mayor elasticidad y resistencia al desgarro."
+    },
+    {
+      "question": "¿Cómo evito que la tienda se pegue al doblarla después de sellar las costuras?",
+      "answer": "Respeta el tiempo mínimo de curado con la tienda montada y tensa durante al menos 12 a 24 horas en un lugar ventilado. Antes de enrollarla por primera vez, pasa la mano para comprobar que no está húmeda; si queda algo pegajosa, espolvorea talco suave o harina de maíz y sacude el exceso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

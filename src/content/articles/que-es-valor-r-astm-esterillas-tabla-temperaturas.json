@@ -1,0 +1,230 @@
+{
+  "id": 45,
+  "slug": "que-es-valor-r-astm-esterillas-tabla-temperaturas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Qué Es el Valor R (ASTM F3340) en Esterillas y Tabla Térmica",
+  "metaDescription": "Por qué un gran saco fracasa sobre una esterilla con Valor R bajo y qué cifra exacta necesitas para verano, 3 estaciones o nieve.",
+  "primaryKeyword": "que es el valor r esterilla tabla temperaturas",
+  "secondaryKeywords": [
+    "que es el valor r esterilla tabla temperaturas",
+    "que es el valor r esterilla tabla temperaturas senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que es el valor r esterilla tabla temperaturas\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Therm-a-Rest NeoAir XLite NXT",
+    "Therm-a-Rest Z Lite Sol"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "350 g – 520 g",
+    "idealCapacityOrRange": "R 1.5 (verano) a R 5.5+ (nieve)",
+    "recommendedFor": "Todos los climas y altitudes",
+    "weightRuleTip": "Un R 4.5 en ~370 g cubre 3 estaciones y frío moderado",
+    "keyAlert": "Sin Valor R suficiente, el suelo roba el calor aunque lleves saco de -10 °C"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1407,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Valor R (norma ASTM F3340) mide la resistencia térmica de una esterilla frente a la pérdida de calor hacia el suelo. Cuanto mayor es la cifra (de R 1 a R 8+), más frío bloquea. Para verano basta R 1.5–2.0; para 3 estaciones necesitas R 3.0–4.5; y sobre nieve es obligatorio superar R 5.0.",
+  "comparisonTable": {
+    "caption": "Tabla térmica de Valor R (ASTM F3340), temperatura del suelo y peso habitual en mochila",
+    "headers": [
+      "Valor R (ASTM F3340)",
+      "Temperatura mínima del suelo",
+      "Temporada recomendada",
+      "Construcción habitual",
+      "Peso medio (talla Regular)"
+    ],
+    "rows": [
+      [
+        "R 1.0 – 1.9",
+        "Hasta +10 °C",
+        "Verano cálido y refugios",
+        "Hinchable sin aislamiento o espuma fina",
+        "280 – 390 g"
+      ],
+      [
+        "R 2.0 – 2.9",
+        "Hasta +2 °C",
+        "Verano en montaña / inicio de otoño",
+        "Espuma EVA cerrada o hinchable básica",
+        "350 – 450 g"
+      ],
+      [
+        "R 3.0 – 3.9",
+        "Hasta -4 °C",
+        "3 estaciones (primavera a otoño)",
+        "Hinchable con fibra sintética o film reflectante",
+        "400 – 540 g"
+      ],
+      [
+        "R 4.0 – 5.4",
+        "Hasta -15 °C",
+        "3 estaciones frías e invierno suave",
+        "Múltiples capas reflectantes o plumón interno",
+        "370 – 590 g"
+      ],
+      [
+        "R 5.5 – 8.5",
+        "Por debajo de -15 °C",
+        "Alta montaña invernal y acampada en nieve",
+        "Cámara térmica multicapa o doble esterilla",
+        "440 – 750 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Therm-a-Rest NeoAir XLite NXT",
+      "badge": "Mejor Relación Calor-Peso",
+      "bestFor": "Trekking 3 estaciones y alta montaña ligera",
+      "weightGrams": "370 g",
+      "capacityOrSpec": "Valor R 4.5 (ASTM F3340) · 7.6 cm grosor",
+      "materialOrTech": "Nylon 30D · Matriz Triangular ThermaCapture",
+      "priceRange": "185–230 €/$",
+      "keySpecs": [
+        "Valor R 4.5 certificado bajo norma ASTM F3340",
+        "370 gramos en tamaño Regular (183 x 51 cm)",
+        "7.6 cm de grosor muy cómodos para dormir de lado",
+        "Válvula WingLock de inflado rápido con bolsa bomba incluida"
+      ],
+      "pros": [
+        "Aislamiento de 4 estaciones en menos de 400 gramos",
+        "Versión NXT mucho más silenciosa que generaciones anteriores",
+        "Volumen plegado similar al de una botella de 1 litro"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas asiáticas",
+        "Como toda hinchable, exige vigilar espinas y piedras afiladas"
+      ],
+      "analysis": "La Therm-a-Rest NeoAir XLite NXT demuestra cómo la ingeniería interna dispara el Valor R sin añadir lastre. Mediante tabiques triangulares que frenan la convección y láminas reflectantes ThermaCapture, alcanza R 4.5 en solo 370 gramos, permitiendo dormir sobre suelos helados con un saco ligero.",
+      "queryES": "Therm-a-Rest NeoAir XLite NXT esterilla",
+      "queryUS": "Therm-a-Rest NeoAir XLite NXT sleeping pad"
+    },
+    {
+      "name": "Therm-a-Rest Z Lite Sol",
+      "badge": "Espuma Indestructible / Combinable",
+      "bestFor": "Senderismo económico y base bajo hinchables en invierno",
+      "weightGrams": "410 g",
+      "capacityOrSpec": "Valor R 2.0 (ASTM F3340) · 2 cm grosor",
+      "materialOrTech": "Espuma de polietileno de celda cerrada aluminizada",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Valor R 2.0 real en estándar ASTM",
+        "410 g en tamaño Regular (183 x 51 cm)",
+        "Plegado en acordeón para atar fuera de la mochila",
+        "Imposible de pinchar en terreno rocoso"
+      ],
+      "pros": [
+        "Cero mantenimiento: no se pincha ni pierde aire de madrugada",
+        "Sirve como asiento en paradas y suma +2.0 R si se combina",
+        "Despliegue inmediato en menos de cinco segundos"
+      ],
+      "cons": [
+        "Baja comodidad si duermes de lado (solo 2 cm de grosor)",
+        "Ocupa bastante volumen exterior aunque pese poco"
+      ],
+      "analysis": "La Therm-a-Rest Z Lite Sol representa la fiabilidad de la espuma de celda cerrada con cara reflectante. Aunque su R 2.0 la limita por sí sola a noches suaves, colocada bajo una hinchable protege frente a pinchazos y eleva el aislamiento total para dormir sobre nieve.",
+      "queryES": "Therm-a-Rest Z Lite Sol esterilla",
+      "queryUS": "Therm-a-Rest Z Lite Sol foam pad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-suelo-enfria-mas-que-el-aire",
+      "heading": "Por qué un saco de -10 °C fracasa sobre una esterilla con Valor R bajo",
+      "level": 2,
+      "paragraphs": [
+        "El plumón y la fibra de un saco funcionan atrapando aire inmóvil. Al tumbarte, tu peso aplasta el relleno bajo espalda y caderas, eliminando casi todo su espesor aislante.",
+        "Así quedas en contacto directo con la tierra o la nieve, donde la pérdida de calor por conducción es hasta diez veces más rápida que hacia el aire. Por eso pasas frío con un buen saco si duermes sobre una esterilla de R 1.0."
+      ],
+      "bullets": [
+        "El saco aísla por arriba y por los laterales; la esterilla asume prácticamente el 100 % del aislamiento inferior.",
+        "La norma ASTM F3340 (vigente desde 2020) obliga a todas las marcas serias a medir el Valor R con el mismo protocolo.",
+        "Una esterilla muy gruesa de 8 cm sin relleno ni capas reflectantes puede tener solo R 1.3 porque el aire interior circula por convección."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Si notas frío subiendo desde la espalda pese a llevar saco adecuado, el problema casi nunca es el saco: te falta Valor R en el aislante."
+      }
+    },
+    {
+      "id": "como-funciona-la-norma-astm-f3340",
+      "heading": "Cómo se mide el estándar ASTM F3340 y por qué acabó con las trampas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de 2020 cada fabricante medía el aislamiento con métodos propios. La norma ASTM F3340 unificó el ensayo colocando la esterilla entre una placa caliente y una fría para medir la energía necesaria para mantener la diferencia térmica.",
+        "Al ser una escala lineal, sabes con certeza que una esterilla de R 4.0 aísla exactamente el doble que una de R 2.0. Si un modelo barato no indica 'ASTM F3340', desconfía de su cifra."
+      ],
+      "bullets": [
+        "Escala lineal real: R 4.0 ofrece el doble de resistencia térmica que R 2.0.",
+        "Las láminas metalizadas internas reflejan el calor radiante del cuerpo sin añadir apenas gramos a la báscula.",
+        "Algunas marcas asiáticas ya certifican sus modelos en laboratorios independientes bajo ASTM F3340."
+      ]
+    },
+    {
+      "id": "sumar-valores-r-combinando-esterillas",
+      "heading": "Cómo sumar Valores R combinando espuma e hinchable en invierno",
+      "level": 2,
+      "paragraphs": [
+        "El Valor R es aditivo. Si ya tienes una hinchable de 3 estaciones (R 3.2) y vas a dormir sobre nieve de forma puntual, no necesitas comprar otra esterilla invernal de 250 euros.",
+        "Basta añadir debajo una espuma de celda cerrada de R 2.0 para sumar R 5.2 totales, proteger la cámara de pinchazos y tener respaldo ante cualquier fuga nocturna."
+      ],
+      "bullets": [
+        "Coloca la espuma debajo de la hinchable si buscas protección mecánica contra piedras, hielo o espinas.",
+        "Coloca la espuma encima de la hinchable si hace frío extremo y quieres una barrera cálida inmediata al contacto con el saco.",
+        "Revisa el peso combinado: una hinchable de 370 g más una espuma fina de 180 g suman 550 g con seguridad total."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-elegir-esterilla-por-grosor",
+      "heading": "El error clásico: confundir grosor con aislamiento térmico",
+      "level": 2,
+      "paragraphs": [
+        "Muchos senderistas compran colchonetas hinchables económicas de 7 u 8 centímetros de grosor pensando que, al separar mucho el cuerpo del suelo, abrigarán bien. En realidad, una cámara de aire grande sin tabiques reflectantes ni fibra sintética sufre corrientes de convección internas: el aire caliente que calienta tu espalda sube, se enfría contra la cara inferior tocando el suelo y vuelve a bajar enfriándote toda la noche.",
+        "Por eso, una esterilla fina de espuma EVA de apenas 1,5 cm (R 2.0) abriga más que una colchoneta de playa o de camping básica de 10 cm (R 1.1). Antes de fijarte en los centímetros de altura, busca siempre la cifra certificada de Valor R."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Valor R elegir para optimizar peso y presupuesto",
+    "paragraphs": [
+      "Si solo quieres comprar una única esterilla para todo el año salvo alta montaña invernal en nieve, apunta a un Valor R entre 3.8 y 4.5 en un peso inferior a 480 gramos. Con ese rango cubres desde noches cálidas de verano hasta heladas moderadas de otoño y primavera sin cargar gramos innecesarios.",
+      "Si tu actividad se limita estrictamente a junio-septiembre en cotas medias o albergues, una esterilla de R 1.8 a 2.5 te permitirá ahorrar entre 100 y 150 gramos y bastante dinero. Recuerda también que las personas frioleras o que duermen de lado (comprimiendo más la cadera) agradecen siempre sumar medio punto o un punto extra de Valor R respecto a la tabla estándar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una esterilla de Valor R 4.5 o 5.0 en verano?",
+      "answer": "Sí, sin ningún problema. El Valor R mide resistencia a la pérdida de calor, no genera calor por sí mismo ni provoca sudoración excesiva como un saco demasiado grueso. En verano simplemente te aísla del suelo sin sobrecalentarte, permitiéndote llevar un solo aislante versátil todo el año."
+    },
+    {
+      "question": "¿Qué Valor R necesito como mínimo para dormir sobre nieve?",
+      "answer": "Para acampar directamente sobre nieve o suelo congelado se recomienda un Valor R mínimo de 5.0 bajo norma ASTM F3340. Si eres friolero o acampas por debajo de -10 °C, conviene subir a R 6.0 o combinar una hinchable de R 4.5 con una espuma de R 2.0."
+    },
+    {
+      "question": "¿Inflar la esterilla con la boca reduce su Valor R?",
+      "answer": "En el corto plazo no altera el Valor R de forma apreciable, pero introduce humedad del aliento dentro de la cámara. En invierno esa humedad puede congelarse y con los meses favorece la aparición de moho interno. Usa siempre la bolsa de inflado incluida para mantener seco el interior."
+    },
+    {
+      "question": "¿Las esterillas autohinchables tienen mejor Valor R que las hinchables ultraligeras?",
+      "answer": "Las autohinchables rellenas de espuma abierta ofrecen buen aislamiento (entre R 2.5 y R 4.5), pero suelen pesar entre 650 g y 1.1 kg y ocupan mucho espacio. Las hinchables modernas con láminas reflectantes igualan o superan ese Valor R con la mitad de peso y volumen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

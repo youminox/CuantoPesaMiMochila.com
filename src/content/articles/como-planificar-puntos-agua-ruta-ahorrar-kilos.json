@@ -1,0 +1,225 @@
+{
+  "id": 118,
+  "slug": "como-planificar-puntos-agua-ruta-ahorrar-kilos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Cómo Planificar Fuentes en Ruta y Ahorrar 2 Kilos en la Espalda",
+  "metaDescription": "La estrategia 'camel up' (hidratarte bien en la fuente) y uso de mapas offline para cargar solo el agua necesaria hasta el próximo tramo.",
+  "primaryKeyword": "como planificar agua en ruta trekking ahorrar peso",
+  "secondaryKeywords": [
+    "como planificar agua en ruta trekking ahorrar peso",
+    "como planificar agua en ruta trekking ahorrar peso senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como planificar agua en ruta trekking ahorrar peso\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "1 L agua = 1 kg exacto",
+    "idealCapacityOrRange": "0.5 L – 1.5 L entre fuentes",
+    "recommendedFor": "Senderismo, Camino y travesías con arroyos",
+    "weightRuleTip": "Un filtro de 65 g te ahorra cargar 2–3 litros extra (= 2–3 kg)",
+    "keyAlert": "Nunca recortes agua en crestas secas o verano sin confirmar antes si la fuente tiene caudal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1554,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada litro de agua añade exactamente un kilo a tu espalda. Planificando las fuentes con mapas offline, hidratándote bien junto al arroyo ('camel up') y llevando un filtro portátil de 65 gramos, puedes caminar con 1 litro en lugar de 3, ahorrando 2 kilos reales sin deshidratarte.",
+  "comparisonTable": {
+    "caption": "Impacto real del agua en el peso de la mochila según estrategia de ruta",
+    "headers": [
+      "Estrategia de hidratación",
+      "Agua cargada al salir",
+      "Peso del filtro/envase",
+      "Peso total en espalda",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Sin planificar (por si acaso)",
+        "3,0 litros",
+        "320 g (bolsa + cantimplora)",
+        "3,32 kg",
+        "Zonas desérticas sin fuentes"
+      ],
+      [
+        "Planificada con fuentes cada 2–3 h",
+        "1,0 litro",
+        "95 g (filtro + botella blanda)",
+        "1,10 kg",
+        "Montaña húmeda y valles"
+      ],
+      [
+        "Tramo seco medio + reserva cena",
+        "1,5 litros",
+        "110 g (filtro + 2 soft flasks)",
+        "1,61 kg",
+        "Media montaña estival"
+      ],
+      [
+        "Solo pastillas potabilizadoras",
+        "1,5 litros",
+        "55 g (pastillas + botella PET)",
+        "1,56 kg",
+        "Agua clara sin sedimentos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sawyer Squeeze (Filtro SP129)",
+      "badge": "Filtro Más Fiable",
+      "bestFor": "Travesías de varios días donde necesitas filtrar miles de litros con rosca universal de botella",
+      "weightGrams": "85 g (solo filtro)",
+      "capacityOrSpec": "0,1 micras · hasta 378.000 L",
+      "materialOrTech": "Fibra hueca de 0,1 micras · Rosca 28 mm",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Elimina el 99,99999 % de bacterias y protozoos",
+        "Compatible con botellas PET estándar de 28 mm",
+        "Incluye jeringa de retrolavado para recuperar caudal",
+        "Peso del filtro seco: 85 gramos"
+      ],
+      "pros": [
+        "Caudal rápido y constante si lo limpias con la jeringa",
+        "Se enrosca directo en botellas de agua mineral de supermercado",
+        "Vida útil prácticamente ilimitada si no se congela"
+      ],
+      "cons": [
+        "Las bolsas originales incluidas suelen ser rígidas; conviene usar una CNOC Vecto",
+        "No filtra virus ni químicos agrícolas"
+      ],
+      "analysis": "El Sawyer Squeeze es la pieza clave para transformar el peso de tu mochila en rutas con arroyos o fuentes sin tratar. Pesa apenas 85 gramos —menos que una décima parte de un litro de agua— y se enrosca directamente en cualquier botella de plástico estándar de 28 milímetros. Gracias a sus fibras huecas de 0,1 micras, puedes beber con seguridad en riachuelos de montaña sin cargar tres litros desde el aparcamiento. Solo recuerda guardarlo dentro del saco de dormir si hiela de noche, ya que el hielo interno rompe las fibras microscópicas.",
+      "queryES": "Sawyer Squeeze filtro agua",
+      "queryUS": "Sawyer Squeeze water filter"
+    },
+    {
+      "name": "Katadyn BeFree 1.0 L",
+      "badge": "Máximo Caudal Rápido",
+      "bestFor": "Beber y rellenar en segundos sin apretar con fuerza en paradas breves",
+      "weightGrams": "63 g (con bolsa 1L)",
+      "capacityOrSpec": "0,1 micras · hasta 1.000 L",
+      "materialOrTech": "Membrana EZ-Clean + Bolsa Hydrapak",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Peso conjunto filtro + botella blanda 1L: 63 g",
+        "Caudal altísimo de hasta 2 litros por minuto",
+        "Boca ancha de 42 mm muy fácil de llenar en charcos someros",
+        "Limpieza agitando el filtro en agua limpia"
+      ],
+      "pros": [
+        "El filtro más rápido y cómodo para beber directo al llegar al arroyo",
+        "La boca ancha permite recoger agua incluso en regatos con poca profundidad",
+        "Ocupa cero espacio al enrollarse vacío"
+      ],
+      "cons": [
+        "No es compatible con roscas estándar de botellas de supermercado",
+        "Vida útil menor (1.000 L) y más sensible a sedimentos finos"
+      ],
+      "analysis": "Si quieres aplicar la técnica de hidratarte al máximo junto a la fuente sin perder diez minutos apretando una bolsa dura, el Katadyn BeFree de 1 litro pesa 63 gramos completo y ofrece el caudal más fluido del mercado. Su boca ancha facilita llenar la bolsa en segundos y beber de golpe medio litro antes de volver a ponerte la mochila.",
+      "queryES": "Katadyn BeFree 1L",
+      "queryUS": "Katadyn BeFree 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cargamos-agua-de-mas-por-miedo",
+      "heading": "La regla del kilo por litro: por qué cargamos agua de más por miedo",
+      "level": 2,
+      "paragraphs": [
+        "Ningún recorte de equipamiento en titanio o fibra de carbono iguala el ahorro inmediato de gestionar bien el agua. Un litro pesa exactamente 1.000 gramos. Sin embargo, por pura incertidumbre, muchos senderistas salen del inicio de ruta con dos bolsas de hidratación llenas (3 litros = 3 kilos) para atravesar valles donde cruzan un arroyo limpio cada 45 minutos.",
+        "Llevar un filtro portátil de 65 a 85 gramos cambia por completo la ecuación: en lugar de transportar reserva para todo el día, solo cargas el agua estrictamente necesaria hasta el siguiente punto fiable. Esa simple decisión recorta entre 1,5 y 2 kilos de peso real en tus hombros durante toda la jornada."
+      ],
+      "bullets": [
+        "3 L cargados todo el día = 3.000 g constantes en las lumbares.",
+        "1 L recargado 3 veces en ruta + filtro (85 g) = 1.085 g de peso medio en espalda.",
+        "Ahorro neto aproximado: 1,9 kg sin gastar un euro en ropa ultraligera."
+      ],
+      "callout": {
+        "label": "Regla de seguridad",
+        "text": "Planificar no significa pasar sed: siempre lleva un margen de seguridad de al menos 500 ml extra por si una fuente marcada en el mapa aparece seca."
+      }
+    },
+    {
+      "id": "estrategia-camel-up-en-la-fuente",
+      "heading": "La estrategia 'camel up': tu estómago no pesa en los hombros",
+      "level": 2,
+      "paragraphs": [
+        "El truco más efectivo del senderismo de larga distancia se conoce como 'camel up' (hacer de camello). Consiste en detenerte cinco minutos junto al arroyo o fuente, filtrar agua limpia y beber entre 500 y 750 ml allí mismo, poco a poco, antes de llenar tus botellas para el siguiente tramo.",
+        "Al hidratarte en el punto de agua, tu cuerpo absorbe el líquido de inmediato y empiezas la siguiente subida completamente hidratado mientras en la mochila solo llevas 500 ml o 1 litro ligero. Además, evita el error típico de beber solo pequeños sorbos durante tres horas y llegar deshidratado al campamento."
+      ],
+      "bullets": [
+        "Bebe 500 ml en la fuente y sal con 0,5–1 L en las botellas si la siguiente fuente está a menos de 2 horas.",
+        "Añade sales minerales o electrolitos en un bidón aparte si hace calor extremo para mejorar la retención.",
+        "Evita beber un litro de golpe helado en un segundo; tómalo en 5 minutos mientras descansas."
+      ]
+    },
+    {
+      "id": "mapas-offline-y-verificacion-de-fuentes",
+      "heading": "Cómo localizar y verificar fuentes fiables con mapas offline",
+      "level": 2,
+      "paragraphs": [
+        "Para reducir peso con seguridad necesitas datos precisos antes de salir de casa. Aplicaciones con mapas topográficos offline como OsmAnd, Mapy.cz, Organic Maps o Wikiloc muestran fuentes naturales, abrevaderos, refugios y arroyos permanentes, además de permitirte medir la distancia y el desnivel exacto entre cada punto.",
+        "Aun así, un icono azul en el mapa no garantiza caudal en agosto o tras un invierno seco. Por eso conviene revisar comentarios recientes de otros montañeros en apps comunitarias (FarOut en grandes rutas, Wikiloc o reseñas locales) y distinguir entre ríos de cuenca alta con deshielo constante y pequeños manantiales estacionales."
+      ],
+      "bullets": [
+        "Marca en tu track los puntos de agua como waypoints con distancia acumulada.",
+        "Calcula tu consumo personal: en llano fresco ~0,4 L/hora; en subida con calor ~0,8–1 L/hora.",
+        "Si subes a una cresta larga sin agua, planea la última recarga completa justo al pie del ascenso."
+      ]
+    },
+    {
+      "id": "gestion-del-agua-para-campamento-y-cocina",
+      "heading": "Gestión del agua al final del día: campamento seco vs campamento húmedo",
+      "level": 2,
+      "paragraphs": [
+        "Donde más se nota la planificación es en los últimos kilómetros antes de montar la tienda. Si acampas junto a un río, puedes caminar ligero todo el día y filtrar en el campamento los 2 litros necesarios para cenar, desayunar y arrancar por la mañana.",
+        "Si prefieres dormir en un collado alto y seco con buenas vistas, la táctica cambia: lleva una bolsa plegable vacía de 2 litros (apenas 35 gramos), llénala en la última fuente del valle y sube con ese peso extra solo durante los últimos 30 o 45 minutos de etapa."
+      ],
+      "bullets": [
+        "Bolsa plegable vacía (CNOC o Platypus 2L): pesa 35–45 g y solo carga peso al final del día.",
+        "Cena + desayuno liofilizado + café: calcula entre 1,2 y 1,5 litros adicionales por noche.",
+        "Nunca acampes pegado al cauce si hay riesgo de crecida o demasiada humedad nocturna."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué llevar en tu kit de agua para ahorrar peso sin riesgos",
+    "paragraphs": [
+      "El kit más equilibrado para el 90 % de rutas de montaña consta de dos botellas ligeras de 500 ml o 1 litro (las botellas PET de agua mineral resistentes pesan solo 25–35 gramos frente a 180 gramos de una cantimplora metálica), un filtro de fibra hueca de menos de 90 gramos y un par de pastillas potabilizadoras de respaldo por si el filtro falla.",
+      "Antes de cada jornada, revisa en el mapa dónde está el siguiente punto de agua y ajusta la carga al tramo real. En pocos días notarás cómo desaparecer 2 kilos de la espalda mejora tus rodillas en las bajadas y tu ritmo en los puertos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta agua debo llevar por hora de caminata?",
+      "answer": "Como referencia práctica, un adulto necesita entre 400 y 500 ml de agua por hora en terreno suave con clima templado, y entre 750 ml y 1 litro por hora en subidas exigentes con sol directo. Ajusta tu carga multiplicando tu ritmo horario por las horas hasta la próxima fuente."
+    },
+    {
+      "question": "¿Qué hago si llego a una fuente del mapa y está seca?",
+      "answer": "Por eso nunca se sale con las botellas vacías. Mantén siempre una reserva de emergencia de 500 ml para poder alcanzar el siguiente punto de agua o dar media vuelta con seguridad. En verano seco, pregunta en refugios o lee reportes recientes antes de depender de fuentes pequeñas."
+    },
+    {
+      "question": "¿Es seguro beber agua filtrada de abrevaderos de ganado?",
+      "answer": "Un filtro de 0,1 micras como Sawyer Squeeze o Katadyn BeFree elimina bacterias (como E. coli) y protozoos presentes en agua con paso de ganado. Sin embargo, si el agua está muy turbia o estancada, conviene prefiltrarla con un pañuelo para no obstruir el filtro o combinarla con pastillas de dióxido de cloro."
+    },
+    {
+      "question": "¿Cuánto pesa una botella de plástico normal frente a una cantimplora?",
+      "answer": "Una botella reutilizable de PET grueso (como las de bebidas isotónicas de 1 litro) pesa unos 35 gramos, mientras que una cantimplora de acero inoxidable de 1 litro pesa entre 220 y 300 gramos. Cambiar dos botellas metálicas por dos de plástico ahorra cerca de 400 gramos al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

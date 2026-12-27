@@ -1,0 +1,204 @@
+{
+  "id": 239,
+  "slug": "peso-vacio-ideal-mochila-segun-litraje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-senderismo-trekking",
+  "title": "Peso Ideal en Vacío de una Mochila Según sus Litros",
+  "metaDescription": "Tabla de referencia para detectar si tu mochila actual pesa demasiado antes siquiera de meter una sola prenda dentro.",
+  "primaryKeyword": "cuanto pesa una mochila vacia trekking",
+  "secondaryKeywords": [
+    "cuanto pesa una mochila vacia trekking",
+    "cuanto pesa una mochila vacia trekking senderismo",
+    "peso mochila mochilas senderismo trekking"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuanto pesa una mochila vacia trekking\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Osprey Talon 22",
+    "Osprey Exos 48 / 58"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "500 g – 1.55 kg (según litraje)",
+    "idealCapacityOrRange": "20L a 65L · Ratio ~20–28 g por litro",
+    "recommendedFor": "Auditoría de peso base antes de comprar",
+    "weightRuleTip": "Si supera 35 g por litro, es pesada",
+    "keyAlert": "Una mochila de 60L que pesa 2,5 kg vacía consume casi un cuarto de tu presupuesto de carga antes de meter nada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1383,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El peso ideal en vacío de una mochila de trekking equilibrada oscila entre 550 y 850 g para 20–25 litros, entre 850 g y 1,25 kg para 35–45 litros, y entre 1,1 y 1,55 kg para 55–65 litros. Si tu mochila vacía supera los 35 gramos por cada litro de capacidad, estás cargando exceso de armazón o tejido grueso innecesario.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia: peso en vacío de mochilas de montaña según litraje y categoría",
+    "headers": [
+      "Capacidad (Litros)",
+      "Gama Ultraligera",
+      "Gama Ligera Equilibrada (Ideal)",
+      "Mochila Tradicional / Pesada"
+    ],
+    "rows": [
+      [
+        "18L – 25L (1 día)",
+        "320 g – 520 g",
+        "550 g – 880 g",
+        "> 1.050 g"
+      ],
+      [
+        "30L – 40L (Camino / 2-3 días)",
+        "480 g – 750 g",
+        "800 g – 1.250 g",
+        "> 1.500 g"
+      ],
+      [
+        "45L – 55L (Travesía 4-6 días)",
+        "650 g – 950 g",
+        "1.050 g – 1.450 g",
+        "> 1.850 g"
+      ],
+      [
+        "60L – 70L (Expedición / Invierno)",
+        "850 g – 1.150 g",
+        "1.300 g – 1.750 g",
+        "> 2.200 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Osprey Talon 22",
+      "badge": "Referencia 20–25L",
+      "bestFor": "Rutas de un día y fast-hiking con respaldo ventilado",
+      "weightGrams": "870 g (talla M/L)",
+      "capacityOrSpec": "22 litros · Respaldo AirScape",
+      "materialOrTech": "Nylon reciclado 100D x 210D Robic",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "Peso en vacío dentro de la franja ligera equilibrada (~39 g/L)",
+        "Cinturón lumbar envolvente con bolsillos accesibles",
+        "Ajuste preciso de longitud de torso",
+        "Portabastones Stow-on-the-Go integrado"
+      ],
+      "pros": [
+        "Comodidad sobresaliente con cargas de 5 a 7 kg",
+        "Respaldo que ventila bien sin separar demasiado el centro de gravedad",
+        "Durabilidad probada durante años de uso intenso"
+      ],
+      "cons": [
+        "No es la más ligera frente a mochilas sin chasis de 400 g",
+        "No incluye funda de lluvia de serie"
+      ],
+      "analysis": "La Osprey Talon 22 ejemplifica el límite superior del rango equilibrado para un día: ronda los 870 gramos vacía porque incorpora un respaldo moldeado AirScape, ajuste de torso y un cinturón lumbar acolchado real. Aunque existen mochilas de 22 litros por debajo de 450 gramos, suelen prescindir de estructura y transferirse mal cuando llevas 2 litros de agua y cámara o chubasquero.",
+      "queryES": "osprey talon 22 mochila senderismo",
+      "queryUS": "osprey talon 22 hiking backpack"
+    },
+    {
+      "name": "Osprey Exos 48 (o Eja 48 versión mujer)",
+      "badge": "Referencia 45–55L",
+      "bestFor": "Travesías de varios días buscando bajar de 1,3 kg con chasis",
+      "weightGrams": "1.220 g (talla M)",
+      "capacityOrSpec": "48 litros · Chasis LightWire ventilado",
+      "materialOrTech": "Nylon High Tenacity 100D Ripstop",
+      "priceRange": "180–225 €/$",
+      "keySpecs": [
+        "Ratio excelente de ~25 gramos por litro de capacidad",
+        "Bastidor perimetral de aleación que transfiere carga a la cadera",
+        "Seta superior desmontable que recorta otros 90 gramos",
+        "Malla trasera tensada AirSpeed muy fresca en verano"
+      ],
+      "pros": [
+        "Soporta hasta 12–14 kg totales sin clavarse en los hombros",
+        "Reduce casi un kilo respecto a mochilas clásicas de 50 litros",
+        "Bolsillos laterales elásticos de doble acceso muy cómodos"
+      ],
+      "cons": [
+        "El tejido 100D requiere algo más de cuidado en pasos estrechos de roca",
+        "La versión anterior carecía de bolsillos en el cinturón (corregido en recientes)"
+      ],
+      "analysis": "Con 1.220 gramos para 48 litros reales (y 1.130 g si retiras la tapa superior), la Osprey Exos 48 demuestra que no hace falta renunciar a un chasis metálico cómodo para tener una mochila ligera. Frente a mochilas tradicionales de 50 litros que rondan los 2,0–2,3 kg vacías, empezar la ruta con casi un kilo menos en la propia mochila marca una diferencia inmediata en las rodillas.",
+      "queryES": "osprey exos 48 mochila ultraligera",
+      "queryUS": "osprey exos 48 ultralight backpack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-gramos-por-litro",
+      "heading": "La regla práctica de los gramos por litro para auditar tu mochila",
+      "level": 2,
+      "paragraphs": [
+        "Para saber en cinco segundos si tu mochila actual te está lastrando sin depender de etiquetas comerciales, divide su peso real en gramos entre su capacidad en litros. Ese coeficiente te indica cuánta estructura, cremalleras y tela estás pagando en báscula por cada litro de espacio útil.",
+        "En mochilas de travesía de entre 35 y 55 litros, un ratio por debajo de 20 g/L entra en terreno ultraligero puro (habitualmente sin armazón rígido). Entre 22 y 30 g/L se sitúa el punto óptimo para la mayoría de senderistas que quieren chasis cómodo y buena ventilación. Si tu mochila supera los 38–40 g/L (por ejemplo, una 50L que pesa 2,1 kg vacía), pertenece a un diseño clásico pesado pensado para cargas expedicionarias o tejidos Cordura de uso militar."
+      ],
+      "bullets": [
+        "< 20 g/L: ultraligero puro (requiere equipo interior ligero de menos de 8 kg totales).",
+        "22 – 30 g/L: equilibrio ideal entre ligereza, chasis y comodidad lumbar.",
+        "> 38 g/L: mochila pesada; solo justificable en invierno extremo o porteo de cuerda y hierro."
+      ]
+    },
+    {
+      "id": "por-que-pesan-tanto-mochilas-clasicas",
+      "heading": "Dónde se esconden los gramos extra en una mochila pesada",
+      "level": 2,
+      "paragraphs": [
+        "Dos mochilas de 45 litros pueden parecer idénticas en una foto y pesar 1,1 kg una y 2,2 kg la otra. El kilo adicional no suele venir de un solo elemento, sino de la suma de tejidos de 420D o 600D en todo el cuerpo, doble fondo reforzado, cremalleras frontales completas de acceso tipo maleta, separadores internos para el saco y correas sobredimensionadas.",
+        "Cada cremallera larga con solapa añade entre 70 y 120 gramos; cada bolsillo con fuelle y forro interior suma otros 40–60 gramos. Las mochilas modernas ligeras sustituyen esos compartimentos cerrados por un único tubo principal de nylon 100D o 210D y bolsillos exteriores de malla elástica, recortando más de 600 gramos sin perder capacidad real."
+      ],
+      "callout": {
+        "label": "Prueba rápida en casa",
+        "text": "Pesa tu mochila completamente vacía en la báscula de cocina o de equipaje; muchos modelos reales pesan entre un 5% y un 10% más que la cifra mínima anunciada en catálogo."
+      }
+    },
+    {
+      "id": "cuando-no-conviene-bajar-de-600-gramos",
+      "heading": "La trampa ultraligera: cuándo una mochila demasiado ligera duele más",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar una mochila de 2 kg por una bolsa sin armazón de 400 gramos parece una victoria automática de 1,6 kg en la hoja de cálculo. Sin embargo, si el resto de tu equipo (tienda, saco, esterilla, comida y 2,5 litros de agua) sigue pesando 13 kg, una mochila sin bastidor colapsará sobre tus hombros y te provocará dolor cervical en la primera bajada.",
+        "Una mochila sin estructura (frameless) solo funciona bien cuando la carga total en ruta se mantiene por debajo de los 8 a 9 kilogramos. Si tu carga habitual supera los 10 kg, una mochila de 1,1 a 1,4 kg con un buen chasis de aluminio y cinturón lumbar firme se sentirá mucho más ligera sobre la espalda que una bolsa de 450 gramos sin soporte."
+      ]
+    },
+    {
+      "id": "como-aligerar-mochila-actual-sin-comprar",
+      "heading": "Cómo quitarle 150–250 gramos a tu mochila actual gratis",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir en una mochila nueva, revisa si la tuya actual permite desmontar accesorios que no utilizas en todas las salidas. Muchas mochilas de trekking incluyen una tapa superior (seta) desmontable de 100–140 g, correas de compresión inferiores pensadas para esterillas de espuma que ya no llevas, o una funda de lluvia pesada de 110 g que puedes sustituir por una bolsa estanca interior de 40 g.",
+        "Recortar cabos sobrantes de correas que cuelgan 25 centímetros y retirar las varillas de aluminio únicamente en rutas cortas de carga muy baja puede ahorrarte entre 150 y 300 gramos sin gastar un euro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de elegir tu próximo litraje",
+    "paragraphs": [
+      "El orden correcto para renovar equipo siempre es dejar la mochila para el final. Primero reduce el volumen y el peso de tu saco, tienda y cocina; cuando sepas exactamente cuánto ocupa tu equipo completo, compra la mochila justa para ese volumen (habitualmente entre 35 y 48 litros para tres estaciones).",
+      "Comprueba también cómo mide el fabricante el litraje: algunas marcas europeas incluyen los bolsillos exteriores de malla dentro de los 40 litros anunciados, mientras que otras solo miden el compartimento principal. Verificar el peso en vacío en la ficha técnica y compararlo con la tabla de referencia te evitará cargar gramos muertos durante años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto debe pesar vacía una mochila de 40 litros para el Camino de Santiago?",
+      "answer": "Lo ideal para una mochila de 35 a 40 litros destinada al Camino de Santiago es situarse entre 850 gramos y 1,25 kilogramos en vacío. Si pesa más de 1,5 kg vacía, es recomendable buscar una alternativa más ligera para no superar el 10% de tu peso corporal al añadir ropa y agua."
+    },
+    {
+      "question": "¿Es normal que mi mochila pese más en la báscula que en la etiqueta?",
+      "answer": "Sí, es habitual ver diferencias de 40 a 120 gramos. Muchas marcas publican el peso de la talla S sin incluir la funda de lluvia ni la tapa desmontable, mientras que una talla L con todos sus accesorios montados pesa algo más."
+    },
+    {
+      "question": "¿Cuánto peso máximo aguanta cómodamente una mochila ultraligera sin armazón?",
+      "answer": "La mayoría de las mochilas frameless (entre 350 y 550 gramos en vacío) están pensadas para cargas totales máximas de 7 a 9 kilogramos con agua y comida incluidas. Por encima de 10 kg conviene usar una mochila con chasis ligero que transfiera el peso a las caderas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-trekking-senderismo-calidad-precio",
+    "mejores-mochilas-camino-de-santiago-35-40-litros",
+    "osprey-talon-22-analisis-peso-opiniones",
+    "osprey-atmos-ag-65-analisis-anti-gravity"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 274,
+  "slug": "como-elegir-talla-largo-ancho-saco-dormir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Cómo Elegir la Talla de tu Saco Sin Arrastrar Espacio Frío",
+  "metaDescription": "Un saco demasiado largo crea bolsas de aire frío en los pies y suma gramos extra: guía exacta según tu estatura y postura.",
+  "primaryKeyword": "como elegir talla largo saco de dormir",
+  "secondaryKeywords": [
+    "como elegir talla largo saco de dormir",
+    "como elegir talla largo saco de dormir senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como elegir talla largo saco de dormir\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Sea to Summit Spark SP1 / SP2 Regular vs Long",
+    "Naturehike CW280 Plumón Ultraligero"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "Ahorro de 70 – 150 g eligiendo talla justa",
+    "idealCapacityOrRange": "Short (<170 cm) · Regular (<183 cm) · Long (>183 cm)",
+    "recommendedFor": "Vivac, alta montaña y trekking ligero",
+    "weightRuleTip": "Más espacio vacío = más aire que tu cuerpo debe calentar",
+    "keyAlert": "Nunca compres talla Long 'por si acaso' si mides menos de 1.80 m: pasarás más frío en los pies."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir la talla de tu saco de dormir debes basarte en tu estatura real sumando un margen máximo de 10 a 15 cm para estirar los pies. Un saco demasiado largo crea bolsas de aire frío en el fondo difíciles de calentar y añade entre 70 y 150 gramos innecesarios a tu mochila.",
+  "comparisonTable": {
+    "caption": "Guía estándar de tallas de sacos de dormir según estatura y peso extra",
+    "headers": [
+      "Talla estándar",
+      "Estatura recomendada",
+      "Largo interior aprox.",
+      "Diferencia de peso",
+      "Consejo de ajuste"
+    ],
+    "rows": [
+      [
+        "Short / Women's",
+        "Hasta 168 – 170 cm",
+        "170 – 175 cm",
+        "-60 a -90 g",
+        "Ideal para ganar calor en pies si mides <1.68 m"
+      ],
+      [
+        "Regular",
+        "170 cm a 183 cm",
+        "183 – 185 cm",
+        "Peso base",
+        "La medida estándar para el 80 % de senderistas"
+      ],
+      [
+        "Long / XL",
+        "184 cm a 198 cm",
+        "198 – 205 cm",
+        "+80 a +150 g",
+        "Solo si mides >1.83 m o duermes boca abajo estirado"
+      ],
+      [
+        "Wide / Ancho",
+        "Según talla (hombros >165 cm)",
+        "Igual +10 cm ancho",
+        "+90 a +140 g",
+        "Recomendado si duermes de lado con piernas dobladas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sea to Summit Spark SP1 / SP2",
+      "badge": "Referencia por tallas precisas",
+      "bestFor": "Ajustar largo y peso al gramo en trekking técnico",
+      "weightGrams": "350 g (Regular) / 405 g (Long) en SP1",
+      "capacityOrSpec": "Plumón RDS 850+ FP · Tallas Regular (183 cm) y Long (198 cm)",
+      "materialOrTech": "Nylon 7D/10D ultraligero · Tratamiento hidrofóbico Ultra-Dry Down",
+      "priceRange": "240–320 €/$",
+      "keySpecs": [
+        "Diferencia exacta de 55 gramos entre talla Regular y Long",
+        "Corte momia entallado de máxima eficiencia térmica",
+        "Capucha anatómica con cordón de ajuste fino",
+        "Bolsa de compresión incluida que reduce su tamaño a un puño"
+      ],
+      "pros": [
+        "Relación calor-peso de élite para travesías ultraligeras",
+        "Especificaciones claras de estatura máxima en cada talla",
+        "Plumón tratado que resiste mejor la condensación de la tienda"
+      ],
+      "cons": [
+        "Corte estrecho si te mueves mucho al dormir de lado",
+        "Precio elevado propio de gama alpina"
+      ],
+      "analysis": "La serie Sea to Summit Spark ilustra a la perfección cómo influye la talla en la báscula y en el rendimiento térmico. Entre la versión Regular (para estaturas hasta 183 cm) y la Long (hasta 198 cm) hay 15 centímetros de longitud extra y unos 55 gramos de diferencia en el modelo SP1 (y más de 90 gramos en el SP2 o SP3 de invierno). Su diseño momia estrecho está pensado para eliminar cualquier cámara de aire muerta alrededor de las piernas, logrando que el cuerpo caliente el interior en apenas cinco minutos.",
+      "queryES": "Sea to Summit Spark saco dormir plumon",
+      "queryUS": "Sea to Summit Spark down sleeping bag"
+    },
+    {
+      "name": "Naturehike CW280 Plumón Ultraligero",
+      "badge": "Opción económica de verano",
+      "bestFor": "Rutas de verano y refugios con buena relación calidad-precio",
+      "weightGrams": "570 g",
+      "capacityOrSpec": "Talla única estándar (190 x 72 cm) · Confort 11 °C",
+      "materialOrTech": "Plumón de ganso 800 FP · Nylon 20D ripstop",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "Formato sobre/rectangular abrible completo como edredón",
+        "Relleno de 280 gramos de plumón blanco de ganso 800 FP",
+        "Cremallera lateral y en los pies para ventilar en noches templadas",
+        "Se puede unir a otro saco igual para hacer saco doble"
+      ],
+      "pros": [
+        "Muy amplio en pies y caderas para dormir en cualquier postura",
+        "Peso excelente por debajo de 600 gramos a precio contenido",
+        "Multiuso como manta en refugios de montaña"
+      ],
+      "cons": [
+        "Talla única algo justa si superas 1.85 m de estatura",
+        "Menos eficiente térmicamente que un momia ceñido por debajo de 8 °C"
+      ],
+      "analysis": "El Naturehike CW280 representa el caso opuesto: un saco de talla única de 190 cm de largo y corte recto más ancho (72 cm). En temperaturas suaves de verano (entre 10 °C y 18 °C), tener espacio extra para mover las rodillas o abrir la cremallera de los pies resulta muy agradable y no penaliza la retención de calor. Sin embargo, si mides más de 1.85 m, notarás que la cabeza queda justo en el borde al estirarte por completo, ya que carece de capucha envolvente.",
+      "queryES": "Naturehike CW280 saco dormir plumon",
+      "queryUS": "Naturehike CW280 down sleeping bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-saco-grande-da-mas-frio",
+      "heading": "La física térmica: por qué un saco demasiado largo da más frío",
+      "level": 2,
+      "paragraphs": [
+        "Un saco de dormir no genera calor; únicamente retiene el calor que emite tu propio cuerpo. Cuanto mayor es el volumen de aire libre que queda entre tu piel y el tejido interior, más energía metabólica necesita gastar tu organismo para templar ese espacio.",
+        "Cuando una persona de 1.70 m compra un saco talla Long (200 cm), deja unos 25 centímetros de hueco vacío en la zona de los pies. Como las extremidades inferiores son las que peor circulación tienen durante el reposo, esa bolsa de aire frío en el fondo nunca llega a calentarse del todo, provocando pies helados toda la noche aunque el rango de temperatura del saco sea bueno."
+      ],
+      "bullets": [
+        "Cada centímetro sobrante aumenta el volumen interno que debes calentar",
+        "El espacio vacío en los pies actúa como sumidero térmico nocturno",
+        "Un ajuste ceñido (sin aplastar el plumón desde dentro) maximiza el aislamiento"
+      ],
+      "callout": {
+        "label": "Solución de emergencia en ruta",
+        "text": "Si ya tienes un saco demasiado largo y pasas frío en los pies, mete el forro polar o la chaqueta seca al fondo del saco para rellenar ese hueco vacío."
+      }
+    },
+    {
+      "id": "como-medir-tu-talla-exacta-largo-y-ancho",
+      "heading": "Cómo calcular tu talla exacta según estatura y postura al dormir",
+      "level": 2,
+      "paragraphs": [
+        "No te fíes solo de las etiquetas 'M' o 'L', porque cada fabricante mide de forma distinta (algunos miden la longitud total exterior con capucha y otros la estatura máxima del usuario). Busca siempre la cifra de 'estatura máxima recomendada' en la ficha técnica y añade un margen de entre 5 y 10 centímetros si duermes boca arriba o boca abajo con los empeines estirados.",
+        "El ancho en hombros y caderas es igual de importante que el largo. Un saco momia estándar suele medir entre 75 y 80 cm de ancho en los hombros (150–160 cm de circunferencia). Si tienes espalda ancha o duermes de lado con las piernas flexionadas, un saco muy estrecho comprimirá el plumón con tus rodillas o codos, creando puntos fríos en el tejido."
+      ],
+      "bullets": [
+        "Postura boca arriba: elige talla acorde a tu estatura exacta",
+        "Postura boca abajo (empeines estirados): suma 5 cm extra a tu estatura",
+        "Postura de lado (fetal): prioriza modelos 'Wide' o tipo edredón antes que talla 'Long'"
+      ]
+    },
+    {
+      "id": "diferencia-real-de-peso-y-volumen-en-mochila",
+      "heading": "El coste oculto en la mochila: gramos y litros extra",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una talla Long cuando entras perfectamente en una Regular supone añadir tejido exterior, forro interior y relleno adicional de plumón o fibra sintética. En sacos de tres estaciones o invierno, ese salto de talla suma entre 80 y 150 gramos en la báscula.",
+        "Además del peso, un saco más grande ocupa más espacio en el fondo de la mochila. En modelos sintéticos de volumen considerable, pasar de talla Regular a Long puede restar entre 1 y 1.5 litros de capacidad útil en mochilas compactas de 35–40 litros."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-un-saco-mas-largo",
+      "heading": "Excepciones: cuándo sí conviene comprar una talla más larga",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la regla general pide ajustar la talla al máximo, existen dos excepciones prácticas en montaña invernal. La primera es si haces travesías con temperaturas bajo cero donde necesitas meter dentro del saco las botas húmedas (dentro de una bolsa estanca), los botines, el filtro de agua y las baterías del móvil para que no se congelen.",
+        "La segunda excepción ocurre si te encuentras justo en el límite superior de una talla (por ejemplo, mides 182 cm y el saco Regular marca máximo 183 cm) y duermes boca abajo con los pies extendidos. En ese caso concreto, pasar a la talla Long evitará que tus dedos aplasten el plumón de la puntera contra la pared de la tienda."
+      ],
+      "callout": {
+        "label": "Regla de frontera",
+        "text": "Si estás a menos de 3 cm del límite máximo de la talla Regular, prueba el saco en casa o sube a la Long para no comprimir el aislamiento con los pies."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápida antes de elegir la talla de tu próximo saco",
+    "paragraphs": [
+      "Antes de decidir, túmbate en el suelo en tu postura habitual de sueño y pide a alguien que mida desde la coronilla hasta la punta de los dedos de los pies estirados. Esa es tu longitud real de uso, distinta a tu estatura de pie.",
+      "Compara esa cifra con la altura máxima recomendada por el fabricante y verifica el ancho de hombros (especialmente si te mueves mucho por la noche). Ajustar bien ambas medidas te dará noches más cálidas y una mochila más ligera desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un saco talla 'Women' o 'Short' siendo hombre si mido menos de 1,70 m?",
+      "answer": "Sí, perfectamente. De hecho, los sacos de mujer o talla Short suelen tener mayor densidad de relleno en la zona de los pies y miden entre 170 y 175 cm de largo interior, lo que te ahorrará entre 60 y 90 gramos y evitará espacios vacíos fríos."
+    },
+    {
+      "question": "¿Qué pasa si mis pies tocan el fondo del saco de dormir?",
+      "answer": "Si tus pies empujan la tela interior y aplastan el plumón o la fibra sintética contra el tejido exterior, el aislamiento pierde su cámara de aire y sentirás frío inmediato en los dedos, además de absorber posible condensación de la tienda."
+    },
+    {
+      "question": "¿Los quilts o edredones ultraligeros también tienen tallas de largo?",
+      "answer": "Sí, al igual que los sacos cerrados, los quilts se venden en versiones Short, Regular y Long, además de Regular o Wide en anchura. Como no llevan capucha, se miden aproximadamente hasta la altura de los hombros o barbilla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

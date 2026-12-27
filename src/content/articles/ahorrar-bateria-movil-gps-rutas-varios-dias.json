@@ -1,0 +1,234 @@
+{
+  "id": 199,
+  "slug": "ahorrar-bateria-movil-gps-rutas-varios-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "Cómo Ahorrar Batería Usando el Móvil como GPS en Travesías",
+  "metaDescription": "Configuración exacta (modo avión, mapas offline, brillo y caché) para lograr 3–4 días de navegación con una sola carga.",
+  "primaryKeyword": "como ahorrar bateria movil usando gps senderismo",
+  "secondaryKeywords": [
+    "como ahorrar bateria movil usando gps senderismo",
+    "como ahorrar bateria movil usando gps senderismo senderismo",
+    "peso mochila bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como ahorrar bateria movil usando gps senderismo\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Nitecore NB10000 Gen 3",
+    "Anker PowerCore 10000"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "150 g – 180 g (powerbank 10k)",
+    "idealCapacityOrRange": "3 – 4 días con 1 sola carga",
+    "recommendedFor": "Navegación offline en travesías",
+    "weightRuleTip": "El modo avión reduce hasta un 65% el consumo en zonas sin cobertura",
+    "keyAlert": "No grabes el track continuo si solo necesitas consultar cruces; reduce el gasto a la mitad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1498,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que la batería del móvil dure entre 3 y 4 días usando GPS en travesías, activa el modo avión antes de empezar la ruta, descarga los mapas offline en casa, baja el brillo manual y desactiva la grabación continua de track. Así el chip GPS funciona sin gastar batería buscando antenas de telefonía.",
+  "comparisonTable": {
+    "caption": "Impacto real en la autonomía diaria según ajustes del teléfono en montaña",
+    "headers": [
+      "Configuración en Ruta",
+      "Gasto por Jornada (8 h)",
+      "Autonomía Estimada",
+      "Impacto en Navegación",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Datos móviles activos + pantalla alta",
+        "75% – 95% diario",
+        "1 día escaso",
+        "Ninguna ventaja sin señal",
+        "Evitar siempre"
+      ],
+      [
+        "Modo avión + grabación track continua",
+        "35% – 50% diario",
+        "2 días",
+        "Guarda ruta, pero gasta más",
+        "Solo si quieres registrar GPX"
+      ],
+      [
+        "Modo avión + consulta puntual offline",
+        "18% – 25% diario",
+        "3.5 – 4.5 días",
+        "Misma precisión en cruces",
+        "Configuración óptima"
+      ],
+      [
+        "Modo avión + ahorro extremo + noche apagado",
+        "12% – 18% diario",
+        "5+ días",
+        "Ideal para travesías largas",
+        "Recomendado sin enchufes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nitecore NB10000 Gen 3 (10,000 mAh)",
+      "badge": "Referencia Ultraligera",
+      "bestFor": "Travesías de 4 a 7 días donde cada gramo de electrónica importa",
+      "weightGrams": "150 g",
+      "capacityOrSpec": "10,000 mAh · Doble puerto USB-C 22.5W",
+      "materialOrTech": "Chasis de fibra de carbono · IPX5",
+      "priceRange": "55–68 €/$",
+      "keySpecs": [
+        "Solo 150 gramos reales en báscula",
+        "Resistencia a salpicaduras IPX5",
+        "Modo de baja corriente para frontales o relojes",
+        "Carga rápida bidireccional USB-C"
+      ],
+      "pros": [
+        "La relación capacidad-peso más ligera del mercado",
+        "Tamaño plano muy fácil de guardar en el bolsillo interior",
+        "Carcasa rígida de carbono resistente a golpes en la mochila"
+      ],
+      "cons": [
+        "Precio notablemente superior al de baterías convencionales",
+        "Los bordes rectos requieren cuidado frente a objetos blandos"
+      ],
+      "analysis": "Aunque optimizar el teléfono reduce muchísimo el consumo, llevar una batería externa sigue siendo imprescindible por seguridad en rutas de varios días. La Nitecore NB10000 Gen 3 pesa exactamente 150 gramos —unos 70 g menos que muchas baterías estándar de la misma capacidad— gracias a su carcasa de fibra de carbono. Con 10,000 mAh reales (unos 6,400 mAh útiles tras la conversión de voltaje) puedes recargar un smartphone moderno unas dos veces completas. Si aplicas los ajustes de ahorro offline, esa combinación te da autonomía eléctrica para más de una semana entera en montaña sin pisar un enchufe.",
+      "queryES": "nitecore nb10000 gen 3",
+      "queryUS": "nitecore nb10000 gen 3 power bank"
+    },
+    {
+      "name": "Anker PowerCore 10000 Redux / Nano",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Senderistas que buscan fiabilidad contrastada a mitad de precio",
+      "weightGrams": "180 g",
+      "capacityOrSpec": "10,000 mAh · USB-C Power Delivery",
+      "materialOrTech": "Policarbonato resistente · Celdas alta densidad",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Carga rápida hasta 20W–25W por USB-C",
+        "Control térmico ActiveShield integrado",
+        "Muy compacta (cabe en el bolsillo del pantalón)",
+        "Cientos de ciclos de carga sin degradación rápida"
+      ],
+      "pros": [
+        "Precio imbatible frente a modelos de carbono",
+        "Electrónica muy estable incluso con temperaturas frescas",
+        "Disponible fácilmente con envío rápido"
+      ],
+      "cons": [
+        "30 gramos más pesada que la Nitecore NB10000",
+        "No tiene certificación oficial contra lluvia directa"
+      ],
+      "analysis": "Si no quieres gastar más de 30 euros en una batería externa, la Anker PowerCore de 10,000 mAh (180 g en sus versiones compactas USB-C) ofrece una fiabilidad a prueba de bombas por apenas 30 gramos adicionales respecto a la Nitecore de carbono. Su eficiencia de conversión energética es muy alta y entrega carga rápida estable para recuperar un 50% del móvil durante la parada para comer. Guardada dentro de una pequeña bolsa hermética tipo zip para protegerla de la humedad, cubre sobradamente cualquier travesía de 4 a 6 días aplicando navegación offline.",
+      "queryES": "anker powercore 10000 usb c",
+      "queryUS": "anker powercore 10000 usb c"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modo-avion-gps-funciona-igual",
+      "heading": "El mito de la cobertura: por qué el modo avión no apaga el GPS",
+      "level": 2,
+      "paragraphs": [
+        "El mayor devorador de batería en la montaña no es la pantalla ni el GPS, sino el módem de telefonía intentando conectarse desesperadamente a antenas lejanas en valles sin señal. Cuando la cobertura cae a cero o una raya débil, el móvil sube al máximo la potencia de su antena de radio y puede vaciar la batería en cuatro horas.",
+        "Activar el modo avión corta por completo la búsqueda de red móvil y Wi-Fi, pero mantiene operativo el chip receptor de satélites (GPS/Galileo/GLONASS) en casi todos los teléfonos Android y iPhone modernos. Podrás ver tu punto azul exacto sobre el mapa sin consumir energía en comunicaciones inútiles."
+      ],
+      "bullets": [
+        "Activa el modo avión al salir del aparcamiento o refugio.",
+        "Desactiva también el Bluetooth si no llevas reloj conectado.",
+        "Si necesitas hacer una llamada de emergencia, quita el modo avión solo en collados altos."
+      ],
+      "callout": {
+        "label": "Comprobación previa",
+        "text": "Haz la prueba en el jardín o balcón antes del viaje: activa el modo avión, abre tu app de mapas offline y verifica que el punto azul te localiza en menos de 15 segundos."
+      }
+    },
+    {
+      "id": "mapas-offline-apps-ligeras",
+      "heading": "Descarga mapas offline en casa y evita aplicaciones pesadas",
+      "level": 2,
+      "paragraphs": [
+        "Navegar con aplicaciones que dependen de cargar teselas de mapa por internet en tiempo real es inútil en montaña y dispara el consumo. Descarga siempre la cartografía topográfica completa de tu zona en memoria interna (Organic Maps, OsmAnd, IGN Mapas de España o Wikiloc offline) estando conectado al Wi-Fi de casa.",
+        "Los mapas vectoriales (como los de Organic Maps) ocupan muy poco espacio en memoria y consumen menos procesador gráfico al hacer zoom que los mapas ráster pesados, alargando todavía más la vida de la batería en cada consulta."
+      ],
+      "bullets": [
+        "Descarga la zona entera más un margen de 20 km alrededor por si cambias de plan.",
+        "Importa el track GPX de la ruta y guárdalo en favoritos.",
+        "Cierra aplicaciones en segundo plano (redes sociales, cámaras, copias en la nube)."
+      ],
+      "callout": null
+    },
+    {
+      "id": "grabar-track-vs-consultar-cruces",
+      "heading": "Grabar el recorrido continuo frente a consultar solo en los cruces",
+      "level": 2,
+      "paragraphs": [
+        "Dejar la aplicación registrando tu ruta segundo a segundo mantiene el chip GPS despierto de forma ininterrumpida durante 8 o 10 horas, consumiendo entre un 20% y un 25% extra de batería al día sin que estés mirando la pantalla.",
+        "Si tu prioridad es la autonomía eléctrica y no necesitas subir el track grabado luego, cierra por completo la app entre cruces obvios. Cuando llegues a una bifurcación dudosa, desbloquea el móvil, abre la app, confirma el desvío en diez segundos y vuelve a cerrarla. Con este hábito es habitual gastar menos del 18% diario."
+      ],
+      "bullets": [
+        "Consulta puntual: ideal para travesías de 4–6 días sin powerbank grande.",
+        "Grabación continua: mejor delegarla en un reloj GPS ligero si quieres el registro.",
+        "Usa el modo de ahorro de batería del sistema operativo (limita procesos ocultos)."
+      ],
+      "callout": null
+    },
+    {
+      "id": "pantalla-brillo-y-frio-montana",
+      "heading": "El impacto de la pantalla y el frío nocturno en las baterías de litio",
+      "level": 2,
+      "paragraphs": [
+        "La pantalla encendida a pleno sol es el segundo gran gasto energético. Ajusta el tiempo de apagado automático a 15 o 30 segundos, usa el brillo manual medio-bajo haciendo sombra con la mano al mirar el mapa y desactiva la pantalla siempre encendida (Always-On Display).",
+        "Por debajo de 0 °C, las baterías de ion-litio sufren caídas temporales bruscas de voltaje y el móvil puede apagarse marcando aún un 30%. En noches frías de vivac o refugio sin calefacción, duerme con el teléfono y la powerbank dentro del saco de dormir (en un calcetín o bolsillo interno) para mantenerlos templados."
+      ],
+      "bullets": [
+        "Apaga el teléfono por completo durante las 8 horas de sueño en la tienda.",
+        "Lleva el móvil en un bolsillo interior cerca del cuerpo en días de nieve o viento helado.",
+        "Desactiva la vibración y las animaciones innecesarias."
+      ],
+      "callout": {
+        "label": "Respaldo obligatorio",
+        "text": "Lleva siempre un mapa en papel ligero o notas impresas con los escapes principales de la ruta. Un golpe en una piedra o una lluvia intensa pueden dejar inutilizado cualquier teléfono."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo equilibrar autonomía del móvil y peso de batería externa",
+    "paragraphs": [
+      "Optimizar el teléfono en ruta te permite reducir a la mitad el tamaño de la batería externa que cargas en la mochila. Para salidas de fin de semana (2 días), aplicando modo avión y consulta puntual offline ni siquiera necesitarás llevar powerbank si sales con el móvil al 100%, ahorrando 180 gramos completos.",
+      "Para travesías de 3 a 7 días, una batería compacta de 10,000 mAh como la Nitecore NB10000 (150 g) o la Anker PowerCore (180 g) combinada con un cable USB-C corto de 15 cm te garantiza energía de sobra para navegación, fotos y recarga de tu linterna frontal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El modo avión desactiva el GPS en iPhone y Android?",
+      "answer": "No. Tanto en iOS como en Android modernos, el receptor GPS es pasivo y sigue recibiendo la señal de los satélites con el modo avión activado. Lo único que se desactiva es la antena de telefonía móvil, los datos y el Wi-Fi."
+    },
+    {
+      "question": "¿Cuánto gasta hacer fotos con el móvil durante una travesía?",
+      "answer": "Hacer entre 30 y 50 fotos al día en modo avión suele consumir apenas un 5–8% de batería. El verdadero gasto viene si grabas muchos vídeos en 4K o si tienes activada la subida automática a la nube en cuanto detecta algo de señal."
+    },
+    {
+      "question": "¿Conviene llevar un cargador solar pequeño colgado de la mochila?",
+      "answer": "Para rutas de menos de una semana, casi nunca compensa. Un panel solar plegable real pesa entre 250 y 400 gramos, rinde mal bajo árboles o nubes y carga de forma inestable. Una powerbank de 150 gramos es más ligera, barata y fiable."
+    },
+    {
+      "question": "¿Qué porcentaje de batería pierdo por la noche si dejo el móvil encendido en modo avión?",
+      "answer": "En condiciones templadas suele perder entre un 2% y un 4%. Sin embargo, si lo apagas por completo antes de dormir y lo metes en el saco cuando hace frío, el consumo nocturno es prácticamente cero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

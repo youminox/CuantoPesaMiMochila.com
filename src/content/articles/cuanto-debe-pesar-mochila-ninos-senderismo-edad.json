@@ -1,0 +1,221 @@
+{
+  "id": 126,
+  "slug": "cuanto-debe-pesar-mochila-ninos-senderismo-edad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "¿Cuánto Debe Pesar la Mochila de un Niño en Senderismo?",
+  "metaDescription": "Tabla pediátrica y biomecánica segura por edad y peso (límite 5%–10%) para iniciar a niños y adolescentes en la montaña sin sobrecargas.",
+  "primaryKeyword": "cuanto debe pesar mochila nino senderismo",
+  "secondaryKeywords": [
+    "cuanto debe pesar mochila nino senderismo",
+    "cuanto debe pesar mochila nino senderismo senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuanto debe pesar mochila nino senderismo\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "0.5 kg – 3.5 kg (todo incluido)",
+    "idealCapacityOrRange": "8 L – 24 L según edad",
+    "recommendedFor": "Niños de 4 a 15 años en rutas familiares",
+    "weightRuleTip": "Regla del 5%–10% del peso corporal del menor",
+    "keyAlert": "Nunca traslades el límite adulto (20%) a un niño; su columna está en fase de crecimiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1512,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mochila de un niño en senderismo debe pesar entre el 5 % y el 10 % de su peso corporal total como máximo absoluto, incluyendo agua y comida. Un niño de 25 kg no debería cargar más de 1.25 a 2.5 kg. Mantener la carga en torno al 7 % evita fatiga prematura, dolor lumbar y rechazo hacia la montaña.",
+  "comparisonTable": {
+    "caption": "Límites seguros de peso y capacidad de mochila infantil por edad",
+    "headers": [
+      "Edad Estimada",
+      "Peso Corporal Medio",
+      "Carga Recomendada (5–8%)",
+      "Límite Máximo (10%)",
+      "Capacidad Ideal"
+    ],
+    "rows": [
+      [
+        "4 – 6 años",
+        "16 – 22 kg",
+        "0.8 – 1.4 kg",
+        "1.8 kg (solo simbólico)",
+        "6 – 10 litros"
+      ],
+      [
+        "7 – 9 años",
+        "23 – 30 kg",
+        "1.5 – 2.2 kg",
+        "2.5 – 3.0 kg",
+        "10 – 14 litros"
+      ],
+      [
+        "10 – 12 años",
+        "32 – 42 kg",
+        "2.2 – 3.2 kg",
+        "3.8 – 4.2 kg",
+        "14 – 20 litros"
+      ],
+      [
+        "13 – 15 años",
+        "45 – 58 kg",
+        "3.5 – 4.6 kg",
+        "5.5 kg (con cinturón lumbar)",
+        "20 – 28 litros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Deuter Kikki / Junior 18L",
+      "badge": "Referencia Ergonómica Infantil",
+      "bestFor": "Niños de 5 a 11 años con respaldo anatómico real",
+      "weightGrams": "420 g",
+      "capacityOrSpec": "18 litros · Sistema Airstripes",
+      "materialOrTech": "Poliéster reciclado 600D libre de PFC",
+      "priceRange": "45–55 €/$",
+      "keySpecs": [
+        "420 g de peso en vacío muy contenido",
+        "Correa de pecho ajustable para evitar que resbalen los tirantes",
+        "Dos bolsillos laterales elásticos para cantimplora accesible",
+        "Espalda acolchada con canal de ventilación"
+      ],
+      "pros": [
+        "Tirantes en forma de S adaptados a hombros estrechos de niños",
+        "Muy resistente a roces con rocas, tierra y uso escolar diario"
+      ],
+      "cons": [
+        "No incorpora cinturón lumbar acolchado para transferir carga a la cadera",
+        "Sin funda impermeable incluida en el modelo base"
+      ],
+      "analysis": "La Deuter Junior (18 litros) resuelve el error más común al comprar una mochila infantil: elegir bolsas escolares anchas que cuelgan por debajo de los glúteos del niño. Con 420 gramos en báscula y una longitud de espalda específica para estaturas de 115 a 145 cm, mantiene el centro de gravedad pegado a la zona dorsal. La correa pectoral evita que las hombreras se abran hacia los lados cuando el niño trepa o corre por senderos irregulares, manteniendo la postura erguida sin tensar el cuello.",
+      "queryES": "Deuter Junior 18 mochila ninos",
+      "queryUS": "Deuter Junior 18 kids hiking backpack"
+    },
+    {
+      "name": "Osprey Jet 18 (o Daylite Kids)",
+      "badge": "Mejor Ajuste Evolutivo",
+      "bestFor": "Niños de 8 a 13 años en rutas de día completo",
+      "weightGrams": "480 g",
+      "capacityOrSpec": "18 litros · Panel AirScape",
+      "materialOrTech": "Nylon reciclado 100D/400D · Silbato de emergencia",
+      "priceRange": "50–65 €/$",
+      "keySpecs": [
+        "480 g de peso total con respaldo ventilado AirScape",
+        "Cinturón lumbar ligero desmontable",
+        "Compatible con bolsa de hidratación externa",
+        "Silbato integrado en la hebilla del pecho"
+      ],
+      "pros": [
+        "Ajuste muy estable incluso cuando el niño corre o baja pendientes",
+        "Cinturón de cadera funcional que aporta estabilidad en terreno técnico"
+      ],
+      "cons": [
+        "Precio ligeramente superior a mochilas infantiles básicas",
+        "La talla de espalda queda grande para menores de 7 años"
+      ],
+      "analysis": "La Osprey Jet 18 traslada la ingeniería de las mochilas técnicas de adulto a un formato compacto de 480 gramos. Su respaldo AirScape evita la sudoración excesiva en la espalda y su cinturón lumbar estabiliza la carga en bajadas con piedra suelta. El silbato en la hebilla pectoral añade un recurso práctico de seguridad para enseñar protocolos básicos en montaña desde pequeños.",
+      "queryES": "Osprey Jet 18 mochila ninos",
+      "queryUS": "Osprey Jet 18 kids backpack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-limite-5-10-por-ciento-en-ninos",
+      "heading": "Por qué la regla del 5%–10% es diferente a la de los adultos",
+      "level": 2,
+      "paragraphs": [
+        "En senderismo adulto se acepta un margen de carga entre el 10 % y el 20 % del peso corporal según el entrenamiento y la duración de la ruta. Sin embargo, aplicar ese mismo porcentaje a menores de 14 años es un error biomecánico serio. Los cartílagos de crecimiento de la columna vertebral y la musculatura paravertebral de un niño aún no están consolidados para absorber impactos repetidos con carga.",
+        "Las recomendaciones pediátricas y de medicina de montaña sitúan el techo absoluto en el 10 % del peso corporal, aunque en la práctica el rango óptimo para disfrutar de la jornada está entre el 5 % y el 8 %. Superar ese umbral provoca que el menor incline el tronco hacia delante para compensar el centro de gravedad, generando tensión cervical, fatiga temprana en cuádriceps y rechazo psicológico hacia futuras excursiones."
+      ],
+      "bullets": [
+        "De 4 a 6 años: la mochila cumple un rol educativo (llevar su peluche, gorra y merienda), sin superar 1.2 kg",
+        "De 7 a 11 años: entre el 5 % y el 8 % de su peso, priorizando volumen ligero como chubasquero y snacks",
+        "A partir de 12 años: hasta el 10 % si la mochila cuenta con cinturón lumbar anatómico bien ajustado"
+      ],
+      "callout": {
+        "label": "Regla de oro familiar",
+        "text": "Pesa la mochila del niño ya cargada con agua en la báscula de cocina antes de salir de casa. El agua engaña mucho: medio litro ya suma 500 gramos netos."
+      }
+    },
+    {
+      "id": "que-debe-llevar-un-nino-en-su-mochila",
+      "heading": "Qué debe llevar un niño dentro (y qué deben cargar los adultos)",
+      "level": 2,
+      "paragraphs": [
+        "La clave para mantener el peso por debajo de los 2 kilos en niños pequeños consiste en asignarles objetos voluminosos pero livianos, mientras los adultos asumen el grueso del agua, el botiquín, la comida principal y el material térmico de reserva.",
+        "Darles autonomía sobre tres o cuatro elementos concretos fomenta su responsabilidad en la montaña sin castigar sus hombros. Si el calor aprieta y la ruta supera los 8 kilómetros, un adulto puede cargar una botella extra de 1 litro y rellenar la cantimplora pequeña del niño en cada parada."
+      ],
+      "bullets": [
+        "Sí en la mochila del niño: chubasquero ligero (180 g), gorra y gafas, crema solar pequeña, silbato, fruta o barrita (150 g) y botellín de 350–500 ml",
+        "Siempre en la mochila del adulto: agua de reserva, botiquín completo, frontal, ropa de abrigo extra y almuerzo pesado"
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-ajustar-mochila-infantil-correctamente",
+      "heading": "Cómo ajustar la mochila infantil para evitar dolores de hombro",
+      "level": 2,
+      "paragraphs": [
+        "Una mochila ligera mal ajustada cansa más que una ligeramente más pesada pero bien acoplada al torso. El primer punto crítico es la altura: la base de la mochila nunca debe colgar por debajo de la cintura ni golpear los glúteos al caminar.",
+        "Ajusta primero los tirantes de forma que el panel dorsal quede pegado a los omóplatos, cierra después la correa pectoral a la altura del esternón (nunca sobre el cuello) y, si el modelo supera los 15 litros y dispone de cinturón lumbar, apóyalo sobre las crestas ilíacas para descargar parte del peso fuera de los hombros."
+      ],
+      "bullets": [
+        "Comprueba que caben dos dedos bajo la correa del pecho para no restringir la respiración en subida",
+        "Coloca la botella de agua centrada o repartida en dos botellines pequeños si el modelo lleva bolsillos laterales",
+        "Revisa cada hora si los tirantes se han aflojado con el movimiento"
+      ],
+      "callout": null
+    },
+    {
+      "id": "errores-frecuentes-senderismo-con-ninos",
+      "heading": "Tres errores comunes que disparan el peso sin darte cuenta",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es utilizar la mochila escolar con ruedas desmontables o tela gruesa de 900 gramos en vacío; solo el contenedor ya consume la mitad del presupuesto de peso seguro. El segundo fallo habitual es cargar cantimploras metálicas de doble pared de 350 gramos en vacío cuando una botella reutilizable de plástico PET pesa apenas 30 gramos.",
+        "Por último, muchos padres olvidan revisar la mochila antes de salir y descubren a mitad de ruta juguetes pesados, piedras recogidas en el camino anterior o linternas con pilas grandes. Una revisión rápida en el coche o en casa ahorra disgustos a mitad de la ascensión."
+      ],
+      "bullets": [
+        "Sustituye termos de acero pesado (350 g) por botellas ligeras de 30–60 g en rutas de temperatura moderada",
+        "Elige mochilas infantiles específicas por debajo de 500 g de peso en vacío",
+        "Deja espacio libre para que puedan guardar una capa que se quiten sin forzar las cremalleras"
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave al elegir una mochila de montaña infantil",
+    "paragraphs": [
+      "Al buscar una mochila de senderismo para niños, el peso en vacío debe estar entre 300 y 550 gramos como máximo. Evita modelos con armazones metálicos pesados para capacidades menores de 20 litros, ya que a esas edades la carga total rara vez supera los 3 kilos y la espuma anatómica basta para dar forma al respaldo.",
+      "Prioriza tejidos suaves en la cara interna de las hombreras, una hebilla pectoral fácil de abrir y cerrar con dedos pequeños y bolsillos laterales accesibles sin quitarse la mochila. Si el niño participa en la elección del color o del modelo, aumentará su motivación para llevarla puesta durante toda la ruta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A partir de qué edad puede un niño llevar mochila en la montaña?",
+      "answer": "Desde los 3 o 4 años pueden llevar una mochilita muy ligera de 6 a 8 litros con apenas su gorra, un pañuelo y una pieza de fruta (menos de 500–700 gramos en total). El objetivo a esa edad es crear hábito y autonomía, no transportar carga útil."
+    },
+    {
+      "question": "¿Pueden hacer el Camino de Santiago los niños cargando su propia mochila?",
+      "answer": "En etapas largas del Camino de Santiago, los menores de 12 años no deberían cargar equipo completo de pernocta. Lo más seguro es que lleven una mochila de día con agua y capa ligera (máximo 1.5 a 2.5 kg) y que los adultos o un servicio de transporte muevan los sacos y mudas."
+    },
+    {
+      "question": "¿Es obligatorio que la mochila infantil tenga cinturón lumbar?",
+      "answer": "Por debajo de 12 litros y 2 kg de carga no es imprescindible, pero la correa pectoral sí es obligatoria para que los tirantes no resbalen de sus hombros estrechos. A partir de 16–20 litros y cargas de 3 kg o más, un cinturón lumbar acolchado ayuda mucho a estabilizar la espalda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

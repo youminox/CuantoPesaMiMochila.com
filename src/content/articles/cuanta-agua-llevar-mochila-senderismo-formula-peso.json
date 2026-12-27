@@ -1,0 +1,244 @@
+{
+  "id": 52,
+  "slug": "cuanta-agua-llevar-mochila-senderismo-formula-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Cuánta Agua Llevar en la Mochila: Fórmula por Hora y Calor",
+  "metaDescription": "Cada litro suma 1 kilo exacto: aprende a calcular tu hidratación por desnivel y temperatura para no deshidratarte ni cargar lastre.",
+  "primaryKeyword": "cuanta agua llevar senderismo peso",
+  "secondaryKeywords": [
+    "cuanta agua llevar senderismo peso",
+    "cuanta agua llevar senderismo peso senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuanta agua llevar senderismo peso\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "1 litro = 1,000 g exactos (+ envase)",
+    "idealCapacityOrRange": "0.5 L – 1.0 L por cada hora de marcha",
+    "recommendedFor": "Planificación de hidratación sin sobrepeso",
+    "weightRuleTip": "Llevar un filtro de 60 g te permite cargar 1.5 L en vez de 4 L si hay fuentes",
+    "keyAlert": "Nunca recortes agua en zonas secas para ahorrar peso: 2% de deshidratación hunde tu rendimiento"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1601,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Como regla base, lleva 0,5 litros de agua por cada hora de caminata en clima templado, subiendo a 0,75–1 litro por hora con calor superior a 25 °C o desnivel exigente. Dado que cada litro pesa exactamente 1 kilo, planificar los puntos de recarga con un filtro ligero de 60 g evita transportar varios kilos de lastre innecesario.",
+  "comparisonTable": {
+    "caption": "Consumo estimado de agua y peso añadido a la mochila según clima y esfuerzo",
+    "headers": [
+      "Condición de la ruta",
+      "Consumo por hora",
+      "Para 4 horas sin fuentes",
+      "Peso agua en mochila",
+      "Estrategia recomendada"
+    ],
+    "rows": [
+      [
+        "Frío o templado (<15 °C), llano",
+        "0,4 – 0,5 L/h",
+        "1,6 – 2,0 L",
+        "1,6 – 2,0 kg",
+        "2 botellas de 1 L"
+      ],
+      [
+        "Templado (15–24 °C), desnivel medio",
+        "0,5 – 0,65 L/h",
+        "2,0 – 2,6 L",
+        "2,0 – 2,6 kg",
+        "Botellas + 0,5 L reserva"
+      ],
+      [
+        "Calor (25–32 °C) o subida fuerte",
+        "0,75 – 0,9 L/h",
+        "3,0 – 3,6 L",
+        "3,0 – 3,6 kg",
+        "Hidratar antes + electrolitos"
+      ],
+      [
+        "Calor extremo (>32 °C) sin sombra",
+        "1,0 – 1,2 L/h",
+        "4,0 – 4,8 L",
+        "4,0 – 4,8 kg",
+        "Evitar horas centrales"
+      ],
+      [
+        "Ruta con arroyos cada 2 horas",
+        "0,5 – 0,8 L/h",
+        "1,0 – 1,5 L entre puntos",
+        "1,0 – 1,5 kg",
+        "Filtro 60 g + botella blanda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Katadyn BeFree 1.0L",
+      "badge": "Ahorra Kilos en Ruta",
+      "bestFor": "Rutas con arroyos o fuentes donde prefieres recargar sobre la marcha",
+      "weightGrams": "63 g",
+      "capacityOrSpec": "1,0 litro · Caudal 2 L/min",
+      "materialOrTech": "Fibra hueca 0,1 micras · Botella Hydrapak",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Peso total de 63 gramos vacío",
+        "Caudal rápido de hasta 2 litros por minuto",
+        "Botella flexible plegable de 1 litro",
+        "Elimina 99,9999% bacterias y 99,9% protozoos"
+      ],
+      "pros": [
+        "Permite llevar 1–1,5 L en vez de 3–4 L si hay agua en el mapa",
+        "Se pliega sin ocupar espacio cuando está vacío",
+        "Limpieza fácil agitando la membrana en agua limpia"
+      ],
+      "cons": [
+        "La botella blanda es más frágil que una rígida ante espinos",
+        "La rosca de 42 mm no encaja en botellas estándar de supermercado"
+      ],
+      "analysis": "El Katadyn BeFree de 1 litro es la herramienta más directa para recortar peso de agua en la mochila cuando la ruta cruza ríos o abrevaderos. Por solo 63 gramos adicionales, sustituye la necesidad de cargar 2 o 3 kilos extra de agua estancada desde el coche, ofreciendo un caudal rapidísimo sin tener que apretar con fuerza.",
+      "queryES": "katadyn befree 1l",
+      "queryUS": "katadyn befree 1l"
+    },
+    {
+      "name": "CNOC Vecto 2L",
+      "badge": "Transporte Extra Ligero",
+      "bestFor": "Travesías con tramos secos largos o vivacs lejos de fuentes",
+      "weightGrams": "76 g",
+      "capacityOrSpec": "2,0 litros · Rosca 28 mm",
+      "materialOrTech": "TPU libre de BPA · Apertura deslizable",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Capacidad de 2 litros con solo 76 gramos",
+        "Boca ancha trasera para llenar en charcos someros",
+        "Rosca estándar 28 mm compatible con Sawyer",
+        "Se enrolla al tamaño de un puño cuando está vacía"
+      ],
+      "pros": [
+        "Pesa 76 g frente a los 180–250 g de cantimploras rígidas de 2 L",
+        "Se llena en segundos en arroyos con poco caudal",
+        "Permite ampliar la capacidad solo en los tramos secos"
+      ],
+      "cons": [
+        "No mantiene el agua fresca frente al sol directo",
+        "Requiere secar bien el interior antes de guardarla semanas"
+      ],
+      "analysis": "La bolsa CNOC Vecto de 2 litros resuelve el problema de los tramos secos y campamentos sin agua: pesa apenas 76 gramos enrollada en un bolsillo, pero te da 2 litros de capacidad extra justo cuando necesitas cargar para pernoctar o cruzar una meseta árida. Su apertura trasera ancha facilita recoger agua incluso en regatos poco profundos.",
+      "queryES": "cnoc vecto 2l",
+      "queryUS": "cnoc vecto 2l"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-practica-de-hidratacion",
+      "heading": "La fórmula exacta: tiempo, temperatura y desnivel",
+      "level": 2,
+      "paragraphs": [
+        "Calcular cuánta agua cargar empieza por estimar la duración real de la ruta hasta el siguiente punto de agua fiable. La cifra base para un adulto en ritmo moderado es de 0,5 litros por hora. A partir de ahí, debes sumar 0,25 litros por hora si la temperatura supera los 25 °C o si encadenas subidas largas de más de 400 metros de desnivel por hora.",
+        "También influye tu propia tasa de sudoración y la altitud. Por encima de los 2.500 metros de altura el aire es mucho más seco y pierdes líquido adicional al respirar rápido aunque sientas frío. En estos casos, beber antes de tener sed evita llegar al final de la etapa con dolor de cabeza y calambres."
+      ],
+      "bullets": [
+        "Fórmula rápida: (Horas hasta la próxima fuente × 0,5 L) + ajuste por calor (+25% a +50%).",
+        "Añade siempre 0,5 litros de margen de seguridad en rutas desconocidas o fuera de sendero.",
+        "Si cocinas comida deshidratada en vivac, suma entre 0,7 y 1,0 litro adicional para cena y desayuno."
+      ],
+      "callout": {
+        "label": "Impacto en la báscula",
+        "text": "Un litro de agua pesa exactamente 1,000 gramos. Llevar 1,5 litros de más equivale a cargar una tienda de campaña ultraligera extra."
+      }
+    },
+    {
+      "id": "prehidratacion-y-estrategia-de-camello",
+      "heading": "Prehidratación: beber antes de salir y en las fuentes",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los trucos más eficaces para aligerar la mochila sin arriesgar la salud consiste en empezar la ruta bien hidratado. Beber entre 400 y 500 ml de agua durante la hora previa a comenzar a caminar —junto con un desayuno equilibrado— permite arrancar con los depósitos llenos sin llevar ese medio kilo sobre los hombros.",
+        "Durante la marcha, aplica la misma lógica cada vez que llegues a una fuente natural o pueblo: bebe medio litro en el mismo lugar antes de rellenar tus botellas. Así maximizas la hidratación real del cuerpo sin tener que transportar todo ese volumen cuesta arriba durante la siguiente hora."
+      ],
+      "bullets": [
+        "Orina clara o amarillo muy pálido al iniciar la etapa indica un buen estado previo de hidratación.",
+        "No bebas un litro de golpe en la fuente si hace calor; tómalo en sorbos repartidos durante 10 minutos.",
+        "En verano, las sales minerales (electrolitos) mejoran la retención hídrica frente a beber solo agua."
+      ],
+      "callout": {
+        "label": "Truco ultraligero",
+        "text": "'Camellar' 500 ml en cada fuente segura te ahorra cargar medio kilo constante entre puntos de agua."
+      }
+    },
+    {
+      "id": "filtrar-en-ruta-vs-cargar-desde-el-inicio",
+      "heading": "Cuándo conviene llevar filtro frente a cargar toda el agua",
+      "level": 2,
+      "paragraphs": [
+        "En rutas de alta montaña, valles húmedos o senderos con arroyos frecuentes, llevar 3 o 4 litros desde el coche es un error de peso frecuente. Un filtro de membrana hueca pesa entre 55 y 85 gramos y te permite caminar con solo 1 litro encima, recargando en 60 segundos cuando cruzas un río.",
+        "Por el contrario, en sierras calizas secas, mesetas mediterráneas en agosto o crestas largas donde las fuentes aparecen secas en verano, no puedes fiarte del mapa. En esos terrenos, la única estrategia segura es cargar el total necesario en botellas flexibles ligeras que no añaden peso vacío."
+      ],
+      "bullets": [
+        "Comprueba reseñas recientes del sendero antes de salir: muchos manantiales se secan de julio a octubre.",
+        "Nunca cuentes con agua estancada de abrevaderos ganaderos si no llevas filtro adecuado o pastillas.",
+        "Dos botellas de plástico PET reciclado de 1 L pesan solo 60 g entre las dos frente a 360 g de cantimploras de acero."
+      ],
+      "callout": {
+        "label": "Ahorro de envase",
+        "text": "Sustituir dos cantimploras metálicas por dos botellas ligeras de tritán o plástico alimentario ahorra hasta 300 g antes de echar una gota."
+      }
+    },
+    {
+      "id": "bolsa-hidratacion-o-botellas-laterales",
+      "heading": "Bolsa con tubo (CamelBak) frente a botellas en los bolsillos",
+      "level": 2,
+      "paragraphs": [
+        "Las bolsas internas con tubo permiten beber pequeños sorbos constantes sin soltar los bastones, algo muy útil en subidas continuas. Sin embargo, tienen dos pegas para el control del peso y la gestión en ruta: no ves cuánta agua te queda exactamente y obligan a vaciar media mochila para rellenarlas con un filtro.",
+        "Las botellas accesibles en los bolsillos laterales —o en los tirantes frontales— muestran el nivel restante de un vistazo, facilitan añadir pastillas de sales sin ensuciar el tubo y permiten cargar el agua más cerca de la espalda o repartida de forma simétrica."
+      ],
+      "bullets": [
+        "Bolsa con tubo: pesa unos 160–220 g vacía y exige limpieza frecuente del tubo.",
+        "Botellas laterales (1 L): pesan 25–45 g cada una y se rellenan en 15 segundos en cualquier fuente.",
+        "Combina una botella de 750 ml a mano con una bolsa flexible vacía para los tramos secos."
+      ],
+      "callout": {
+        "label": "Control visual",
+        "text": "Ver exactamente cuánta agua queda en tu botella evita el error clásico de quedarte seco a mitad de etapa con una bolsa opaca."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Planificación práctica para no pasarte ni quedarte corto",
+    "paragraphs": [
+      "Antes de cada salida, marca sobre el track o el mapa los puntos de agua confirmados y calcula las horas máximas entre dos fuentes seguras. Multiplica ese tramo más largo por 0,5 o 0,8 litros según la previsión térmica y ajusta tu capacidad exacta de envases para ese intervalo.",
+      "Recuerda que el peso del agua es dinámico: va bajando conforme avanzas. Si quieres recortar kilos reales en la espalda sin poner en riesgo tu seguridad, invierte en envases ligeros y en un sistema de potabilización portátil de menos de 80 gramos, nunca en beber menos de lo que tu cuerpo necesita."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta agua llevar para una ruta de senderismo de 4 horas?",
+      "answer": "En una ruta de 4 horas sin puntos de recarga necesitas unos 2 litros en clima fresco o templado (0,5 L/h) y entre 2,5 y 3,5 litros si hace calor por encima de 25 °C o hay mucho desnivel positivo. Añade medio litro extra si el terreno es muy expuesto."
+    },
+    {
+      "question": "¿Cuánto pesan 2 litros de agua en la mochila?",
+      "answer": "Dos litros de agua pura pesan exactamente 2 kilogramos (2.000 gramos), a los que debes sumar el peso de los envases: unos 60 gramos en botellas ligeras o hasta 380 gramos si utilizas termos o botellas metálicas de pared gruesa."
+    },
+    {
+      "question": "¿Es malo beber demasiada agua sin sales en rutas largas de verano?",
+      "answer": "Sí. Beber grandes cantidades de agua sola mientras sudas abundantemente durante muchas horas puede diluir el sodio en sangre (hiponatremia). En jornadas calurosas de más de 3 horas conviene añadir cápsulas o pastillas de electrolitos o acompañar con snacks salados."
+    },
+    {
+      "question": "¿Qué envase pesa menos para llevar agua en trekking?",
+      "answer": "Las botellas flexibles de TPU (unos 35–45 g por litro) y las botellas reutilizables ligeras de plástico PET sin BPA (25–35 g por litro) ofrecen la mejor relación peso-capacidad. Además, las flexibles se enrollan cuando se vacían y liberan volumen dentro de la mochila."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": 70,
+  "slug": "lista-peso-mochila-acampada-autonoma-3-5-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Lista y Peso de Mochila para Trekking Autónomo (3 a 5 Días)",
+  "metaDescription": "Cómo cuadrar tienda, saco, esterilla, cocina, agua y comida para 3 a 5 días de autonomía total por debajo de 11–12 kg en espalda.",
+  "primaryKeyword": "lista equipaje trekking autonomo varios dias",
+  "secondaryKeywords": [
+    "lista equipaje trekking autonomo varios dias",
+    "lista equipaje trekking autonomo varios dias senderismo",
+    "peso mochila calculadora peso planificacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"lista equipaje trekking autonomo varios dias\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Naturehike Cloud Up 2",
+    "MSR PocketRocket 2"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "6.5 – 8.5 kg peso base (10.5 – 13 kg total)",
+    "idealCapacityOrRange": "45L – 60L para 3 a 5 días autónomos",
+    "recommendedFor": "Travesías con acampada o vivac sin refugios",
+    "weightRuleTip": "Peso base ≤ 8 kg + 600–750 g comida/día",
+    "keyAlert": "El 65% del ahorro real en autonomía sale de los 4 grandes: mochila, tienda, saco y esterilla."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1825,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un trekking autónomo de 3 a 5 días, tu peso base (equipo sin agua ni comida) debe situarse entre 6,5 y 8,5 kg. Sumando entre 2,5 y 3,5 kg de víveres deshidratados y 1,5 a 2 litros de agua en ruta, la mochila total en báscula quedará entre 10,5 y 13,5 kg, un rango manejable sin castigar rodillas ni lumbares.",
+  "comparisonTable": {
+    "caption": "Desglose de pesos por categoría para una travesía autónoma de 4 días (3 noches)",
+    "headers": [
+      "Categoría de Equipo",
+      "Enfoque Convencional",
+      "Enfoque Ligero Optimizado",
+      "Ahorro Real",
+      "Notas de Báscula"
+    ],
+    "rows": [
+      [
+        "Mochila / Morral (50–60L)",
+        "1,90 – 2,30 kg",
+        "1,05 – 1,55 kg",
+        "~750 g",
+        "Evita lonas gruesas si tu carga total baja de 14 kg"
+      ],
+      [
+        "Refugio (Tienda / Carpa 1–2P)",
+        "2,20 – 2,80 kg",
+        "1,15 – 1,65 kg",
+        "~1,050 g",
+        "Incluye piquetas y varillas; comparte peso si vais dos"
+      ],
+      [
+        "Saco / Bolsa de Dormir + Esterilla",
+        "1,85 – 2,30 kg",
+        "1,00 – 1,35 kg",
+        "~900 g",
+        "Plumón 700–800 FP y aislante hinchable R≥3.5"
+      ],
+      [
+        "Cocina y Tratamiento de Agua",
+        "550 – 750 g",
+        "220 – 360 g",
+        "~360 g",
+        "Hornillo compacto, cazo titanio 750 ml y filtro"
+      ],
+      [
+        "Ropa en Mochila + Botiquín/Electrónica",
+        "2,40 – 3,10 kg",
+        "1,60 – 2,10 kg",
+        "~900 g",
+        "Sistema de 3 capas sin mudas repetidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 2 Upgraded (Nylon 20D)",
+      "badge": "Referencia Calidad-Peso",
+      "bestFor": "Travesías de 3 a 5 días buscando bajar de 1,8 kg en refugio",
+      "weightGrams": "1,45 kg (mínimo sin footprint) / 1,75 kg completa",
+      "capacityOrSpec": "2 plazas (amplia para 1 persona con mochila dentro)",
+      "materialOrTech": "Nylon Ripstop 20D siliconado · Columna 4000 mm · Varillas 7001",
+      "priceRange": "145–185 €/$",
+      "keySpecs": [
+        "Peso mínimo real en báscula de 1,45 kg",
+        "Estructura semiautoportante con doble techo completo",
+        "Incluye huella protectora (footprint) de serie",
+        "Paquete plegado compacto de 40 x 13 cm"
+      ],
+      "pros": [
+        "Recorta más de 800 gramos respecto a una tienda de campamento básica",
+        "Resiste lluvia sostenida y viento moderado en collados",
+        "Espacio interior generoso para guardar mochila y botas si vas solo"
+      ],
+      "cons": [
+        "Entrada frontal única, menos cómoda si duermen dos personas",
+        "El tejido 20D exige limpiar piedras y ramas antes de montarla"
+      ],
+      "analysis": "En una salida autónoma de varios días, la tienda de campaña suele ser el mayor lastre si vienes de modelos de camping tradicional de casi tres kilos. La Naturehike Cloud Up 2 en versión Nylon 20D resuelve ese cuello de botella con un peso verificado de 1,45 kg sin el suelo adicional (1,75 kg con todo incluido). Al usarla en solitario ofrece espacio de sobra para meter tu mochila dentro por la noche, y si caminas en pareja permite repartir varillas y doble techo en dos mochilas a razón de menos de 900 gramos por persona. Su montaje rápido con ganchos y varillas de aluminio 7001 facilita acampar al caer la tarde incluso con brisa fría.",
+      "queryES": "Naturehike Cloud Up 2 20D tienda ultraligera",
+      "queryUS": "Naturehike Cloud Up 2 20D ultralight tent"
+    },
+    {
+      "name": "MSR PocketRocket 2",
+      "badge": "Cocina Ultraligera Fiable",
+      "bestFor": "Senderistas autónomos que solo hierven agua para liofilizados y café",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "Hierve 1 litro de agua en 3,5 minutos",
+      "materialOrTech": "Acero inoxidable y aluminio · Compatible con cartuchos rosca estándar",
+      "priceRange": "48–62 €/$",
+      "keySpecs": [
+        "Peso pluma de 73 gramos sin funda rígida",
+        "Cabe dentro de un cazo de 750 ml junto a un cartucho de 100 g",
+        "Regulación de llama precisa a fuego lento",
+        "Soportes plegables dentados para ollas pequeñas"
+      ],
+      "pros": [
+        "Ocupa menos que un puño y prácticamente no suma peso",
+        "Encendido rápido y llama estable en condiciones normales",
+        "Durabilidad contrastada durante años de travesías"
+      ],
+      "cons": [
+        "No incluye piezoeléctrico (lleva siempre mechero BIC mini)",
+        "Sin paravientos integrado, conviene protegerlo con la mochila o piedras"
+      ],
+      "analysis": "Cuando preparas una ruta de 3 a 5 días sin refugios guardados, llevar un hornillo pesado o una batería de cocina completa dispara la báscula sin necesidad. El MSR PocketRocket 2 pesa apenas 73 gramos y cabe dentro de un cazo de titanio de 750 ml junto a un cartucho de gas de 100 gramos (que rinde de sobra para hervir dos veces al día durante cuatro jornadas). Su ventaja frente a hornillos de bajo coste sin control de flujo radica en la válvula progresiva: puedes hervir agua a máxima potencia en tres minutos y medio o bajar la llama para calentar sopas y purés sin que se peguen al fondo.",
+      "queryES": "MSR PocketRocket 2 hornillo",
+      "queryUS": "MSR PocketRocket 2 ultralight stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-peso-base-y-consumibles",
+      "heading": "Peso base frente a peso total: la única forma justa de medir tu mochila",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al preparar una travesía de tres a cinco días es pesar la mochila cargada al azar y asumir que trece kilos es inevitable. En montaña dividimos la carga en dos bloques: el peso base (mochila, refugio, sistema de descanso, cocina, ropa de recambio, botiquín y electrónica) y los consumibles (agua, comida y combustible).",
+        "Mientras el peso base permanece fijo desde el primer paso hasta el último, los consumibles disminuyen cada jornada. Si partes con un peso base de 7,5 kg y añades 3 kg de comida para cuatro días más 1,5 litros de agua, arrancarás con 12 kg exactos. El tercer día tu espalda ya estará por debajo de los 10,5 kg. Por el contrario, si tu peso base ronda los 11 kg por llevar equipo voluminoso, empezarás por encima de los 15,5 kg y pagarás ese exceso en cada subida."
+      ],
+      "bullets": [
+        "Peso base objetivo recomendado: entre 6,5 kg y 8,5 kg para cuatro estaciones templadas.",
+        "Agua en ruta: planifica recargas en fuentes cada 10–15 km para no cargar más de 1,5–2 litros (1,5–2 kg) salvo etapas secas.",
+        "Combustible: un cartucho pequeño de 100 g (peso total 200 g lleno) basta para hervir 8–10 litros de agua en cuatro días."
+      ],
+      "callout": {
+        "label": "Regla de oro de la báscula",
+        "text": "Antes de cambiar un mosquetón o cortar el mango del cepillo de dientes, revisa los cuatro elementos principales: mochila, tienda, saco y esterilla. Ahí suele esconderse el 70% del sobrepeso."
+      }
+    },
+    {
+      "id": "los-cuatro-grandes-autonomia",
+      "heading": "Los cuatro grandes: cómo bajar de 4,5 kg entre mochila, tienda y descanso",
+      "level": 2,
+      "paragraphs": [
+        "Para dormir con autonomía total necesitas protegerte del viento, la lluvia y la pérdida de calor por el suelo. Una combinación equilibrada no exige gastar una fortuna en materiales exóticos, sino evitar las trampas de peso de la acampada en coche. Una mochila de 50 a 55 litros en torno a 1,3 kg, una tienda de 1,4 a 1,6 kg, un saco de plumón de 650–800 g acorde a la mínima nocturna prevista y una esterilla hinchable aislante de 400–500 g suman unos 4,1 kg.",
+        "Si caminas acompañado, repartir el refugio multiplica la eficiencia: una persona carga las varillas y piquetas mientras la otra lleva el doble techo y el habitáculo interior. Así, una carpa de dos plazas de 1,7 kg se traduce en 850 gramos por espalda, liberando margen para llevar un forro polar más abrigado o algo más de comida fresca el primer día."
+      ],
+      "bullets": [
+        "Nunca sacrifiques el valor R de la esterilla (mínimo R 3.0–3.5 en media montaña); pasar frío por debajo arruina la recuperación.",
+        "Usa una bolsa estanca ligera o liner interior de basura gruesa (40 g) para mantener saco y ropa secos aunque llueva todo el día."
+      ]
+    },
+    {
+      "id": "comida-y-cocina-sin-desperdicio",
+      "heading": "Planificación de comida y agua para 3 a 5 días sin sobrantes",
+      "level": 2,
+      "paragraphs": [
+        "La comida pesa más que casi cualquier prenda que lleves en la mochila. Calcular raciones a ojo suele provocar que el último día regreses al coche con un kilo de frutos secos y pasta intactos. La referencia práctica en trekking de esfuerzo moderado-alto es de 600 a 750 gramos de comida seca por día, priorizando alimentos con alta densidad calórica (entre 400 y 550 kcal por cada 100 gramos).",
+        "Sustituye latas metálicas, tarros de cristal y embutidos con mucha agua por cuscús, puré de patatas en copos, avena instantánea, frutos secos, aceite de oliva en bote pequeño antigoteo, queso curado y comidas liofilizadas o deshidratadas. Si dispones de filtro de agua tipo Sawyer Squeeze o Katadyn BeFree (60–80 g), podrás potabilizar agua de arroyos de montaña y reducir la carga líquida entre tramos."
+      ],
+      "bullets": [
+        "Desayuno ligero (~130 g): copos de avena con leche en polvo, pasas y café soluble.",
+        "Comida en marcha (~250 g): barritas, frutos secos, chocolate negro, tortitas de maíz o pan pita con queso curado.",
+        "Cena caliente (~220 g): arroz o cuscús precocido con aceite, especias y proteína deshidratada o atún en bolsa."
+      ]
+    },
+    {
+      "id": "ropa-botiquin-y-electronica-justos",
+      "heading": "Ropa, higiene y electrónica: qué se queda en casa",
+      "level": 2,
+      "paragraphs": [
+        "En cinco días autónomos no necesitas cinco camisetas ni tres pantalones. La ropa húmeda del día se airea por la tarde o se seca con el calor corporal, y una muda exclusiva de lana merino o tejido sintético fino queda reservada dentro de la bolsa estanca solo para dormir. Con un pantalón de trekking, una camiseta técnica puesta y otra de recambio, un forro polar ligero, un plumífero fino para el campamento y una chaqueta impermeable transpirable cubres el 95% de los escenarios estivales y de entretiempo.",
+        "En higiene y botiquín aplica el formato monodosis: tiras de ibuprofeno o paracetamol en lugar de cajas enteras, apósitos para ampollas, venda elástica ligera, manta térmica (55 g), frontal recargable y una batería externa de 10.000 mAh (unos 190 g) en modo avión para mantener el teléfono con mapas offline durante toda la travesía."
+      ],
+      "callout": {
+        "label": "Error clásico de última hora",
+        "text": "Evita los 'por si acaso' duplicados: no lleves dos navajas, dos frontales pesados ni botes completos de crema solar. Reenvasa líquidos en frascos de 30 ml."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar tu lista exacta antes de salir de casa",
+    "paragraphs": [
+      "Extiende todo el equipo sobre la cama o el suelo del salón y pésalo pieza por pieza con una báscula de cocina y una báscula de equipaje. Anotar cada gramo en una hoja de cálculo revela de inmediato los objetos prescindibles: una funda de mochila redundante, un neceser de tela gruesa o unos pantalones vaqueros de viaje que no usarás en ruta.",
+      "Una vez tengas el peso base cerrado por debajo de 8,5 kg, carga el agua y las raciones exactas por día en bolsas zip etiquetadas por jornada. Haz una caminata de prueba de 8 a 10 kilómetros con desnivel cerca de casa para comprobar que el cinturón lumbar reparte bien la carga sobre las caderas y que no aparecen rozaduras antes de afrontar la travesía real."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos litros de mochila necesito para 3 a 5 días autónomos?",
+      "answer": "Con equipo compacto y ligero, una mochila de 45 a 55 litros es más que suficiente para llevar tienda, saco, esterilla, ropa y comida de 5 días. Si tu saco es sintético voluminoso o llevas tienda clásica más grande, necesitarás entre 55 y 65 litros."
+    },
+    {
+      "question": "¿Cuánto pesa la comida para 4 días de senderismo?",
+      "answer": "Calculando entre 600 y 750 gramos por persona y día con alimentos secos y densos en calorías, la comida para 4 días completos pesará entre 2,4 y 3 kilogramos. Llevar latas, fruta fresca pesada o pan de molde puede duplicar ese peso fácilmente."
+    },
+    {
+      "question": "¿Es obligatorio llevar filtro de agua en travesías autónomas?",
+      "answer": "No es obligatorio si conoces fuentes tratadas o manantiales seguros, pero un microfiltro de membrana hueca pesa solo 60 a 80 gramos y te permite beber con tranquilidad de arroyos de montaña sin tener que cargar 3 o 4 litros de agua a la espalda."
+    },
+    {
+      "question": "¿Qué porcentaje de mi peso corporal no debería superar la mochila?",
+      "answer": "En rutas de varios días con desnivel conviene mantenerse por debajo del 18% al 20% de tu peso corporal como tope máximo en el día de salida (por ejemplo, 12 a 14 kg para una persona de 70 kg), bajando progresivamente conforme consumes víveres."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "lista-peso-mochila-camino-santiago-verano"
+  ]
+}

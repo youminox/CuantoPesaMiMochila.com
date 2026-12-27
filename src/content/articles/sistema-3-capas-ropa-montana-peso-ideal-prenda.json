@@ -1,0 +1,224 @@
+{
+  "id": 58,
+  "slug": "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Sistema de 3 Capas en Montaña Optimizado al Gramo",
+  "metaDescription": "Cuánto debería pesar cada capa (primera térmica, polar/pluma y membrana) para ir abrigado todo el año cargando menos de 950 g.",
+  "primaryKeyword": "sistema 3 capas ropa montana peso ideal",
+  "secondaryKeywords": [
+    "sistema 3 capas ropa montana peso ideal",
+    "sistema 3 capas ropa montana peso ideal senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"sistema 3 capas ropa montana peso ideal\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "650 g – 950 g (las 3 capas completas)",
+    "idealCapacityOrRange": "De -5 °C a +25 °C modulando prendas",
+    "recommendedFor": "Trekking de 3 estaciones y alta montaña",
+    "weightRuleTip": "Evita los softshells pesados de 500 g en rutas largas",
+    "keyAlert": "Una tercera capa impermeable sin transpiración empapa tu capa térmica por dentro"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1578,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un sistema de 3 capas optimizado para montaña pesa entre 650 y 950 gramos en total: 130–180 g en la primera capa transpirable, 160–300 g en la capa térmica intermedia (polar ligero o pluma para paradas) y 180–320 g en la membrana impermeable cortavientos. Así evitas cargar chaquetas gruesas polivalentes de más de 700 gramos.",
+  "comparisonTable": {
+    "caption": "Presupuesto de peso ideal por prenda en el sistema de 3 capas (talla M)",
+    "headers": [
+      "Capa y Función",
+      "Peso Estándar",
+      "Peso Ultraligero",
+      "Tejido Recomendado",
+      "Error Común a Evitar"
+    ],
+    "rows": [
+      [
+        "1ª Capa: Gestión del sudor",
+        "150 – 190 g",
+        "110 – 145 g",
+        "Poliéster técnico o lana merina 150 g/m²",
+        "Usar algodón (retiene agua y enfría)"
+      ],
+      [
+        "2ª Capa activa: Calor en marcha",
+        "240 – 320 g",
+        "130 – 200 g",
+        "Forro polar grid / Alpha Direct / Octa",
+        "Llevar sudaderas gruesas que no transpiran"
+      ],
+      [
+        "2ª Capa estática: Abrigo en paradas",
+        "280 – 360 g",
+        "190 – 260 g",
+        "Pluma 800+ cuin o fibra sintética ligera",
+        "Usar la pluma caminando cuesta arriba"
+      ],
+      [
+        "3ª Capa: Lluvia y viento",
+        "300 – 420 g",
+        "170 – 250 g",
+        "Membrana 2.5L o 3L (Gore-Tex / Pertex Shield)",
+        "Cargar chaquetas 3-en-1 de más de 800 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Patagonia Capilene Cool Daily Shirt",
+      "badge": "1ª Capa Ligera",
+      "bestFor": "Caminar en climas variables con secado ultrarrápido y cero rozaduras",
+      "weightGrams": "128 g",
+      "capacityOrSpec": "Poliéster reciclado · protección UPF 50+",
+      "materialOrTech": "Jersey elástico HeiQ Pure antiolor",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "128 g reales en talla M (manga corta) / 153 g manga larga",
+        "Secado en menos de 20 minutos puesto sobre el cuerpo",
+        "Costuras mínimas adaptadas a hombreras de mochila",
+        "Tratamiento de control de olores para rutas de varios días"
+      ],
+      "pros": [
+        "Transpiración sobresaliente bajo el respaldo de la mochila",
+        "Muy ligera y ocupa menos que un puño",
+        "Funciona igual en verano a 30 °C que como base invernal"
+      ],
+      "cons": [
+        "Con el paso de los días acumula algo más de olor que la lana merina",
+        "Tejido delicado si rozas con zarzas o velcro"
+      ],
+      "analysis": "La Patagonia Capilene Cool Daily representa lo que debe pesar una primera capa moderna: entre 125 y 155 gramos según manga corta o larga. Su ventaja frente a camisetas deportivas baratas reside en la capacidad de evacuar el sudor de la espalda sin pegarse como un plástico frío cuando paras en un collado ventoso. Para travesías de tres estaciones, llevar una versión de manga larga con capucha (unos 180 g) te permite además prescindir de crema solar en brazos y cuello.",
+      "queryES": "patagonia capilene cool daily camiseta",
+      "queryUS": "patagonia capilene cool daily shirt"
+    },
+    {
+      "name": "Outdoor Research Helium Rain Jacket",
+      "badge": "3ª Capa Ultraligera",
+      "bestFor": "Protección real contra tormentas y viento sin cargar medio kilo",
+      "weightGrams": "179 g",
+      "capacityOrSpec": "Pertex Shield Diamond Fuse 2.5L",
+      "materialOrTech": "Nylon 30D Ripstop impermeable",
+      "priceRange": "135–175 €/$",
+      "keySpecs": [
+        "179 g en báscula (se guarda en su propio bolsillo)",
+        "Impermeabilidad de 20.000 mm con costuras termoselladas",
+        "Capucha ajustable compatible con gorra",
+        "Cremallera frontal YKK AquaGuard resistente al agua"
+      ],
+      "pros": [
+        "Ahorra más de 250 g frente a chubasqueros de montaña convencionales",
+        "Tejido Diamond Fuse más resistente a la abrasión que otras 2.5L",
+        "Actúa como cortavientos perfecto en crestas expuestas"
+      ],
+      "cons": [
+        "No tiene cremalleras de ventilación en las axilas",
+        "Sin bolsillos laterales para las manos (solo bolsillo en pecho)"
+      ],
+      "analysis": "La Outdoor Research Helium Rain Jacket demuestra que una tercera capa fiable no necesita pesar 450 gramos. Con 179 gramos en talla M, ofrece impermeabilidad certificada y un cortavientos total gracias a su tejido Pertex Shield Diamond Fuse de 30 deniers. Al plegarse sobre su propio bolsillo del pecho ocupa el tamaño de una manzana, por lo que nunca da pereza llevarla en la mochila aunque el cielo parezca despejado. Eso sí, al carecer de aberturas en axilas, conviene abrir la cremallera frontal en subidas fuertes para evitar condensación.",
+      "queryES": "outdoor research helium rain jacket",
+      "queryUS": "outdoor research helium rain jacket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-las-chaquetas-3-en-1",
+      "heading": "Por qué el sistema modular vence a las chaquetas pesadas todo-en-uno",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro en peso y comodidad al empezar en senderismo es comprar una chaqueta gruesa '3 en 1' o un softshell forrado de 650 gramos. Esas prendas tienen un rango térmico muy estrecho: mientras subes una cuesta te hacen sudar a mares porque abrigan demasiado, y en cuanto te detienes a comer, ese sudor atrapado te deja helado.",
+        "El sistema de 3 capas resuelve este problema separando funciones en prendas independientes y ligeras. Puedes combinarlas según la intensidad del esfuerzo y el clima del momento, manteniendo el cuerpo seco por dentro y protegido por fuera con un peso total inferior al de una sola chaqueta de invierno urbana."
+      ],
+      "bullets": [
+        "Subiendo con sol: solo 1ª capa (~130 g).",
+        "Subiendo con aire frío: 1ª capa + 3ª capa cortavientos (~310 g).",
+        "En descanso o campamento nocturno: 1ª capa + 2ª capa térmica + 3ª capa (~650–850 g)."
+      ],
+      "callout": {
+        "label": "Dato de báscula",
+        "text": "Sustituir un forro polar clásico de 450 g y un hardshell de 500 g por piezas técnicas ligeras recorta de golpe 450 gramos en tu equipo."
+      }
+    },
+    {
+      "id": "primera-capa-piel-seca",
+      "heading": "Primera capa (110–180 g): mantener la piel seca",
+      "level": 2,
+      "paragraphs": [
+        "Su único objetivo es alejar el sudor de tu piel lo más rápido posible. El algodón está terminantemente prohibido en montaña porque absorbe hasta 27 veces su peso en agua y tarda horas en secar, robando calor corporal a ritmo acelerado.",
+        "Tienes dos caminos igual de válidos: el poliéster técnico (110–150 g), que seca en minutos y resiste mejor el roce de la mochila, o la lana merina de bajo gramaje (140–190 g/m²), que no coge mal olor tras cinco días seguidos de uso y conserva algo de calor incluso húmeda."
+      ],
+      "bullets": [
+        "Verano y rutas rápidas: poliéster técnico de 115–140 g.",
+        "Varios días con frío: lana merina o mezcla merino-nylon de 150–185 g.",
+        "No lleves una camiseta de algodón 'por si acaso' para dormir: usa una segunda térmica limpia y ligera."
+      ]
+    },
+    {
+      "id": "segunda-capa-activa-vs-estatica",
+      "heading": "Segunda capa (150–300 g): diferencia entre capa activa y pluma",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde mucha gente confunde conceptos y carga peso innecesario. La segunda capa se divide en dos perfiles según si te estás moviendo o estás quieto. Para caminar en días fríos necesitas un forro polar fino de rejilla (grid fleece) o tejidos modernos como Polartec Alpha Direct (130–240 g), que retienen calor pero dejan escapar el vapor del sudor.",
+        "Para las paradas en la cima o las tardes en el campamento, nada iguala la relación calor-peso de un plumífero ligero de 800+ cuin (200–270 g). Ocupa poquísimo volumen y abriga tres veces más que un polar del mismo peso, pero jamás debes caminar cuesta arriba con él puesto o empaparás la pluma de sudor."
+      ],
+      "bullets": [
+        "Rutas de 1 día en 3 estaciones: un polar fino (200 g) suele bastar.",
+        "Travesías con pernocta en tienda: polar fino (o solo 1ª capa) + pluma ligera (230 g) para el campamento.",
+        "En climas muy húmedos, cambia la pluma por fibra sintética ligera (Apex o PrimaLoft Gold, ~280 g)."
+      ]
+    },
+    {
+      "id": "tercera-capa-impermeable-ligera",
+      "heading": "Tercera capa (170–320 g): lluvia y viento sin efecto invernadero",
+      "level": 2,
+      "paragraphs": [
+        "La capa exterior actúa como escudo frente al viento gélido y la lluvia. Para senderismo ligero, una membrana de 2.5 capas (170–230 g) cubre el 90 % de las situaciones entre primavera y otoño sin castigar la espalda ni ocupar medio litro en la mochila.",
+        "Si te mueves en alta montaña con tormentas frecuentes o llevas mochilas pesadas de más de 12 kilos, conviene subir a una membrana de 3 capas (280–360 g) con cremalleras de ventilación bajo las axilas, que resisten mejor el roce continuo de las hombreras y evacuan el vapor en ascensos prolongados."
+      ],
+      "bullets": [
+        "Exige capucha ajustable con visera semirrígida y costuras termoselladas.",
+        "Un cortavientos puro sin membrana impermeable pesa 70–100 g, pero no sustituye al chubasquero si hay riesgo real de lluvia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar tus 3 capas para bajar de 950 gramos",
+    "paragraphs": [
+      "Haz una prueba real en casa poniendo toda tu ropa superior de montaña en la báscula de cocina. Si entre camiseta, polar y chaqueta superas los 1.200 gramos, casi seguro llevas duplicidades (como un softshell más un chubasquero, o un polar grueso junto a una pluma pesada).",
+      "El conjunto más polivalente para el 85 % del año suma unos 800 gramos: camiseta técnica de 135 g, forro polar de rejilla de 210 g, chaqueta de pluma ultraligera de 240 g (solo si pernoctas en altura) y membrana impermeable de 200 g. Si sales solo por el día con buen tiempo, prescindes de la pluma y bajas el sistema completo a unos 545 gramos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir la segunda capa de polar por un plumífero ligero?",
+      "answer": "Depende de tu ruta. Si hace frío mientras caminas cuesta arriba, el plumífero te hará sudar demasiado y perderá capacidad aislante. En verano o primavera templada, cuando solo necesitas abrigo al llegar al refugio o al campamento, llevar solo la primera capa para andar y una pluma de 220 g para parar es una estrategia ultraligera excelente."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre una membrana de 2.5 capas y una de 3 capas?",
+      "answer": "Las de 2.5 capas son más ligeras (170–230 g) y comprimibles porque sustituyen el forro interior por un estampado protector, pero transpiran algo menos y duran menos años bajo mochilas pesadas. Las de 3 capas (280–380 g) unen tejido exterior, membrana y forro interior en un laminado mucho más resistente a la abrasión."
+    },
+    {
+      "question": "¿Dónde se coloca la tercera capa en la mochila durante el día?",
+      "answer": "Siempre en el bolsillo exterior de malla o en la parte superior del compartimento principal. Si empieza a llover o llegas a un collado con viento fuerte, debes poder ponértela en menos de treinta segundos sin tener que vaciar media mochila bajo el agua."
+    },
+    {
+      "question": "¿El sistema de 3 capas sirve también para el tren inferior?",
+      "answer": "Sí, aunque de forma más sencilla porque las piernas generan mucho calor al caminar. Normalmente basta un pantalón de trekking ligero o malla (250–320 g), unas mallas térmicas finas (130 g) solo para dormir o frío intenso, y un sobrepantalón impermeable ligero (140–190 g) únicamente si la previsión anuncia lluvia persistente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "lana-merina-vs-poliester-tecnico-trekking-peso",
+    "como-armar-botiquin-senderismo-menos-180-gramos"
+  ]
+}

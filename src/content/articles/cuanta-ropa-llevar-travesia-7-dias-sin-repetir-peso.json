@@ -1,0 +1,221 @@
+{
+  "id": 203,
+  "slug": "cuanta-ropa-llevar-travesia-7-dias-sin-repetir-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Cuánta Ropa Llevar a una Travesía de 7 Días (Regla del 2+1)",
+  "metaDescription": "Lavar al llegar al albergue o río te permite caminar una semana o un mes entero exactamente con el mismo peso de ropa.",
+  "primaryKeyword": "cuanta ropa llevar trekking 7 dias mochila",
+  "secondaryKeywords": [
+    "cuanta ropa llevar trekking 7 dias mochila",
+    "cuanta ropa llevar trekking 7 dias mochila senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuanta ropa llevar trekking 7 dias mochila\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Danish Endurance Calcetines Lana Merino",
+    "Sea to Summit Ultra-Sil Dry Sack"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "950 g – 1.45 kg (ropa en mochila)",
+    "idealCapacityOrRange": "Regla 2+1 (2 mudas activas + 1 muda seca nocturna)",
+    "recommendedFor": "Travesías de 5 a 30 días, Camino de Santiago y GR",
+    "weightRuleTip": "Nunca empaques ropa por número de días; empaca para ciclos de lavado de 24–48 horas",
+    "keyAlert": "Llevar 7 camisetas de algodón suma más de 1.1 kg muertos y tarda días en secar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1240,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una travesía de 7 días necesitas exactamente la misma ropa que para 3 días aplicando la regla del 2+1: una muda puesta para caminar, una muda de repuesto en la mochila mientras la otra se seca tras lavarla, y un conjunto ligero reservado solo para dormir. Así mantienes el vestuario extra por debajo de 1.3 kg.",
+  "comparisonTable": {
+    "caption": "Lista de ropa y peso real en báscula para 7 días (sin contar lo que llevas puesto)",
+    "headers": [
+      "Prenda en la Mochila",
+      "Cantidad",
+      "Peso Unitario",
+      "Peso Total",
+      "Función en la Regla 2+1"
+    ],
+    "rows": [
+      [
+        "Camiseta técnica o lana merino",
+        "1–2",
+        "135 g",
+        "135–270 g",
+        "Rotación diaria + dormir (si llevas 2)"
+      ],
+      [
+        "Ropa interior sintética/merino",
+        "2",
+        "45 g",
+        "90 g",
+        "1 lavada secando + 1 limpia"
+      ],
+      [
+        "Calcetines trekking merino",
+        "2 pares",
+        "60 g",
+        "120 g",
+        "Alternar cada día evita ampollas"
+      ],
+      [
+        "Malla térmica o pantalón ligero",
+        "1",
+        "160 g",
+        "160 g",
+        "Uso nocturno en refugio/tienda"
+      ],
+      [
+        "Chaqueta plumón o fibra ligera",
+        "1",
+        "280 g",
+        "280 g",
+        "Abrigo estático al parar"
+      ],
+      [
+        "Chubasquero impermeable transpirable",
+        "1",
+        "230 g",
+        "230 g",
+        "Capa exterior contra lluvia y viento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Danish Endurance Calcetines Senderismo Lana Merino",
+      "badge": "Antifricción y Cero Olores",
+      "bestFor": "Caminar 7 días rotando solo 2 o 3 pares sin ampollas",
+      "weightGrams": "62 g (el par)",
+      "capacityOrSpec": "38% Lana Merino · Acolchado en talón y puntera",
+      "materialOrTech": "Mezcla de lana merino termorreguladora y poliamida",
+      "priceRange": "22–29 €/$ (pack de 3)",
+      "keySpecs": [
+        "Peso medio de 62 gramos por par en talla M",
+        "Canales de ventilación en el empeine para evacuar sudor",
+        "Resisten varios días de uso sin acumular mal olor",
+        "Ajuste elástico que evita arrugas dentro de la bota"
+      ],
+      "pros": [
+        "Secan mucho más rápido que los calcetines de algodón grueso",
+        "Excelente relación calidad-precio frente a marcas de 25 € por par",
+        "Reducen drásticamente la humedad retenida en los pies"
+      ],
+      "cons": [
+        "Con uso muy intenso en terreno abrasivo muestran algo de peeling tras semanas",
+        "No son adecuados como calcetín único en alta montaña invernal"
+      ],
+      "analysis": "En una travesía de una semana puedes ahorrar en casi todo menos en el cuidado de los pies. Llevar siete pares de calcetines es innecesario cuando rotas dos pares en ruta y guardas un tercer par exclusivo para dormir. Los calcetines de lana merino Danish Endurance combinan acolchado estratégico en las zonas de impacto con una capacidad natural para neutralizar bacterias, permitiendo reutilizarlos tras airearlos o lavarlos con agua fría por la tarde.",
+      "queryES": "Danish Endurance calcetines lana merino trekking",
+      "queryUS": "Danish Endurance Merino Wool Hiking Socks"
+    },
+    {
+      "name": "Sea to Summit Ultra-Sil Dry Sack 8L",
+      "badge": "Organizador Ultraligero",
+      "bestFor": "Mantener la ropa seca y comprimida en el fondo de la mochila",
+      "weightGrams": "34 g",
+      "capacityOrSpec": "8 litros · Impermeabilidad 2.000 mm",
+      "materialOrTech": "Cordura 30D siliconada con costuras selladas",
+      "priceRange": "16–22 €/$",
+      "keySpecs": [
+        "Solo 34 gramos para organizar toda la muda de una semana",
+        "Cierre enrollable Hypalon que expulsa el aire sobrante",
+        "Tejido translúcido para localizar prendas sin vaciar la bolsa"
+      ],
+      "pros": [
+        "Aísla la ropa seca de cualquier filtración de lluvia o sudor",
+        "Sirve como almohada improvisada rellenándola con el plumón por la noche"
+      ],
+      "cons": [
+        "Tejido fino que conviene no arrastrar sobre rocas afiladas",
+        "No es sumergible para barranquismo extremo"
+      ],
+      "analysis": "Agrupar tus prendas de repuesto y descanso dentro de una bolsa estanca de 8 litros de 34 gramos elimina el caos dentro de la mochila. Al enrollar el cierre expulsas el aire atrapado y comprimes la chaqueta y las mudas a la mitad de su volumen habitual, asegurando además que siempre tendrás ropa seca al final del día aunque llueva durante seis horas seguidas.",
+      "queryES": "Sea to Summit Ultra Sil Dry Sack 8L",
+      "queryUS": "Sea to Summit Ultra-Sil Dry Sack 8L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-la-regla-del-2-mas-1",
+      "heading": "Cómo funciona la regla del 2+1 en montaña",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de quien prepara su primera ruta larga es multiplicar las camisetas y la ropa interior por el número de jornadas. Ese método funciona para una maleta de hotel, pero en senderismo te condena a cargar kilos de tejido húmedo o sin estrenar.",
+        "La regla del 2+1 divide tu ropa en tres bloques fijos, independientemente de si caminas 5, 7 o 30 días: un conjunto puesto en ruta, un conjunto de recambio para lavar y rotar cada tarde, y una muda seca sagrada que jamás se usa para caminar y solo se viste dentro del saco o del albergue."
+      ],
+      "callout": {
+        "label": "Truco del secado en marcha",
+        "text": "Si una camiseta o unos calcetines no terminan de secarse por la noche, sujétalos con dos imperdibles ligeros en la parte trasera exterior de la mochila mientras caminas al sol."
+      }
+    },
+    {
+      "id": "tejidos-clave-para-repetir-sin-olor",
+      "heading": "Lana merino y poliéster técnico: por qué el algodón está prohibido",
+      "level": 2,
+      "paragraphs": [
+        "Para caminar una semana con dos camisetas necesitas tejidos que evacuen el sudor rápido y no huelan tras dos jornadas. La lana merino (150 g/m² para verano o 200 g/m² para entretiempo) resiste tres o cuatro días seguidos sin desarrollar olor corporal y mantiene el calor incluso ligeramente húmeda.",
+        "El poliéster técnico con tratamiento antibacteriano pesa algo menos y seca en media hora al sol, pero tiende a coger olor antes. El algodón, en cambio, absorbe hasta veinte veces su peso en agua, enfría el cuerpo en las paradas y tarda más de un día en secarse."
+      ],
+      "bullets": [
+        "Camiseta de merino (135 g): ideal para caminar varios días seguidos sin lavar a diario.",
+        "Poliéster técnico ligero (110 g): seca al instante en climas cálidos y húmedos.",
+        "Pantalón desmontable o corto de nylon (220 g): repele barro y seca en una hora."
+      ]
+    },
+    {
+      "id": "lavado-en-ruta-y-cuidado-ambiental",
+      "heading": "Cómo lavar la ropa en albergues o cerca de ríos sin contaminar",
+      "level": 2,
+      "paragraphs": [
+        "En rutas con alojamientos como el Camino de Santiago o travesías de refugios, basta aclarar la camiseta y la ropa interior en el lavabo con unas gotas de jabón neutro multiusos al terminar la etapa, escurrir bien con una toalla microfibra enrollándola en cilindro y tender.",
+        "Si acampas en plena naturaleza, nunca laves directamente dentro de un río o lago, ni siquiera con jabones supuestamente biodegradables. Llena tu olla o bolsa de agua, aléjate al menos 60 metros del cauce, aclara las prendas con agua limpia y vierte el agua sobrante en tierra seca alejada de fuentes."
+      ]
+    },
+    {
+      "id": "sistema-de-capas-frente-a-prendas-duplicadas",
+      "heading": "Abrigo por capas: no lleves dos forros polares por si acaso",
+      "level": 2,
+      "paragraphs": [
+        "Otro pozo de peso oculto es duplicar prendas de abrigo. En lugar de llevar dos sudaderas o un forro pesado y una chaqueta gruesa, aplica el sistema de tres capas: camiseta transpirable, capa intermedia ligera (forro fino de 200 g o chaqueta de plumón comprimible de 280 g) y chubasquero cortavientos.",
+        "En una emergencia de frío extremo te pones toda tu ropa junta a la vez; esa es la prueba definitiva de que no llevas prendas redundantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist definitivo antes de cerrar la mochila",
+    "paragraphs": [
+      "Extiende toda tu ropa sobre la cama y pesa cada prenda en una báscula de cocina. Comprobarás que eliminar dos camisetas extra, un segundo pantalón largo y tres pares de calcetines de más reduce fácilmente 800 gramos de peso muerto.",
+      "Guarda el conjunto seco nocturno en una bolsa estanca ligera y deja el chubasquero arriba o en el bolsillo de malla exterior para tenerlo a mano en treinta segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos pantalones llevar para una ruta de 7 días?",
+      "answer": "Uno solo puesto para caminar (preferiblemente largo ligero, desmontable o corto con mallas térmicas aparte) más un pantalón muy fino o malla de descanso para las tardes y noches. Llevar un segundo pantalón vaquero o de trekking grueso suma 450 gramos innecesarios."
+    },
+    {
+      "question": "¿Qué hago si llueve varios días seguidos y la ropa lavada no se seca?",
+      "answer": "En semanas de lluvia continua prioriza ropa interior y camisetas 100% sintéticas de secado ultra rápido, escurre las prendas prensándolas dentro de tu toalla de microfibra y aprovecha el calor corporal dentro del saco de dormir metiendo calcetines húmedos (no empapados) a los pies."
+    },
+    {
+      "question": "¿Merece la pena llevar chanclas o zapatillas de descanso?",
+      "answer": "Sí, pero vigila el peso: unas chanclas ligeras de espuma EVA pesan entre 130 g y 180 g el par y permiten airear los pies y ducharte en albergues. Evita cargar zapatillas deportivas normales que superen los 500 gramos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "lana-merina-vs-poliester-tecnico-trekking-peso"
+  ]
+}

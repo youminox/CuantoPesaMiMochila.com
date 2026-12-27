@@ -1,0 +1,193 @@
+{
+  "id": 139,
+  "slug": "que-es-skin-out-weight-que-va-puesto-vs-mochila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "organizacion-accesorios-ultraligeros",
+  "title": "Qué Es el Skin-Out Weight (Peso Puesto vs Peso en Mochila)",
+  "metaDescription": "Por qué 1 kilo extra en tus botas cansa cinco veces más que 1 kilo en la espalda según estudios biomecánicos.",
+  "primaryKeyword": "que es skin out weight senderismo ultraligero",
+  "secondaryKeywords": [
+    "que es skin out weight senderismo ultraligero",
+    "que es skin out weight senderismo ultraligero senderismo",
+    "peso mochila organizacion accesorios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"que es skin out weight senderismo ultraligero\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Altra Lone Peak 8",
+    "Etekcity Báscula Digital Equipaje"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "Regla 1:5 en calzado vs mochila",
+    "idealCapacityOrRange": "Skin-Out = Base + Consumibles + Puesto",
+    "recommendedFor": "Auditoría real de peso y ahorro energético",
+    "weightRuleTip": "Quitar 500 g de tus botas equivale en esfuerzo a quitar 2.5 kg de tu mochila",
+    "keyAlert": "Presumir de un peso base de 4 kg llevando 2 kg entre bolsillos, bastones y botas rígidas es autoengañarse en la báscula."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Skin-Out Weight (SOW) es el peso total absoluto de todo lo que llevas encima en ruta: mochila cargada con agua y comida más toda la ropa, calzado, reloj, teléfono en el bolsillo y bastones que llevas puestos. Es la métrica más honesta porque 1 kilo en los pies cansa hasta cinco veces más que en la espalda.",
+  "comparisonTable": {
+    "caption": "Diferencia entre Peso Base, Peso Total en Mochila y Skin-Out Weight",
+    "headers": [
+      "Métrica de Peso",
+      "Qué incluye exactamente",
+      "Qué excluye",
+      "Para qué sirve"
+    ],
+    "rows": [
+      [
+        "Peso Base (Base Weight)",
+        "Mochila y todo el equipo fijo dentro",
+        "Agua, comida, gas y lo que llevas puesto",
+        "Comparar eficiencia de tu equipo entre rutas"
+      ],
+      [
+        "Peso Total en Mochila (TPW)",
+        "Peso Base + agua + comida + combustible",
+        "Ropa puesta, botas, bastones y bolsillos",
+        "Saber qué carga real soportan tus hombros"
+      ],
+      [
+        "Skin-Out Weight (SOW)",
+        "Peso Total en Mochila + ropa puesta + calzado + bastones",
+        "Tu propio peso corporal desnudo",
+        "Medir el gasto energético real de tus piernas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Altra Lone Peak 8 (Zapatillas Trail Running)",
+      "badge": "Estándar Ultraligero en Pies",
+      "bestFor": "Senderismo ligero de larga distancia y Camino de Santiago",
+      "weightGrams": "606 g (el par, talla 42.5)",
+      "capacityOrSpec": "Drop 0 mm · Puntera ancha FootShape",
+      "materialOrTech": "Malla Ripstop transpirable + suela MaxTrac",
+      "priceRange": "120–150 €/$",
+      "keySpecs": [
+        "303 g por zapatilla (frente a 650 g de una bota clásica)",
+        "Ahorro equivalente a 3.5 kg en mochila",
+        "Secado rápido tras cruzar arroyos",
+        "Puntera ancha que reduce ampollas"
+      ],
+      "pros": [
+        "Reducción drástica de fatiga muscular al final de la etapa",
+        "Transpirabilidad muy superior en climas cálidos",
+        "Tracción excelente en tierra suelta y sendero técnico"
+      ],
+      "cons": [
+        "Menor protección de tobillo y menor rigidez con mochilas > 12 kg",
+        "La suela se desgasta antes que una bota de cuero Vibram"
+      ],
+      "analysis": "Las Altra Lone Peak representan el ejemplo más claro de cómo reducir el Skin-Out Weight donde más impacto tiene: en los pies. Pasar de unas botas tradicionales de piel de 1.3 kg el par a unas zapatillas de trail de 600 gramos supone quitar 700 gramos de tus extremos móviles. Aplicando la proporción biomecánica 1:5, tus piernas perciben un alivio equivalente a haber sacado 3.5 kilos de la mochila. Con su horma ancha para los dedos y secado veloz, son la elección predilecta en grandes senderos de verano y otoño.",
+      "queryES": "Altra Lone Peak 8 hombre mujer",
+      "queryUS": "Altra Lone Peak 8 trail running shoes"
+    },
+    {
+      "name": "Etekcity Báscula Digital de Equipaje (50 kg)",
+      "badge": "Herramienta de Auditoría",
+      "bestFor": "Pesar la mochila cargada y calcular el Skin-Out Weight",
+      "weightGrams": "90 g (en casa)",
+      "capacityOrSpec": "Capacidad hasta 50 kg · Precisión 10 g",
+      "materialOrTech": "Cuerpo ABS con correa y gancho metálico",
+      "priceRange": "11–15 €/$",
+      "keySpecs": [
+        "Lectura bloqueada automática al estabilizar el peso",
+        "Función Tara para descontar bolsas o cubos",
+        "Pantalla retroiluminada",
+        "Precisión suficiente para mochila completa"
+      ],
+      "pros": [
+        "Evita estimaciones optimistas al preparar la ruta",
+        "Muy barata y fiable durante años",
+        "Sirve también para equipaje de avión"
+      ],
+      "cons": [
+        "No sirve para pesar objetos de menos de 20 g (usa báscula de cocina para eso)"
+      ],
+      "analysis": "No puedes mejorar el Skin-Out Weight si te basas en los pesos teóricos que publican los fabricantes, que suelen ser entre un 5% y un 10% más optimistas que la realidad. Una báscula colgante como la Etekcity permite pesar la mochila completamente cargada con agua y comida antes de salir por la puerta, comprobando en segundos si has caído en la trampa de añadir 'por si acasos' de última hora.",
+      "queryES": "Etekcity bascula digital equipaje",
+      "queryUS": "Etekcity luggage scale digital"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-biomecanica-1-a-5-en-el-calzado",
+      "heading": "La regla 1:5: por qué 1 kilo en los pies cansa como 5 en la espalda",
+      "level": 2,
+      "paragraphs": [
+        "Un célebre estudio del Instituto de Investigación de Medicina Ambiental del Ejército de EE. UU. demostró hace décadas una verdad que todo montañero comprueba al cambiar de calzado: añadir peso en los pies exige entre 4.7 y 6.4 veces más consumo energético que añadir ese mismo peso en el torso cerca del centro de gravedad.",
+        "La razón es pura física de palancas. En una etapa de 25 kilómetros das alrededor de 35,000 pasos. Cada zancada obliga a tus flexores de cadera y cuádriceps a acelerar, levantar desde el suelo y volver a frenar el peso de cada bota miles de veces, mientras que la mochila simplemente acompaña el desplazamiento lineal de tu tronco."
+      ],
+      "bullets": [
+        "Bota de piel rígida (1.4 kg el par) = esfuerzo equivalente a ~7 kg en la espalda.",
+        "Zapatilla de trail ligera (600 g el par) = esfuerzo equivalente a ~3 kg en la espalda.",
+        "Recuerda que las botas pesadas solo se justifican con crampones, nieve profunda o mochilas de más de 14 kg."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Si quieres sentirte más ágil mañana mismo sin cambiar tu tienda ni tu saco, empieza por revisar el peso de tus botas y calcetines."
+      }
+    },
+    {
+      "id": "trampas-comunes-al-calcular-el-peso-base",
+      "heading": "Las trampas del Peso Base que oculta el Skin-Out Weight",
+      "level": 2,
+      "paragraphs": [
+        "En las comunidades de senderismo ultraligero es habitual ver listas de equipo que presumen de un 'Peso Base de 3.8 kg'. Sin embargo, al mirar la letra pequeña, descubres que el senderista lleva un chaleco fotográfico con cámara de 900 g al cuello, el móvil, la cartera, una navaja y dos barritas en los bolsillos del pantalón, un chubasquero atado a la cintura y bastones de aluminio de 550 g en las manos.",
+        "Al contar todo como 'ropa o equipo puesto', esos 2.5 kilos desaparecen mágicamente de la hoja de cálculo, pero tus rodillas y tus pulsaciones en subida los siguen pagando. Calcular el Skin-Out Weight elimina por completo ese autoengaño."
+      ]
+    },
+    {
+      "id": "como-calcular-tu-skin-out-weight-paso-a-paso",
+      "heading": "Cómo calcular tu Skin-Out Weight en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "La forma más rápida y precisa de medir tu Skin-Out Weight no requiere pesar cada calcetín por separado, sino utilizar la báscula de baño de casa en dos pasos sencillos justo antes de salir a caminar.",
+        "Primero, pésate completamente desnudo al levantarte. Segundo, vístete con toda la ropa de ruta, cálzate las botas, ponte la mochila cargada con el agua y comida del primer día, coge los bastones en la mano y vuelve a subirte a la báscula. La resta exacta entre la segunda cifra y la primera es tu Skin-Out Weight real."
+      ],
+      "bullets": [
+        "Peso vestido con mochila y bastones − Peso corporal desnudo = Skin-Out Weight.",
+        "Si tu SOW supera el 20–25% de tu peso corporal en rutas sin expedición invernal, tienes margen claro de mejora.",
+        "Repite la medición en distintas estaciones para comparar invierno frente a verano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Dónde recortar primero para bajar tu Skin-Out Weight",
+    "paragraphs": [
+      "Ataca primero los tres puntos con mayor retorno energético: pasa de botas pesadas a zapatillas de trekking o trail si el terreno lo permite, sustituye unos bastones pesados de 550 g por unos de carbono de 300 g (que mueves con los brazos en cada paso) y vacía los bolsillos del pantalón.",
+      "Después, audita tu ropa puesta: un pantalón desmontable de nailon fino y una camiseta técnica ligera pesan la mitad que un pantalón de algodón grueso y absorben mucha menos agua si llueve."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Peso Base y Skin-Out Weight?",
+      "answer": "El Peso Base suma únicamente el equipo fijo que va dentro de la mochila (sin agua, comida, gas ni ropa puesta). El Skin-Out Weight lo suma absolutamente todo: mochila cargada con consumibles más toda la ropa, calzado, reloj y bastones que llevas puestos."
+    },
+    {
+      "question": "¿Qué se considera un buen Skin-Out Weight para trekking de 3 estaciones?",
+      "answer": "Para travesías de varios días en autonomía con tienda y cocina, un Skin-Out Weight entre 8 y 11 kg (incluyendo 2 litros de agua, 2 días de comida y ropa puesta) se considera muy eficiente y cómodo para la mayoría de senderistas."
+    },
+    {
+      "question": "¿El peso en los bastones de trekking también cansa más que en la mochila?",
+      "answer": "Sí. Aunque el factor no es tan alto como en los pies, los bastones se mueven hacia delante y hacia atrás miles de veces con los brazos. Pasar de un par de 560 g a uno de carbono de 300 g reduce notablemente la fatiga en hombros y antebrazos al final del día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bolsas-estancas-basculas-equipaje-mochileros",
+    "mejores-ponchos-toallas-botiquines-ultraligeros-senderismo",
+    "sistema-3-capas-ropa-montana-peso-ideal-prenda",
+    "lana-merina-vs-poliester-tecnico-trekking-peso"
+  ]
+}

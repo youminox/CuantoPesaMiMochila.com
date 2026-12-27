@@ -1,0 +1,204 @@
+{
+  "id": 182,
+  "slug": "efecto-frio-baterias-movil-frontal-montana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "Cómo Evitar que el Frío Agote tu Móvil y Frontal en Montaña",
+  "metaDescription": "Por qué las celdas Li-ion caen al 0% bajo cero y el hábito de guardar móvil, powerbank y frontal dentro del saco por la noche.",
+  "primaryKeyword": "como proteger bateria movil frio montana",
+  "secondaryKeywords": [
+    "como proteger bateria movil frio montana",
+    "como proteger bateria movil frio montana senderismo",
+    "peso mochila bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como proteger bateria movil frio montana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Nitecore NB10000 Gen 2",
+    "Nitecore NU25 UL"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "150 g (powerbank 10.000 mAh) + 45 g (frontal)",
+    "idealCapacityOrRange": "0 °C a -10 °C: pérdida temporal del 25% al 50% de tensión",
+    "recommendedFor": "Travesías invernales, vivac y alta montaña",
+    "weightRuleTip": "Evita cargar baterías de más: proteger la energía existente ahorra 200 g de powerbank extra",
+    "keyAlert": "Nunca recargues una batería de litio congelada por debajo de 0 °C o dañarás permanentemente las celdas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las baterías de iones de litio se apagan bajo cero porque el frío espesa el electrolito líquido y frena el movimiento de iones, provocando una caída brusca de voltaje aunque aún quede carga. Para evitarlo, lleva el móvil pegado al cuerpo durante la marcha y guarda teléfono, powerbank y frontal dentro del saco de dormir por la noche.",
+  "comparisonTable": {
+    "caption": "Pérdida estimada de rendimiento de baterías en montaña según temperatura y equipo recomendado",
+    "headers": [
+      "Temperatura Ambiente",
+      "Efecto en Celdas Li-ion",
+      "Pérdida Temporal Estimada",
+      "Medida Preventiva Clave"
+    ],
+    "rows": [
+      [
+        "10 °C a 20 °C (Templado)",
+        "Rendimiento nominal óptimo",
+        "0% – 5%",
+        "Uso estándar en bolsillo exterior"
+      ],
+      [
+        "0 °C a 5 °C (Frío moderado)",
+        "Aumento de resistencia interna",
+        "10% – 20%",
+        "Modo avión y bolsillo interior de chaqueta"
+      ],
+      [
+        "-5 °C a -10 °C (Helada nocturna)",
+        "Caída rápida de tensión bajo carga",
+        "30% – 50% (apagado súbito)",
+        "Dormir con móvil, frontal y powerbank en el saco"
+      ],
+      [
+        "Menos de -15 °C (Alta montaña)",
+        "Riesgo de daño químico al cargar",
+        "Hasta 70% o bloqueo total",
+        "Celdas de litio primarias (AA/AAA) en frontal o GPS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nitecore NB10000 Gen 2",
+      "badge": "Powerbank Ultraligera",
+      "bestFor": "Travesías de varios días manteniendo el peso mínimo en bolsillo interior",
+      "weightGrams": "150 g",
+      "capacityOrSpec": "10.000 mAh · Carga rápida USB-C 20W",
+      "materialOrTech": "Chasis de fibra de carbono · Batería Li-ion de alta densidad",
+      "priceRange": "55–68 €/$",
+      "keySpecs": [
+        "Solo 150 gramos reales para 10.000 mAh",
+        "Perfil ultrafino de 10,6 mm fácil de llevar pegado al cuerpo",
+        "Modo baja corriente para frontales y relojes GPS",
+        "Resistencia IPX5 frente a humedad y nieve"
+      ],
+      "pros": [
+        "Relación capacidad-peso líder del mercado",
+        "Cabe en un bolsillo pectoral sin molestar",
+        "Doble salida USB-A y USB-C simultánea"
+      ],
+      "cons": [
+        "Precio elevado frente a baterías convencionales de plástico",
+        "Al ser tan fina requiere cable corto bien protegido"
+      ],
+      "analysis": "Cuando tienes que llevar la batería externa pegada al pecho o dentro del saco de dormir para aislarla del frío, el tamaño y el peso importan el doble. La Nitecore NB10000 Gen 2 pesa apenas 150 gramos (casi 70 g menos que una powerbank estándar de 10.000 mAh) y su grosor de poco más de un centímetro hace que pase totalmente inadvertida en el bolsillo interior del forro polar o en el fondo del saco.",
+      "queryES": "nitecore nb10000 gen 2",
+      "queryUS": "nitecore nb10000 gen 2 power bank"
+    },
+    {
+      "name": "Nitecore NU25 UL",
+      "badge": "Frontal 45 g",
+      "bestFor": "Rutas ligeras con posibilidad de bloqueo electrónico nocturno",
+      "weightGrams": "45 g",
+      "capacityOrSpec": "400 lúmenes · Batería Li-ion 650 mAh USB-C",
+      "materialOrTech": "Cinta cordón reflectante · Cuerpo policarbonato sellado IP66",
+      "priceRange": "38–46 €/$",
+      "keySpecs": [
+        "Peso completo con cinta de solo 45 gramos",
+        "Luz blanca dual (flood + spot) y luz roja nocturna",
+        "Bloqueo físico de botones para evitar encendidos en el saco",
+        "Carga directa por USB-C desde tu powerbank"
+      ],
+      "pros": [
+        "Casi no se nota al dormir con ella guardada en el saco",
+        "El modo bloqueo evita que se encienda accidentalmente de noche",
+        "Excelente autonomía en modo bajo (45 h a 6 lúmenes)"
+      ],
+      "cons": [
+        "Batería integrada no intercambiable en ruta",
+        "La cinta de cordón fino requiere ajuste firme al correr"
+      ],
+      "analysis": "La Nitecore NU25 UL resuelve dos problemas de una vez: pesa la mitad que un frontal clásico de pilas y permite bloquear sus botones electrónicamente con una pulsación larga. Ese detalle es fundamental cuando la guardas dentro del saco de dormir para proteger su batería del frío, ya que evita que se encienda por accidente contra tu rodilla y amanezcas sin luz.",
+      "queryES": "nitecore nu25 ul frontal",
+      "queryUS": "nitecore nu25 ul headlamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mueren-baterias-bajo-cero",
+      "heading": "Por qué las baterías de litio caen al 0% cuando hace frío",
+      "level": 2,
+      "paragraphs": [
+        "Muchos montañeros se asustan al ver que su teléfono marca un 45% de batería al anochecer y, diez minutos después de sacarlo del bolsillo a -5 °C para consultar el track, la pantalla se apaga de golpe indicando batería agotada. No es que la energía haya desaparecido por arte de magia: es pura electroquímica.",
+        "Dentro de una celda de iones de litio (Li-ion), la corriente se genera mediante iones que viajan a través de un electrolito líquido entre el ánodo y el cátodo. Al bajar la temperatura por debajo de 0 °C, ese electrolito se vuelve mucho más viscoso, aumentando la resistencia interna. Cuando el procesador del móvil o el LED del frontal demandan un pico de energía, el voltaje cae por debajo del umbral de seguridad y el circuito de protección apaga el dispositivo para evitar daños."
+      ]
+    },
+    {
+      "id": "habito-guardar-electronica-saco-dormir",
+      "heading": "El hábito nocturno: duerme con móvil, frontal y powerbank en el saco",
+      "level": 2,
+      "paragraphs": [
+        "La solución más efectiva contra las heladas pesa exactamente cero gramos: aprovechar tu propio calor corporal. Antes de cerrar el saco de dormir, reúne el teléfono, la batería externa, el frontal y la batería de la cámara si llevas una, mételos en una bolsa estanca ligera o un calcetín seco y colócalos cerca de los pies o junto a la cadera.",
+        "Mantenerlos dentro del saco garantiza que pasen la noche a unos 15-25 °C en lugar de sufrir la helada exterior de la tienda. Al despertar, tu móvil seguirá teniendo exactamente el porcentaje con el que te acostaste y el frontal responderá a máxima potencia desde el primer segundo."
+      ],
+      "bullets": [
+        "Activa siempre el modo bloqueo en el frontal antes de meterlo al saco.",
+        "Coloca el móvil en modo avión por la noche para evitar que busque señal repetidamente.",
+        "Si necesitas cargar el teléfono desde la powerbank, hazlo también dentro del saco para evitar pérdidas térmicas."
+      ],
+      "callout": {
+        "label": "Advertencia técnica",
+        "text": "Si tu móvil o powerbank ha pasado horas a -10 °C, NO lo enchufes a cargar inmediatamente: caliéntalo primero bajo tu ropa durante 20 minutos. Cargar litio por debajo de 0 °C provoca depósito de litio metálico y degrada la celda para siempre."
+      }
+    },
+    {
+      "id": "proteger-movil-durante-la-marcha",
+      "heading": "Cómo llevar el móvil y el frontal durante la marcha invernal",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve proteger la electrónica por la noche si durante el día llevas el teléfono en el bolsillo exterior de la malla de la mochila expuesto al viento gélido. El viento acelera la pérdida de calor por convección y puede enfriar un terminal de aluminio en menos de veinte minutos.",
+        "Durante las etapas frías, guarda el móvil en un bolsillo interior del forro polar o de la chaqueta cortavientos, lo más pegado al pecho posible sin que entre en contacto directo con el sudor de la camiseta base. Si necesitas consultar el mapa GPS con frecuencia, una pequeña funda de neopreno de 15 gramos o un trozo de aislante reflectante tipo Reflectix envuelto detrás del teléfono retrasa el enfriamiento cuando lo sostienes en la mano."
+      ]
+    },
+    {
+      "id": "baterias-primarias-litio-emergencia",
+      "heading": "Cuándo compensa llevar pilas de litio primarias (no recargables)",
+      "level": 2,
+      "paragraphs": [
+        "Si realizas alpinismo invernal prolongado o travesías con temperaturas sostenidas por debajo de -15 °C, las baterías recargables convencionales llegan a su límite físico. En ese escenario, contar con un frontal híbrido que acepte pilas AAA de litio primarias (como las Energizer Ultimate Lithium) marca la diferencia.",
+        "A diferencia de las pilas alcalinas —que se congelan y fallan casi de inmediato bajo cero— y de las baterías Li-ion recargables, las celdas de litio primarias funcionan de forma fiable hasta -40 °C y además pesan alrededor de un 33% menos que las alcalinas equivalentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Reglas rápidas para no quedarte sin batería ni cargar peso extra",
+    "paragraphs": [
+      "Muchos senderistas compensan el miedo al frío comprando una powerbank enorme de 20.000 mAh que añade más de 380 gramos a la espalda. Antes de sumar ese lastre, optimiza la gestión térmica y el consumo: desactiva el brillo automático, descarga los mapas offline para usar el modo avión y mantén los dispositivos calientes.",
+      "Con esos hábitos, una batería ligera de 10.000 mAh y 150 gramos rinde sin problemas para tres o cuatro días de montaña invernal, manteniendo tu mochila ágil y tu navegación segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si mi móvil se apaga por el frío, la batería está dañada para siempre?",
+      "answer": "No necesariamente. En la mayoría de los casos se trata de una caída temporal de voltaje. En cuanto devuelvas el teléfono a un ambiente templado (por ejemplo, bajo tu chaqueta durante 15-20 minutos) y vuelva a encenderse, verás que recupera gran parte del porcentaje que tenía antes del apagón."
+    },
+    {
+      "question": "¿Es malo dormir con el móvil pegado al cuerpo dentro del saco?",
+      "answer": "Para el teléfono es beneficioso porque mantiene la temperatura estable, pero evita dejarlo en contacto directo con piel húmeda o sudada para no generar condensación en el puerto de carga. Guardarlo dentro de una bolsa zip fina o en el bolsillo interior de un gorro limpio es la mejor práctica."
+    },
+    {
+      "question": "¿Qué consume más batería en montaña fría: el GPS o buscar cobertura?",
+      "answer": "Buscar cobertura móvil en zonas de sombra o valles profundos consume mucha más energía que el chip GPS pasivo. Llevar el teléfono en modo avión con el GPS activado y mapas descargados offline puede triplicar la autonomía diaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

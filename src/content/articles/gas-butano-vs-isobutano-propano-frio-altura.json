@@ -1,0 +1,229 @@
+{
+  "id": 56,
+  "slug": "gas-butano-vs-isobutano-propano-frio-altura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Por Qué Falla el Gas en Frío y Altura (Mezcla Isobutano-Propano)",
+  "metaDescription": "Diferencia física de punto de ebullición entre butano (-0.5°C) e isobutano (-12°C) y qué bombona comprar para alta montaña.",
+  "primaryKeyword": "por que falla hornillo gas frio altura isobutano",
+  "secondaryKeywords": [
+    "por que falla hornillo gas frio altura isobutano",
+    "por que falla hornillo gas frio altura isobutano senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"por que falla hornillo gas frio altura isobutano\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "195 g – 380 g por cartucho",
+    "idealCapacityOrRange": "Mezcla 80/20 o 70/30 Isobutano-Propano",
+    "recommendedFor": "Alta montaña, otoño e invierno",
+    "weightRuleTip": "El isobutano rinde igual peso con mayor presión térmica",
+    "keyAlert": "El n-butano puro deja de vaporizar a -0,5 °C aunque la bombona esté llena"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1634,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los hornillos de gas fallan con el frío porque el combustible líquido dentro del cartucho necesita hervir para convertirse en gas y salir por el quemador. El n-butano barato deja de vaporizar a -0,5 °C, mientras que las mezclas de isobutano (-11,7 °C) y propano (-42 °C) mantienen la presión suficiente en alta montaña e invierno.",
+  "comparisonTable": {
+    "caption": "Punto de ebullición y rendimiento real de los gases de montaña",
+    "headers": [
+      "Tipo de Gas / Mezcla",
+      "Punto de Ebullición",
+      "Temperatura Mínima Útil",
+      "Comportamiento en Ruta",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "n-Butano puro (cartucho azul)",
+        "-0,5 °C",
+        "+4 °C en uso continuo",
+        "Llama débil o se apaga rápido al enfriarse el bote",
+        "Camping de verano en costa o baja cota"
+      ],
+      [
+        "Butano / Propano (80 / 20)",
+        "-0,5 °C / -42 °C",
+        "0 °C aprox.",
+        "El propano sale primero; al final queda solo butano inútil",
+        "Tres estaciones en cotas medias"
+      ],
+      [
+        "Isobutano / Propano (80 / 20)",
+        "-11,7 °C / -42 °C",
+        "-10 °C a -12 °C",
+        "Presión estable hasta vaciar casi toda la bombona",
+        "Alta montaña, otoño y travesías ligeras"
+      ],
+      [
+        "Isobutano / Propano (70 / 30)",
+        "-11,7 °C / -42 °C",
+        "-15 °C (con regulador)",
+        "Máxima presión en frío extremo y nieve",
+        "Invierno, vivac alpino y derretir nieve"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soto WindMaster Stove with 4Flex",
+      "badge": "Mejor en Frío y Viento",
+      "bestFor": "Alta montaña donde necesitas regulador de presión y quemador cóncavo",
+      "weightGrams": "87 g",
+      "capacityOrSpec": "Microrregulador integrado · 11.000 BTU",
+      "materialOrTech": "Acero inoxidable",
+      "priceRange": "65–78 €/$",
+      "keySpecs": [
+        "Microrregulador de presión para rendir bajo cero",
+        "Soporte 4Flex desmontable (67 g con soporte TriFlex)",
+        "Quemador cóncavo protegido del viento lateral",
+        "Encendido piezoeléctrico integrado en el cuerpo"
+      ],
+      "pros": [
+        "Mantiene la potencia de llama incluso cuando baja la presión del cartucho",
+        "Resiste ráfagas de viento mejor que cualquier hornillo abierto",
+        "Ligero para incluir regulador y piezo (87 g totales)"
+      ],
+      "cons": [
+        "Precio superior al de un quemador básico",
+        "El soporte 4Flex requiere montarse antes de enroscarlo si lo llevas suelto"
+      ],
+      "analysis": "Cuando la temperatura ronda los 0 °C o -5 °C, un hornillo convencional pierde fuerza de forma drástica aunque uses gas isobutano-propano. El Soto WindMaster resuelve esa caída gracias a su microrregulador interno, que compensa la pérdida de presión del cartucho hasta que el gas se agota casi por completo. Con 87 gramos (y 67 gramos si cambias al soporte de tres patas TriFlex), combina resistencia al viento y estabilidad térmica en un tamaño mínimo, siendo el referente para trekking alpino de tres y cuatro estaciones.",
+      "queryES": "soto windmaster hornillo",
+      "queryUS": "soto windmaster stove"
+    },
+    {
+      "name": "MSR IsoPro Fuel Canister 227g",
+      "badge": "Mezcla Estable 80/20",
+      "bestFor": "Garantizar combustión constante entre -10 °C y +20 °C",
+      "weightGrams": "375 g",
+      "capacityOrSpec": "80 % Isobutano / 20 % Propano · 227 g netos",
+      "materialOrTech": "Rosca Lindal EN417 + acero",
+      "priceRange": "9–13 €/$",
+      "keySpecs": [
+        "Sin n-butano: solo isobutano y propano puros",
+        "Medidor visual de flotación impreso en el lateral",
+        "Compatible con todos los hornillos de rosca estándar",
+        "Disponible también en formato compacto de 110 g"
+      ],
+      "pros": [
+        "No sufre decaimiento prematuro al final del cartucho",
+        "Excelente rendimiento por debajo de 0 °C",
+        "Fácil de controlar cuánto gas queda antes de salir"
+      ],
+      "cons": [
+        "Algo más caro que las bombonas de mezcla con butano normal",
+        "No se puede enviar por avión ni paquetería aérea"
+      ],
+      "analysis": "La mezcla IsoPro de MSR (80 % isobutano y 20 % propano) evita el problema típico de las bombonas económicas que mezclan butano convencional con propano. Al prescindir del n-butano, el combustible sigue vaporizando de manera uniforme hasta los últimos gramos, incluso cuando el enfriamiento evaporativo hace caer la temperatura del metal por debajo de cero. Es la referencia más fiable para quien sube por encima de los 2.000 metros o acampa en noches frescas de primavera y otoño.",
+      "queryES": "msr isopro cartucho gas",
+      "queryUS": "msr isopro fuel canister"
+    }
+  ],
+  "sections": [
+    {
+      "id": "punto-ebullicion-y-enfriamiento-evaporativo",
+      "heading": "El punto de ebullición: la razón física por la que tu llama muere",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de cualquier cartucho de camping el combustible está en estado líquido bajo presión. Al abrir la válvula del hornillo, ese líquido debe hervir para transformarse en gas y alimentar la llama. Si la temperatura ambiente está por debajo del punto de ebullición del gas, el líquido simplemente se queda quieto en el fondo de la lata y no sale presión hacia el quemador.",
+        "El n-butano (presente en los cartuchos alargados de cocina portátil o en muchas bombonas económicas) hierve a -0,5 °C. Sin embargo, al salir gas del cartucho se produce un fenómeno llamado enfriamiento evaporativo: el propio envase metálico se enfría varios grados mientras el hornillo está encendido. Por eso, un cartucho de butano puro empieza a fallar ya con temperaturas exteriores de +4 °C o +5 °C."
+      ],
+      "bullets": [
+        "n-Butano: punto de ebullición a -0,5 °C (inútil con heladas).",
+        "Isobutano: punto de ebullición a -11,7 °C (soporta noches frías sin perder flujo).",
+        "Propano: punto de ebullición a -42 °C (aporta el empuje inicial en frío severo)."
+      ],
+      "callout": {
+        "label": "Mito habitual sobre la altura",
+        "text": "La altitud por sí sola no empeora la salida del gas; al contrario, menor presión atmosférica facilita la vaporización. Lo que mata al hornillo en altura es el frío y el viento."
+      }
+    },
+    {
+      "id": "por-que-importa-el-orden-de-consumo",
+      "heading": "Qué pasa con las mezclas baratas de butano y propano",
+      "level": 2,
+      "paragraphs": [
+        "Muchas bombonas estándar etiquetadas como '4 estaciones' contienen en realidad un 75–80 % de butano normal y un 20–25 % de propano, sin isobutano. El primer día funcionan de maravilla porque el propano, al ser mucho más volátil, sale a toda velocidad por la boquilla.",
+        "El problema llega a mitad del viaje: tras tres o cuatro hervidos, casi todo el propano se ha consumido y dentro del cartucho solo queda butano puro. Si esa noche refresca a 1 °C, verás que el cartucho pesa todavía bastante y suena lleno al agitarlo, pero apenas sale una llama diminuta incapaz de calentar el agua."
+      ],
+      "bullets": [
+        "Lee siempre la etiqueta de composición antes de comprar: busca la palabra 'isobutano'.",
+        "Evita mezclas que solo indiquen 'butano / propano' si vas a dormir por debajo de 5 °C.",
+        "Las proporciones ideales para montaña son 80/20 o 70/30 de isobutano y propano."
+      ]
+    },
+    {
+      "id": "trucos-seguros-calentar-cartucho",
+      "heading": "Cómo recuperar presión en frío sin poner en riesgo tu seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Si te despiertas en un vivac a -4 °C y el hornillo apenas tiene fuerza, nunca intentes calentar el cartucho acercándolo a otro fuego ni dejándolo dentro de una olla con agua hirviendo. El aumento súbito de presión puede deformar la base cóncava o hacer explotar la válvula.",
+        "La técnica segura y gratuita consiste en aprovechar tu propio calor corporal. Mete el cartucho dentro del saco de dormir unos 15 minutos antes de levantarte, o abrázalo bajo la chaqueta mientras desmontas el campamento. También ayuda colocar una pequeña base aislante (un trozo de esterilla de espuma de 10 g) debajo del cartucho para que la nieve o la roca helada no le roben calor por conducción."
+      ],
+      "bullets": [
+        "Duerme con el cartucho junto a los pies del saco si prevés temperaturas bajo -5 °C.",
+        "Pon el cartucho en un cuenco con agua templada/fría de arroyo (nunca caliente): el agua a +3 °C calienta un bote que estaba a -8 °C.",
+        "Aísla la base metálica de la nieve usando una tapa de plástico o un recorte de esterilla."
+      ],
+      "callout": {
+        "label": "Precaución absoluta",
+        "text": "Un cartucho sobrecalentado por encima de 50 °C puede reventar. Si puedes tocarlo cómodamente con la mano desnuda sin quemarte, está en rango seguro."
+      }
+    },
+    {
+      "id": "hornillos-regulados-vs-bombona-invertida",
+      "heading": "Hornillo con regulador vs alimentación líquida invertida",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tus salidas superan con frecuencia los -10 °C, ni siquiera el mejor cartucho de isobutano-propano logra mantener una llama potente en posición vertical durante diez minutos seguidos. Aquí entran en juego dos soluciones técnicas.",
+        "La primera son los hornillos verticales con microrregulador (como el Soto WindMaster o el MSR PocketRocket Deluxe), que trabajan bien hasta unos -10 °C o -12 °C sin añadir peso extra de mangueras. La segunda son los hornillos remotos con manguera y tubo precalentador: permiten dar la vuelta al cartucho para inyectar combustible en fase líquida directamente al quemador, funcionando incluso a -20 °C."
+      ],
+      "bullets": [
+        "Hasta -5 °C: cualquier hornillo estándar + mezcla isobutano-propano 80/20.",
+        "De -5 °C a -12 °C: hornillo con microrregulador de presión (~85 g).",
+        "Por debajo de -15 °C: hornillo remoto de cartucho invertido o hornillo de combustible líquido (bencina)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cartucho y hornillo elegir según tu altitud y época",
+    "paragraphs": [
+      "Para rutas de verano por debajo de 2.000 metros, cualquier mezcla comercial te servirá sin gastar dinero extra, aunque el ahorro de peso es idéntico. En cuanto salgas en primavera, otoño o duermas en alta montaña, exige en la etiqueta una mezcla de isobutano-propano (80/20 o 70/30) para no quedarte sin cena caliente con medio bote aún lleno.",
+      "Si estás renovando tu equipo de cocina y sueles hacer travesías alpinas o invernales, invertir en un hornillo ligero con microrregulador de unos 75–90 gramos marca una diferencia enorme frente a los quemadores básicos, manteniendo tiempos de hervido constantes cuando baja el termómetro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi hornillo se apaga en altura si el cartucho todavía suena lleno?",
+      "answer": "Porque la temperatura del líquido dentro del cartucho ha caído por debajo de su punto de ebullición. Si es un cartucho con alto contenido en n-butano, por debajo de 0 °C el líquido no puede vaporizarse para generar presión de salida, aunque quede más de la mitad de la bombona."
+    },
+    {
+      "question": "¿Pesa más una bombona de isobutano-propano que una de butano normal?",
+      "answer": "No, el peso del envase metálico y del contenido neto es prácticamente idéntico (unos 195–205 g para un cartucho de 100 g netos y 370–385 g para uno de 230 g). La diferencia está únicamente en la composición química del gas y su capacidad de vaporizar con frío."
+    },
+    {
+      "question": "¿Pierde calidad el gas si guardo un cartucho empezado de un año para otro?",
+      "answer": "El gas licuado no caduca ni se degrada dentro del envase sellado. Solo debes comprobar que la rosca y la junta de goma estén limpias, que la válvula no tenga fugas y que el envase no presente óxido profundo si lo guardaste en un sótano húmedo."
+    },
+    {
+      "question": "¿Sirve el mismo cartucho de rosca para hornillos de distintas marcas?",
+      "answer": "Sí, casi todos los hornillos ligeros de montaña (MSR, Soto, Jetboil, Primus, Optimus, BRS, Fire-Maple) utilizan la válvula roscada estándar EN417 (rosca Lindal). La única excepción habitual en Europa son los cartuchos azules sin rosca de Campingaz (sistema Easy Clic), que requieren un hornillo específico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

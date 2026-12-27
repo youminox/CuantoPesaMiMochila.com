@@ -1,0 +1,192 @@
+{
+  "id": 163,
+  "slug": "peso-minimo-trail-weight-vs-peso-empaquetado-tienda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Peso Mínimo (Trail Weight) vs Peso Empaquetado en Tiendas",
+  "metaDescription": "Cómo evitar trucos comerciales al comparar fichas de tiendas y qué incluye exactamente cada cifra en báscula.",
+  "primaryKeyword": "diferencia peso minimo y peso empaquetado tienda",
+  "secondaryKeywords": [
+    "diferencia peso minimo y peso empaquetado tienda",
+    "diferencia peso minimo y peso empaquetado tienda senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"diferencia peso minimo y peso empaquetado tienda\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "Diferencia habitual: +180 g a +450 g",
+    "idealCapacityOrRange": "Tiendas 1P / 2P de trekking",
+    "recommendedFor": "Comparar fichas técnicas antes de comprar",
+    "weightRuleTip": "Calcula siempre tu peso real de mochila con piquetas y vientos incluidos",
+    "keyAlert": "El 'Peso Mínimo' excluye piquetas, fundas, vientos y el protector de suelo (footprint)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El peso mínimo (Trail Weight) incluye únicamente los elementos indispensables para montar la tienda: habitáculo interior, doble techo exterior y varillas. El peso empaquetado (Packed Weight) suma además todas las piquetas, vientos tensores, bolsas de transporte y kit de reparación, añadiendo entre 180 y 450 gramos reales a la mochila.",
+  "comparisonTable": {
+    "caption": "Qué incluye cada métrica de peso en la ficha técnica de una tienda",
+    "headers": [
+      "Métrica Comercial",
+      "Qué Incluye",
+      "Qué Excluye",
+      "Diferencia Típica en Báscula"
+    ],
+    "rows": [
+      [
+        "Trail Weight (Peso Mínimo)",
+        "Interior + Doble techo + Varillas",
+        "Piquetas, vientos, fundas, kit reparación, footprint",
+        "Referencia base (ej. 1.250 g)"
+      ],
+      [
+        "Packed Weight (Peso Empaquetado)",
+        "Todo lo anterior + piquetas + vientos + fundas",
+        "Protector de suelo (footprint) si se vende aparte",
+        "+180 g a +450 g sobre mínimo"
+      ],
+      [
+        "Fast Fly / Tarp Mode",
+        "Doble techo + Varillas + Footprint",
+        "Habitáculo interior de malla",
+        "-250 g a -400 g bajo mínimo"
+      ],
+      [
+        "Peso Real en Ruta (con Footprint)",
+        "Packed Weight + Footprint + piquetas extra",
+        "Nada (es el peso real en mochila)",
+        "+350 g a +650 g sobre mínimo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Naturehike Cloud Up 2 (Nylon 20D)",
+      "badge": "Ejemplo Real de Ficha",
+      "bestFor": "Ver en la práctica la diferencia entre peso mínimo y total con footprint",
+      "weightGrams": "1.400 g mínimo / 1.720 g empaquetado",
+      "capacityOrSpec": "2 plazas · Autoportante",
+      "materialOrTech": "Nylon 20D siliconado · Aluminio 7001",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Peso mínimo (tienda + techo + varillas): ~1.400 g",
+        "Peso con piquetas, vientos y funda: ~1.720 g",
+        "Incluye footprint de serie (+220 g adicionales)",
+        "Peso completo con todo en bolsa: ~1.940 g"
+      ],
+      "pros": [
+        "Incluye protector de suelo en el paquete sin coste extra",
+        "Excelente relación ligereza-precio frente a marcas americanas",
+        "Fácil de aligerar dejando el footprint en terrenos de hierba"
+      ],
+      "cons": [
+        "Muchos compradores creen que pesa 1,4 kg y en báscula marca casi 1,95 kg con todo",
+        "Piquetas incluidas algo blandas para suelo pedregoso"
+      ],
+      "analysis": "La Naturehike Cloud Up 2 en versión Nylon 20D ilustra perfectamente por qué conviene leer la letra pequeña antes de comprar. En muchos listados aparece destacada como una tienda de '1,4 kg', cifra que corresponde exclusivamente al cuerpo interior, doble techo y varillas. Al poner la bolsa completa sobre la báscula con sus 11 piquetas, cuerdas tensoras, fundas y el footprint incluido, el peso real sube a unos 1.940 gramos. Conociendo este desglose puedes decidir con criterio: en suelo de hierba de verano puedes dejar el footprint en casa y ahorrar 220 gramos al instante.",
+      "queryES": "naturehike cloud up 2 20d",
+      "queryUS": "naturehike cloud up 2 20d"
+    },
+    {
+      "name": "MSR Hubba Hubba NX 2",
+      "badge": "Referencia Estándar",
+      "bestFor": "Comparar estándares de medición americanos frente a marcas chinas",
+      "weightGrams": "1.540 g mínimo / 1.720 g empaquetado",
+      "capacityOrSpec": "2 plazas · Doble puerta",
+      "materialOrTech": "Nylon 20D / 30D · Varillas DAC",
+      "priceRange": "450–550 €/$",
+      "keySpecs": [
+        "Diferencia muy ajustada entre peso mínimo y empaquetado (+180 g)",
+        "No incluye footprint de serie (se compra aparte, +200 g)",
+        "Varillas DAC Featherlite de alta resistencia",
+        "Bolsas de compresión ligeras"
+      ],
+      "pros": [
+        "Transparencia total en sus especificaciones de peso",
+        "Piquetas MSR Mini Groundhog incluidas muy ligeras",
+        "Gran habitabilidad interior con paredes verticales"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas asiáticas",
+        "Si necesitas footprint hay que sumarlo aparte al presupuesto y al peso"
+      ],
+      "analysis": "MSR suele publicar sus cifras con precisión quirúrgica: en la Hubba Hubba NX 2, la diferencia entre el Trail Weight (1.540 g) y el Packed Weight (1.720 g) es de apenas 180 gramos porque sus piquetas y fundas están muy optimizadas. Es un buen recordatorio de que comparar dos tiendas solo por su 'peso mínimo' puede ser engañoso si una trae accesorios pesados y otra ultraligeros.",
+      "queryES": "msr hubba hubba nx 2",
+      "queryUS": "msr hubba hubba nx 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-comercial-del-peso-minimo",
+      "heading": "Por qué las marcas destacan el Trail Weight en el título del producto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas una tienda de campaña ultraligera en Amazon o en tiendas de montaña, el número grande del titular casi siempre corresponde al 'Trail Weight' o peso mínimo. El motivo es puramente comercial: es más atractivo anunciar una tienda de '980 gramos' que decir '1,35 kg lista para acampar'.",
+        "El problema es que ninguna tienda moderna puede tensar bien su vestíbulo ni resistir rachas de viento sin piquetas ni vientos tensores, y en las tiendas no autoportantes (las que se montan con bastones de trekking) es directamente imposible ponerlas en pie sin piquetas. Por lo tanto, el peso mínimo es una cifra de catálogo que rara vez coincide con lo que metes en la mochila."
+      ],
+      "callout": {
+        "label": "Regla de báscula",
+        "text": "Desconfía de cualquier tienda anunciada 'por debajo de 1 kg' sin especificar si incluye piquetas y varillas. En tiendas de bastones, las varillas no existen, pero las 6–10 piquetas necesarias pesan entre 70 y 130 g."
+      }
+    },
+    {
+      "id": "que-es-el-fast-fly-weight",
+      "heading": "Qué significa 'Fast Fly Weight' y cuándo se puede usar realmente",
+      "level": 2,
+      "paragraphs": [
+        "En muchas fichas técnicas aparece una tercera cifra aún más baja llamada 'Fast Fly Weight' o 'Fast Pitch'. Se refiere al peso de montar únicamente el doble techo exterior, las varillas y el protector de suelo (footprint), dejando el habitáculo interior de malla en casa.",
+        "Este modo permite ahorrar entre 250 y 400 gramos y funciona bien en salidas rápidas sin insectos o en bivacs de alta montaña. Sin embargo, pierdes la protección frente a mosquitos, garrapatas y corrientes de aire frías a ras de suelo, y además necesitas haber comprado el footprint compatible para que las varillas tengan donde anclarse."
+      ]
+    },
+    {
+      "id": "como-reducir-el-peso-empaquetado-sin-gastar",
+      "heading": "Cómo rebajar 150–250 gramos de tu tienda en casa",
+      "level": 2,
+      "paragraphs": [
+        "Una vez entiendes el desglose del peso empaquetado, puedes recortar gramos innecesarios sin comprometer la seguridad en montaña. La mayoría de tiendas económicas incluyen bolsas gruesas, piquetas pesadas de acero o aluminio básico y un exceso de cuerdas.",
+        "Sustituir las bolsas originales de tienda y varillas por una única bolsa estanca fina o guardar la tienda suelta en un bolsillo exterior ahorra entre 50 y 90 gramos. Cambiar las piquetas genéricas por piquetas en Y o de titanio recortará otros 60–100 gramos, y si el terreno es blando y llevas una esterilla resistente, puedes prescindir del footprint."
+      ],
+      "bullets": [
+        "Pesa cada componente por separado en tu báscula de cocina al recibir la tienda.",
+        "Guarda las varillas en el bolsillo lateral de la mochila y la tela comprimida aparte para repartir mejor el volumen.",
+        "Si vas en pareja, uno carga el doble techo y las piquetas, y el otro el habitáculo interior y las varillas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist para comparar dos tiendas en igualdad de condiciones",
+    "paragraphs": [
+      "Cuando pongas cara a cara dos modelos en tu hoja de cálculo de peso, asegúrate de comparar siempre 'Packed Weight con Packed Weight' o 'Trail Weight con Trail Weight'. Si una marca incluye el footprint de serie (como Naturehike o algunas 3F UL Gear) y otra lo vende aparte (como MSR o Big Agnes), resta el peso del footprint antes de comparar.",
+      "Por último, recuerda que las tolerancias textiles de fabricación suelen rondar un ±5%. Es completamente normal que una tienda anunciada en 1.500 gramos marque 1.560 gramos en tu báscula por el exceso de sellado de costuras o la humedad ambiental del tejido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El peso mínimo de una tienda incluye las varillas?",
+      "answer": "Sí. En tiendas con estructura propia, el Trail Weight o peso mínimo incluye el cuerpo interior, el doble techo y las varillas. Lo que deja fuera son las piquetas, los vientos tensores, las fundas de tela y el kit de reparación."
+    },
+    {
+      "question": "¿Cuántos gramos suman normalmente las piquetas y fundas de una tienda?",
+      "answer": "Entre 180 y 350 gramos en tiendas de trekking de gama media, y hasta 450 gramos si la tienda incluye un protector de suelo (footprint) de serie dentro de la misma bolsa."
+    },
+    {
+      "question": "¿Es obligatorio llevar el footprint o protector de suelo?",
+      "answer": "No es obligatorio. En terrenos de hierba, tierra limpia o nieve, el suelo de la tienda aguanta perfectamente sin protector. El footprint solo es muy recomendable si acampas habitualmente sobre roca afilada, espinos o grava volcánica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

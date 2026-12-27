@@ -1,0 +1,270 @@
+{
+  "id": 228,
+  "slug": "mejores-linternas-frontales-petzl-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "Mejores Linternas Frontales Petzl: Bindi, Tikka, Actik y Swift",
+  "metaDescription": "Qué frontal Petzl elegir según peso y ruta nocturna: comparamos Bindi (35 g), Tikkina, Tikka Core, Actik Core (600 lm) y Swift RL (1100 lm).",
+  "primaryKeyword": "mejores linternas frontales petzl",
+  "secondaryKeywords": [
+    "mejores linternas frontales petzl",
+    "mejores linternas frontales petzl amazon",
+    "Petzl Actik Core peso",
+    "comparativa bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para mejores linternas frontales petzl comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Petzl Actik Core",
+    "Petzl Swift RL",
+    "Petzl Bindi",
+    "Petzl Tikka Core"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "35 g – 100 g",
+    "idealCapacityOrRange": "200 lm – 1.100 lm",
+    "recommendedFor": "Senderismo nocturno, vivac y trail running",
+    "weightRuleTip": "El sistema Hybrid Concept evita cargar pilas de repuesto",
+    "keyAlert": "La potencia máxima en lúmenes dura pocos minutos antes de bajar por regulación térmica: fíjate en la autonomía en modo medio."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1853,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Petzl, la Actik Core (88 g, 600 lm) es la opción más equilibrada para trekking de varios días gracias a su batería recargable Hybrid Concept. Si buscas peso mínimo para campamento y emergencias, elige la Petzl Bindi (35 g); si haces trail nocturno técnico, la Swift RL (100 g, 1.100 lm) con ajuste automático.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, potencia y alimentación en linternas frontales Petzl",
+    "headers": [
+      "Modelo / Parámetro",
+      "Peso Real",
+      "Capacidad / Rango",
+      "Material / Tecnología",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Petzl Bindi",
+        "35 g",
+        "200 lm / 36 m",
+        "Batería integrada 680 mAh · IPX4",
+        "Campamento, Camino y backup UL"
+      ],
+      [
+        "Petzl Tikka Core",
+        "84 g",
+        "450 lm / 75 m",
+        "Hybrid Concept (Core + 3 AAA) · IPX4",
+        "Senderismo general y refugios"
+      ],
+      [
+        "Petzl Actik Core",
+        "88 g",
+        "600 lm / 115 m",
+        "Hybrid Concept + haz mixto · IPX4",
+        "Trekking exigente y aproximaciones"
+      ],
+      [
+        "Petzl Swift RL",
+        "100 g",
+        "1.100 lm / 155 m",
+        "Reactive Lighting + batería 2350 mAh",
+        "Trail nocturno y alta montaña técnica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Petzl Actik Core",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Trekkers que buscan un frontal polivalente para caminar de noche y campamento",
+      "weightGrams": "88 g",
+      "capacityOrSpec": "600 lúmenes · 115 m alcance",
+      "materialOrTech": "Hybrid Concept (Batería Core 1250 mAh o 3 AAA)",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Peso verificado de 88 g con batería Core incluida",
+        "Haz mixto (ancho para ver de cerca y focalizado para sendero)",
+        "Luz roja fija e intermitente para no deslumbrar",
+        "Botón único ergonómico con bloqueo de transporte"
+      ],
+      "pros": [
+        "Admite batería recargable Core o 3 pilas AAA de emergencia sin adaptador",
+        "Excelente equilibrio entre potencia sostenida (100 lm durante 7 h) y peso",
+        "Cinta reflectante desmontable y lavable"
+      ],
+      "cons": [
+        "Resistencia al agua IPX4 (soporta lluvia, pero no inmersión)",
+        "La batería Core se carga mediante micro-USB o USB-C según lote reciente"
+      ],
+      "analysis": "La Petzl Actik Core es el frontal de referencia para la inmensa mayoría de senderistas y montañeros. Con 88 gramos en báscula, ofrece una combinación de haz ancho y concentrado que marca la diferencia cuando oscurece en un sendero pedregoso: no solo ilumina la señal del PR a cien metros, sino que mantiene visible cada raíz bajo tus pies. Su gran baza frente a frontales puramente de batería integrada es el sistema Hybrid Concept. Puedes salir de casa con la batería Core cargada desde tu powerbank y, si una etapa se complica en invierno, insertar tres pilas alcalinas o de litio AAA para recuperar luz al instante. Incluye funda Shell Lite que transforma el frontal en lámpara de techo dentro de la tienda.",
+      "queryES": "Petzl Actik Core linterna frontal",
+      "queryUS": "Petzl Actik Core Headlamp"
+    },
+    {
+      "name": "Petzl Swift RL",
+      "badge": "Máxima Potencia",
+      "bestFor": "Trail running nocturno, crestas técnicas y esquí de travesía",
+      "weightGrams": "100 g",
+      "capacityOrSpec": "1.100 lúmenes · 155 m alcance",
+      "materialOrTech": "Reactive Lighting · Batería Litio 2350 mAh",
+      "priceRange": "95–120 €/$",
+      "keySpecs": [
+        "Sensor Reactive Lighting que regula la luz automáticamente",
+        "100 g totales con cinta trasera dividida de gran sujeción",
+        "Indicador de carga de 5 niveles muy preciso",
+        "Modo luz roja y bloqueo electrónico"
+      ],
+      "pros": [
+        "Potencia sobresaliente de 1.100 lm en apenas 100 gramos",
+        "El ajuste automático alarga muchísimo la batería al mirar el mapa o los pies",
+        "Cinta trasera partida que evita rebotes al correr o descender rápido"
+      ],
+      "cons": [
+        "No admite pilas AAA de respaldo (usa batería específica recargable)",
+        "El sensor automático puede parpadear si hay niebla densa o lluvia fuerte (conviene pasar a modo estándar)"
+      ],
+      "analysis": "Si caminas de noche por terreno técnico o practicas fast hiking antes del amanecer, los 12 gramos extra de la Petzl Swift RL respecto a la Actik Core multiplican tu visibilidad. Alcanza 1.100 lúmenes y estrena un perfil mucho más compacto con batería de 2.350 mAh integrada en la parte frontal. Su tecnología estrella, Reactive Lighting, mide la luz reflejada en el entorno mediante un sensor óptico: cuando levantas la vista hacia un barranco abre el haz al máximo, y cuando bajas la mirada hacia el reloj o el mapa atenúa la potencia al instante para no cegarte ni gastar batería. Con lluvia muy intensa o niebla espesa conviene desactivar el sensor con un toque largo y usar el modo estándar constante.",
+      "queryES": "Petzl Swift RL 1100 linterna frontal",
+      "queryUS": "Petzl Swift RL Headlamp 1100"
+    },
+    {
+      "name": "Petzl Bindi",
+      "badge": "Más Ligera",
+      "bestFor": "Ultraligeros, campamento, albergues del Camino y luz de emergencia",
+      "weightGrams": "35 g",
+      "capacityOrSpec": "200 lúmenes · 36 m alcance",
+      "materialOrTech": "Batería integrada 680 mAh · Cordón elástico fino",
+      "priceRange": "38–48 €/$",
+      "keySpecs": [
+        "Apenas 35 gramos reales en báscula",
+        "Cordón elástico ultrafino que cabe en cualquier bolsillo",
+        "Luz roja nocturna y tres niveles de luz blanca",
+        "Cuerpo orientable 360°"
+      ],
+      "pros": [
+        "Peso ridículo que no notas ni en la frente ni alrededor del cuello",
+        "Carga sencilla con el mismo cable USB de tu teléfono (con adaptador o micro-USB)",
+        "Suficiente para cocinar, montar tienda y caminar por pistas fáciles"
+      ],
+      "cons": [
+        "Batería limitada (2 horas al máximo de 200 lm, 3 h a 100 lm)",
+        "No recomendable para descensos técnicos en alta montaña"
+      ],
+      "analysis": "La Petzl Bindi redefine el concepto de linterna minimalista con sus 35 gramos verificados. En lugar de una cinta ancha tradicional, utiliza un cordón elástico fino de ajuste rápido que también permite colgarla del cuello o engancharla al techo de la tienda sin ocupar espacio. Sus 200 lúmenes máximos bastan para orientarse en pistas forestales, recorrer senderos bien marcados al amanecer o moverte por un refugio sin molestar gracias a su led rojo. No es un frontal para pasar la noche entera buscando hitos en un pedregal alpino, pero como luz principal en verano o como segundo frontal de emergencia en la mochila resulta imbatible por tamaño y peso.",
+      "queryES": "Petzl Bindi 200 linterna frontal",
+      "queryUS": "Petzl Bindi Ultralight Headlamp"
+    },
+    {
+      "name": "Petzl Tikka Core",
+      "badge": "Clásico Renovado",
+      "bestFor": "Senderistas de fin de semana, camping y refugios de montaña",
+      "weightGrams": "84 g",
+      "capacityOrSpec": "450 lúmenes · 75 m alcance",
+      "materialOrTech": "Hybrid Concept + Reflector fosforescente",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Peso de 84 g con batería Core",
+        "Reflector fosforescente para localizarla en la oscuridad",
+        "Luz roja fija e intermitente",
+        "Compatible con 3 pilas AAA"
+      ],
+      "pros": [
+        "Haz amplio muy homogéneo ideal para tareas de campamento",
+        "El aro fosforescente se encuentra fácil dentro del saco o tienda",
+        "Incluye batería Core y funda difusora"
+      ],
+      "cons": [
+        "Menos alcance en sendero abierto que la Actik Core (75 m vs 115 m)",
+        "Diferencia de precio pequeña frente a la Actik Core"
+      ],
+      "analysis": "La Petzl Tikka Core moderniza el frontal más vendido de la historia incorporando la batería recargable Core de serie. Pesa 84 gramos y ofrece 450 lúmenes con un haz predominantemente amplio y suave, muy agradable para cocinar, leer el mapa o caminar a ritmo tranquilo por pistas y caminos anchos. Mantiene detalles clásicos muy agradecidos en ruta, como el reflector fosforescente que brilla suavemente tras apagarla para que la encuentres a tientas dentro de la tienda. Si sueles caminar de noche por senderos técnicos, la Actik Core merece la pequeña diferencia de precio por su haz mixto de mayor alcance; si tu uso principal es campamento y albergues, la Tikka Core cumple de sobra.",
+      "queryES": "Petzl Tikka Core linterna frontal",
+      "queryUS": "Petzl Tikka Core Headlamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-hybrid-concept-petzl",
+      "heading": "Qué es Hybrid Concept y por qué ahorra peso en travesías largas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes de las gamas Tikka, Tikkina y Actik de Petzl es la arquitectura Hybrid Concept. El compartimento trasero acepta indistintamente la batería recargable Core (que pesa 23 g) o tres pilas AAA convencionales (unos 35 g), sin necesidad de adaptadores externos.",
+        "En rutas de varios días donde ya llevas un powerbank ultraligero para el teléfono o el GPS, usar la batería Core te evita cargar juegos de pilas AAA de repuesto. Además, la batería de litio mantiene un rendimiento muy superior a las pilas alcalinas cuando la temperatura cae por debajo de cero."
+      ],
+      "bullets": [
+        "Batería Core: 23 g, se recarga directamente por cable USB sin sacarla casi del bolsillo.",
+        "Pilas AAA de litio: mejor alternativa desechable para frío extremo y emergencias.",
+        "Evita pilas alcalinas en invierno: pierden voltaje rápido con heladas."
+      ],
+      "callout": {
+        "label": "Dato real de autonomía",
+        "text": "En casi todos los frontales Petzl, el modo medio (100 lúmenes) ofrece entre 7 y 10 horas de luz útil continua, suficiente para caminar dos o tres noches completas sin recargar."
+      }
+    },
+    {
+      "id": "lumenes-reales-vs-marketing",
+      "heading": "Lúmenes máximos frente a luz útil sostenida en ruta",
+      "level": 2,
+      "paragraphs": [
+        "Ver 600 o 1.100 lúmenes en la caja resulta llamativo, pero conviene entender cómo funcionan las normas ANSI FL1. La potencia máxima anunciada se mide a los pocos segundos de encender la linterna; tras unos minutos, el chip reduce progresivamente la intensidad para no sobrecalentar el led ni agotar la batería en media hora.",
+        "Para caminar a paso normal por un sendero de montaña, entre 100 y 150 lúmenes sostenidos son más que suficientes para distinguir piedras y raíces con claridad. Reserva la potencia máxima únicamente para momentos puntuales en los que necesites localizar un hito lejano o cruzar un paso delicado."
+      ],
+      "bullets": [
+        "7–10 lúmenes: leer, buscar cosas en la mochila o moverte en el vivac.",
+        "100 lúmenes: caminar por sendero estándar con buena autonomía.",
+        "300–600 lúmenes: descensos rápidos, trail running o búsqueda de ruta."
+      ]
+    },
+    {
+      "id": "luz-roja-y-bloqueo-transporte",
+      "heading": "Luz roja y bloqueo de botón: dos detalles clave en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Los cuatro modelos analizados incluyen led de luz roja. Su utilidad va mucho más allá de la estética: permite consultar el mapa o salir de la tienda de madrugada sin perder la adaptación natural de tu pupila a la oscuridad y sin despertar a tus compañeros de refugio o albergue.",
+        "Igualmente importante es activar siempre el bloqueo mecánico o electrónico (manteniendo pulsado el botón 4 segundos) antes de guardar el frontal en el bolsillo superior de la mochila. Un encendido accidental dentro de la tapa puede dejar el frontal completamente descargado justo cuando cae la noche."
+      ],
+      "bullets": [
+        "Luz roja fija: ideal para refugios, albergues y lectura nocturna.",
+        "Bloqueo de botón: obligatorio antes de meter el frontal en la mochila."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué linterna frontal Petzl comprar según tu estilo de ruta",
+    "paragraphs": [
+      "Si haces senderismo clásico, travesías de varios días con vivac o salidas de fin de semana que a veces se alargan hasta el anochecer, la Petzl Actik Core es la compra más redonda por sus 88 gramos, haz mixto y compatibilidad híbrida. Es el frontal que menos limitaciones presenta en cualquier estación.",
+      "Si tu prioridad absoluta es bajar el peso base en verano o en el Camino de Santiago y apenas caminas de noche, la Petzl Bindi (35 g) te dará luz fiable ocupando menos que un huevo. Por el contrario, si corres por montaña o te mueves por crestas técnicas de noche, invierte en los 100 gramos de la Swift RL."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa la Petzl Actik Core en comparación con la Tikkina?",
+      "answer": "La Petzl Actik Core pesa 88 gramos con su batería Core incluida, mientras que la Tikkina básica pesa unos 92 gramos si la usas con tres pilas AAA alcalinas (o unos 78 g con batería Core aparte). La Actik Core ofrece el doble de potencia, luz roja y haz mixto por prácticamente el mismo peso."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables NiMH o de litio AAA en los frontales Hybrid Concept?",
+      "answer": "Sí, todos los modelos Petzl con etiqueta Hybrid Concept (Tikkina, Tikka, Actik y sus versiones Core) admiten pilas alcalinas, recargables NiMH y pilas de litio AAA sin necesidad de adaptadores. Eso sí, el voltaje de la batería Core optimiza ligeramente mejor el modo máximo que las pilas estándar."
+    },
+    {
+      "question": "¿La Petzl Bindi sirve para caminar de noche por montaña?",
+      "answer": "Sirve para pistas forestales, senderos sencillos y aproximaciones cortas a ritmo tranquilo, donde sus 100 a 200 lúmenes ofrecen visibilidad suficiente durante 2 a 3 horas. Sin embargo, para terrenos técnicos, pedregales o rutas donde debas caminar varias horas seguidas a oscuras, conviene llevar al menos una Tikka Core o Actik Core."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Petzl Tikka normal y la Tikka Core?",
+      "answer": "La linterna en sí es idéntica, pero la Tikka estándar viene de fábrica con tres pilas AAA desechables y sin funda difusora, mientras que la Tikka Core incluye la batería recargable Core por USB y la bolsita Shell Lite para convertirla en lámpara de tienda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 167,
+  "slug": "filtrar-agua-por-gravedad-en-campamento-como-montar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Cómo Montar un Filtro de Agua por Gravedad Sin Apretar",
+  "metaDescription": "Convierte tu Sawyer Squeeze y una bolsa de boca ancha en un sistema manos libres que filtra 2 litros en 3 minutos en campamento.",
+  "primaryKeyword": "como hacer filtro agua por gravedad senderismo",
+  "secondaryKeywords": [
+    "como hacer filtro agua por gravedad senderismo",
+    "como hacer filtro agua por gravedad senderismo senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como hacer filtro agua por gravedad senderismo\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "175 g – 210 g sistema completo",
+    "idealCapacityOrRange": "2 litros cada 3–4 minutos",
+    "recommendedFor": "Campamentos base, parejas y grupos de 2–4",
+    "weightRuleTip": "Bolsa CNOC Vecto (76 g) + Sawyer Squeeze (85 g) + adaptador (14 g)",
+    "keyAlert": "Deja siempre un pequeño respiradero de aire en la botella limpia inferior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1484,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar un filtro por gravedad sin apretar, enrosca un filtro de fibra hueca (como el Sawyer Squeeze) a una bolsa flexible de boca ancha (CNOC Vecto de 2L), cuélgala de una rama a un metro de altura y conecta la salida a una botella limpia mediante un adaptador roscado azul. Filtrarás 2 litros en 3 minutos sin esfuerzo.",
+  "comparisonTable": {
+    "caption": "Desglose de pesos y caudal de un kit de filtrado por gravedad ultraligero",
+    "headers": [
+      "Componente del Sistema",
+      "Función",
+      "Peso Real",
+      "Alternativa / Nota"
+    ],
+    "rows": [
+      [
+        "Bolsa sucia CNOC Vecto 2L (28 mm)",
+        "Recoger agua en arroyos someros y colgar",
+        "76 g",
+        "Bolsas Sawyer originales (36 g, pero difíciles de llenar)"
+      ],
+      [
+        "Filtro Sawyer Squeeze SP129",
+        "Filtrado 0.1 micras (bacterias y protozoos)",
+        "85 g",
+        "Katadyn BeFree 1L (63 g, rosca 42 mm)"
+      ],
+      [
+        "Adaptador azul Sawyer (Coupling)",
+        "Unir salida del filtro a botella limpia rosca 28 mm",
+        "14 g",
+        "Se puede sustituir por tubo de silicona de 50 cm (35 g)"
+      ],
+      [
+        "Cordino ligero para colgar (1 m)",
+        "Suspender la bolsa llena de una rama o bastón",
+        "6 g",
+        "La propia hebilla deslizante de CNOC sirve de asa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sawyer Squeeze SP129",
+      "badge": "Filtro Base Más Versátil",
+      "bestFor": "Sistemas por gravedad duraderos y fáciles de limpiar en ruta",
+      "weightGrams": "85 g (solo filtro)",
+      "capacityOrSpec": "0.1 micras · Rosca estándar 28 mm",
+      "materialOrTech": "Fibra hueca de alta capacidad · Retrolavado",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Compatible con botellas estándar de plástico (rosca 28 mm)",
+        "Caudal elevado de 1.7 L/min por gravedad con buena altura",
+        "Vida útil teórica superior a 370.000 litros",
+        "Permite retrolavado directo con botella limpia y adaptador"
+      ],
+      "pros": [
+        "Su rosca 28 mm encaja en millones de botellas desechables",
+        "Incluye en la caja el adaptador azul necesario para gravedad",
+        "Resiste temporadas enteras si se retrolava con regularidad"
+      ],
+      "cons": [
+        "Si se congela con agua dentro se fracturan las fibras internas",
+        "Pierde caudal rápido si filtras agua muy turbia sin pre-filtrar"
+      ],
+      "analysis": "El Sawyer Squeeze es la pieza central del 90% de los filtros por gravedad ultraligeros. A diferencia del modelo Mini (que se atasca rápido y gotea lento por gravedad), el Squeeze tiene un diámetro interno amplio que deja caer el agua con fluidez en cuanto colocas la bolsa sucia por encima de la botella limpia. Además, su versión completa suele incluir la pieza azul de acoplamiento roscado que sirve tanto para montar el sistema por gravedad como para hacer el retrolavado sin cargar con la jeringuilla de plástico.",
+      "queryES": "sawyer squeeze filtro agua",
+      "queryUS": "sawyer squeeze water filter"
+    },
+    {
+      "name": "CNOC Vecto 2L (Rosca 28 mm)",
+      "badge": "Bolsa Sucia Imprescindible",
+      "bestFor": "Llenar agua rápido en charcos o arroyos con poca corriente",
+      "weightGrams": "76 g",
+      "capacityOrSpec": "2 litros · Boca ancha deslizante",
+      "materialOrTech": "TPU libre de BPA · Resistencia hasta 100 kg",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Apertura trasera completa con cierre deslizante estanco",
+        "Rosca frontal de 28 mm compatible con Sawyer Squeeze",
+        "Anilla integrada en el deslizador para colgar fácilmente",
+        "Material TPU suave muy fácil de enrollar"
+      ],
+      "pros": [
+        "Se llena en 5 segundos incluso en hilos de agua de 2 cm",
+        "Fácil de secar por dentro y limpiar tras usarla",
+        "Aguanta colgada llena con 2 kg sin rasgarse"
+      ],
+      "cons": [
+        "El TPU nuevo puede dejar un ligero sabor plástico los primeros usos",
+        "Más cara que las bolsas rígidas incluidas con el filtro"
+      ],
+      "analysis": "Las bolsas estrechas que vienen con el Sawyer Squeeze son desesperantes de llenar en arroyos lentos y suelen agrietarse por las esquinas al apretarlas. La CNOC Vecto de 2 litros soluciona ambos problemas: abres su boca ancha trasera, recoges dos litros de una sola pasada, cierras la barra deslizante y la cuelgas de una rama. Sus 76 gramos se amortizan en comodidad cada tarde al llegar al campamento.",
+      "queryES": "cnoc vecto 2l 28mm",
+      "queryUS": "cnoc vecto 2l 28mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-filtrar-por-gravedad-en-campamento",
+      "heading": "Ventajas de filtrar por gravedad frente a apretar la bolsa",
+      "level": 2,
+      "paragraphs": [
+        "Apretar una bolsa blanda de agua durante varios minutos al final de una etapa de 25 kilómetros cansa las manos, acaba fatigando las costuras del depósito y te obliga a estar pendiente del proceso. Al pasar a un sistema por gravedad, aprovechas la propia presión de la columna de agua para que el filtro trabaje solo mientras tú montas la tienda, te cambias de calcetines o preparas la cena.",
+        "Además, el filtrado por gravedad prolonga la vida de los depósitos flexibles al eliminar el estrés mecánico de retorcer y exprimir el plástico. Con apenas 175–185 gramos totales en la mochila, consigues un caudal constante de 2 litros cada 3 o 4 minutos suficiente para hidratar y cocinar para dos personas."
+      ],
+      "bullets": [
+        "Cero esfuerzo manual ni fugas por apretar demasiado fuerte.",
+        "Manos libres durante 3–4 minutos para montar el campamento.",
+        "Mayor durabilidad de la bolsa sucia al no someterla a torsión."
+      ]
+    },
+    {
+      "id": "montaje-paso-a-paso-sistema-gravedad",
+      "heading": "Cómo montar el filtro por gravedad paso a paso en menos de 1 minuto",
+      "level": 2,
+      "paragraphs": [
+        "El montaje más ligero y compacto prescinde de mangueras largas y se basa en tres piezas unidas en vertical: la bolsa sucia arriba, el filtro roscado en medio y la botella limpia abajo. Si prefieres dejar la botella apoyada en el suelo mientras la bolsa cuelga alto, puedes añadir un tubo de silicona alimentaria de 40 cm (unos 30 g) a la salida del filtro, aunque con el acoplador directo todo el conjunto queda suspendido y ocupa menos.",
+        "Llena la bolsa CNOC Vecto por su boca ancha procurando evitar sedimentos del fondo. Enrosca el filtro Sawyer Squeeze en la boquilla de 28 mm asegurándote de que la junta tórica blanca esté bien colocada para evitar goteos de agua sin tratar. En el otro extremo del filtro, enrosca el adaptador azul de acoplamiento y une ahí tu botella limpia vacía."
+      ],
+      "bullets": [
+        "1. Llena la bolsa de 2L y cierra bien el deslizador superior.",
+        "2. Enrosca el filtro respetando el sentido de la flecha (Flow hacia abajo).",
+        "3. Une la botella limpia con el adaptador azul y deja media vuelta floja.",
+        "4. Cuelga el conjunto de una rama, mosquetón o bastón clavado."
+      ],
+      "callout": {
+        "label": "Truco clave sin atascos",
+        "text": "Nunca enrosques a tope la botella limpia inferior: deja media vuelta sin apretar para que escape el aire desplazado por el agua; si no hay salida de aire, el filtrado se detendrá por vacío en 10 segundos."
+      }
+    },
+    {
+      "id": "mantenimiento-retrolavado-y-proteccion-heladas",
+      "heading": "Mantenimiento en ruta: retrolavado y qué hacer si hiela",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que el caudal por gravedad cae por debajo de un litro cada tres minutos, es señal de que el limo o las partículas finas han saturado parcialmente las fibras huecas. Aprovecha el mismo adaptador azul para invertir la dirección: llena la botella limpia, únelos a presión y aprieta con fuerza para hacer circular agua limpia en sentido contrario hacia el filtro.",
+        "El único enemigo mortal de cualquier filtro de fibra hueca (Sawyer o Katadyn) es la congelación. Cuando el agua atrapada en los microtubos se convierte en hielo, se expande y rompe las membranas de forma invisible. Si la temperatura nocturna va a bajar de 2 °C, sacude bien el filtro para vaciar el exceso de agua, mételo en una bolsa hermética y guárdalo dentro del saco de dormir junto a tu cuerpo."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-improvisar-kit-gravedad",
+      "heading": "Errores comunes que frenan el caudal o contaminan el agua",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es el bloqueo por presión de aire en la botella inferior al usar el adaptador roscado completamente apretado. El segundo error frecuente es usar un filtro Sawyer Mini en lugar del Squeeze: su menor superficie de filtrado hace que por gravedad avance gota a gota, tardando hasta 15 minutos por litro.",
+        "Por último, ten cuidado de no permitir que agua sucia escurra por el exterior de la bolsa y caiga por la rosca hacia la botella limpia cuando esta está ligeramente desenroscada para ventilar. Seca el exterior del filtro antes de colgarlo o usa un trozo de tubo de silicona para separar la botella limpia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué componentes comprar para armar tu kit por gravedad",
+    "paragraphs": [
+      "No necesitas gastar 90 € en un kit comercial cerrado de gravedad con bolsas pesadas y válvulas metálicas. Comprando por separado un filtro Sawyer Squeeze (que ya trae el acoplador azul en la mayoría de packs actuales) y una bolsa CNOC Vecto 2L con rosca de 28 mm, tendrás un sistema más ligero, más fácil de limpiar y reparable con cualquier botella de agua estándar.",
+      "Si ya utilizas un Katadyn BeFree de rosca 42 mm, también puedes montar un sistema por gravedad utilizando una bolsa Hydrapak Seeker de 2L o 3L colgada y un tubo corto conectado a la boquilla deportiva, aunque la rosca universal de 28 mm de Sawyer sigue ofreciendo mayor compatibilidad en ruta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en filtrar 2 litros un sistema casero con Sawyer Squeeze?",
+      "answer": "Con un filtro limpio, una bolsa de 2 litros colgada y el respiradero de aire ligeramente abierto en la botella inferior, tarda entre 3 y 4 minutos en llenar dos litros completos sin tocar nada."
+    },
+    {
+      "question": "¿Puedo usar bolsas de hidratación normales en lugar de la CNOC Vecto?",
+      "answer": "Sí, cualquier bolsa blanda con rosca de 28 mm (como las Platypus Platy o las propias bolsas Sawyer) funciona, pero llenarlas en arroyos poco profundos es lento y carecen de un asa superior tan práctica para colgarlas boca abajo."
+    },
+    {
+      "question": "¿Sirve el Sawyer Mini para montar un filtro por gravedad?",
+      "answer": "Funciona, pero es poco recomendable. Su caudal por gravedad es muy lento (alrededor de 8 a 12 minutos por litro) y se obstruye con facilidad frente a aguas con algo de turbidez, por lo que los 28 gramos extra del Squeeze compensan con creces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

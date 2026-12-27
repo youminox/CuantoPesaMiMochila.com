@@ -1,0 +1,220 @@
+{
+  "id": 218,
+  "slug": "como-hacer-cafe-en-montana-opciones-ultraligeras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Cómo Hacer Buen Café en Montaña Cargando Menos de 30 Gramos",
+  "metaDescription": "Comparamos café soluble de especialidad, filtro plegable de 12 g y AeroPress Go por sabor, limpieza y peso en mochila.",
+  "primaryKeyword": "como hacer cafe senderismo ligero trekking",
+  "secondaryKeywords": [
+    "como hacer cafe senderismo ligero trekking",
+    "como hacer cafe senderismo ligero trekking senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como hacer cafe senderismo ligero trekking\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "GSI Outdoors Ultralight Java Drip",
+    "AeroPress Go"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "5 g – 310 g",
+    "idealCapacityOrRange": "12 g filtro vs 0 g equipo",
+    "recommendedFor": "Vivac, travesías y campamento UL",
+    "weightRuleTip": "El café soluble ahorra agua y gas",
+    "keyAlert": "Evita prensas francesas pesadas o cafeteras italianas en trekking de varios días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1303,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer buen café en montaña cargando menos de 30 gramos tienes tres opciones reales: café soluble de especialidad (0 g de equipo, 5 g por taza), bolsas de goteo desechables (9 g por taza) o un filtro plegable GSI Ultralight Java Drip (12 g) con café molido. La AeroPress Go pesa 310 g y solo compensa en campamento base.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para preparar café en ruta por peso real y residuos",
+    "headers": [
+      "Método",
+      "Peso Equipo",
+      "Calidad en Taza",
+      "Consumo Agua/Gas",
+      "Limpieza y Basura"
+    ],
+    "rows": [
+      [
+        "Soluble de especialidad",
+        "0 g",
+        "Notable (4/5)",
+        "Mínimo (solo calentar)",
+        "Solo sobre vacío (1 g)"
+      ],
+      [
+        "Bolsas de goteo (Drip bags)",
+        "0 g",
+        "Muy buena (4.5/5)",
+        "Medio",
+        "Bolsa húmeda para bajar"
+      ],
+      [
+        "GSI Ultralight Java Drip",
+        "12 g",
+        "Muy buena (4.5/5)",
+        "Medio + enjuague",
+        "Posos húmedos a bolsa zip"
+      ],
+      [
+        "Estilo Cowboy (infusión directa)",
+        "0 g",
+        "Media (3/5)",
+        "Alto (hervir + limpiar)",
+        "Posos pegados al cazo"
+      ],
+      [
+        "AeroPress Go",
+        "310 g",
+        "Excelente (5/5)",
+        "Alto (lavar émbolo)",
+        "Pastilla compacta + filtro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "GSI Outdoors Ultralight Java Drip",
+      "badge": "Ganador Ultraligero",
+      "bestFor": "Amantes del café de filtro recién molido que no quieren cargar más de 15 gramos",
+      "weightGrams": "12 g",
+      "capacityOrSpec": "Malla de nylon fina reutilizable",
+      "materialOrTech": "Nylon + 3 patas plegables de plástico",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "12 gramos exactos en báscula",
+        "Se encaja en el borde de tazas de titanio de 350 a 750 ml",
+        "No necesita filtros de papel desechables",
+        "Se guarda plano debajo del cartucho de gas"
+      ],
+      "pros": [
+        "Peso prácticamente inapreciable para tener café molido real",
+        "Sin consumibles de papel que generar o olvidar",
+        "Caben hasta dos cucharadas generosas de café molido"
+      ],
+      "cons": [
+        "Hay que bajar los posos húmedos en una bolsa zip",
+        "Requiere un chorrito de agua extra para enjuagar la malla"
+      ],
+      "analysis": "El GSI Outdoors Ultralight Java Drip es la solución clásica del senderismo ligero para tomar café molido de verdad sin lastrar la mochila. Pesa 12 gramos, se despliega mediante tres patas flexibles que muerden el borde de cualquier taza de titanio y filtra por goteo sin necesidad de filtros de papel. En montaña conviene usar un molido medio-grueso: si el café está demasiado fino, la malla tarda en drenar y el agua se enfría rápido en días ventosos. Al terminar, sacudes los posos en tu bolsa de basura y pasas un dedo con un poco de agua para dejarlo limpio.",
+      "queryES": "gsi outdoors ultralight java drip",
+      "queryUS": "gsi outdoors ultralight java drip"
+    },
+    {
+      "name": "AeroPress Go",
+      "badge": "Mejor sabor sin límite de peso",
+      "bestFor": "Rutas cortas, acampada en coche o salidas donde el ritual del café manda sobre el peso",
+      "weightGrams": "310 g",
+      "capacityOrSpec": "237 ml (taza integrada)",
+      "materialOrTech": "Polipropileno libre de BPA + silicona",
+      "priceRange": "38–48 €/$",
+      "keySpecs": [
+        "310 gramos el kit completo con tapa y cuchara",
+        "Todo se guarda dentro de su propia taza con tapa de silicona",
+        "Incluye portafiltros para 20 filtros de papel",
+        "Extracción limpia por presión sin amargor"
+      ],
+      "pros": [
+        "Sabor casi de cafetería independientemente de la altitud",
+        "Expulsa los posos en una pastilla seca facilísima de recoger",
+        "Limpieza en segundos con muy poca agua"
+      ],
+      "cons": [
+        "310 g equivalen a casi toda la cocina de titanio completa",
+        "Ocupa un volumen considerable en mochilas de 30-35 litros"
+      ],
+      "analysis": "La AeroPress Go produce sin discusión la mejor taza de café en exterior, con cuerpo limpio y cero posos en suspensión. Su gran problema en trekking largo es la báscula: con 310 gramos pesa casi trece veces más que un hornillo BRS-3000T y el doble que una olla de titanio de 750 ml. Por eso tiene todo el sentido en salidas de fin de semana relajadas o campamentos base, pero queda descartada cuando intentas mantener tu peso base por debajo de los 5 kilos.",
+      "queryES": "aeropress go",
+      "queryUS": "aeropress go"
+    }
+  ],
+  "sections": [
+    {
+      "id": "soluble-especialidad-vs-clasico",
+      "heading": "El salto del café soluble de especialidad: 0 gramos de equipo",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace pocos años, el café instantáneo sabía a cartón quemado porque se elaboraba con granos robusta de baja calidad. Hoy existen tostadores que liofilizan café arábica de especialidad en sobres monodosis de 4 a 5 gramos que se disuelven al instante en agua caliente o fría.",
+        "Para travesías de varios días, este formato es imbatible en eficiencia: no cargas cafetera, no desperdicias agua limpiando posos ni gastas gas extra esperando a que filtre el goteo. Un sobre vacío pesa menos de un gramo en la bolsa de basura."
+      ],
+      "bullets": [
+        "Peso de equipo necesario: 0 g (solo tu taza de titanio y cuchara).",
+        "Ahorro de combustible: basta calentar el agua a 80-85 °C sin llevarla a ebullición fuerte.",
+        "Ideal en mañanas frías cuando quieres desmontar el campamento rápido."
+      ],
+      "callout": {
+        "label": "Consejo de báscula",
+        "text": "Para un viaje de 5 días, 5 sobres de soluble pesan 25 g en total y requieren cero limpieza; un filtro de 12 g más 60 g de café molido suman 72 g más la bolsa para posos húmedos."
+      }
+    },
+    {
+      "id": "filtros-plegables-y-drip-bags",
+      "heading": "Filtros plegables y bolsas de goteo: café molido sin peso",
+      "level": 2,
+      "paragraphs": [
+        "Si el café soluble no te convence y quieres el aroma real de café recién hecho al amanecer, las bolsas de goteo desechables (drip bags) y los filtros plegables como el GSI Ultralight Java Drip son las únicas soluciones por debajo de 30 gramos.",
+        "Las drip bags ya vienen dosificadas con unas orejas de cartón que se enganchan al borde de la taza; solo viertes agua caliente despacio y listo. El filtro reutilizable de 12 gramos sale mucho más barato a largo plazo y te permite llevar tu propio café molido favorito."
+      ],
+      "bullets": [
+        "Usa un molido medio-grueso para evitar que el filtro de malla se obstruya.",
+        "Calienta el agua en tu cazo de titanio y vierte en círculos lentos durante 90 segundos.",
+        "Nunca tires los posos al suelo en alta montaña: aunque son orgánicos, tardan meses en degradarse y alteran el suelo."
+      ]
+    },
+    {
+      "id": "por-que-evitar-cafetera-italiana-y-cowboy",
+      "heading": "Por qué evitar cafeteras italianas y el método cowboy en rutas largas",
+      "level": 2,
+      "paragraphs": [
+        "Llevar una cafetera italiana de aluminio de dos tazas añade entre 280 y 350 gramos muertos, además de necesitar que el hornillo tenga una base ancha para no volcar. Es un clásico de pícnic, pero un lastre injustificable en trekking.",
+        "El método cowboy (hervir el café directamente en el cazo y esperar a que decante) pesa cero gramos extra, pero deja el cazo lleno de posos pegajosos. Limpiarlos consume agua valiosa que muchas veces has tenido que portear cuesta arriba o filtrar."
+      ],
+      "bullets": [
+        "Una cafetera italiana pequeña pesa lo mismo que una chaqueta cortavientos y medio hornillo.",
+        "El método cowboy ensucia la misma olla que luego usas para hidratar el desayuno o cenar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu ruta y peso",
+    "paragraphs": [
+      "Decide primero cuánta agua disponible tienes en campamento. En rutas secas o en alta montaña invernal donde derrites nieve, el café soluble de especialidad es la opción más inteligente porque no gasta una sola gota de agua en limpieza.",
+      "Si duermes junto a arroyos y el ritual de la mañana es parte clave de tu disfrute en la montaña, un filtro de 12 gramos como el GSI Java Drip te da ese plus de calidad ocupando menos espacio que un sobre de sopa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar el GSI Ultralight Java Drip en tazas pequeñas de 350 ml?",
+      "answer": "Sí, sus tres patas flexibles tienen varios puntos de apoyo que se adaptan a diámetros de boca entre 7 y 11 centímetros, cubriendo prácticamente todas las tazas y cazos de titanio habituales como los Toaks de 450 ml o 750 ml."
+    },
+    {
+      "question": "¿Cuánto café molido necesito llevar por día de ruta?",
+      "answer": "Para una taza estándar de unos 220 ml se calculan entre 12 y 15 gramos de café molido. En una travesía de 4 mañanas necesitarás unos 55-60 gramos de café en una bolsa zip hermética."
+    },
+    {
+      "question": "¿Por qué no conviene tirar los posos de café en el monte?",
+      "answer": "Aunque el café sea natural, la cafeína y la acidez de los posos concentrados alteran el pH local, resultan tóxicos para ciertos insectos y atraen fauna hacia las zonas de acampada. Es mucho más limpio recogerlos en la bolsa de basura."
+    },
+    {
+      "question": "¿Merece la pena la AeroPress Go para el Camino de Santiago?",
+      "answer": "Solo si eres muy exigente con el espresso y no te importa cargar 310 gramos extra, aunque en el Camino pasas por bares casi cada cinco kilómetros. Para travesías autónomas sin pueblos es donde un filtro de 12 g o el soluble marcan la diferencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

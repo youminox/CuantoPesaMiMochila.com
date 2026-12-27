@@ -1,0 +1,247 @@
+{
+  "id": 32,
+  "slug": "hornillo-brs-3000t-titanio-25g-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "BRS-3000T (25 g): Análisis del Hornillo Ultraligero de Titanio",
+  "metaDescription": "El hornillo más ligero y barato de Amazon pesa 25 gramos: analizamos su potencia real, comportamiento con viento, estabilidad y duelo con MSR.",
+  "primaryKeyword": "brs 3000t analisis",
+  "secondaryKeywords": [
+    "brs 3000t analisis",
+    "brs 3000t analisis amazon",
+    "BRS-3000T peso",
+    "comparativa cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para brs 3000t analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "BRS-3000T",
+    "MSR PocketRocket 2",
+    "Soto Amicus"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "25 g (29 g con su bolsita verde)",
+    "idealCapacityOrRange": "2,700 W · Hierve 500 ml en ~3 min",
+    "recommendedFor": "Hervir agua en solitario (tazas 450–750 ml)",
+    "weightRuleTip": "Cabe dentro de un cazo de 550 ml junto al cartucho de 100 g",
+    "keyAlert": "No soporta bien el viento ni ollas pesadas de más de 1 litro"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1798,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BRS-3000T pesa exactamente 25 gramos en báscula gracias a sus brazos de titanio y cuesta alrededor de 18–22 € en Amazon. Es imbatible para hervir 400–600 ml de agua en tazas individuales cuando no hace viento, pero sufre mucho con brisas laterales y tiene poca estabilidad para ollas anchas frente al Soto Amicus o MSR PocketRocket 2.",
+  "comparisonTable": {
+    "caption": "Comparativa de hornillos de rosca ultraligeros: BRS-3000T vs MSR PocketRocket 2 y Soto Amicus",
+    "headers": [
+      "Modelo / Parámetro",
+      "Peso Real",
+      "Potencia / Hervido 500 ml",
+      "Resistencia al Viento / Soportes",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "BRS-3000T",
+        "25 g",
+        "2,700 W · ~3:00 min (sin viento)",
+        "Baja · 3 patas estrechas (8.5 cm)",
+        "Ultraligero solitario y hervir agua"
+      ],
+      [
+        "MSR PocketRocket 2",
+        "73 g",
+        "2,400 W · ~2:15 min",
+        "Media · 3 patas plegables (12 cm)",
+        "Trekking general y mayor estabilidad"
+      ],
+      [
+        "Soto Amicus (sin piezo)",
+        "75 g",
+        "2,800 W · ~2:10 min",
+        "Alta (quemador cóncavo) · 4 patas",
+        "Zonas ventosas y cocina real en ruta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BRS-3000T",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Minimalistas del peso que solo hierven agua para liofilizados y café",
+      "weightGrams": "25 g (sin bolsa) / 29 g (con bolsa)",
+      "capacityOrSpec": "2,700 W · Rosca Lindal estándar EN417",
+      "materialOrTech": "Aleación de titanio y latón · Plegado 5.2 x 3.7 cm",
+      "priceRange": "16–24 €/$",
+      "keySpecs": [
+        "Uno de los hornillos de gas más ligeros y pequeños del mundo",
+        "Tres soportes desplegables de titanio de 85 mm de diámetro",
+        "Válvula de alambre plegable para regular la llama",
+        "Compatible con cartuchos de rosca estándar de 100 g, 230 g y 450 g"
+      ],
+      "pros": [
+        "25 gramos reales y tamaño de un dedo pulgar plegado",
+        "Precio ridículamente bajo (menos de 22 €) frente a rivales",
+        "Cabe en cualquier taza de titanio de 450 ml con mechero y cartucho"
+      ],
+      "cons": [
+        "Muy sensible al viento: consume mucho más gas si no usas paravientos",
+        "Superficie de apoyo pequeña e inestable para cacerolas de más de 900 ml"
+      ],
+      "analysis": "El BRS-3000T es un fenómeno único en el equipamiento de montaña: cuesta menos de 22 euros en Amazon y pesa exactamente 25 gramos, prácticamente la mitad o un tercio que hornillos que triplican su precio. Plegado mide apenas 52 x 37 mm, por lo que desaparece dentro de una taza de titanio Toaks de 550 ml junto a un cartucho de gas de 100 g y un mini mechero Bic. Su quemador entrega una llama muy concentrada en el centro, capaz de hervir medio litro de agua en unos tres minutos dentro de casa o en un vivac resguardado. Sin embargo, sus limitaciones físicas hay que conocerlas antes de comprarlo: sus tres patitas de titanio crean un diámetro de apoyo reducido (8.5 cm) que exige nivelar bien el cartucho en el suelo, y al carecer de borde cortavientos, una brisa moderada desvía la llama y dispara el consumo de isobutano. Es una herramienta de precisión minimalista, no un hornillo todoterreno.",
+      "queryES": "brs 3000t hornillo titanio",
+      "queryUS": "brs 3000t ultralight stove"
+    },
+    {
+      "name": "MSR PocketRocket 2",
+      "badge": "Más Robusto",
+      "bestFor": "Senderistas que cocinan en ollas de 1L o buscan máxima fiabilidad",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "2,400 W · Soportes de 12 cm",
+      "materialOrTech": "Acero inoxidable y latón · Deflector WindClip",
+      "priceRange": "48–60 €/$",
+      "keySpecs": [
+        "Deflector triple WindClip que protege la llama de rachas",
+        "Soportes dentados de mayor diámetro para ollas medianas",
+        "Regulación de llama muy progresiva para cocinar a fuego lento",
+        "Estuche rígido ultraligero incluido"
+      ],
+      "pros": [
+        "Estabilidad y durabilidad mecánica muy superiores al BRS-3000T",
+        "Hierve más rápido en condiciones reales al aire libre"
+      ],
+      "cons": [
+        "Pesa 48 gramos más (casi el triple que el BRS)",
+        "Precio entre dos y tres veces superior"
+      ],
+      "analysis": "El MSR PocketRocket 2 es el estándar clásico frente al que se mide el BRS-3000T. Esos 48 gramos extra se traducen en patas de acero mucho más firmes que no ceden ni se deforman con ollas llenas de pasta, además de un pequeño deflector WindClip en el quemador que evita que el viento apague la llama constantemente. Si compartes comida para dos personas en un cazo de 1.2 litros, el PocketRocket 2 ofrece una seguridad que el BRS no tiene.",
+      "queryES": "msr pocketrocket 2",
+      "queryUS": "msr pocketrocket 2 stove"
+    },
+    {
+      "name": "Soto Amicus",
+      "badge": "Rey Contra el Viento",
+      "bestFor": "Alta montaña, crestas ventosas y uso con clima cambiante",
+      "weightGrams": "75 g (sin piezoeléctrico) / 81 g (con piezo)",
+      "capacityOrSpec": "2,800 W · 4 soportes plegables",
+      "materialOrTech": "Quemador cóncavo cortavientos · 4 patas",
+      "priceRange": "52–65 €/$",
+      "keySpecs": [
+        "Cabeza de quemador cóncava con borde elevado anti-viento",
+        "Cuatro patas de apoyo con resorte para máxima estabilidad",
+        "Excelente eficiencia de gas incluso con brisa lateral",
+        "Opción sin encendido piezoeléctrico (75 g) muy fiable"
+      ],
+      "pros": [
+        "Comportamiento espectacular frente al viento sin necesidad de paravientos",
+        "Cuatro puntos de apoyo mucho más estables en terreno irregular"
+      ],
+      "cons": [
+        "Pesa 50 gramos más que el BRS-3000T",
+        "Ocupa algo más de volumen dentro de tazas pequeñas de 450 ml"
+      ],
+      "analysis": "Si quieres olvidar el mayor defecto del BRS-3000T, el Soto Amicus es la respuesta técnica. Su quemador cóncavo con labio perimetral protege la llama de forma natural contra rachas de viento sin añadir piezas externas, y sus cuatro patas ofrecen un apoyo notablemente más estable que cualquier hornillo de tres brazos. Pesa 75 gramos (50 g más que el BRS), pero en rutas ventosas ahorra suficiente gas como para compensar ese peso en pocos días.",
+      "queryES": "soto amicus hornillo",
+      "queryUS": "soto amicus backpacking stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-peso-real-brs-3000t",
+      "heading": "Construcción, titanio y peso real del BRS-3000T en báscula",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que sorprende al recibir el BRS-3000T es su diminuta bolsita verde de tela: dentro hay un hornillo de 25 gramos reales que parece casi de juguete. El cuerpo inferior de la rosca Lindal es de latón/aleación ligera con su junta tórica de goma verde (conviene revisar que esté bien asentada antes de enroscarlo), mientras que el cuello y los tres brazos plegables están fabricados en titanio.",
+        "Desplegarlo lleva tres segundos: giras las tres patas hacia arriba hasta que hacen tope y abres el alambre metálico de la válvula reguladora. Debido a su tamaño mínimo, el BRS-3000T concentra la llama en una columna estrecha y vertical. Esto funciona de maravilla en tazas estrechas de titanio de 450 a 750 ml (como las populares Toaks o Lixada), pero desaprovecha calor en cacerolas anchas y planas."
+      ],
+      "bullets": [
+        "Peso verificado: 25 g el hornillo solo / 29 g con funda incluida",
+        "Rosca estándar EN417 compatible con bombonas Primus, MSR, Coleman o Decathlon",
+        "Diámetro máximo de patas abiertas: 8.5 cm"
+      ],
+      "callout": {
+        "label": "Regla de oro de seguridad",
+        "text": "No pongas el BRS-3000T a máxima potencia durante más de 5 minutos seguidos: el calor extremo puede ablandar los brazos de titanio fino bajo ollas pesadas; úsalo al 60–70 % de apertura."
+      }
+    },
+    {
+      "id": "comportamiento-ruta-viento-consumo",
+      "heading": "Comportamiento en ruta: rendimiento real, viento y gasto de gas",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones tranquilas (dentro del vestíbulo de la tienda bien ventilado o detrás de una roca), el BRS-3000T hierve 500 ml de agua fría en aproximadamente 3 minutos consumiendo unos 7 u 8 gramos de gas. Con un cartucho pequeño de 100 gramos de isobutano-propano tienes combustible de sobra para hervir agua dos veces al día durante una semana.",
+        "El panorama cambia drásticamente cuando sopla viento lateral. Al estar los inyectores totalmente expuestos y elevados sobre el cartucho, una racha de 15–20 km/h dispersa el calor y puede duplicar el tiempo de hervido y el consumo de gas. Por eso, quienes usan el BRS-3000T de forma habitual suelen llevar un paravientos ligero de papel de aluminio grueso (unos 10–15 g) rodeando la taza sin cubrir nunca el cartucho de gas por seguridad."
+      ],
+      "bullets": [
+        "Llama muy focalizada: excelente para hervir agua, regular para freír o guisar",
+        "Consumo en calma: ~7–8 g de gas por cada 500 ml hervidos",
+        "Imprescindible buscar abrigo o usar pantalla cortavientos ligera"
+      ]
+    },
+    {
+      "id": "pros-contras-brs-3000t",
+      "heading": "Ventajas y riesgos honestos del hornillo de 25 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Su mayor fortaleza es evidente: por menos de 22 euros te llevas el hornillo roscado más ligero del mercado, ahorrando entre 48 y 55 gramos frente a modelos consolidados de MSR o Soto. Además, al tener cero piezas plásticas ni encendido piezoeléctrico frágil, resulta sorprendentemente duradero si lo tratas con sentido común y lo enroscas recto sin forzar la válvula.",
+        "Entre sus contras, hay que mencionar el control de calidad variable de los lotes económicos: antes de irte de travesía, pruébalo en casa comprobando que las tres patas quedan perfectamente horizontales y no cojean, y que la junta tórica cierra sin fugas de gas. También es más ruidoso que un Soto Amicus cuando lo abres a tope y su válvula de alambre resulta algo sensible al regular fuegos muy bajos."
+      ],
+      "bullets": [
+        "A favor: 25 g, tamaño diminuto y precio imbatible en Amazon",
+        "En contra: inestable con ollas grandes, ruidoso a tope y vulnerable al viento",
+        "Consejo: haz siempre una prueba de hervido en casa antes de tu primera ruta"
+      ]
+    },
+    {
+      "id": "para-quien-conviene-brs-3000t",
+      "heading": "Para quién sí y para quién no conviene el BRS-3000T",
+      "level": 2,
+      "paragraphs": [
+        "El BRS-3000T es el rey indiscutible para el senderista solitario que practica fast-hiking o trekking ultraligero de 3 estaciones y cuya cocina consiste únicamente en hervir 400–500 ml de agua para hidratar sobres liofilizados, avena o preparar café. En ese uso concreto, gastar 60 euros en otro hornillo más pesado no aporta apenas ventajas.",
+        "En cambio, debes descartarlo si cocinas para dos o más personas con cacerolas de más de 1 litro, si te gusta hacer guisos reales a fuego lento sin quemar el fondo de la olla, o si acampas con frecuencia en pasos de alta montaña expuestos al viento donde un Soto Amicus o un hornillo de sistema integrado tipo Jetboil marcarán la diferencia."
+      ],
+      "bullets": [
+        "Sí conviene: rutas en solitario, tazas de 450–750 ml y dieta liofilizada",
+        "No conviene: cocina en grupo, cacerolas anchas o alta montaña muy ventosa"
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar el kit de cocina ultraligero perfecto con el BRS-3000T",
+    "paragraphs": [
+      "Para exprimir al máximo los 25 gramos del BRS-3000T, combínalo con una taza de titanio de 550 ml o 750 ml (unos 75–95 g) y un cartucho estándar de 100 g de mezcla isobutano-propano (peso total lleno ~200 g). Todo el conjunto se guarda uno dentro de otro ocupando un único cilindro compacto en la mochila.",
+      "Recuerda llevar siempre un par de cerillas estancas o un mini encendedor Bic (11 g) guardado dentro de una bolsa zip seca, y utiliza una base estabilizadora de plástico (25 g) o tres piedras planas para nivelar el cartucho antes de apoyar la taza caliente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro el hornillo BRS-3000T de 25 gramos?",
+      "answer": "Sí, siempre que lo uses para lo que fue diseñado: tazas ligeras de hasta 750 ml, sin forzar la apertura al 100 % durante periodos largos y comprobando en casa que la junta de goma sella bien en la bombona sin fugas de gas."
+    },
+    {
+      "question": "¿Cabe el BRS-3000T dentro de una taza de titanio de 450 ml con el gas?",
+      "answer": "Un cartucho de gas de 100 g mide 90 mm de diámetro, por lo que entra justo en tazas de 550 ml a 750 ml (diámetro interno ~95 mm). En una taza de 450 ml solo cabe el BRS-3000T y un mechero, pero no el cartucho."
+    },
+    {
+      "question": "¿Se puede usar un paravientos alrededor del BRS-3000T?",
+      "answer": "Sí, pero con precaución: nunca envuelvas el cartucho de gas ni cierres por completo el paravientos alrededor del quemador porque el sobrecalentamiento puede hacer explotar la bombona. Usa un paravientos bajo que cubra solo el hueco entre quemador y taza, dejando abierta una cara."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el BRS-3000T original y copias más baratas?",
+      "answer": "El BRS-3000T genuino lleva el grabado de la marca en la base de latón y pesa exactamente 25 gramos. Algunas imitaciones sin marca utilizan patas de acero más blando o juntas defectuosas; revisa las reseñas y el vendedor antes de pedir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "cuanto-gas-consume-hornillo-montana-por-dia",
+    "gas-butano-vs-isobutano-propano-frio-altura"
+  ]
+}

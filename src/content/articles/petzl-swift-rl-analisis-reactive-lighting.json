@@ -1,0 +1,255 @@
+{
+  "id": 117,
+  "slug": "petzl-swift-rl-analisis-reactive-lighting",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bastones-iluminacion-orientacion",
+  "title": "Petzl Swift RL (100 g · 1100 lm): Análisis Reactive Lighting",
+  "metaDescription": "Potencia de 1.100 lúmenes con sensor automático que regula el haz para ahorrar batería en montaña nocturna: análisis real frente a Actik Core.",
+  "primaryKeyword": "petzl swift rl analisis",
+  "secondaryKeywords": [
+    "petzl swift rl analisis",
+    "petzl swift rl analisis amazon",
+    "Petzl Swift RL peso",
+    "comparativa bastones iluminacion orientacion"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para petzl swift rl analisis comparando modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Petzl Swift RL",
+    "Petzl Actik Core",
+    "Black Diamond Storm 500-R"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "100 g (batería incluida)",
+    "idealCapacityOrRange": "1.100 lúmenes · USB-C 2.350 mAh",
+    "recommendedFor": "Trail nocturno, alta montaña y aproximaciones técnicas",
+    "weightRuleTip": "100 g es un peso brillante para 1.100 lm reales con batería grande",
+    "keyAlert": "El sensor Reactive Lighting puede bajar de golpe si miras un chaleco reflectante o nieve cercana."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1806,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Petzl Swift RL pesa 100 gramos exactos y entrega hasta 1.100 lúmenes con tecnología Reactive Lighting, un sensor óptico que ajusta el haz al instante según miras el mapa o el sendero lejano. Es la referencia para trail técnico y alpinismo nocturno, aunque para acampada tranquila la Petzl Actik Core ofrece mejor relación precio-peso.",
+  "comparisonTable": {
+    "caption": "Comparativa de frontales recargables: Petzl Swift RL frente a sus rivales directos",
+    "headers": [
+      "Modelo / Parámetro",
+      "Peso Real",
+      "Potencia Máxima",
+      "Batería y Carga",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Petzl Swift RL (Nueva Gen)",
+        "100 g",
+        "1.100 lm (155 m)",
+        "Batería 2.350 mAh USB-C",
+        "Trail técnico y alta montaña"
+      ],
+      [
+        "Petzl Actik Core",
+        "88 g",
+        "600 lm (115 m)",
+        "Core 1.250 mAh o 3xAAA",
+        "Trekking general y refugios"
+      ],
+      [
+        "Black Diamond Storm 500-R",
+        "100 g",
+        "500 lm (120 m)",
+        "Li-ion 2.400 mAh · IP67",
+        "Lluvia extrema y barrancos"
+      ],
+      [
+        "Nitecore NU25 UL",
+        "45 g",
+        "400 lm (64 m)",
+        "Li-ion 650 mAh USB-C",
+        "Ultraligero minimalista"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Petzl Swift RL",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Corredores de montaña, alpinistas y senderistas que progresan de noche por terreno técnico",
+      "weightGrams": "100 g",
+      "capacityOrSpec": "1.100 lúmenes · 155 m alcance · IPX4",
+      "materialOrTech": "Reactive Lighting · Batería extraíble 2.350 mAh USB-C",
+      "priceRange": "100–125 €/$",
+      "keySpecs": [
+        "Peso verificado de 100 g con cinta y batería",
+        "Sensor óptico Reactive Lighting automático",
+        "Luz roja fija e intermitente integrada (novedad versión 1100 lm)",
+        "Indicador de carga de 5 niveles y modo bloqueo"
+      ],
+      "pros": [
+        "Relación potencia-peso imbatible: 1.100 lm en solo 100 gramos",
+        "Ahorra batería automáticamente al leer mapas o mirar los pies sin tocar botones",
+        "Cinta trasera dividida en dos tiras que no rebota al correr"
+      ],
+      "cons": [
+        "No admite pilas AAA de emergencia (solo batería propietaria Petzl R2)",
+        "Protección IPX4 frente a lluvia fuerte, inferior al IP67 de Black Diamond"
+      ],
+      "analysis": "La nueva generación de la Petzl Swift RL eleva el listón hasta los 1.100 lúmenes manteniendo la báscula clavada en 100 gramos y añadiendo dos mejoras muy pedidas: puerto USB-C directo en la batería de 2.350 mAh y luz roja integrada para no deslumbrar en refugios. Su corazón sigue siendo el sensor Reactive Lighting. Al correr o caminar por cresta, si miras el suelo cercano o el reloj GPS, el sensor atenúa el haz en milisegundos para evitar el deslumbramiento blanco y estirar la autonomía real hasta 7–10 horas en modo medio; en cuanto levantas la vista hacia un hito lejano, proyecta un haz mixto potente de hasta 155 metros sin que tengas que soltar los bastones. Frente a la Actik Core, ofrece casi el doble de potencia y batería, aunque su precio y la imposibilidad de usar pilas AAA la enfocan claramente a actividades nocturnas exigentes.",
+      "queryES": "Petzl Swift RL 1100",
+      "queryUS": "Petzl Swift RL 1100"
+    },
+    {
+      "name": "Petzl Actik Core",
+      "badge": "Mejor Polivalente",
+      "bestFor": "Senderismo clásico, Camino de Santiago y acampadas donde priman sencillez y doble fuente de energía",
+      "weightGrams": "88 g",
+      "capacityOrSpec": "600 lúmenes · 115 m alcance · IPX4",
+      "materialOrTech": "Hybrid Concept (Batería Core o 3 pilas AAA)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Peso ligero de 88 g",
+        "Potencia máxima de 600 lúmenes",
+        "Compatible con batería Core y 3 pilas AAA estándar",
+        "Luz roja para visión nocturna y funda difusora nocturna"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la Swift RL y pesa 12 g menos",
+        "Puedes llevar 3 pilas AAA de respaldo en expediciones sin enchufes",
+        "Funda Noctilight compatible para convertirla en lámpara de tienda"
+      ],
+      "cons": [
+        "Sin sensor automático Reactive Lighting",
+        "Batería de 1.250 mAh con menor autonomía en modo alto"
+      ],
+      "analysis": "La Petzl Actik Core es la rival interna que hace dudar a la mayoría de compradores. Con 88 gramos y 600 lúmenes, ilumina de sobra cualquier sendero marcado, subida al amanecer o montaje de tienda. Aunque no tiene la potencia bruta ni el sensor automático de la Swift RL, su sistema Hybrid Concept te permite cambiar la batería recargable por tres pilas AAA en segundos, una red de seguridad muy valiosa en travesías largas lejos de la civilización.",
+      "queryES": "Petzl Actik Core 600",
+      "queryUS": "Petzl Actik Core 600"
+    },
+    {
+      "name": "Black Diamond Storm 500-R",
+      "badge": "Máxima Estanqueidad",
+      "bestFor": "Entornos muy lluviosos, barranquismo o nieve húmeda donde el sellado IP67 es prioritario",
+      "weightGrams": "100 g",
+      "capacityOrSpec": "500 lúmenes · 120 m alcance · IP67",
+      "materialOrTech": "PowerTap táctil · Batería integrada 2.400 mAh",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Certificación IP67 (sumergible 1 m durante 30 minutos)",
+        "Tecnología PowerTap para pasar a potencia máxima con un toque lateral",
+        "Luz roja, verde y azul para distintos usos",
+        "Peso exacto de 100 g"
+      ],
+      "pros": [
+        "Resistencia al agua y al polvo muy superior a la Petzl Swift RL",
+        "Batería de 2.400 mAh con excelente autonomía en modo medio",
+        "Botón lateral táctil muy rápido con guantes finos"
+      ],
+      "cons": [
+        "La batería está sellada y no es intercambiable en ruta",
+        "Menor potencia máxima (500 lm frente a 1.100 lm)"
+      ],
+      "analysis": "Con exactamente los mismos 100 gramos que la Petzl Swift RL, la Black Diamond Storm 500-R sacrifica potencia máxima y automatismo para ofrecer un blindaje total contra el agua (IP67). Si tus rutas transcurren bajo aguaceros tropicales, ventiscas o entornos donde el frontal puede caer en un arroyo, la Storm 500-R aguanta lo que otras no soportan, aunque su batería fija te obliga a recargarla desde una powerbank en ruta.",
+      "queryES": "Black Diamond Storm 500-R",
+      "queryUS": "Black Diamond Storm 500-R"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-peso-real-petzl-swift-rl",
+      "heading": "Construcción, ergonomía de la cinta y peso real de la Petzl Swift RL",
+      "level": 2,
+      "paragraphs": [
+        "Pese a entregar 1.100 lúmenes —una cifra reservada hace pocos años a frontales de batería trasera en la nuca de más de 200 gramos—, la Petzl Swift RL mantiene todo el bloque en la frente con un peso exacto de 100 gramos. La clave de su comodidad no está solo en la báscula, sino en la cinta trasera dividida en dos tiras elásticas independientes.",
+        "Ese diseño bifurcado abraza el hueso occipital por encima y por debajo, evitando que el frontal cabecee al bajar corriendo por pedreras o escalones. Además, la batería de 2.350 mAh es extraíble mediante un clic sencillo y cuenta con puerto USB-C integrado, por lo que puedes llevar una batería de repuesto de 50 gramos en rutas de ultra distancia o cargarla directamente desde tu powerbank."
+      ],
+      "bullets": [
+        "Botón único sobredimensionado: fácil de pulsar incluso con guantes gruesos de invierno.",
+        "Soporte inclinable con clics firmes para dirigir el haz al suelo sin que ceda con los botes.",
+        "Cinta reflectante lavable y desmontable para mantener la higiene tras meses de sudor."
+      ],
+      "callout": {
+        "label": "Dato de báscula",
+        "text": "100 g completos (frontal + batería 2.350 mAh + cinta). Si añades una segunda batería R2 de repuesto (+50 g), dispones de 4.700 mAh en 150 g totales."
+      }
+    },
+    {
+      "id": "como-funciona-reactive-lighting-en-montana",
+      "heading": "Reactive Lighting en ruta: ventajas reales y cuándo desactivarlo",
+      "level": 2,
+      "paragraphs": [
+        "El sensor frontal analiza la luz reflejada por los objetos que tienes delante y regula al instante tanto la potencia como el patrón del haz (ancho de inundación para cerca o focalizado para lejos). En una aproximación nocturna por sendero técnico, esto significa ver con claridad las raíces a tus pies sin quemar la retina y, al levantar la cabeza hacia la cresta, tener 155 metros de alcance sin soltar los bastones.",
+        "Sin embargo, el automatismo tiene dos puntos débiles conocidos en montaña. Primero, en niebla densa o nevada intensa, los copos y gotas cercanas reflejan la luz hacia el sensor y este reduce la potencia justo cuando más visibilidad necesitas. Segundo, si corres en grupo y miras la espalda reflectante de un compañero, el haz bajará de golpe. Por suerte, mantener pulsado el botón dos segundos cambia al modo Standard Lighting (luz constante manual)."
+      ],
+      "bullets": [
+        "Autonomía real en Reactive Lighting medio (275 lm): hasta 7 horas reales de uso mixto.",
+        "Modo Standard Lighting: indispensable en niebla cerrada, lluvia intensa o nieve.",
+        "Luz roja fija añadida en la nueva versión: evita perder la adaptación nocturna dentro del refugio."
+      ]
+    },
+    {
+      "id": "pros-y-contras-frente-a-frontales-ultraligeros",
+      "heading": "Pros y contras de la Petzl Swift RL frente a frontales ultraligeros",
+      "level": 2,
+      "paragraphs": [
+        "Si comparas la Swift RL con un frontal minimalista como el Nitecore NU25 UL (45 g), estás cargando 55 gramos extra. ¿Merece la pena esa diferencia? Depende por completo de cuántas horas reales camines de noche. Para bajar 20 minutos del monte al atardecer o ir al baño en el campamento, 45 gramos bastan.",
+        "En cambio, cuando sales a las cuatro de la madrugada para hacer cumbre o enlazas una etapa nocturna completa en sendero sin balizar, los 400 lúmenes de un frontal pequeño se quedan cortos en distancia y su batería de 650 mAh muere en tres horas. Ahí es donde los 2.350 mAh y la gestión térmica de la Swift RL justifican cada gramo."
+      ],
+      "bullets": [
+        "A favor: potencia de sobra para descensos técnicos, gran batería USB-C y bloqueo seguro de transporte.",
+        "En contra: precio elevado (~110 €), sin soporte de pilas AAA y estanqueidad básica IPX4 (salpicaduras)."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no-conviene-swift-rl",
+      "heading": "¿Para quién sí conviene la Petzl Swift RL y quién debe elegir otro modelo?",
+      "level": 2,
+      "paragraphs": [
+        "La Petzl Swift RL es la herramienta ideal para corredores de ultra trail, alpinistas que inician aproximaciones de madrugada, ciclistas de bikepacking nocturno y senderistas que hacen rutas invernales con pocas horas de luz solar.",
+        "No la recomendamos si buscas un frontal de respaldo que vivirá el 95 % del tiempo en el bolsillo superior de la mochila sin usarse, ni si vas a travesías remotas de semanas donde solo podrás comprar pilas AAA en tiendas locales. En esos dos casos, la Petzl Actik Core o la Nitecore NU25 UL encajan mucho mejor."
+      ],
+      "bullets": [
+        "Compra la Swift RL si: haces actividad nocturna técnica frecuente y quieres manos libres.",
+        "Elige Actik Core o NU25 UL si: solo usas el frontal en el campamento o como luz de emergencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Petzl Swift RL, Actik Core o un frontal ultraligero",
+    "paragraphs": [
+      "Calcula cuántas horas de oscuridad real vas a afrontar en tus salidas. Si caminas de día y solo enciendes la luz para cocinar y leer en la tienda, gastar más de 100 euros y cargar 100 gramos en la Swift RL es innecesario; un modelo de 45 a 88 gramos resolverá tu necesidad.",
+      "En cambio, si haces progresión nocturna por terreno irregular, descensos rápidos o salidas invernales donde anochece a las cinco de la tarde, la combinación de 1.100 lúmenes, batería USB-C de 2.350 mAh y cinta estabilizada convierte a la Petzl Swift RL en una de las mejores inversiones de seguridad de tu equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa exactamente la Petzl Swift RL?",
+      "answer": "La Petzl Swift RL pesa 100 gramos exactos incluyendo la batería recargable de 2.350 mAh y la cinta elástica dividida. Es un peso muy contenido considerando que ofrece hasta 1.100 lúmenes de potencia máxima y autonomía real para toda una noche en modo medio."
+    },
+    {
+      "question": "¿La nueva Petzl Swift RL de 1.100 lúmenes tiene luz roja?",
+      "answer": "Sí. La actualización a 1.100 lúmenes corrigió una de las mayores carencias del modelo anterior de 900 lúmenes, incorporando luz roja fija e intermitente además de cambiar el puerto de carga Micro-USB por un puerto USB-C moderno directamente en la batería."
+    },
+    {
+      "question": "¿Se puede usar la Petzl Swift RL con pilas AAA?",
+      "answer": "No. A diferencia de la Petzl Actik Core (que utiliza el sistema Hybrid Concept), la Swift RL solo funciona con su batería recargable específica de ion de litio de 2.350 mAh. Si necesitas más autonomía en rutas largas sin enchufes, puedes llevar una segunda batería de repuesto o una powerbank."
+    },
+    {
+      "question": "¿Cuánto dura la batería de la Swift RL en uso real?",
+      "answer": "En el nivel mínimo (100 lm en Reactive) supera las 10 horas reales. En el nivel medio (275 lm, el más usado para caminar o correr) ofrece unas 7 horas, mientras que a máxima potencia (1.100 lm) la autonomía ronda las 2 horas antes de entrar en modo reserva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bastones-trekking-plegables-carbono-aluminio",
+    "mejores-linternas-frontales-ultraligeras-montana",
+    "black-diamond-distance-carbon-z-analisis-peso",
+    "mejores-baterias-externas-powerbank-ultraligeras-trekking"
+  ]
+}

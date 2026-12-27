@@ -1,0 +1,215 @@
+{
+  "id": 90,
+  "slug": "como-saber-cuanto-gas-queda-en-un-cartucho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Cómo Saber Cuánto Gas Queda en un Cartucho (Báscula y Agua)",
+  "metaDescription": "Tabla de peso tara de bombonas de 100 g, 230 g y 450 g más la prueba rápida de flotación antes de salir de casa.",
+  "primaryKeyword": "como saber cuanto gas queda bombona camping",
+  "secondaryKeywords": [
+    "como saber cuanto gas queda bombona camping",
+    "como saber cuanto gas queda bombona camping senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como saber cuanto gas queda bombona camping\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "195 g – 670 g (cartucho lleno)",
+    "idealCapacityOrRange": "100 g / 230 g / 450 g de gas",
+    "recommendedFor": "Travesías de 1 a 10 días con hornillo de rosca",
+    "weightRuleTip": "Peso total menos tara = gramos reales de gas",
+    "keyAlert": "No salgas con menos de 15 g de margen por cada día de ruta previsto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1595,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber exactamente cuánto gas queda en un cartucho roscado EN417, pésalo en una báscula de cocina y resta el peso del envase vacío (tara): unos 95–100 g para bombonas de 100 g, 145–155 g para las de 230 g y 210–225 g para las de 450 g. Si estás en ruta sin báscula, usa la prueba de flotación en agua.",
+  "comparisonTable": {
+    "caption": "Tabla de pesos reales: tara, peso bruto lleno y autonomía media de cartuchos EN417",
+    "headers": [
+      "Formato de cartucho",
+      "Tara media (vacío)",
+      "Peso bruto (lleno)",
+      "Herbores de 500 ml aprox.",
+      "Autonomía típica (1 persona)"
+    ],
+    "rows": [
+      [
+        "Cartucho 100 g (110 g en algunas marcas)",
+        "95 – 100 g",
+        "195 – 210 g",
+        "14 a 16 herbores",
+        "3 – 4 días (desayuno y cena)"
+      ],
+      [
+        "Cartucho 230 g (227 g / 8 oz)",
+        "145 – 155 g",
+        "375 – 385 g",
+        "32 a 36 herbores",
+        "7 – 9 días en clima templado"
+      ],
+      [
+        "Cartucho 450 g (450 g / 16 oz)",
+        "210 – 225 g",
+        "660 – 675 g",
+        "60 a 68 herbores",
+        "14 – 18 días o grupos de 2–3"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jetboil JetGauge Medidor Digital de Gas",
+      "badge": "Medidor Específico",
+      "bestFor": "Senderistas que usan cartuchos de 100 g, 230 g y 450 g de forma habitual",
+      "weightGrams": "85 g",
+      "capacityOrSpec": "Compatible con 100 g / 230 g / 450 g",
+      "materialOrTech": "Sensor digital con pantalla LCD y selector de tamaño",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Lectura directa en porcentaje de gas restante",
+        "Selector calibrado para tres tamaños estándar",
+        "Base estable con pinza integrada",
+        "Apagado automático para conservar pila"
+      ],
+      "pros": [
+        "Evita hacer cálculos mentales con la tara de cada fabricante",
+        "Muy rápido para revisar varias bombonas en el trastero",
+        "Compacto para guardar junto al kit de cocina en casa"
+      ],
+      "cons": [
+        "Añade 85 g innecesarios si pretendes llevarlo en la mochila",
+        "Una báscula de cocina común ofrece más precisión en gramos"
+      ],
+      "analysis": "El Jetboil JetGauge automatiza el cálculo del gas restante mostrando el porcentaje exacto en una pantalla LCD tras seleccionar el formato del cartucho (100 g, 230 g o 450 g). Su punto fuerte es la comodidad en casa antes de hacer la mochila, ya que incluye la tara estándar preprogramada en su memoria. Sin embargo, para el senderista minimalista no tiene sentido cargarlo en ruta: pesa 85 gramos y solo sirve para bombonas. Resulta ideal si acumulas varios cartuchos empezados de marcas distintas como MSR, Primus o Coleman y quieres organizarlos antes de viajar.",
+      "queryES": "jetboil jetgauge medidor gas",
+      "queryUS": "jetboil jetgauge fuel gauge"
+    },
+    {
+      "name": "Smart Weigh Báscula Digital de Bolsillo 500g",
+      "badge": "Más Precisa y Ligera",
+      "bestFor": "Controlar gramos exactos de gas, comida deshidratada y equipo ultraligero",
+      "weightGrams": "92 g",
+      "capacityOrSpec": "Hasta 500 g (precisión 0.01 g) / modelos 2 kg",
+      "materialOrTech": "Plataforma de acero inoxidable con tapa protectora",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Lectura en gramos, onzas y mililitros",
+        "Función tara con un solo botón",
+        "Pantalla retroiluminada de lectura clara",
+        "Sirve para pesar todo el material ultraligero"
+      ],
+      "pros": [
+        "Precisión real al gramo frente a estimaciones porcentuales",
+        "Multiuso: pesa desde el cartucho hasta sobres de café o tornillos",
+        "Precio económico y calibración sencilla"
+      ],
+      "cons": [
+        "Los modelos de 500 g se quedan cortos para bombonas llenas de 450 g",
+        "Requiere conocer o anotar la tara del cartucho en la base"
+      ],
+      "analysis": "Una báscula digital de bolsillo con capacidad de 1 kg o 2 kg es la herramienta más fiable para gestionar el combustible de montaña. Frente a medidores dedicados, te permite conocer los gramos exactos de isobutano y propano disponibles tras restar la tara del envase metálico. Además, amortizas la compra pesando tu hornillo, la olla de titanio y las raciones diarias de comida para ajustar el peso base de la mochila. Conviene elegir una versión con tope mínimo de 1,000 gramos si sueles emplear cartuchos grandes de 450 gramos.",
+      "queryES": "bascula digital precision 1kg cocina",
+      "queryUS": "digital pocket scale 1000g 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-bascula-y-tara-exacta",
+      "heading": "El método de la báscula: precisión al gramo antes de salir",
+      "level": 2,
+      "paragraphs": [
+        "Pesar el cartucho en casa es la única forma fiable de saber si te alcanzará para una travesía de varios días. Cada bombona de gas roscada (estándar EN417) tiene dos pesos: el peso neto del combustible impreso en la etiqueta (100 g, 230 g o 450 g) y el peso del recipiente de acero, conocido como tara.",
+        "Cuando compres un cartucho nuevo y precintado, pésalo antes de usarlo por primera vez y escribe el peso bruto total con un rotulador permanente en la base cóncava. Por ejemplo, si una bombona de 230 g pesa 380 g recién comprada, sabes con certeza matemática que su tara exacta es de 150 g."
+      ],
+      "bullets": [
+        "Fórmula rápida: Gas restante = Peso actual en báscula − Tara del envase.",
+        "Variación entre marcas: MSR IsoPro y Jetboil Jetpower suelen tener taras de 99 g (cartucho 100 g) y 148 g (cartucho 230 g).",
+        "Marcas europeas como Campingaz o Primus oscilan entre 145 g y 156 g de tara en el formato mediano.",
+        "Si no anotaste el peso inicial, usa los valores medios de la tabla superior y deja un margen de seguridad de 15 g."
+      ],
+      "callout": {
+        "label": "Truco del rotulador",
+        "text": "Anota la tara en la base del cartucho el mismo día que lo estrenas. Así evitarás dudas seis meses después cuando encuentres dos bombonas medio usadas en el armario."
+      }
+    },
+    {
+      "id": "prueba-flotacion-en-agua",
+      "heading": "La prueba de flotación en agua cuando no tienes báscula",
+      "level": 2,
+      "paragraphs": [
+        "Si ya estás en ruta o en un refugio sin báscula, puedes sumergir el cartucho en un recipiente con agua, un arroyo calmado o una olla ancha. Los cartuchos de marcas como MSR incluyen incluso líneas de nivel impresas en el lateral (Full, 1/2, Empty) pensadas específicamente para esta prueba.",
+        "Al flotar verticalmente, la línea de flotación indica el volumen de gas líquido que queda en el interior. Un cartucho lleno se hunde casi hasta el borde superior de la cúpula, mientras que uno vacío flota muy alto dejando casi todo el cuerpo metálico fuera del agua."
+      ],
+      "bullets": [
+        "Asegúrate de retirar primero el tapón de plástico de la válvula para no falsear la flotabilidad.",
+        "No agites el cartucho dentro del agua; espera a que se estabilice en posición vertical.",
+        "Seca bien la rosca y el interior de la válvula con un paño antes de enroscar el hornillo o guardar el envase.",
+        "Ten en cuenta que la base de acero se oxida con facilidad si la guardas húmeda dentro de una olla de titanio o aluminio."
+      ]
+    },
+    {
+      "id": "cuanto-gas-consumes-por-hervor",
+      "heading": "Cómo traducir los gramos restantes en días reales de autonomía",
+      "level": 2,
+      "paragraphs": [
+        "Saber que te quedan 65 gramos de gas no sirve de nada si no los traduces en comidas calientes. En condiciones normales de verano y sin viento, un hornillo ligero convencional consume entre 6 y 8 gramos de gas para llevar 500 ml de agua a ebullición. Los sistemas integrados con intercambiador de calor tipo Jetboil bajan esa cifra a unos 4,5–5 gramos.",
+        "Sin embargo, en alta montaña el consumo se dispara. Si cocinas con viento sin paravientos, con agua fría de deshielo a 4 °C o por encima de 2,500 metros, necesitarás entre 10 y 14 gramos por cada medio litro hervido. Para derretir nieve el gasto se multiplica fácilmente por tres."
+      ],
+      "bullets": [
+        "Desayuno (café/avena, 350 ml) + cena liofilizada (500 ml): calcula 14–18 g al día por persona.",
+        "Si cocinas pasta o guisos a fuego lento durante 10 minutos, el consumo diario sube a 25–30 g.",
+        "Los últimos 10 gramos del cartucho pierden presión con rapidez cuando hace frío y apenas rinden para templar agua."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-cartuchos",
+      "heading": "Errores comunes al calcular y transportar bombonas empezadas",
+      "level": 2,
+      "paragraphs": [
+        "Agitar el cartucho para escuchar el chapoteo del gas líquido engaña muchísimo: el líquido residual suena casi igual cuando quedan 40 gramos que cuando solo quedan 12 gramos. Otro fallo habitual es confiar en que un cartucho de 100 g rendirá igual con propano puro que con mezclas baratas de butano.",
+        "Cuando la temperatura baja de 0 °C, el butano deja de vaporizarse y el hornillo se apaga aunque la báscula siga marcando 50 gramos dentro de la bombona. Si vas a vivaquear en invierno o en altura, elige mezclas de isobutano y propano (80/20) y lleva un cartucho nuevo de reserva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer con los cartuchos casi vacíos antes de una travesía larga",
+    "paragraphs": [
+      "Si pesas un cartucho de 100 g y te quedan menos de 25 g netos de gas, resérvalo para salidas de un día a hacer café o calentar una sopa rápida. Llevar una bombona medio gastada a una ruta de cuatro días te obligará a cargar con dos envases metálicos, sumando cerca de 100 gramos de peso muerto innecesario.",
+      "Cuando un cartucho quede totalmente vacío, no lo tires al contenedor convencional sin perforarlo con una herramienta específica (como la CrunchIt de Jetboil) para liberar cualquier resto de presión antes de depositarlo en el punto de reciclaje metálico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa exactamente una bombona de gas de 230 g vacía?",
+      "answer": "La tara habitual de un cartucho de 230 gramos oscila entre 145 y 155 gramos dependiendo del grosor del acero de cada fabricante. Si al pesarlo en tu báscula marca 210 gramos, significa que te quedan aproximadamente entre 55 y 65 gramos reales de gas en el interior."
+    },
+    {
+      "question": "¿Funciona la prueba de flotación con todos los tamaños de cartucho?",
+      "answer": "Funciona muy bien con los formatos estándar de 100 g y 230 g porque tienen proporciones estables en el agua. En cartuchos grandes de 450 g también flota, pero necesitarás un cubo profundo o un barreño ancho para que la base no toque el fondo y falsee la lectura."
+    },
+    {
+      "question": "¿Por qué mi hornillo pierde fuerza aunque el cartucho todavía tiene gas?",
+      "answer": "A medida que consumes combustible y baja la temperatura exterior, el propano (que hierve a -42 °C) se evapora antes que el butano. En el último cuarto de la bombona queda mayor proporción de butano, que pierde presión por debajo de 5 °C y ofrece una llama débil."
+    },
+    {
+      "question": "¿Puedo rellenar un cartucho de camping desechable con otro?",
+      "answer": "Existen adaptadores metálicos en el mercado para trasvasar gas entre cartuchos EN417, pero los fabricantes lo desaconsejan por seguridad. Si sobrellenas la bombona sin dejar cámara de vapor, el aumento de presión al sol o dentro del coche puede provocar fugas peligrosas en la válvula."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": 82,
+  "slug": "como-combinar-esterilla-espuma-mas-hinchable-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Cómo Sumar el Valor R Combinando Espuma + Hinchable en Frío",
+  "metaDescription": "Fórmula aditiva real de aislamiento bajo cero y en qué orden apilar la esterilla de espuma y la colchoneta hinchable sobre nieve.",
+  "primaryKeyword": "sumar valor r dos esterillas acampada invierno",
+  "secondaryKeywords": [
+    "sumar valor r dos esterillas acampada invierno",
+    "sumar valor r dos esterillas acampada invierno senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"sumar valor r dos esterillas acampada invierno\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Therm-a-Rest Z Lite Sol",
+    "Therm-a-Rest NeoAir XLite NXT"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "350 – 410 g (espuma) + 370 g (hinchable)",
+    "idealCapacityOrRange": "R-Value combinado ≥ 5.0 para dormir sobre nieve",
+    "recommendedFor": "Vivac invernal, travesías con nieve y 4 estaciones modulares",
+    "weightRuleTip": "Apilar una espuma de R 2.0 sobre una hinchable de 3 estaciones evita comprar otra colchoneta de invierno de 700 g",
+    "keyAlert": "Coloca siempre la esterilla de espuma ARRIBA de la hinchable si quieres máxima sensación térmica, o ABAJO si acampas sobre roca afilada y pinchos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1536,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Valor R de dos esterillas apiladas se suma de forma directa: una colchoneta hinchable de R 4.5 combinada con una esterilla de espuma de celda cerrada de R 2.0 ofrece un aislamiento real equivalente a R 6.5, suficiente para dormir sobre nieve. Además, la espuma protege la hinchable frente a pinchazos.",
+  "comparisonTable": {
+    "caption": "Ejemplos reales de combinación de Valor R y peso total en mochila",
+    "headers": [
+      "Combinación",
+      "Valor R Sumado",
+      "Peso Total",
+      "Uso Recomendado",
+      "Ventaja Principal"
+    ],
+    "rows": [
+      [
+        "Hinchable verano (R 2.0) + Espuma R 2.0",
+        "R 4.0",
+        "~750 g",
+        "3 estaciones frías hasta -5 °C",
+        "Barata y muy segura frente a pinchazos"
+      ],
+      [
+        "NeoAir XLite NXT (R 4.5) + Z Lite Sol (R 2.0)",
+        "R 6.5",
+        "780 g",
+        "Nieve y vivac invernal hasta -20 °C",
+        "Sistema modular para todo el año"
+      ],
+      [
+        "Hinchable 3 est. (R 3.5) + Espuma fina 3 mm (R 0.5)",
+        "R 4.0",
+        "~520 g",
+        "Alta montaña en otoño/primavera",
+        "Mínimo peso extra y antideslizante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Therm-a-Rest Z Lite Sol",
+      "badge": "Espuma Referencia en Invierno",
+      "bestFor": "Sumar R 2.0 reales de forma indestructible y sentarse en descansos",
+      "weightGrams": "410 g (talla Regular)",
+      "capacityOrSpec": "183 × 51 × 2 cm (acordeón) · R-Value 2.0",
+      "materialOrTech": "Espuma de polietileno de celda cerrada + revestimiento ThermaCapture",
+      "priceRange": "48–60 €/$",
+      "keySpecs": [
+        "Valor R 2.0 certificado bajo norma ASTM F3340",
+        "Plegado en acordeón que no se enrolla solo ni coge memoria",
+        "Superficie aluminizada que refleja el calor corporal hacia el saco",
+        "Cero riesgo de pinchazo incluso sobre hielo o gravilla"
+      ],
+      "pros": [
+        "Te sirve como asiento aislado para cocinar fuera de la tienda",
+        "Aporta seguridad total: si la hinchable se pincha de noche, no duermes directo en la nieve",
+        "Dura años sin perder apenas capacidad aislante"
+      ],
+      "cons": [
+        "Volumen exterior aparatoso (va atada por fuera de la mochila)",
+        "Sus 2 cm de grosor resultan duros si duermes de lado sin hinchable"
+      ],
+      "analysis": "La Therm-a-Rest Z Lite Sol es el complemento modular más utilizado en travesías invernales ultraligeras. Pesa 410 gramos en talla Regular (unos 290 g si la recortas a formato torso) y suma un Valor R 2.0 certificado bajo el estándar ASTM F3340. Su diseño en acordeón con huecos tipo huevera atrapa aire caliente entre tu cuerpo y el suelo, y al ser de celda cerrada no absorbe agua si la apoyas directamente sobre nieve húmeda.",
+      "queryES": "Therm a Rest Z Lite Sol esterilla",
+      "queryUS": "Therm-a-Rest Z Lite Sol sleeping pad"
+    },
+    {
+      "name": "Therm-a-Rest NeoAir XLite NXT",
+      "badge": "Base Hinchable 4 Estaciones",
+      "bestFor": "Combinar con espuma en invierno o usar sola 3 estaciones",
+      "weightGrams": "370 g (talla Regular)",
+      "capacityOrSpec": "183 × 51 × 7.6 cm · R-Value 4.5",
+      "materialOrTech": "Nylon 30D · Triangular Core Matrix + ThermaCapture",
+      "priceRange": "190–230 €/$",
+      "keySpecs": [
+        "Valor R 4.5 con solo 370 gramos de peso en báscula",
+        "7.6 cm de grosor que aíslan caderas y hombros al dormir de lado",
+        "Válvula WingLock de inflado rápido con bolsa bomba incluida",
+        "Nivel de ruido muy reducido frente a la generación anterior"
+      ],
+      "pros": [
+        "Relación aislamiento-peso líder en el mercado (R 4.5 por 370 g)",
+        "Al sumarla a una espuma R 2.0 alcanza R 6.5 sin llegar a 800 g totales",
+        "Ocupa como una botella de 1 litro plegada dentro de la mochila"
+      ],
+      "cons": [
+        "Precio elevado respecto a colchonetas hinchables básicas",
+        "Requiere cuidado frente a espinas o brasas si se usa sin espuma"
+      ],
+      "analysis": "Con un Valor R de 4.5 y apenas 370 gramos, la NeoAir XLite NXT ya permite dormir en heladas moderadas por sí sola. Sin embargo, su verdadero potencial aparece al combinarla con una esterilla de espuma de 350–400 gramos: obtienes un conjunto de R 6.5 con un peso total inferior a muchas colchonetas hinchables invernales de 750–900 gramos, pero manteniendo la versatilidad de dejar la espuma en casa en verano.",
+      "queryES": "Therm a Rest NeoAir XLite NXT",
+      "queryUS": "Therm-a-Rest NeoAir XLite NXT"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-aditiva-valor-r-fisica",
+      "heading": "Por qué se suma el Valor R de dos esterillas (física aplicada al vivac)",
+      "level": 2,
+      "paragraphs": [
+        "El Valor R mide la resistencia térmica de un material frente a la pérdida de calor por conducción hacia el suelo. Al igual que ocurre con las capas de aislamiento en construcción o con las prendas de montaña, cuando colocas dos barreras térmicas en serie una encima de otra, sus resistencias térmicas se suman directamente: R total = R1 + R2.",
+        "Esto significa que si ya tienes una colchoneta hinchable de 3 estaciones con R 3.5, no necesitas gastar 250 euros en una colchoneta específica de invierno. Añadiendo una esterilla de espuma de celda cerrada de R 2.0 obtienes un aislamiento conjunto de R 5.5, cifra recomendada para dormir sobre nieve compacta o suelo helado sin que el frío te robe calor por la espalda."
+      ],
+      "bullets": [
+        "R 1.0 – 2.0: solo verano y noches por encima de 10 °C.",
+        "R 2.5 – 4.0: tres estaciones (primavera, verano y otoño hasta -2 °C).",
+        "R 4.5 – 5.5: invierno moderado y primeras nieves.",
+        "R 6.0 o superior: acampada prolongada sobre nieve y temperaturas por debajo de -15 °C."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Un saco de dormir de -10 °C no sirve de nada sobre una esterilla de R 1.5: el peso de tu cuerpo aplasta el plumón de la espalda y el suelo congelado actúa como un disipador de calor gigante."
+      }
+    },
+    {
+      "id": "orden-correcto-espuma-arriba-o-abajo",
+      "heading": "¿Qué va arriba y qué va abajo? Espuma sobre hinchable vs hinchable sobre espuma",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la duda más habitual al apilar dos esterillas y la respuesta depende de si priorizas la sensación térmica inmediata o la protección mecánica del equipo. Desde el punto de vista estrictamente térmico, colocar la esterilla de espuma ENCIMA de la colchoneta hinchable suele sentirse más cálido.",
+        "El motivo es la convección lateral: en una colchoneta hinchable gruesa, el aire interior cercano a los bordes está en contacto con el aire frío de la tienda y se enfría ligeramente. Si pones la espuma arriba, tu cuerpo calienta al instante los pocos milímetros de espuma que toca sin tener que calentar primero toda la cámara de aire. Además, la espuma evita que el saco resbale durante la noche. Por el contrario, si acampas sobre roca afilada, hielo cortante o suelo con espinos, coloca la espuma ABAJO como escudo antipinchazos para la hinchable."
+      ],
+      "bullets": [
+        "Espuma ARRIBA: mayor calidez percibida, menos pérdidas por bordes y superficie antideslizante.",
+        "Espuma ABAJO: protección total frente a pinchazos, humedad del suelo y abrasión.",
+        "Truco en nieve blanda: si usas espuma aluminizada arriba, la cara reflectante siempre mirando hacia tu saco."
+      ]
+    },
+    {
+      "id": "ventaja-seguridad-y-peso-modular",
+      "heading": "Redundancia ante pinchazos y ahorro en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de sumar Valor R, viajar con un sistema doble en invierno aporta un seguro de vida técnico: si tu colchoneta hinchable sufre un micro-pinchazo a las tres de la madrugada a -12 °C y no puedes repararla hasta el amanecer, la esterilla de espuma de celda cerrada te garantiza seguir aislado del suelo helado sin entrar en hipotermia.",
+        "A nivel de peso y presupuesto, el enfoque modular resulta imbatible. En verano sales solo con la hinchable de 370 g (o solo con la espuma si haces vivac rápido), y en invierno añades 350–410 g extra. Si el volumen exterior de la espuma en acordeón te estorba entre árboles cerrados, siempre puedes llevarla recortada a 120 cm (desde los hombros hasta las rodillas) y apoyar los pies sobre la mochila vacía."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-combinar-esterillas",
+      "heading": "Errores comunes al usar dos esterillas en frío",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es inflar la colchoneta con la boca en invierno. Tu aliento contiene vapor de agua que, al entrar en contacto con temperaturas bajo cero, se condensa y se congela dentro de las cámaras térmicas, reduciendo la capacidad aislante y favoreciendo la aparición de moho. Usa siempre la bolsa bomba incluida.",
+        "El segundo error es usar esterillas de espuma de yoga o de celda abierta baratas: absorben la condensación como una esponja y conducen el frío en lugar de frenarlo. Asegúrate siempre de que tu espuma sea de polietileno o EVA de celda cerrada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar tu sistema de descanso modular para invierno",
+    "paragraphs": [
+      "Empieza comprobando el Valor R oficial (norma ASTM F3340) de tu colchoneta hinchable actual. Si ronda R 3.0 o R 4.5, busca una esterilla de espuma de celda cerrada con R 1.5 a R 2.0; sumarás entre R 4.5 y R 6.5 por menos de 60 euros de inversión adicional.",
+      "Para evitar que ambas esterillas se separen mientras te das la vuelta dormido, puedes pasar dos tiras finas de cordino elástico alrededor de ambas (una a la altura del pecho y otra en las caderas) o colocar la funda del vivac envolviendo el conjunto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Valor R de dos esterillas se suma exactamente al 100%?",
+      "answer": "Sí, en términos físicos de resistencia térmica en serie, los valores R se suman de forma directa (R1 + R2). En la práctica real de montaña puede haber una mínima pérdida en los bordes laterales si la hinchable queda expuesta al aire frío, por eso en temperaturas extremas es mejor dejar un pequeño margen de seguridad."
+    },
+    {
+      "question": "¿Es mejor una espuma enrollable o una plegable en acordeón?",
+      "answer": "Las plegables en acordeón (como la Therm-a-Rest Z Lite Sol) son más cómodas porque quedan planas al instante en el suelo y sirven como asiento o paravientos rápido. Las enrollables suelen ser ligeramente más baratas y lisas, pero tienden a enrollarse solas hasta que apoyas peso encima."
+    },
+    {
+      "question": "¿Puedo recortar la esterilla de espuma para ahorrar gramos?",
+      "answer": "Sí. Muchos montañeros recortan dos o tres segmentos de una espuma en acordeón para cubrir solo desde la cabeza hasta las rodillas, ahorrando entre 100 y 140 gramos. Bajo los pies se coloca la mochila vacía o la chaqueta de plumas para mantener el aislamiento completo."
+    },
+    {
+      "question": "¿Cuánto Valor R necesito mínimo para dormir sobre nieve?",
+      "answer": "Para dormir directamente sobre nieve (dentro o fuera de tienda) se recomienda un Valor R combinado mínimo de 5.0, y de 6.0 o superior si las temperaturas nocturnas bajan de -10 °C o tienes tendencia a pasar frío durmiendo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

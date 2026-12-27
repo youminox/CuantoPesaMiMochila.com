@@ -1,0 +1,213 @@
+{
+  "id": 211,
+  "slug": "cuantas-piquetas-llevar-tipos-terreno-nieve-roca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Qué Piquetas Llevar Según Terreno (Hierba, Roca, Arena y Nieve)",
+  "metaDescription": "Combina piquetas en Y de aluminio y de titanio para ahorrar peso y asegurar agarre en cualquier suelo de montaña.",
+  "primaryKeyword": "tipos de piquetas tienda campana segun terreno",
+  "secondaryKeywords": [
+    "tipos de piquetas tienda campana segun terreno",
+    "tipos de piquetas tienda campana segun terreno senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"tipos de piquetas tienda campana segun terreno\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "MSR Groundhog Stakes",
+    "Toaks Titanium V-Shaped Stakes"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "6 g – 22 g por piqueta",
+    "idealCapacityOrRange": "6 a 12 piquetas según tienda",
+    "recommendedFor": "Tiendas autoportantes, tarps y trekking",
+    "weightRuleTip": "Kit mixto: 4 en Y (esquinas) + 4–6 titanio (vientos)",
+    "keyAlert": "Las piquetas ultrafinas de varilla giran y se salen con viento en tierra blanda; resérvalas solo para puntos secundarios o suelo compacto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1506,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cubrir casi cualquier ruta de montaña con mínimo peso, lleva un kit mixto: 4 piquetas de aluminio en perfil Y (14 g c/u) para esquinas de máxima tensión y 4 a 6 piquetas de titanio en V o aguja (6–11 g c/u) para vientos. En arena o nieve necesitarás anclas anchas o enterrar piedras.",
+  "comparisonTable": {
+    "caption": "Guía rápida de tipos de piquetas según suelo, perfil y peso real",
+    "headers": [
+      "Tipo de Piqueta",
+      "Peso Unitario",
+      "Terreno Ideal",
+      "Resistencia a Flexión",
+      "Limitación Principal"
+    ],
+    "rows": [
+      [
+        "Aluminio perfil Y (18 cm)",
+        "13 – 15 g",
+        "Hierba, bosque, tierra mixta",
+        "Muy alta (aluminio 7075)",
+        "Cuesta clavarla si hay mucha piedra suelta"
+      ],
+      [
+        "Titanio perfil V (16 cm)",
+        "10 – 12 g",
+        "Pradera compacta y suelo húmedo",
+        "Alta",
+        "Algo menos de agarre lateral que una Y en barro"
+      ],
+      [
+        "Varilla / Aguja Titanio (15 cm)",
+        "6 – 8 g",
+        "Suelo duro, grava fina, pedregoso",
+        "Media-Alta (se cuela entre piedras)",
+        "Nula sujeción en tierra suelta, arena o turba"
+      ],
+      [
+        "Ancha U / Pala Nieve-Arena (23–30 cm)",
+        "22 – 35 g",
+        "Arena de playa, nieve polvo o primavera",
+        "Media-Alta por anchura",
+        "Voluminosas y demasiado pesadas para uso diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR Groundhog Stakes (Pack de 6)",
+      "badge": "Estándar Todo Terreno",
+      "bestFor": "Esquinas principales de tiendas con bastones y zonas expuestas al viento",
+      "weightGrams": "14 g c/u (84 g pack de 6)",
+      "capacityOrSpec": "19 cm · Aluminio serie 7000 perfil Y",
+      "materialOrTech": "Aluminio 7075-T6 anodizado rojo",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Sección en Y de tres aletas para máximo agarre en tierra",
+        "Longitud de 19 cm que atraviesa capa superficial blanda",
+        "Cordino reflectante integrado para extraerlas sin dañar la mano",
+        "Alta visibilidad en hierba alta o nieve gracias al color anodizado"
+      ],
+      "pros": [
+        "Poder de sujeción excelente incluso con rachas fuertes de viento",
+        "No giran sobre su eje al recibir tensión lateral",
+        "Resisten golpes con piedra si se clavan con cuidado"
+      ],
+      "cons": [
+        "Pesan el doble que una varilla fina de titanio",
+        "Demasiado anchas para colarse en suelos con mucha laja o grava compacta"
+      ],
+      "analysis": "Las MSR Groundhog se han convertido en el referente mundial de sujeción en montaña porque resuelven el fallo típico de las piquetas ultraligeras baratas: no se doblan al primer golpe ni giran sobre sí mismas cuando el viento sacude el doble techo. Con 14 gramos por unidad (existe también la versión Mini de 10 g), su perfil de tres aletas muerde el terreno con firmeza en pradera alpina, suelo de pinocha y tierra húmeda. La estrategia más inteligente para no lastrar la mochila consiste en usar cuatro Groundhog exclusivamente en las esquinas críticas o en los vientos principales de cara al viento, reservando modelos más ligeros para el resto de los puntos de anclaje.",
+      "queryES": "MSR Groundhog piquetas tienda campana",
+      "queryUS": "MSR Groundhog Tent Stakes"
+    },
+    {
+      "name": "Toaks Titanium V-Shaped Stakes (Pack de 6)",
+      "badge": "Ahorro de Peso en Titanio",
+      "bestFor": "Senderistas ultraligeros que acampan en terreno mixto o pedregoso",
+      "weightGrams": "11 g c/u (66 g pack de 6)",
+      "capacityOrSpec": "16.5 cm · Titanio grado 5 perfil V",
+      "materialOrTech": "Titanio ligero resistente a corrosión",
+      "priceRange": "18–24 €/$",
+      "keySpecs": [
+        "Ahorran unos 3–4 gramos por unidad frente a aluminio equivalente",
+        "Punta afilada que penetra mejor en suelo compacto",
+        "Muesca superior profunda para sujetar cordinos finos de 1.5–2 mm",
+        "Inmunes al óxido aunque se guarden húmedas semanas"
+      ],
+      "pros": [
+        "Muy ligeras sin perder la forma plana necesaria para sujetar tensión",
+        "Ocupan poquísimo espacio dentro de la bolsa de varillas o mochila",
+        "Excelente durabilidad a largo plazo frente a flexiones moderadas"
+      ],
+      "cons": [
+        "Con 16.5 cm tienen algo menos de mordida en hierba muy blanda que una Y de 19 cm",
+        "Si golpeas con una piedra dura el canto superior, puede marcarse el metal"
+      ],
+      "analysis": "Las Toaks Titanium V-Shaped ocupan el punto medio ideal entre las agujas ultrafinas de 6 gramos —que apenas agarran en tierra— y las piquetas robustas de aluminio. Con 11 gramos cada una, permiten completar un juego de ocho piquetas por menos de 90 gramos totales. Su perfil en V ofrece suficiente superficie de contacto para sujetar vestíbulos, laterales y vientos secundarios sin que el viento las arranque con facilidad. Además, al ser más estrechas que una piqueta en Y, encuentran paso con mayor facilidad entre raíces y piedras pequeñas. Eso sí, si acampas en un collado muy ventoso sobre hierba esponjosa, conviene combinarlas con un par de piquetas largas en las esquinas.",
+      "queryES": "Toaks piquetas titanio V",
+      "queryUS": "Toaks Titanium V-Shaped Pegs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuantas-piquetas-necesitas-segun-tienda",
+      "heading": "Cuántas piquetas llevar según el tipo de tienda o refugio",
+      "level": 2,
+      "paragraphs": [
+        "Llevar piquetas de más añade peso muerto, pero quedarte corto en una noche de viento convierte una tienda excelente en una vela incontrolable. Una tienda autoportante de dos plazas suele funcionar en noches tranquilas con solo 2 a 4 piquetas para tensar los ábsides, aunque con viento fuerte necesita al menos 8 (cuatro esquinas, dos ábsides y dos vientos laterales).",
+        "Las tiendas no autoportantes montadas con bastones de trekking o los tarps dependen al 100 % de las piquetas para mantenerse en pie. En estos casos necesitas un mínimo de 6 a 8 piquetas obligatorias, más 2 de repuesto o para vientos adicionales en tormenta."
+      ],
+      "bullets": [
+        "Tienda autoportante (buen tiempo): 4 piquetas mínimas (esquinas o ábsides).",
+        "Tienda autoportante (viento/lluvia): 8 a 10 piquetas.",
+        "Tienda con bastones (ej. Lanshan 1/2): 6 a 8 piquetas obligatorias + 2 para vientos."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Nunca confíes en que una tienda autoportante no necesita piquetas: una racha repentina mientras preparas la cena puede hacerla rodar ladera abajo."
+      }
+    },
+    {
+      "id": "hierba-tierra-compacta-y-bosque",
+      "heading": "Hierba, pradera alpina y suelo de bosque: perfil Y o V",
+      "level": 2,
+      "paragraphs": [
+        "El suelo blando de bosque con pinocha o la hierba de montaña tienen poca densidad en los primeros cinco centímetros. Si clavas aquí una varilla cilíndrica fina, girará en cuanto el tejido se tense con la humedad nocturna y acabará saliendo hacia arriba.",
+        "En estos terrenos brillan las piquetas con perfil en Y o en V de entre 16 y 19 cm. Clávalas siempre con un ángulo de 45 grados alejándose de la tienda (no en vertical) y asegúrate de que el cordino quede raso contra el suelo en la base de la piqueta para reducir el efecto palanca."
+      ]
+    },
+    {
+      "id": "terreno-rocoso-y-pedregoso",
+      "heading": "Terreno rocoso o grava: técnica de la piedra grande y la piedra pequeña",
+      "level": 2,
+      "paragraphs": [
+        "En crestas de granito o pedreras de alta montaña ninguna piqueta entra por la fuerza: si intentas golpearla con otra roca solo conseguirás doblar el aluminio o astillar el titanio. Para estas zonas ayuda llevar 2 o 4 piquetas tipo aguja de titanio (6–7 g) que pueden colarse en grietas estrechas entre losas.",
+        "Cuando no hay ni un centímetro de tierra, aplica el método clásico de anclaje con rocas: pasa el cordino de la tienda alrededor de un palo pequeño o una piedra mediana, y coloca encima una piedra pesada. Si necesitas más longitud para rodear bloques grandes, lleva dos metros extra de cordino reflectante de 2 mm (apenas 5 gramos)."
+      ]
+    },
+    {
+      "id": "arena-y-nieve-anclajes-enterrados",
+      "heading": "Arena de playa y nieve: por qué las piquetas normales fallan",
+      "level": 2,
+      "paragraphs": [
+        "En arena seca o nieve blanda, cualquier piqueta convencional sale disparada con un tirón mínimo. Si vas a acampar sobre nieve o dunas de forma puntual y no quieres cargar anclas anchas de aluminio (25–35 g c/u), utiliza la técnica del ancla enterrada (deadman).",
+        "Consiste en atar el viento de la tienda al centro de una piqueta colocada en horizontal, enterrarla a 20–30 cm de profundidad y compactar la nieve o arena húmeda encima pisándola con firmeza. También puedes llenar bolsas de plástico ligeras o fundas de tela con arena o nieve y enterrarlas del mismo modo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar tu kit de piquetas ultraligero por menos de 100 gramos",
+    "paragraphs": [
+      "No compres diez piquetas idénticas si quieres optimizar la báscula. El montaje más polivalente para rutas de tres estaciones combina cuatro piquetas de aluminio en Y (unos 56 g en total) para los cuatro puntos donde descansa la estructura principal, y cuatro piquetas de titanio en V o aguja (unos 32 a 44 g en total) para laterales, puertas y vientos.",
+      "Con ese conjunto de ocho piezas apenas rozas los 90–100 gramos totales, evitas sustos en collados ventosos y puedes clavar en casi cualquier tipo de suelo sin doblar el material. Añade siempre una pequeña bolsa de Dyneema o nailon ripstop de 5 gramos para evitar que las puntas afiladas perforen la tela de tu tienda o tu saco de dormir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son mejores las piquetas de titanio o las de aluminio 7075?",
+      "answer": "El titanio gana en resistencia a la corrosión y permite fabricar varillas finas muy ligeras (6–8 g) que penetran bien en grava dura. Sin embargo, a igual peso, el aluminio 7075 en perfil Y ofrece mayor superficie de agarre y rigidez en tierra blanda."
+    },
+    {
+      "question": "¿Con qué ángulo hay que clavar una piqueta para que aguante más?",
+      "answer": "El ángulo óptimo es de unos 45 grados inclinados en sentido contrario a la tienda (apuntando hacia el cielo en dirección opuesta al viento). Si el viento tira en un ángulo de 90 grados respecto al cuerpo de la piqueta, la resistencia al arranque es máxima."
+    },
+    {
+      "question": "¿Qué hago si se me dobla una piqueta en mitad de la travesía?",
+      "answer": "Si es de aluminio 7075, intenta enderezarla despacio apoyándola sobre una superficie plana y presionando con el pie; golpearla en seco puede partirla. Para ahorrar problemas en ese punto, usa la técnica de ancla con piedras o entierra una rama resistente en horizontal."
+    },
+    {
+      "question": "¿Puedo usar los bastones de trekking o esquís como anclajes en nieve?",
+      "answer": "Sí. Clavar un bastón de trekking hasta la mitad o enterrarlo en horizontal (siempre sin dañar la punta ni la roseta al pisar) ofrece un punto de anclaje mucho más sólido que cualquier piqueta convencional sobre nieve blanda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

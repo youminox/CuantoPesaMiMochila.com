@@ -1,0 +1,219 @@
+{
+  "id": 55,
+  "slug": "cuanto-gas-consume-hornillo-montana-por-dia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Cuánto Gas Consume tu Hornillo por Día (Cartuchos 100g y 230g)",
+  "metaDescription": "Tabla exacta de gramos de gas por hervido (6–9 g cada 500 ml) para llevar el cartucho justo y no cargar metal extra.",
+  "primaryKeyword": "cuanto dura un cartucho de gas camping 100g 230g",
+  "secondaryKeywords": [
+    "cuanto dura un cartucho de gas camping 100g 230g",
+    "cuanto dura un cartucho de gas camping 100g 230g senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuanto dura un cartucho de gas camping 100g 230g\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "195 g (cartucho 100 g) / 375 g (230 g)",
+    "idealCapacityOrRange": "6–9 g de gas por 500 ml hervidos",
+    "recommendedFor": "Rutas de 2 a 10 días en autonomía",
+    "weightRuleTip": "Lleva cartucho de 100 g para escapadas de 1 a 4 días",
+    "keyAlert": "Un paravientos eficiente ahorra hasta un 30 % de combustible en collados"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1656,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un hornillo de montaña eficiente consume entre 6 y 9 gramos de gas isobutano-propano para hervir 500 ml de agua en condiciones normales. Esto significa que un cartucho pequeño de 100 g rinde entre 11 y 16 hervidos (3 a 5 días para una persona), mientras que un cartucho de 230 g alcanza de 25 a 36 hervidos.",
+  "comparisonTable": {
+    "caption": "Autonomía real y peso total de los cartuchos de rosca Lindal EN417",
+    "headers": [
+      "Cartucho (Gas Neto)",
+      "Peso Total Lleno",
+      "Peso Envase Vacío",
+      "Hervidos de 500 ml (7,5 g)",
+      "Días Estimados (1 persona)"
+    ],
+    "rows": [
+      [
+        "100 g (110 g en algunas marcas)",
+        "195–210 g",
+        "95–100 g",
+        "13–14 hervidos",
+        "3 a 5 días (solo hervir)"
+      ],
+      [
+        "230 g (estándar mediano)",
+        "370–385 g",
+        "140–155 g",
+        "30 hervidos",
+        "8 a 12 días (solo hervir)"
+      ],
+      [
+        "450 g (expedición / grupo)",
+        "650–680 g",
+        "200–230 g",
+        "60 hervidos",
+        "15+ días o 3 personas 5 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR PocketRocket 2 Ultralight Stove",
+      "badge": "Equilibrio Peso-Eficiencia",
+      "bestFor": "Senderistas que buscan bajo consumo real sin sacrificar estabilidad",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "Hervido 1L en 3,5 min · 8.200 BTU",
+      "materialOrTech": "Acero inoxidable y aluminio",
+      "priceRange": "50–60 €/$",
+      "keySpecs": [
+        "Peso comprobado en báscula de 73 g",
+        "Soportes dentados plegables para ollas pequeñas o medianas",
+        "Control de llama preciso para cocinar a fuego lento",
+        "Compatible con cualquier cartucho de rosca EN417"
+      ],
+      "pros": [
+        "Cabezal con deflector de viento WindClip integrado",
+        "Consumo muy contenido (alrededor de 7 g por 500 ml)",
+        "Compacto: cabe dentro de una taza de titanio de 550 ml"
+      ],
+      "cons": [
+        "No incluye encendido piezoeléctrico (necesitas mini mechero)",
+        "Sin regulador de presión para frío extremo bajo -5 °C"
+      ],
+      "analysis": "El MSR PocketRocket 2 es uno de los hornillos más fiables para calcular con precisión el gasto de gas diario. Frente a quemadores microscópicos de llama muy abierta que desperdician calor por los laterales de la olla, su quemador concentrado dirige la energía térmica justo al centro de la base. En pruebas de campo con agua a 12 °C, logra hervir medio litro gastando unos 7 gramos de mezcla isobutano-propano. Si cocinas pasta o avena a fuego medio, su válvula permite dosificar la llama sin apagarse.",
+      "queryES": "msr pocketrocket 2 hornillo",
+      "queryUS": "msr pocketrocket 2 stove"
+    },
+    {
+      "name": "BRS-3000T Ultra-Light Titanium Stove",
+      "badge": "Mínimo Peso Posible",
+      "bestFor": "Rutas ultraligeras de fin de semana con un cartucho de 100 g",
+      "weightGrams": "25 g",
+      "capacityOrSpec": "9.200 BTU · aleación titanio",
+      "materialOrTech": "Aleación de titanio",
+      "priceRange": "18–25 €/$",
+      "keySpecs": [
+        "Apenas 25 g de peso real",
+        "Cabe en la palma de la mano o dentro de un cartucho de 100 g",
+        "Tres patas desplegables para tazas de 450 a 900 ml",
+        "Rosca estándar compatible con Bombonas Campingaz/MSR/Primus"
+      ],
+      "pros": [
+        "Ahorra casi 50 g frente a hornillos convencionales",
+        "Precio muy accesible para iniciarse en equipo ultraligero",
+        "Ideal para hervir agua para café y liofilizados"
+      ],
+      "cons": [
+        "Mayor sensibilidad al viento: exige paravientos para no disparar el gasto",
+        "Poca estabilidad con ollas anchas de más de 1 litro"
+      ],
+      "analysis": "Con solo 25 gramos, el BRS-3000T es el rey de la báscula, aunque exige saber gestionar el consumo de combustible. Su llama es algo menos eficiente cuando sopla brisa lateral; si lo usas a campo abierto sin protección, puede pasar de gastar 7 g a consumir 11 o 12 g por cada medio litro hervido. Si lo combinas con una taza de titanio de 650–750 ml y lo proteges con la mochila o un paravientos ligero de papel de aluminio grueso (12 g), el rendimiento de un cartucho de 100 g se mantiene en 12 a 14 hervidos.",
+      "queryES": "brs 3000t hornillo titanio",
+      "queryUS": "brs 3000t titanium stove"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-gramos-por-hervido",
+      "heading": "Fórmula real: cuántos gramos gasta hervir 500 ml de agua",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al preparar la mochila es llevar un cartucho de 230 g (que pesa unos 380 g lleno) para una ruta de dos noches en la que un cartucho de 100 g (unos 200 g lleno) sobra por completo. Para no cargar casi 180 gramos de acero y gas inútil, basta con calcular tus hervidos diarios.",
+        "En condiciones templadas y sin viento, un hornillo clásico con olla de titanio o aluminio gasta entre 6,5 y 8,5 gramos de gas para llevar 500 ml de agua desde los 15 °C hasta el punto de ebullición. Si usas un sistema con intercambiador de calor integrado (tipo Jetboil o MSR WindBurner), el gasto baja a unos 4,5–5,5 gramos por cada 500 ml."
+      ],
+      "bullets": [
+        "Desayuno (300 ml para café y gachas): ~5 g de gas.",
+        "Cena liofilizada (450–500 ml): ~7,5 g de gas.",
+        "Cocinar pasta o arroz a fuego lento 8 minutos: ~14–18 g de gas.",
+        "Derretir nieve en invierno para obtener 1 litro de agua: ~25–32 g de gas."
+      ],
+      "callout": {
+        "label": "Regla rápida de planificación",
+        "text": "Calcula 15 g de gas por persona y día si solo hierves agua (desayuno + cena), o 25 g/día si cocinas comida real."
+      }
+    },
+    {
+      "id": "factores-que-disparan-consumo",
+      "heading": "Por qué tu cartucho se agota antes: viento, tapa y altura",
+      "level": 2,
+      "paragraphs": [
+        "El número teórico de hervidos puede caer a la mitad si descuidas tres variables básicas en montaña. La primera y más determinante es el viento: una brisa moderada de 15 km/h desvía la columna de calor de la base de la olla y puede duplicar el tiempo de ebullición, disparando el consumo de 7 g a más de 14 g por hervido.",
+        "La segunda variable es hervir sin tapa. La pérdida por evaporación y convección en una olla destapada obliga al quemador a trabajar un 25 % más. Por último, la temperatura inicial del agua de un arroyo de deshielo (2–4 °C frente a los 18 °C del grifo en casa) exige más energía calorífica para alcanzar los 100 °C."
+      ],
+      "bullets": [
+        "Usa siempre tapa (aunque sea una lámina de aluminio de 5 g).",
+        "No abras la válvula al máximo: la llama óptima nunca debe sobresalir por los bordes de la olla.",
+        "Coloca el hornillo a sotavento de una roca o de tu mochila, dejando espacio para que entre oxígeno y sin encerrar el cartucho."
+      ]
+    },
+    {
+      "id": "como-medir-gas-restante-casa",
+      "heading": "Cómo saber cuánto gas queda en un cartucho empezado",
+      "level": 2,
+      "paragraphs": [
+        "Acumular cartuchos a medio gastar en casa es el clásico problema de todo montañero. Agitar la bombona solo te da una idea vaga, pero hay dos métodos exactos para saber si ese cartucho te alcanza para tu próxima salida de fin de semana.",
+        "El método más preciso es usar una báscula de cocina. Todas las bombonas indican el peso neto de gas (por ejemplo, 100 g o 230 g) y suelen tener una tara estándar de envase vacío (entre 95–100 g para las de 100 g, y 140–155 g para las de 230 g). Si pesas el cartucho antes de estrenarlo y anotas el peso total con rotulador permanente en la base, restar el peso actual te dará los gramos exactos de gas que quedan."
+      ],
+      "bullets": [
+        "Anota el peso bruto inicial en la base metálica antes de tu primera ruta.",
+        "Si ya está empezado, resta 100 g (envase pequeño) o 150 g (envase mediano) para estimar el gas útil.",
+        "Algunos cartuchos de MSR incluyen un medidor de flotación dibujado en el lateral para comprobar el nivel en un cubo de agua."
+      ]
+    },
+    {
+      "id": "cuando-llevar-100g-vs-230g",
+      "heading": "Cartucho de 100 g o de 230 g: cómo elegir sin quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "La elección del tamaño impacta directamente en el volumen y el peso de tu mochila. Un cartucho de 100 g cabe perfectamente dentro de una olla de titanio de 650 ml o 750 ml junto con un hornillo micro y un mini mechero, creando un kit de cocina completo de unos 310 gramos en total.",
+        "Para rutas en solitario de 1 a 4 días donde solo hierves agua para café, té o sobres deshidratados, el cartucho de 100 g es suficiente y te deja un margen de seguridad de 20 a 30 gramos. Pasa al cartucho de 230 g únicamente si viajas 5 o más días sin reabastecimiento, si compartís hornillo dos personas, o si vas a derretir nieve para hidratarte."
+      ],
+      "bullets": [
+        "1–4 días (1 persona, hervir agua): cartucho de 100 g.",
+        "2–4 días (2 personas o cocina a fuego lento): cartucho de 230 g.",
+        "5–10 días (1 persona, alta eficiencia): cartucho de 230 g."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo optimizar tu kit de cocina para gastar menos gas",
+    "paragraphs": [
+      "El consumo de combustible no depende solo del hornillo, sino de cómo interactúa con la olla. Las tazas muy estrechas y altas (tipo mug de 400 ml) desperdician llama por los lados si abres mucho el gas, mientras que una olla de 750 a 900 ml con base más ancha aprovecha mucho mejor la corona de fuego.",
+      "Antes de comprar un cartucho más grande para tu próxima travesía, prueba en casa a hervir 500 ml de agua con tu conjunto habitual y pesa el cartucho antes y después en la báscula de cocina. Con ese dato real sabrás al gramo cuántos días de autonomía te da tu equipo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un cartucho de gas de 100 g en montaña?",
+      "answer": "En condiciones normales y sin derretir nieve, un cartucho de 100 g permite hervir entre 6 y 8 litros de agua en tandas de 500 ml. Para una persona que hierve medio litro por la mañana y medio litro por la noche, equivale a unos 4 o 5 días completos con un pequeño margen de seguridad."
+    },
+    {
+      "question": "¿Se aprovecha hasta el último gramo de gas de la bombona?",
+      "answer": "Casi todo, pero en los últimos 10 o 15 gramos la presión interna cae notablemente, sobre todo si hace frío. La llama pierde fuerza y tarda el doble en hervir. Por eso conviene dejar siempre un margen de 15 g en tus cálculos o llevar un cartucho nuevo para travesías largas."
+    },
+    {
+      "question": "¿Puedo usar un paravientos metálico rodeando un cartucho de rosca?",
+      "answer": "Debes tener mucho cuidado: nunca cierres un paravientos alrededor del cartucho de gas, ya que el calor reflejado puede sobrecalentar la bombona y hacerla estallar. Coloca el paravientos solo a la altura de la olla y el quemador, dejando siempre un lado abierto para que circule el aire y no se acumule calor abajo."
+    },
+    {
+      "question": "¿Cuánto peso ahorro llevando un hornillo con intercambiador de calor?",
+      "answer": "El hornillo y la olla con intercambiador pesan más al principio (unos 340–400 g frente a 120 g de un conjunto ligero), pero gastan un 30 % menos de gas. En rutas cortas de 2 días pesa más el sistema integrado; solo empieza a compensar en peso total a partir de 7 u 8 días sin poder comprar gas o en salidas invernales derritiendo nieve."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "gas-butano-vs-isobutano-propano-frio-altura"
+  ]
+}

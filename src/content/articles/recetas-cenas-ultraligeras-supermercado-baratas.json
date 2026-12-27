@@ -1,0 +1,228 @@
+{
+  "id": 282,
+  "slug": "recetas-cenas-ultraligeras-supermercado-baratas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "6 Cenas Ultraligeras de Supermercado (Menos de 150 g y 2 €)",
+  "metaDescription": "Alternativas económicas a los sobres liofilizados de 10 € usando cuscús, fideos de arroz, puré de patata, atún en sobre y parmesano.",
+  "primaryKeyword": "recetas comida trekking barata supermercado",
+  "secondaryKeywords": [
+    "recetas comida trekking barata supermercado",
+    "recetas comida trekking barata supermercado senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"recetas comida trekking barata supermercado\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "115 g – 150 g por cena",
+    "idealCapacityOrRange": "480 – 650 kcal por ración",
+    "recommendedFor": "Travesías de varios días, GR y trekking económico",
+    "weightRuleTip": "Apunta a ≥ 400 kcal por cada 100 g de comida seca",
+    "keyAlert": "Evita latas metálicas y frascos de vidrio; trasvasa a bolsas zip y usa sobres flexibles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1456,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Puedes preparar cenas ultraligeras en cualquier supermercado por menos de 2 € y 150 gramos combinando bases de rehidratación instantánea (cuscús, puré de patata en copos o fideos de arroz) con proteínas secas o en sobre (atún en bolsa, carne seca o queso curado) y un chorro de aceite de oliva para superar las 500 kcal.",
+  "comparisonTable": {
+    "caption": "Las 6 cenas ultraligeras de supermercado: peso seco, calorías y gasto de gas",
+    "headers": [
+      "Receta",
+      "Peso seco",
+      "Calorías aprox.",
+      "Coste medio",
+      "Tiempo de cocción"
+    ],
+    "rows": [
+      [
+        "1. Cuscús marroquí con pasas, cacahuetes y atún en sobre",
+        "145 g",
+        "610 kcal",
+        "1,85 €",
+        "0 min (solo hervir agua)"
+      ],
+      [
+        "2. Puré de patata en copos con queso curado y taquitos de jamón",
+        "135 g",
+        "540 kcal",
+        "1,60 €",
+        "0 min (agua caliente)"
+      ],
+      [
+        "3. Fideos de arroz estilo asiático con cacahuete y sésamo",
+        "130 g",
+        "530 kcal",
+        "1,50 €",
+        "2 min en remojo caliente"
+      ],
+      [
+        "4. Sopa instantánea de sobre enriquecida con sémola y parmesano",
+        "120 g",
+        "480 kcal",
+        "1,35 €",
+        "1 min de hervor suave"
+      ],
+      [
+        "5. Arroz basmati precocido con curry, coco en polvo y lentejas rojas",
+        "140 g",
+        "560 kcal",
+        "1,90 €",
+        "3 min (lenteja roja partida)"
+      ],
+      [
+        "6. Polenta instantánea con tomate seco, orégano y aceite de oliva",
+        "145 g",
+        "590 kcal",
+        "1,70 €",
+        "2 min removiendo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Toaks Titanium 750ml Pot",
+      "badge": "Olla ideal para rehidratar cenas",
+      "bestFor": "Senderistas que hierven agua para cuscús, fideos o puré de una sola persona",
+      "weightGrams": "110 g",
+      "capacityOrSpec": "750 ml · Titanio grado 1",
+      "materialOrTech": "Titanio ultraligero de 0,3 mm con tapa y asas plegables",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "110 gramos con tapa incluida (92 g sin tapa)",
+        "Aloja un cartucho de gas de 100 g y un mini hornillo en su interior",
+        "Marcas de volumen grabadas para medir los 300 ml exactos de cada receta"
+      ],
+      "pros": [
+        "Tamaño perfecto para raciones de 130–150 g sin que se desborde",
+        "Indestructible frente a golpes en la mochila"
+      ],
+      "cons": [
+        "El titanio conduce rápido el calor: si cocinas recetas espesas debes remover para que no se peguen",
+        "Precio superior a ollas de aluminio anodizado"
+      ],
+      "analysis": "Para preparar estas seis recetas de supermercado no necesitas una batería de cocina compleja; basta con hervir entre 250 y 350 ml de agua. La olla Toaks Titanium 750ml es el estándar de oro porque pesa solo 110 gramos con tapa y permite guardar dentro el cartucho de gas de 100 g junto con un hornillo compacto. Sus marcas de mililitros evitan desperdiciar agua y gas, mientras que su boca ancha permite comer directamente del cazo y limpiarlo con apenas un poco de papel o agua.",
+      "queryES": "Toaks olla titanio 750 ml",
+      "queryUS": "Toaks Titanium 750ml pot"
+    },
+    {
+      "name": "Sea to Summit Alpha Light Spork Long",
+      "badge": "Cubierto largo para bolsas zip",
+      "bestFor": "Comer dentro de bolsas de congelación o cazos profundos sin mancharse",
+      "weightGrams": "12 g",
+      "capacityOrSpec": "21,5 cm · Aluminio 7075-T6",
+      "materialOrTech": "Aleación de aluminio anodizado duro",
+      "priceRange": "10–14 €/$",
+      "keySpecs": [
+        "Solo 12 gramos en báscula",
+        "Mango extra largo de 21,5 cm para llegar al fondo de la bolsa",
+        "Acabado mate suave apto para alimentos"
+      ],
+      "pros": [
+        "Evita mancharte los nudillos al remover puré o cuscús en bolsa",
+        "Mucho más rígida y duradera que los cubiertos de plástico"
+      ],
+      "cons": [
+        "No conviene meterla en lavavajillas porque el detergente apaga el anodizado",
+        "Las púas del tenedor son cortas para pasta larga"
+      ],
+      "analysis": "Si optas por rehidratar tus cenas en bolsas de congelación resistentes al calor para no fregar la olla, una cuchara corta te obligará a meter la mano entera dentro. La cuchara-tenedor larga de Sea to Summit pesa 12 gramos y alcanza sin esfuerzo el fondo de cualquier recipiente o bolsa zip.",
+      "queryES": "Sea to Summit cuchara larga aluminio",
+      "queryUS": "Sea to Summit Alpha Light Spork Long"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-caloria-gramo-supermercado",
+      "heading": "La regla de las 400 kcal por cada 100 gramos en el súper",
+      "level": 2,
+      "paragraphs": [
+        "Un sobre liofilizado comercial cuesta entre 8 y 12 euros y aporta unas 550 kcal en 130 gramos. Puedes igualar esa densidad energética gastando cinco veces menos si eliges ingredientes secos sin agua añadida y añades grasas saludables en ruta.",
+        "La clave está en leer la tabla nutricional en el pasillo del supermercado y descartar cualquier alimento por debajo de 350 kcal/100 g. Los carbohidratos secos (cuscús, fideos de arroz, copos de puré de patata, polenta rápida) rondan las 360 kcal/100 g, y al sumar 15 ml de aceite de oliva en un botecito plástico o frutos secos triturados disparas la cena por encima de las 500 kcal sin aumentar el peso."
+      ],
+      "bullets": [
+        "Bases de 0 minutos de cocción: cuscús precocido, puré de patata en copos y fideos finos de arroz.",
+        "Proteínas sin nevera: sobres flexibles de atún o salmón (sin lata), queso curado tipo parmesano, fuet o carne seca.",
+        "Potenciadores ligeros: leche en polvo, coco en polvo, ajo granulado, curry y pastillas de caldo."
+      ],
+      "callout": {
+        "label": "Ahorro de gas",
+        "text": "Rehidratar en lugar de hervir durante 10 minutos reduce el consumo de gas a unos 6 gramos por cena; un cartucho pequeño de 100 g te durará más de dos semanas."
+      }
+    },
+    {
+      "id": "tres-recetas-sin-coccion-solo-hervir",
+      "heading": "Tres cenas de 0 minutos: solo hervir agua y esperar",
+      "level": 2,
+      "paragraphs": [
+        "La primera opción infalible es el cuscús marroquí (80 g de cuscús, 20 g de pasas, 20 g de cacahuetes tostados, media pastilla de caldo y especias ras el hanout). Hierves 180 ml de agua, viertes sobre la mezcla, tapas cinco minutos y añades un sobre de atún o un chorro de aceite de oliva.",
+        "La segunda es el puré de patata en copos enriquecido: 70 g de copos, 15 g de leche en polvo, 30 g de queso curado rallado y 20 g de taquitos de jamón serrano seco. La tercera usa fideos finos de arroz (85 g) con salsa de soja en sobrecito de comida rápida, crema de cacahuete en polvo o triturada y sésamo."
+      ],
+      "bullets": [
+        "Ventaja clave: no ensucias el hornillo ni corres riesgo de quemar el fondo de la olla de titanio.",
+        "Truco térmico: envuelve la olla o la bolsa zip con tu chaqueta de plumas durante 5 minutos para que termine de hidratarse sin gastar gas."
+      ]
+    },
+    {
+      "id": "tres-recetas-de-coccion-rapida",
+      "heading": "Tres recetas calientes de 1 a 3 minutos de fuego",
+      "level": 2,
+      "paragraphs": [
+        "Cuando hace frío y apetece un plato de cuchara más contundente, la sopa de sobre tradicional se queda corta de calorías por sí sola. Basta con añadir 45 g de sémola de trigo fina o pasta maravilla y 25 g de queso parmesano curado al final para convertirla en una cena completa de 480 kcal.",
+        "Si prefieres sabores intensos, combina 80 g de arroz basmati vaporizado de cocción rápida con 35 g de lenteja roja partida (se deshace en 3 minutos), curry y leche de coco en polvo. La sexta alternativa es la polenta instantánea (90 g) cocida dos minutos con tomate seco picado, orégano y aceite."
+      ],
+      "bullets": [
+        "Las lentejas rojas partidas no requieren remojo previo y aportan 24 g de proteína por cada 100 g.",
+        "Lleva el aceite de oliva en un frasco de plástico PET con tapón de rosca bien sellado dentro de una bolsa estanca."
+      ]
+    },
+    {
+      "id": "como-envasar-sin-fregar-ni-generar-basura",
+      "heading": "Cómo envasar tus raciones para ahorrar peso y evitar fregar",
+      "level": 2,
+      "paragraphs": [
+        "Olvida llevar los paquetes originales de cartón y plástico grueso desde casa. Antes de salir, pesa cada ingrediente seco y mételo en una bolsa de congelación tipo zip de tamaño mediano, expulsando todo el aire antes de cerrarla. Así compactas el volumen a la mitad y cada noche solo tienes que sacar una bolsa.",
+        "Si utilizas bolsas aptas para agua hirviendo (polietileno grueso de congelación), puedes verter el agua caliente directamente dentro de la bolsa, remover con tu cuchara larga y dejarla reposar cinco minutos. Terminas de cenar, cierras la cremallera de la bolsa sucia y la guardas en tu bolsa de basura sin haber gastado ni una gota de agua potable en fregar."
+      ],
+      "bullets": [
+        "Peso de una bolsa zip mediana: apenas 5 gramos.",
+        "Etiqueta cada bolsa con rotulador permanente indicando los mililitros exactos de agua que necesita."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de preparar tu menú de travesía",
+    "paragraphs": [
+      "Calcula un margen de seguridad de una cena extra de puré o cuscús para imprevistos meteorológicos; apenas añade 130 gramos a la mochila y puede sacarte de un apuro si una etapa se alarga.",
+      "Prueba siempre tus recetas en casa antes de salir a la montaña para ajustar el punto de sal, especias y cantidad exacta de agua. Así evitarás descubrir a 2.000 metros de altitud que un sobre de sopa queda demasiado salado o que los fideos necesitan un minuto más."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto aguantan estas recetas en la mochila sin nevera?",
+      "answer": "Todos los ingredientes secos (cuscús, puré, fideos, leche en polvo, lentejas rojas y especias) aguantan semanas sin refrigeración. El queso muy curado tipo parmesano o grana padano y los sobres sellados de atún aguantan perfectamente de 4 a 7 días en climas templados."
+    },
+    {
+      "question": "¿Es seguro verter agua hirviendo en bolsas tipo zip de supermercado?",
+      "answer": "Utiliza únicamente bolsas de congelación gruesas libres de BPA (habitualmente polietileno LDPE de grado alimentario). Espera 30 segundos tras apagar el hornillo para que el agua baje a unos 90 °C antes de verterla y evita que toque plástico fino de bocadillo."
+    },
+    {
+      "question": "¿Cuánta agua necesito llevar para preparar estas cenas?",
+      "answer": "Cada ración individual requiere entre 250 ml y 350 ml de agua. Si cenas dentro de bolsa zip en lugar de cocinar en la olla, no gastarás agua adicional en limpieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

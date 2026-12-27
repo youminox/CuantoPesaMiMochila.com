@@ -1,0 +1,206 @@
+{
+  "id": 87,
+  "slug": "como-limpiar-retrolavado-backflush-filtro-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hidratacion-filtros-botellas",
+  "title": "Cómo Hacer Retrolavado (Backflush) y Guardar tu Filtro de Agua",
+  "metaDescription": "Recupera el caudal original de fábrica en 2 minutos y desinféctalo correctamente antes de guardarlo hasta la próxima temporada.",
+  "primaryKeyword": "como limpiar filtro sawyer squeeze backflush",
+  "secondaryKeywords": [
+    "como limpiar filtro sawyer squeeze backflush",
+    "como limpiar filtro sawyer squeeze backflush senderismo",
+    "peso mochila hidratacion filtros botellas"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como limpiar filtro sawyer squeeze backflush\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [],
+  "gearSpecBadge": {
+    "typicalWeight": "Jeringa 30 g · Acoplador azul 8 g",
+    "idealCapacityOrRange": "Frecuencia: cada 10–15 L o al caer el caudal",
+    "recommendedFor": "Filtros de fibra hueca (Sawyer Squeeze, Mini, Micro)",
+    "weightRuleTip": "Sustituir la jeringa de 30 g por un acoplador de 8 g ahorra 22 g en ruta",
+    "keyAlert": "Nunca dejes que un filtro húmedo se congele por debajo de 0°C: el hielo rompe las fibras huecas de forma invisible."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1378,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un retrolavado (backflush) en un filtro de fibra hueca como el Sawyer Squeeze, llena la jeringa o una botella acoplada con agua limpia y empújala con presión firme en sentido contrario al flujo normal (de la boquilla de salida hacia la rosca de entrada). Repite hasta que el agua salga transparente.",
+  "comparisonTable": {
+    "caption": "Métodos de limpieza y mantenimiento según tipo de filtro portátil",
+    "headers": [
+      "Sistema de Filtro",
+      "Método de Limpieza",
+      "Peso Accesorio",
+      "Desinfección Pre-Guardado",
+      "Precaución Crítica"
+    ],
+    "rows": [
+      [
+        "Sawyer Squeeze / Mini (Fibra hueca)",
+        "Retrolavado a presión (jeringa o acoplador)",
+        "8 g (acoplador) / 30 g (jeringa)",
+        "Agua limpia + 2 gotas lejía sin aroma por litro",
+        "Prohibido congelar tras su uso"
+      ],
+      [
+        "Katadyn BeFree (EZ-Clean)",
+        "Agitar en agua limpia o aclarar bajo grifo",
+        "0 g (sin herramientas)",
+        "Pastilla potabilizadora o solución suave",
+        "No tocar ni frotar la membrana con los dedos"
+      ],
+      [
+        "Platypus QuickDraw",
+        "Agitado directo o retrolavado con rosca",
+        "0 g (rosca compatible)",
+        "Solución diluida de lejía alimentaria",
+        "Realizar prueba de integridad tras golpes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sawyer Squeeze Filtro de Agua Portátil",
+      "badge": "Estándar de Larga Distancia",
+      "bestFor": "Travesías de varios días que exigen caudal rápido y vida útil prolongada",
+      "weightGrams": "85 g (solo filtro)",
+      "capacityOrSpec": "0.1 micras · Hasta 378,000 litros teóricos",
+      "materialOrTech": "Membrana de fibra hueca · Rosca estándar 28 mm",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Filtra el 99.99999% de bacterias y protozoos sin químicos",
+        "Compatible con botellas de plástico estándar de 28 mm",
+        "Incluye jeringa de retrolavado de gran caudal",
+        "Permite recuperación total de flujo tras agua turbia"
+      ],
+      "pros": [
+        "Caudal muy superior al modelo Mini tras varios días de uso",
+        "Fácil de limpiar en casa o en ruta con presión inversa",
+        "Durabilidad de años si se protege de las heladas"
+      ],
+      "cons": [
+        "Las bolsas blandas originales suelen ser frágiles con el tiempo",
+        "Exige llevar el filtro dentro del saco si hiela de noche"
+      ],
+      "analysis": "El Sawyer Squeeze sigue siendo el rey indiscutible en rutas de largo recorrido gracias a su capacidad para recuperar casi el 100% del caudal mediante retrolavado. A diferencia de los filtros que solo se agitan, poder inyectar agua a presión en sentido inverso desaloja los sedimentos finos incrustados dentro de los microtúbulos de 0.1 micras.",
+      "queryES": "sawyer squeeze filtro agua",
+      "queryUS": "sawyer squeeze water filter"
+    },
+    {
+      "name": "Sawyer Acoplador de Limpieza Azul (Cleaning Coupling)",
+      "badge": "Ahorro de Peso en Ruta",
+      "bestFor": "Senderistas ultraligeros que quieren limpiar el filtro sin llevar jeringa",
+      "weightGrams": "8 g",
+      "capacityOrSpec": "Rosca hembra-hembra 28 mm",
+      "materialOrTech": "Polipropileno ligero con junta",
+      "priceRange": "5–9 €/$",
+      "keySpecs": [
+        "Sustituye la jeringa de 30 g por una pieza de 8 g",
+        "Se enrosca entre la salida del filtro y una botella de agua limpia",
+        "Sirve también para filtrar por gravedad sin sujetar la botella"
+      ],
+      "pros": [
+        "Ahorra 22 gramos y muchísimo volumen dentro de la mochila",
+        "Permite aplicar más presión continua que una jeringa pequeña",
+        "Doble función como adaptador de gravedad"
+      ],
+      "cons": [
+        "Necesitas tener una botella con rosca estándar llena de agua ya filtrada"
+      ],
+      "analysis": "Este pequeño adaptador de apenas 8 gramos resuelve el mayor engorro de la jeringa original de Sawyer. Enroscando una botella llena de agua limpia en el lado de salida del filtro y apretándola con fuerza, consigues un chorro de retrolavado potente y uniforme en mitad de la montaña sin cargar tubos voluminosos.",
+      "queryES": "sawyer acoplador limpieza filtro",
+      "queryUS": "sawyer cleaning coupling"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-hacer-retrolavado-filtro",
+      "heading": "Cuándo necesita tu filtro un retrolavado urgente",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones de agua cristalina de alta montaña, un filtro de fibra hueca puede funcionar durante 20 o 30 litros sin perder velocidad. Sin embargo, basta una sola recarga en un arroyo con limo glaciar, barro tras una tormenta o taninos oscuros para que el caudal caiga a la mitad.",
+        "La señal inequívoca es tener que apretar la bolsa o botella con tanta fuerza que las manos se fatigan o la rosca empieza a gotear. En ese momento nunca fuerces más la presión: forzar una bolsa contra un filtro obstruido es la causa número uno de roturas en las costuras de los envases blandos."
+      ],
+      "bullets": [
+        "En ruta: realiza un retrolavado rápido cada 2 o 3 días si bebes de fuentes turbias.",
+        "Al volver a casa: haz siempre una limpieza profunda antes de guardarlo en el armario.",
+        "Truco preventivo: si el agua está muy sucia, prefiltra usando un pañuelo o buff limpio sobre la boca de la botella."
+      ]
+    },
+    {
+      "id": "paso-a-paso-backflush-jeringa-acoplador",
+      "heading": "Cómo hacer el retrolavado paso a paso en dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "El principio del retrolavado o backflush es sencillo: las partículas de arena y materia orgánica quedan atrapadas en la cara interna de las fibras huecas. Al enviar agua limpia en dirección opuesta, las empujas de vuelta hacia la entrada y las expulsas.",
+        "Primero, retira el tapón de beber y asegúrate de usar agua previamente filtrada o agua potable del grifo; jamás hagas un retrolavado con agua sucia sin tratar o contaminarás el lado limpio del filtro. Llena la jeringa (o acopla una botella llena mediante el adaptador azul), encájala firmemente en la boquilla de salida y empuja con decisión sobre el lavabo o el suelo."
+      ],
+      "bullets": [
+        "Paso 1: Llena la jeringa con agua limpia y presiona con fuerza constante (el primer chorro saldrá oscuro o con posos).",
+        "Paso 2: Repite la operación 3 o 4 veces hasta que el agua expulsada por la entrada salga totalmente cristalina.",
+        "Paso 3: Si llevaba meses guardado y el flujo sigue lento, remójalo 15 minutos en agua tibia (nunca hirviendo) antes de volver a inyectar."
+      ],
+      "callout": {
+        "label": "Agua dura y cal",
+        "text": "Si vives en una zona con mucha cal y el filtro lleva tiempo parado, puedes añadir unas gotas de vinagre blanco al agua tibia de remojo para disolver los depósitos minerales antes del retrolavado final."
+      }
+    },
+    {
+      "id": "desinfeccion-y-secado-almacenamiento",
+      "heading": "Desinfección y almacenamiento seguro hasta la próxima temporada",
+      "level": 2,
+      "paragraphs": [
+        "Guardar un filtro húmedo dentro de una bolsa hermética durante meses favorece la aparición de moho y biopelícula inofensiva pero desagradable en el sabor. Antes de almacenarlo por tiempo indefinido, conviene pasar una solución desinfectante muy suave.",
+        "Mezcla un litro de agua limpia con una o dos gotas (no más) de lejía doméstica sin perfume ni detergentes añadidos. Pasa esa mezcla en el sentido normal de filtrado y deja que escurra bien. Sacude el filtro con fuerza varias veces para expulsar el agua retenida y déjalo secar al aire en un lugar ventilado y sin sol directo durante varios días antes de guardarlo."
+      ]
+    },
+    {
+      "id": "peligro-oculto-congelacion-fibra-hueca",
+      "heading": "Por qué nunca debes dejar que tu filtro se congele",
+      "level": 2,
+      "paragraphs": [
+        "El agua atrapada en los poros microscópicos de 0.1 micras se expande al convertirse en hielo. Esa expansión rompe las paredes de las fibras huecas por dentro, creando grietas invisibles a simple vista. Aunque el filtro parezca intacto y siga dejando pasar agua —incluso más rápido que antes—, habrá perdido su capacidad para retener bacterias y parásitos.",
+        "En acampadas con temperaturas cercanas a cero grados, mete el filtro dentro de una bolsa con cierre zip y guárdalo en el fondo de tu saco de dormir junto a tu cuerpo durante la noche. Si alguna vez sospechas que se ha congelado, deséchalo por seguridad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué llevar en tu kit de hidratación para no perder caudal en ruta",
+    "paragraphs": [
+      "Si haces salidas de fin de semana, basta con limpiar tu filtro en casa al regresar y no cargar herramientas de limpieza en la mochila. Si vas a recorrer una travesía de más de cuatro días o zonas con agua de deshielo cargada de sedimentos, añade el acoplador azul de 8 gramos.",
+      "Combina siempre el filtro con una botella de plástico comercial ligera (como las de agua mineral de 1 litro, que pesan unos 25–30 gramos) en lugar de depender solo de bolsas blandas propietarias que pueden pincharse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua del grifo directamente para hacer el retrolavado en casa?",
+      "answer": "Sí, el agua potable del grifo es ideal para el retrolavado doméstico. Además, la ligera presencia de cloro ayuda a mantener limpias las fibras huecas durante el proceso, aunque en zonas de agua muy calcárea conviene darle un último enjuague con agua filtrada."
+    },
+    {
+      "question": "¿Qué hago si mi filtro Sawyer está completamente atascado tras meses guardado?",
+      "answer": "La cal o los minerales secos pueden bloquear las fibras. Sumerge el filtro en agua tibia (no superior a 50°C) con un chorrito de vinagre blanco durante una hora y luego realiza el retrolavado con la jeringa aplicando presión progresiva hasta desbloquearlo."
+    },
+    {
+      "question": "¿Sirve la jeringa de retrolavado para el Katadyn BeFree?",
+      "answer": "No. El Katadyn BeFree no está diseñado para recibir presión inversa con jeringa, ya que podrías despegar o dañar su membrana plegada. Su limpieza consiste únicamente en agitarlo sumergido en agua limpia o aclararlo suavemente bajo el grifo."
+    },
+    {
+      "question": "¿Cómo sé si mi filtro se ha congelado y está roto?",
+      "answer": "Desgraciadamente no hay forma visual fiable de comprobar microfisuras en las fibras del Sawyer una vez congelado. Como norma estricta de seguridad en montaña, cualquier filtro húmedo expuesto a heladas debe sustituirse de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-portatiles-senderismo",
+    "sawyer-squeeze-analisis-filtrado-peso-caudal",
+    "mejores-botellas-bolsas-hidratacion-senderismo",
+    "katadyn-befree-1l-analisis-caudal-peso"
+  ]
+}

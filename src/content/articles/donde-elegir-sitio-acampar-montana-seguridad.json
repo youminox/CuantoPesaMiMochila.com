@@ -1,0 +1,224 @@
+{
+  "id": 259,
+  "slug": "donde-elegir-sitio-acampar-montana-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Cómo Elegir el Sitio Ideal de Acampada (Viento, Agua y Frío)",
+  "metaDescription": "Evita bolsas de aire frío en fondos de valle, cauces secos y ramas muertas ('widowmakers') para dormir seguro y seco.",
+  "primaryKeyword": "como elegir lugar para acampar en montana",
+  "secondaryKeywords": [
+    "como elegir lugar para acampar en montana",
+    "como elegir lugar para acampar en montana senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"como elegir lugar para acampar en montana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "MSR Groundhog Stakes",
+    "Naturehike Cloud Up 2"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "80 g – 1.75 kg (piquetas y refugio)",
+    "idealCapacityOrRange": "Anclaje firme + Terreno drenante a media ladera",
+    "recommendedFor": "Vivac, alta montaña y rutas de autosuficiencia",
+    "weightRuleTip": "Un buen emplazamiento compensa más que 300 g de lona extra",
+    "keyAlert": "Nunca acampes en el punto más bajo de un valle ni junto a un río: el aire frío y la humedad se acumulan ahí generando escarcha y condensación."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sitio ideal para acampar en montaña está en una repisa plana o media ladera con ligero drenaje, protegido del viento dominante por vegetación o relieve, alejado de cauces secos, fondos de valle donde se estanca el aire frío y árboles con ramas muertas colgantes.",
+  "comparisonTable": {
+    "caption": "Evaluación rápida de emplazamientos de acampada en montaña",
+    "headers": [
+      "Ubicación en el terreno",
+      "Temperatura nocturna",
+      "Exposición al viento",
+      "Riesgo de agua / humedad",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Media ladera con repisa plana",
+        "Templada (drena el aire frío)",
+        "Moderada o protegida",
+        "Bajo (buena escorrentía)",
+        "Óptimo en la mayoría de noches"
+      ],
+      [
+        "Fondo de valle o junto a río",
+        "Muy fría (inversión térmica)",
+        "Baja",
+        "Muy alto (rocío, niebla, crecidas)",
+        "Evitar siempre que sea posible"
+      ],
+      [
+        "Cresta o collado despejado",
+        "Moderada (sin bolsa fría)",
+        "Extrema (rachas fuertes)",
+        "Muy bajo",
+        "Solo con calma total y tienda robusta"
+      ],
+      [
+        "Claro protegido entre pinos sanos",
+        "Estable y agradable",
+        "Muy baja (cortavientos natural)",
+        "Bajo-medio",
+        "Excelente si no hay ramas muertas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR Groundhog Stakes (Pack 6)",
+      "badge": "Anclaje Fiable",
+      "bestFor": "Asegurar tiendas ultraligeras frente a viento y terrenos mixtos",
+      "weightGrams": "80 g (6 unidades)",
+      "capacityOrSpec": "Aluminio 7075 · Perfil en Y de 19 cm",
+      "materialOrTech": "Aleación aluminio 7075 anodizado",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "13 g por piqueta",
+        "Perfil en Y de alta sujeción en tierra y hierba",
+        "Cordino reflectante integrado para extracción",
+        "Muesca superior estable para vientos tensados"
+      ],
+      "pros": [
+        "Mucho más resistentes a doblarse que las piquetas finas de alambre de serie",
+        "Gran agarre en suelos sueltos o húmedos donde otras piquetas resbalan",
+        "Color rojo anodizado fácil de localizar al amanecer"
+      ],
+      "cons": [
+        "En roca dura o gravilla muy compacta cuesta clavarlas sin piedra",
+        "Más caras que piquetas genéricas de aluminio"
+      ],
+      "analysis": "De poco sirve elegir un buen lugar para acampar si las piquetas de serie de tu tienda salen volando a las tres de la mañana. Las MSR Groundhog en aluminio 7075 son el estándar de fiabilidad en montaña: pesan apenas 13 gramos cada una (80 g el juego de seis) y su sección en forma de Y muerde el terreno con una firmeza muy superior a las piquetas cilíndricas lisas. Si llevas una tienda ultraligera o un refugio de bastones, cambiar al menos las cuatro piquetas de las esquinas principales por unas Groundhog evita sustos con rachas nocturnas imprevistas sin apenas sumar peso en la mochila.",
+      "queryES": "MSR Groundhog piquetas tienda",
+      "queryUS": "MSR Groundhog tent stakes"
+    },
+    {
+      "name": "Naturehike Cloud Up 2",
+      "badge": "Tienda Ligera Versátil",
+      "bestFor": "Acampada en repisas pequeñas y rutas de montaña de tres estaciones",
+      "weightGrams": "1750 g (completa)",
+      "capacityOrSpec": "2 plazas · Perfil aerodinámico frontal",
+      "materialOrTech": "Nylon 20D siliconado · Varillas aluminio 7001",
+      "priceRange": "135–175 €/$",
+      "keySpecs": [
+        "Huella compacta fácil de encajar en repisas estrechas",
+        "Incluye footprint protector de suelo",
+        "Doble techo impermeable de 4000 mm",
+        "Peso trail aproximado de 1,450 g sin piquetas extra"
+      ],
+      "pros": [
+        "Base estrecha que cabe en claros de bosque o terrazas de ladera pequeñas",
+        "Buena aerodinámica si orientas la parte trasera hacia el viento",
+        "Relación peso-precio difícil de igualar en Amazon"
+      ],
+      "cons": [
+        "Una sola puerta frontal; menos cómoda para dos personas altas",
+        "Conviene sustituir sus piquetas originales por unas más robustas si hay viento"
+      ],
+      "analysis": "En terreno montañoso real rara vez encuentras praderas planas enormes; la mayoría de buenos emplazamientos a media ladera son repisas pequeñas entre piedras o raíces. Ahí es donde una tienda con planta compacta como la Naturehike Cloud Up 2 marca la diferencia frente a tiendas de túnel largas. Su perfil bajo y afilado soporta bien el viento si orientas la cola hacia la dirección de las rachas, y su peso completo de unos 1,750 g (incluido el footprint que protege el suelo frente a pinchos y grava) la mantiene en terreno ligero sin comprometer el presupuesto.",
+      "queryES": "Naturehike Cloud Up 2 20D tienda",
+      "queryUS": "Naturehike Cloud Up 2 20D tent"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-viento-y-relieve",
+      "heading": "Cómo leer el viento y el relieve antes de montar la tienda",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el sitio de acampada con media hora de luz natural disponible te permite observar el terreno con calma. El primer enemigo de una noche tranquila en montaña es el viento constante: evita las crestas expuestas, los collados donde el aire se acelera por efecto embudo y las laderas completamente desnudas.",
+        "Busca pequeñas depresiones suaves detrás de un espolón rocoso o un grupo de arbustos resistentes, pero sin meterte en un hoyo cerrado donde pueda acumularse agua si llueve. Orienta siempre el lado más estrecho y bajo de la tienda hacia la dirección predominante del viento."
+      ],
+      "bullets": [
+        "Coloca la puerta de la tienda a sotavento (de espaldas al viento) para poder cocinar y entrar sin ráfagas.",
+        "Tensa todos los vientos perimetrales antes de dormir aunque la tarde parezca en calma.",
+        "Observa hacia dónde se inclina la hierba alta o los pinos para detectar vientos habituales."
+      ],
+      "callout": {
+        "label": "Truco de orientación",
+        "text": "Un buen emplazamiento protegido por relieve reduce el ruido del viento y puede ahorrarte llevar una tienda pesada de expedición en rutas de tres estaciones."
+      }
+    },
+    {
+      "id": "bolsas-de-aire-frio-y-agua",
+      "heading": "Evita bolsas de aire frío, fondos de valle y cauces secos",
+      "level": 2,
+      "paragraphs": [
+        "Por pura física térmica, el aire frío es más denso que el aire cálido y desciende por las laderas durante la noche hasta estancarse en los fondos de valle y depresiones profundas. Acampar justo al lado de un arroyo o en el punto más bajo de una pradera puede hacer que duermas entre 4 y 7 °C más frío que cien metros más arriba en la ladera.",
+        "Además, la cercanía inmediata al agua dispara la humedad relativa y satura la tienda de condensación al amanecer. Por seguridad frente a tormentas estivales, mantente también a una distancia prudente de cauces secos o ramblas de grava: una lluvia intensa kilómetros arriba puede provocar una crecida súbita en minutos."
+      ],
+      "bullets": [
+        "Acampa al menos 50–70 metros alejado de ríos y lagos para reducir condensación y respetar la normativa.",
+        "Busca terreno con una inclinación mínima casi imperceptible que drene si llueve fuerte.",
+        "Nunca montes la tienda sobre depresiones de hierba muy verde o barro antiguo; es señal de charco."
+      ]
+    },
+    {
+      "id": "peligros-aereos-widowmakers-y-rayos",
+      "heading": "Mira hacia arriba: ramas muertas ('widowmakers') y riesgo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Muchos senderistas revisan las piedras del suelo pero olvidan mirar encima de su cabeza. En zonas de bosque maduro, las ramas secas atrapadas en las copas o los árboles inclinados —conocidos en inglés como 'widowmakers'— pueden desprenderse sin previo aviso ante una racha nocturna o por el propio peso de la lluvia.",
+        "En alta montaña sin arbolado, el criterio cambia hacia la seguridad eléctrica si hay previsión de tormenta. Evita árboles solitarios en praderas abiertas, cumbres afiladas y paredes rocosas húmedas; busca zonas bajas uniformes lejos de puntos prominentes que atraigan descargas."
+      ],
+      "bullets": [
+        "Inspecciona el perímetro de copas en 360° buscando cortezas desprendidas o ramas quebradas.",
+        "Revisa también las laderas superiores por si hubiera rocas sueltas o riesgo de desprendimiento.",
+        "La base de pinos sanos y jóvenes suele ofrecer el mejor equilibrio entre abrigo y seguridad."
+      ]
+    },
+    {
+      "id": "preparacion-suelo-y-descanso",
+      "heading": "Preparación del suelo para dormir plano y proteger la esterilla",
+      "level": 2,
+      "paragraphs": [
+        "Una pendiente mínima apenas perceptible de día se convierte en una noche entera resbalando hacia los pies del saco. Antes de clavar la primera piqueta, túmbate directamente sobre el suelo elegido durante diez segundos para comprobar la nivelación real y detectar bultos.",
+        "Si hay una inclinación muy leve inevitable, orienta siempre la cabeza en la parte más alta y los pies hacia abajo. Limpia con la mano piñas, palos y piedras afiladas antes de extender el footprint o la tienda para evitar pinchazos en tu esterilla hinchable."
+      ],
+      "bullets": [
+        "Dormir con la cabeza ligeramente más alta mejora el descanso y evita congestión.",
+        "Usa un footprint o lámina Polycryo (45 g) en terrenos de granito abrasivo o espinos.",
+        "No caves zanjas alrededor de la tienda; erosiona el monte y rara vez hace falta si eliges bien el drenaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo influye tu equipo en la libertad para elegir sitio de acampada",
+    "paragraphs": [
+      "Cuanto más compacta sea la planta de tu tienda, más fácil te resultará encontrar pequeñas repisas planas a media ladera donde otros acampadores no caben. Las tiendas de 1 o 2 plazas con huella estrecha y varillas resistentes multiplican tus opciones en terreno escarpado.",
+      "Invertir apenas 80 gramos en un juego de piquetas sólidas como las MSR Groundhog y 45 gramos en una lámina protectora inferior te permite montar con confianza en suelos irregulares, priorizando siempre la seguridad frente al viento, el agua y el frío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué hace más frío acampar junto a un río que un poco más arriba en la ladera?",
+      "answer": "Por dos motivos: el aire frío es más pesado y fluye montaña abajo acumulándose en el fondo del valle (inversión térmica), y la evaporación del agua eleva la humedad ambiental, provocando más condensación dentro de la tienda y mayor sensación térmica de frío."
+    },
+    {
+      "question": "¿Es mejor dormir sobre hierba o sobre tierra compacta?",
+      "answer": "La hierba corta y seca es más cómoda y amortigua mejor el cuerpo, pero suele generar más rocío y humedad nocturna. La tierra compacta y arenosa o el suelo de pinocha seca drenan mejor el agua de lluvia y mantienen la tienda más seca por la mañana."
+    },
+    {
+      "question": "¿Qué hago si solo encuentro un terreno ligeramente inclinado para montar la tienda?",
+      "answer": "Coloca la tienda de modo que tu cabeza quede en el extremo más elevado y los pies hacia abajo. Si duermes atravesado a la pendiente, rodarás toda la noche contra la pared lateral de la tienda, mojando el saco con la condensación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

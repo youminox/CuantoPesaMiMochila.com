@@ -1,0 +1,308 @@
+{
+  "id": 35,
+  "slug": "lista-peso-mochila-camino-santiago-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadora-peso-planificacion",
+  "title": "Lista y Peso Exacto para el Camino de Santiago en Verano (< 6 kg)",
+  "metaDescription": "Checklist verificada gramo a gramo para caminar el Camino de Santiago en verano por debajo de 6 kg de peso base sin olvidar nada esencial.",
+  "primaryKeyword": "que llevar camino de santiago verano peso",
+  "secondaryKeywords": [
+    "lista camino de santiago verano con pesos",
+    "equipaje camino de santiago verano ligero",
+    "checklist mochila camino de santiago gramos",
+    "que ropa llevar camino de santiago verano"
+  ],
+  "searchIntentSummary": "El usuario busca una lista cerrada y práctica de qué llevar al Camino de Santiago en verano, con el peso real en gramos de cada elemento para mantener la mochila por debajo de 6 kg.",
+  "amazonBrandsModels": [
+    "Ferrino Sintesi 180",
+    "Naturehike Toalla Microfibra Ultraligera"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "4.6 kg – 5.6 kg peso base (en seco)",
+    "idealCapacityOrRange": "30L – 35L · Junio a Septiembre",
+    "recommendedFor": "Peregrinos de verano en albergues públicos o privados",
+    "weightRuleTip": "Lava tu ropa cada tarde: 2 mudas en ruta + 1 de descanso bastan",
+    "keyAlert": "En julio y agosto las temperaturas diurnas superan los 35 °C en la Meseta, pero a las 6:00 de la mañana puedes salir a 10 °C: no olvides una capa fina."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1663,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer el Camino de Santiago en verano por debajo de los 6 kg de peso base (alrededor de 4.8 a 5.4 kg en seco), necesitas una mochila de 30–35 L (~1,000 g), saco sábana o saco ultraligero de 450 g, dos mudas de ropa técnica transpirable, chubasquero ligero, chanclas de ducha, botiquín básico y aseo sólido.",
+  "comparisonTable": {
+    "caption": "Checklist completa gramo a gramo para el Camino de Santiago en verano (Total en mochila: 4,945 g)",
+    "headers": [
+      "Categoría",
+      "Artículo exacto (dentro de la mochila)",
+      "Cantidad",
+      "Peso unitario",
+      "Subtotal"
+    ],
+    "rows": [
+      [
+        "Transporte",
+        "Mochila 30–35 L con funda lluvia",
+        "1",
+        "1,050 g",
+        "1,050 g"
+      ],
+      [
+        "Descanso",
+        "Saco verano ultraligero (o sábana seda + funda)",
+        "1",
+        "480 g",
+        "480 g"
+      ],
+      [
+        "Descanso",
+        "Tapones oídos + antifaz dormir",
+        "1 kit",
+        "25 g",
+        "25 g"
+      ],
+      [
+        "Ropa",
+        "Camisetas técnicas transpirables (repuesto)",
+        "2",
+        "130 g",
+        "260 g"
+      ],
+      [
+        "Ropa",
+        "Pantalón corto trekking / malla (repuesto)",
+        "1",
+        "190 g",
+        "190 g"
+      ],
+      [
+        "Ropa",
+        "Pantalón largo fino o mallas para tarde/frío",
+        "1",
+        "260 g",
+        "260 g"
+      ],
+      [
+        "Ropa",
+        "Forro polar fino o cortavientos ligero",
+        "1",
+        "240 g",
+        "240 g"
+      ],
+      [
+        "Ropa",
+        "Chubasquero impermeable transpirable",
+        "1",
+        "230 g",
+        "230 g"
+      ],
+      [
+        "Ropa",
+        "Ropa interior técnica + calcetines sin costuras",
+        "2 conjuntos",
+        "105 g",
+        "210 g"
+      ],
+      [
+        "Calzado",
+        "Chanclas ligeras EVA (ducha y descanso)",
+        "1 par",
+        "290 g",
+        "290 g"
+      ],
+      [
+        "Higiene",
+        "Toalla microfibra M + jabón sólido + cepillo/pasta",
+        "1 kit",
+        "240 g",
+        "240 g"
+      ],
+      [
+        "Higiene",
+        "Crema solar 100 ml + vaselina pies + pinzas ropa (4)",
+        "1 kit",
+        "220 g",
+        "220 g"
+      ],
+      [
+        "Botiquín",
+        "Compeed, aguja/hilo, gasas, ibuprofeno, antihistamínico",
+        "1 kit",
+        "160 g",
+        "160 g"
+      ],
+      [
+        "Electrónica",
+        "Powerbank 10,000 mAh + cable + cargador USB",
+        "1 kit",
+        "320 g",
+        "320 g"
+      ],
+      [
+        "Varios",
+        "Credencial, DNI/pasaporte, tarjeta, frontal ligero",
+        "1 kit",
+        "170 g",
+        "170 g"
+      ],
+      [
+        "Hidratación",
+        "2 botellas vacías de 750 ml (sin contar el agua)",
+        "2",
+        "45 g",
+        "90 g"
+      ],
+      [
+        "Extras útiles",
+        "Bastones plegables (opcional en mochila) o bolsa estanca",
+        "1",
+        "510 g",
+        "510 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ferrino Sintesi 180 (o Saco Sábana Ultraligero)",
+      "badge": "Descanso de Verano",
+      "bestFor": "Dormir en albergues entre junio y septiembre sin cargar volumen extra",
+      "weightGrams": "640 g (Saco) / 160 g (Sábana seda)",
+      "capacityOrSpec": "Confort +15 °C · Volumen comprimido 14 x 24 cm",
+      "materialOrTech": "Fibra sintética H.T.F. Compact",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Compactación mínima para ocupar menos del 15% de la mochila",
+        "Lavable en lavadora al terminar el Camino",
+        "Cremallera lateral completa para usar abierto como manta",
+        "Peso contenido sin recurrir a plumón caro"
+      ],
+      "pros": [
+        "Ideal para noches frescas en Galicia o en albergues con aire acondicionado",
+        "Secado rápido y mantenimiento muy sencillo",
+        "Precio accesible frente a sacos de plumón de 500 g"
+      ],
+      "cons": [
+        "Insuficiente si vas a dormir al raso o en etapas de alta montaña fría",
+        "En pleno julio en Extremadura o Castilla puede dar calor cerrado"
+      ],
+      "analysis": "Uno de los mayores dilemas del peregrino de verano es elegir entre un saco fino o una simple sábana-saco. Un modelo compacto como el Ferrino Sintesi 180 resuelve la papeleta en albergues del norte (Galicia, Asturias o Pirineos) donde las madrugadas rondan los 12 °C y muchos alojamientos han retirado las mantas por higiene. Ocupa poco más que una botella de agua y te evita cargar sacos de invierno de kilo y medio.",
+      "queryES": "Ferrino Sintesi saco dormir ligero",
+      "queryUS": "ultralight summer sleeping bag 50F"
+    },
+    {
+      "name": "Naturehike Toalla Microfibra Ultraligera",
+      "badge": "Ahorro en Aseo",
+      "bestFor": "Secado diario en albergues ocupando el tamaño de un puño",
+      "weightGrams": "110 g (talla M 80x40 cm) / 165 g (talla L)",
+      "capacityOrSpec": "Secado rápido · Incluye bolsa de malla",
+      "materialOrTech": "80% Poliéster · 20% Poliamida de rizo fino",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Absorbe hasta 3 veces su peso en agua",
+        "Lazo con botón a presión para colgarla en la mochila y secar en ruta",
+        "Peso hasta 4 veces inferior a una toalla de algodón de baño"
+      ],
+      "pros": [
+        "Se seca en menos de una hora al aire libre",
+        "No coge mal olor tan rápido si se airea tras la ducha",
+        "Ahorra entre 350 y 450 gramos frente a una toalla doméstica"
+      ],
+      "cons": [
+        "Tacto menos esponjoso que el algodón tradicional",
+        "La talla M requiere escurrirla si tienes el pelo muy largo"
+      ],
+      "analysis": "Llevar una toalla de rizo de casa es uno de los errores clásicos que suman casi medio kilo en la báscula sin aportar ventaja alguna, ya que tarda horas en secar en un tendedero húmedo. Cambiarla por una toalla de microfibra técnica de 110–165 g libera espacio en la mochila y garantiza que la guardes seca cada mañana antes de empezar a caminar.",
+      "queryES": "Naturehike toalla microfibra ultraligera",
+      "queryUS": "microfiber travel towel ultralight hiking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-llevas-puesto-no-cuenta-en-la-bascula-de-la-mochila",
+      "heading": "La ropa que llevas puesta: cómo vestirte para ahorrar peso dentro del morral",
+      "level": 2,
+      "paragraphs": [
+        "La lista de la tabla anterior refleja únicamente lo que va dentro de la mochila. Para que el sistema funcione, debes caminar con tu conjunto más versátil puesto desde la salida: unas zapatillas de trail running bien domadas (nunca botas rígidas de alta montaña salvo lesión previa), calcetines técnicos antiampollas, pantalón corto o desmontable, camiseta técnica de manga corta y gorra con visera o sombrero de ala ancha.",
+        "De este modo, en tu mochila solo viajan dos mudas de repuesto. Como la inmensa mayoría de albergues cuentan con lavadero a mano, pilas o lavadoras compartidas, cada tarde lavas la ropa sudada del día y al amanecer ya está seca gracias a los tejidos sintéticos o de lana merino."
+      ],
+      "bullets": [
+        "Evita el algodón al 100%: retiene el sudor, pesa el doble mojado y provoca rozaduras.",
+        "Lleva 4 pinzas de plástico (20 g) y un cordino fino de 2 metros (15 g) para tender en cualquier litera.",
+        "Las gafas de sol y el reloj o móvil van en tus bolsillos o sobre la cara, no dentro del peso base."
+      ]
+    },
+    {
+      "id": "ducha-descanso-y-aseo-sin-botes-gigantes",
+      "heading": "Higiene, lavado de ropa y descanso en menos de 450 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Un neceser convencional suele pesar entre 700 y 900 gramos porque trasladamos los envases del baño de casa. En verano, la solución más ligera y ecológica consiste en llevar una sola pastilla de jabón biodegradable o jabón Lagarto cortada por la mitad (unos 60 g): sirve para ducharte, lavarte el pelo en apuros y lavar tu ropa técnica cada tarde.",
+        "Para el descanso nocturno en albergues compartidos, la diferencia entre dormir bien y pasar la noche en vela reside en dos artículos que pesan 25 gramos juntos: unos tapones de espuma moldeable o silicona y un antifaz ligero para evitar la luz de los peregrinos que madrugan a las 5:00 de la mañana."
+      ],
+      "callout": {
+        "label": "Truco de veterano",
+        "text": "Mete la crema solar y la vaselina antifricción en botes rellenables de silicona de 50–100 ml. En cualquier farmacia del Camino podrás reponer si se terminan."
+      }
+    },
+    {
+      "id": "botiquin-minimo-viable-para-ampollas-y-rozaduras",
+      "heading": "Botiquín mínimo viable: qué llevar de casa y qué comprar en ruta",
+      "level": 2,
+      "paragraphs": [
+        "En España y Portugal cruzarás localidades con farmacia casi todos los días. No tiene sentido cargar una caja completa de medicamentos para diez personas; basta con llevar lo imprescindible para actuar en mitad de una etapa entre pueblos.",
+        "Tu botiquín de 160 gramos debe centrarse en el cuidado de los pies: apósitos hidrocoloides tipo Compeed, esparadrapo de papel o tela (Omnifix) para proteger zonas de roce antes de que salga la ampolla, aguja estéril con hilo de algodón por si hace falta drenar una ampolla limpia por la noche, un sobre de povidona yodada monodosis y cuatro comprimidos de analgésico habitual."
+      ],
+      "bullets": [
+        "Aplica vaselina entre los dedos y en el talón antes de ponerte los calcetines cada mañana.",
+        "Descarta tijeras metálicas grandes: usa un cortauñas pequeño (20 g) que también sirve para cortar esparadrapo."
+      ]
+    },
+    {
+      "id": "como-gestionar-el-agua-en-ola-de-calor",
+      "heading": "Cómo gestionar el agua y el peso total en julio y agosto",
+      "level": 2,
+      "paragraphs": [
+        "Con el peso base de nuestra lista (4,945 g, o 4,435 g si caminas sin bastones), tienes un margen excelente para el agua. En etapas con fuentes frecuentes (como el tramo navarro o gallego), llevar 1 litro repartido en dos botellas de 500 ml suma 1 kg exacto, dejando tu mochila total en apenas 5.9 kg.",
+        "En cambio, si cruzas Tierra de Campos, la Meseta o la Vía de la Plata en pleno julio, prioriza tu hidratación sobre la báscula: carga 2 litros desde la salida (2 kg) y asume esos 6.9 kg temporales sabiendo que irás bebiendo y aligerando la carga cada hora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo adaptar esta lista si haces variantes concretas del Camino",
+    "paragraphs": [
+      "Si caminas el Camino del Norte o el Camino Primitivo en verano, ten en cuenta que la probabilidad de lluvia y niebla matinal en la cornisa cantábrica es mucho mayor que en el Francés. En ese caso, mantén el chubasquero a mano en el bolsillo exterior y añade una camiseta térmica fina de manga larga (160 g) por si baja la temperatura en puertos como el Palo.",
+      "Para el Camino Portugués por la Costa, el viento atlántico puede ser intenso durante toda la tarde; un cortavientos o chubasquero ligero cumple doble función sin añadir peso extra. Recuerda pesar todo conjunto antes de salir para confirmar que no superas la barrera de los 6 kg en seco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es suficiente un saco-sábana en lugar de saco de dormir en verano?",
+      "answer": "Depende de la ruta y de tu tolerancia al frío. En julio y agosto por Andalucía, Extremadura o Castilla una sábana-saco de seda o algodón (150–200 g) suele bastar. Sin embargo, en Galicia, Asturias o Pirineos las noches pueden bajar a 12 °C y muchos albergues no prestan mantas, por lo que un saco ultraligero de 450–600 g es mucho más seguro."
+    },
+    {
+      "question": "¿Llevo botas de trekking o zapatillas de trail running en verano?",
+      "answer": "Para el 95% de los peregrinos en verano, las zapatillas de trail running transpirables y con buena amortiguación son muy superiores. Pesan unos 600–700 g el par frente a 1,200 g de unas botas de caña alta, evacúan mejor el calor y reducen drásticamente la aparición de ampollas por recalentamiento del pie."
+    },
+    {
+      "question": "¿Qué hago si mis bastones plegables suman medio kilo?",
+      "answer": "Cuando caminas con los bastones en la mano no cargan tu espalda ni tus hombros; al contrario, descargan hasta un 15–20% del impacto en tus rodillas al bajar cuestas. Solo pesan en la mochila cuando los guardas en tramos de asfalto urbano, por lo que unos modelos plegables de 450–520 g el par compensan con creces."
+    },
+    {
+      "question": "¿Necesito llevar funda impermeable si ya llevo bolsas estancas dentro?",
+      "answer": "Si ya proteges tu saco y tu ropa dentro de bolsas estancas ligeras o una bolsa de basura gruesa forrando el interior de la mochila (40 g), la funda exterior puede prescindirse en verano seco. Aun así, en el Norte o Galicia una funda impermeable evita que la propia tela de la mochila se empape y gane 400 g de agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-pesar-mochila-equipo-montana",
+    "cuanto-debe-pesar-mochila-senderismo-segun-peso-corporal",
+    "cuanto-debe-pesar-mochila-camino-de-santiago",
+    "que-es-peso-base-ultralight-como-bajar-5-kg"
+  ]
+}

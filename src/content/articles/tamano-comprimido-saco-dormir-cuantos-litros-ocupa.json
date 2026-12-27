@@ -1,0 +1,241 @@
+{
+  "id": 195,
+  "slug": "tamano-comprimido-saco-dormir-cuantos-litros-ocupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sacos-dormir-descanso",
+  "title": "Cuántos Litros Ocupa tu Saco en la Mochila y Cómo Empacarlo",
+  "metaDescription": "Comparativa de volumen (de 2.5L a 12L) y por qué empacar el saco suelto al fondo de una bolsa liner aprovecha mejor el espacio.",
+  "primaryKeyword": "cuantos litros ocupa un saco de dormir en la mochila",
+  "secondaryKeywords": [
+    "cuantos litros ocupa un saco de dormir en la mochila",
+    "cuantos litros ocupa un saco de dormir en la mochila senderismo",
+    "peso mochila sacos dormir descanso"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"cuantos litros ocupa un saco de dormir en la mochila\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "Sea to Summit Ultra-Sil Dry Sack",
+    "Aegismax Ultra-Light Goose Down"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "440 g – 1.35 kg",
+    "idealCapacityOrRange": "2.5 L – 12 L comprimido",
+    "recommendedFor": "Mochilas de 30L a 60L",
+    "weightRuleTip": "Plumón 800+ FP reduce hasta un 55% el volumen frente a fibra",
+    "keyAlert": "Evita las fundas de compresión rígidas: dejan huecos muertos en la base de la mochila"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1686,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un saco de dormir de senderismo ocupa entre 2.5 y 12 litros dentro de la mochila según su relleno y rango térmico. Un modelo de plumón 800+ cuin para tres estaciones se comprime a 3.5–5 litros, mientras que uno sintético equivalente necesita entre 7 y 10 litros para el mismo confort nocturno.",
+  "comparisonTable": {
+    "caption": "Volumen comprimido orientativo según relleno, cuin y temperatura límite",
+    "headers": [
+      "Tipo de Saco / Rango",
+      "Peso Real",
+      "Volumen Comprimido",
+      "Capacidad Mochila Ideal",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Plumón 800–850 FP (Verano, +5 °C)",
+        "440 – 580 g",
+        "2.5 – 3.5 litros",
+        "28 – 38 litros",
+        "Trekking rápido y Camino"
+      ],
+      [
+        "Plumón 800 FP (3 estaciones, 0 °C)",
+        "650 – 850 g",
+        "3.8 – 5.2 litros",
+        "35 – 45 litros",
+        "Alta montaña estival"
+      ],
+      [
+        "Plumón 650–700 FP (3 estaciones, 0 °C)",
+        "900 – 1,100 g",
+        "5.5 – 7.5 litros",
+        "45 – 55 litros",
+        "Senderismo polivalente"
+      ],
+      [
+        "Sintético fibra hueca (3 estaciones, 0 °C)",
+        "1,150 – 1,450 g",
+        "7.5 – 10.5 litros",
+        "50 – 65 litros",
+        "Climas muy húmedos"
+      ],
+      [
+        "Plumón 800 FP (Invierno, -10 °C)",
+        "1,100 – 1,350 g",
+        "8.0 – 11.5 litros",
+        "55 – 70 litros",
+        "Vivac invernal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aegismax Ultra-Light Goose Down (M/L)",
+      "badge": "Referencia en Compresión",
+      "bestFor": "Senderistas que buscan bajar de 4 litros de volumen en mochilas de 35L",
+      "weightGrams": "440 g (M) / 560 g (L)",
+      "capacityOrSpec": "Confort +6 °C · Plumón 800 FP",
+      "materialOrTech": "Nylon iFlex 15D DWR · Plumón ganso blanco 95%",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Volumen comprimido de 2.8 litros",
+        "Cremallera lateral completa YKK",
+        "Tejido exterior 15D repelente al agua",
+        "Incluye bolsa de compresión y malla de almacenaje"
+      ],
+      "pros": [
+        "Cabe literalmente en el hueco de una botella grande",
+        "Relación peso-abrigo imbatible para verano y refugios",
+        "Recupera el loft en pocos minutos tras sacarlo"
+      ],
+      "cons": [
+        "Corte estrecho tipo momia si duermes de lado",
+        "No apto por debajo de 4 °C sin ropa térmica"
+      ],
+      "analysis": "Con apenas 440 gramos en talla estándar y un volumen real de 2.8 litros una vez apretado, el Aegismax Ultra-Light demuestra por qué el plumón de 800 cuin cambia por completo el tamaño de mochila que necesitas. Mientras un saco sintético económico de prestaciones similares devora cerca de 7 litros en la base de la mochila, este modelo ocupa menos que un neceser amplio y deja espacio libre para comida de varios días. Su tejido 15D es fino y exige cuidado al cerrar la cremallera, pero su capacidad de recuperación tras varias jornadas comprimido al fondo de una bolsa estanca resulta sobresaliente para travesías estivales.",
+      "queryES": "aegismax saco dormir plumon ultraligero",
+      "queryUS": "aegismax ultralight goose down sleeping bag"
+    },
+    {
+      "name": "Sea to Summit Ultra-Sil Dry Sack 13L (como liner o funda)",
+      "badge": "Mejor Protección Impermeable",
+      "bestFor": "Mantener el saco seco al fondo de la mochila sin rigidez innecesaria",
+      "weightGrams": "40 g",
+      "capacityOrSpec": "13 litros · Columna 2,000 mm",
+      "materialOrTech": "Nylon Cordura 30D siliconado",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Solo 40 gramos de peso en báscula",
+        "Cierre enrollable Hypalon impermeable",
+        "Tejido translúcido y resbaladizo para deslizar fácil",
+        "Base ovalada que se adapta al fondo de la mochila"
+      ],
+      "pros": [
+        "Protege el plumón frente a lluvias intensas o vadeos",
+        "Permite moldear el saco en los rincones de la mochila",
+        "Apenas añade 40 gramos frente a 120 g de fundas con correas"
+      ],
+      "cons": [
+        "No tiene válvula de purga de aire integrada",
+        "Requiere cuidado frente a pinchos o hebillas internas"
+      ],
+      "analysis": "Cambiar la típica bolsa de compresión con cuatro cinchas de nailon por una bolsa estanca ligera de 13 litros como la Sea to Summit Ultra-Sil ahorra cerca de 80 gramos y mejora el aprovechamiento del volumen interno. Al no tener correas rígidas, puedes introducir el saco suelto hasta el fondo de esta bolsa, expulsar el aire presionando con el antebrazo y enrollar el cierre tres veces. El resultado es un bloque blando que se adapta a la curvatura de la espalda de la mochila sin dejar huecos triangulares vacíos a los lados, protegiendo además el relleno frente a la humedad.",
+      "queryES": "sea to summit ultra sil dry sack 13l",
+      "queryUS": "sea to summit ultra sil dry sack 13l"
+    }
+  ],
+  "sections": [
+    {
+      "id": "factores-determinan-litros-saco",
+      "heading": "Qué determina realmente cuántos litros ocupa tu saco de dormir",
+      "level": 2,
+      "paragraphs": [
+        "El volumen de un saco o bolsa de dormir no depende únicamente de su temperatura límite, sino de la calidad del relleno y de la densidad de los tejidos exteriores. El plumón natural de 800 a 850 cuin (fill power) almacena más aire con menos materia prima, lo que permite aplastarlo hasta reducirlo a una fracción mínima de su tamaño inflado.",
+        "En contraste, un aislamiento sintético de poliéster utiliza fibras continuas o cortas con memoria elástica mucho más rígida. Aunque resiste mejor la humedad accidental, un saco sintético de confort 0 °C suele ocupar entre 8 y 10 litros, obligando a saltar de una mochila de 40 litros a otra de 55 o 60 litros solo para poder cerrarla."
+      ],
+      "bullets": [
+        "Fill power (cuin): pasar de plumón 600 FP a 850 FP reduce el volumen comprimido cerca de un 35% a igualdad térmica.",
+        "Denier del tejido: un nailon 10D o 15D expulsa el aire al instante, mientras que un poliéster 40D opone resistencia al enrollado.",
+        "Diseño tipo quilt o edredón: eliminar la capucha y la espalda aplastada ahorra entre 1 y 1.5 litros adicionales."
+      ],
+      "callout": {
+        "label": "Regla de volumen",
+        "text": "Calcula que el saco nunca debería superar el 20% del volumen total de tu mochila. Si ocupa 8 litros, necesitas al menos una mochila de 40–45 litros para llevar el resto del equipo sin forzar costuras."
+      }
+    },
+    {
+      "id": "plumon-vs-sintetico-capacidad",
+      "heading": "Plumón frente a fibra sintética: impacto directo en el tamaño de mochila",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparamos dos sacos con idéntica temperatura de confort (por ejemplo, +2 °C para tres estaciones en montaña media), la diferencia en litros es más drástica que la diferencia en gramos. Un saco de plumón de gama media-alta ronda los 4.2 litros comprimido; su equivalente sintético raramente baja de los 8.5 litros.",
+        "Esos 4.3 litros extra equivalen al espacio de una tienda ultraligera de una persona o al volumen completo de la comida para cuatro días de travesía. Por eso, invertir en un buen saco de plumón suele ser el primer paso para reducir el tamaño global de la mochila y caminar con menos peso en los hombros."
+      ],
+      "bullets": [
+        "Saco de plumón 800 FP (+2 °C): ~720 g y ~4.2 litros.",
+        "Saco sintético de marca técnica (+2 °C): ~1,180 g y ~8.8 litros.",
+        "Saco sintético básico de gran superficie (+5 °C): ~1,400 g y ~11 litros."
+      ],
+      "callout": null
+    },
+    {
+      "id": "bolsa-compresion-vs-empacado-suelto",
+      "heading": "Por qué empacar el saco suelto aprovecha mejor el espacio que la funda",
+      "level": 2,
+      "paragraphs": [
+        "Las fundas de compresión con correas convierten el saco en un cilindro duro e inflexible. Al meter ese cilindro vertical u horizontalmente en el fondo de la mochila, quedan cuatro esquinas huecas alrededor donde no cabe nada más que calcetines sueltos, desperdiciando entre 2 y 3 litros útiles.",
+        "El método más eficiente consiste en colocar una bolsa estanca fina o un liner impermeable de 40 a 50 litros cubriendo todo el interior de la mochila, meter el saco completamente suelto al fondo y empujarlo con los puños hacia las esquinas. El saco rellena cada milímetro disponible y forma una base estable sobre la que apoyar la tienda o la comida."
+      ],
+      "bullets": [
+        "Eliminas entre 50 y 120 gramos de la funda de compresión original.",
+        "Evitas estrés mecánico repetido sobre las plumas en puntos fijos de costura.",
+        "Mejoras el centro de gravedad al repartir el volumen de forma uniforme."
+      ],
+      "callout": {
+        "label": "Consejo de báscula",
+        "text": "Si usas una bolsa de basura gruesa de jardinería (35 g) o un liner de nailon Nylofume (26 g) como forro interno, proteges el saco y la ropa seca por menos dinero y peso que cualquier funda estanca tradicional."
+      }
+    },
+    {
+      "id": "cuidados-al-comprimir-plumon",
+      "heading": "Cuánto tiempo puede ir comprimido el saco sin perder poder calorífico",
+      "level": 2,
+      "paragraphs": [
+        "Comprimir un saco durante las 6 a 9 horas que dura una etapa diaria de senderismo no daña el plumón ni la fibra moderna, siempre que al llegar al campamento lo extiendas pronto para que recupere su grosor antes de dormir. El problema real aparece al dejarlo comprimido semanas enteras en el armario.",
+        "En casa, guarda siempre el saco completamente suelto dentro de la bolsa grande de malla o algodón que incluye el fabricante, o colgado de una percha ancha en un lugar seco. En el caso de los sacos sintéticos, la pérdida de elasticidad por almacenamiento comprimido es aún más rápida e irreversible."
+      ],
+      "bullets": [
+        "En ruta: comprime solo por la mañana tras ventilar la humedad nocturna durante 15 minutos.",
+        "En casa: almacena en bolsa de 40–60 litros transpirable, nunca en la funda de transporte.",
+        "Si se moja ligeramente: sécalo al sol o al viento antes de volver a comprimirlo."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ajustar el volumen de tu saco al tamaño de tu mochila",
+    "paragraphs": [
+      "Antes de comprar una mochila nueva, mide primero el volumen real de tu saco actual sumergiendo su bolsa comprimida o midiendo altura y diámetro (volumen del cilindro = π × radio² × altura en decímetros). Si tu saco supera los 8 litros y usas una mochila de 35 litros, cambiar el saco por un modelo de plumón 800 FP o un quilt resolverá el problema de espacio mucho mejor que cargar con una mochila más grande y pesada.",
+      "Para travesías de varios días con climatología cambiante, combina un saco de 4 a 5 litros con un forro interno impermeable en lugar de una funda rígida con cinchas. Ganarás capacidad utilizable real, reducirás puntos de presión en la zona lumbar y mantendrás intacta la capacidad aislante noche tras noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo calcular en litros el tamaño de un saco de dormir ya guardado?",
+      "answer": "Mide el diámetro y la altura de la funda comprimida en centímetros. Multiplica π (3.14) por el radio al cuadrado y por la altura, y divide el resultado entre 1,000. Por ejemplo, una funda de 16 cm de diámetro (radio 8) y 26 cm de largo ocupa exactamente 5.2 litros reales."
+    },
+    {
+      "question": "¿Es malo comprimir el saco al máximo todos los días en una travesía?",
+      "answer": "No es perjudicial durante una ruta de varios días o semanas si lo sacas cada tarde y le das unas sacudidas suaves para que el relleno atrape aire de nuevo. El daño permanente solo ocurre cuando se guarda comprimido durante meses entre salidas."
+    },
+    {
+      "question": "¿Qué ocupa menos espacio: un saco de dormir tradicional o un quilt?",
+      "answer": "Un quilt ocupa entre un 20% y un 30% menos volumen a igualdad de temperatura y calidad de plumón, porque prescinde de la capucha y de la tela inferior que queda aplastada contra la esterilla."
+    },
+    {
+      "question": "¿Conviene usar bolsas de vacío para reducir aún más los litros del saco?",
+      "answer": "No se recomienda en montaña. Las bolsas al vacío aplastan en exceso las fibras y las plumas, generan arrugas duras difíciles de acomodar en la mochila y, si se pinchan en ruta, pierden toda su ventaja al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sacos-dormir-ultraligeros-plumon-sinteticos",
+    "mejores-esterillas-aislantes-hinchables-trekking",
+    "naturehike-cw280-saco-dormir-plumon-analisis",
+    "therm-a-rest-neoair-xlite-nxt-analisis-valor-r"
+  ]
+}

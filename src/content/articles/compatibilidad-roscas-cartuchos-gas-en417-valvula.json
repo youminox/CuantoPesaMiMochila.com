@@ -1,0 +1,218 @@
+{
+  "id": 170,
+  "slug": "compatibilidad-roscas-cartuchos-gas-en417-valvula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cocina-hornillos-utensilios",
+  "title": "Guía de Cartuchos de Gas: Rosca EN417 vs Easy Clic vs Perforable",
+  "metaDescription": "Evita llegar a otro país con un hornillo incompatible: identifica válvulas Lindal EN417 y qué se consigue en España y Latinoamérica.",
+  "primaryKeyword": "tipos roscas cartuchos gas camping en417",
+  "secondaryKeywords": [
+    "tipos roscas cartuchos gas camping en417",
+    "tipos roscas cartuchos gas camping en417 senderismo",
+    "peso mochila cocina hornillos utensilios"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"tipos roscas cartuchos gas camping en417\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "MSR PocketRocket 2",
+    "Campingaz Adaptador Easy Clic a Rosca"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "25 g – 75 g (hornillo) + 190 g – 380 g (cartucho)",
+    "idealCapacityOrRange": "Estándar Lindal B188 (EN417)",
+    "recommendedFor": "Trekking internacional y alta montaña",
+    "weightRuleTip": "Cartucho de 100 g lleno pesa ~200 g en báscula",
+    "keyAlert": "No puedes subir cartuchos de gas en avión; confirma la rosca disponible en destino"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1645,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de hornillos ultraligeros de montaña utilizan la rosca estándar EN417 (válvula Lindal de 7/16 de pulgada), compatible con marcas como Primus, MSR, Jetboil o Optimus. En Europa del Sur y zonas rurales de Latinoamérica abundan más los cartuchos Campingaz Easy Clic (bayoneta sin rosca) y los perforables C206, que requieren adaptadores específicos para no quedarte sin cocinar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de sistemas de cartuchos de gas para trekking",
+    "headers": [
+      "Sistema / Válvula",
+      "Tipo de acople",
+      "Peso cartucho típico (lleno)",
+      "Reutilizable / Desmontable",
+      "Disponibilidad habitual"
+    ],
+    "rows": [
+      [
+        "Rosca EN417 (Lindal)",
+        "Rosca macho 7/16\" UNEF",
+        "198 g (100 g gas) / 375 g (230 g gas)",
+        "Sí, válvula autoadhesiva",
+        "Tiendas técnicas globales, refugios"
+      ],
+      [
+        "Campingaz Easy Clic Plus",
+        "Bayoneta a presión (1/8 vuelta)",
+        "360 g (CV 300) / 640 g (CV 470)",
+        "Sí, válvula de cierre",
+        "Ferreterías y supermercados Europa"
+      ],
+      [
+        "Perforable C206",
+        "Sin válvula, perforado por aguja",
+        "280 g (190 g gas)",
+        "No, permanece unido hasta vaciarlo",
+        "Bazar, gasolineras, zonas rurales"
+      ],
+      [
+        "Spray / CP250 (Butano)",
+        "Boquilla con muesca lateral",
+        "325 g (227 g gas)",
+        "Sí, pero formato alargado",
+        "Ferreterías en LatAm y Asia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MSR PocketRocket 2",
+      "badge": "Referencia EN417 Ultraligero",
+      "bestFor": "Senderistas que buscan fiabilidad compacta con rosca estándar internacional",
+      "weightGrams": "73 g",
+      "capacityOrSpec": "2,400 W · Rosca EN417",
+      "materialOrTech": "Acero inoxidable y aluminio · Plegado en estuche rígido",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Peso real verificado de 73 g sin funda (105 g con estuche)",
+        "Hierve 1 litro de agua en unos 3 minutos y 30 segundos",
+        "Soportes dentados plegables para ollas pequeñas o medianas",
+        "Compatible con cualquier bombona de rosca EN417 (100 g, 230 g, 450 g)"
+      ],
+      "pros": [
+        "Construcción robusta sin holguras tras cientos de encendidos",
+        "Regulación de llama muy precisa para cocinar a fuego lento",
+        "Tamaño mínimo que cabe dentro de una taza de titanio de 450 ml"
+      ],
+      "cons": [
+        "Carece de piezoeléctrico integrado; exige llevar mechero o ferrocerio",
+        "El rendimiento cae con viento lateral si no usas paravientos natural"
+      ],
+      "analysis": "El MSR PocketRocket 2 sigue siendo el punto de partida más sensato cuando quieres un hornillo de rosca EN417 que no falle en mitad de una travesía de varios días. Con 73 gramos en báscula y brazos de acero que se pliegan en torno al quemador, aguanta perfectamente ollas de 750 ml a 1 litro cargadas de agua sin tambalearse. Aunque existen hornillos más livianos como el BRS-3000T de 25 gramos, el MSR ofrece mejor estabilidad, mejor control de llama para derretir nieve o cocinar pasta y una tolerancia superior al viento moderado gracias a su labio protector en la cazoleta.",
+      "queryES": "MSR PocketRocket 2 hornillo",
+      "queryUS": "MSR PocketRocket 2 stove"
+    },
+    {
+      "name": "Jeebel Adaptador Cartucho Gas EN417 a Bayoneta/Lindal",
+      "badge": "Seguro de Viaje Ligero",
+      "bestFor": "Viajeros que aterrizan en destinos donde solo venden cartuchos Easy Clic o tipo spray",
+      "weightGrams": "42 g",
+      "capacityOrSpec": "Conversor rosca EN417",
+      "materialOrTech": "Aleación de aluminio anodizado y latón",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Permite acoplar hornillos de rosca EN417 a bombonas de boquilla larga (CP250)",
+        "Junta tórica de goma para evitar fugas de gas",
+        "Diseño compacto con patas de apoyo integradas en algunos kits",
+        "Peso contenido entre 40 g y 55 g según versión"
+      ],
+      "pros": [
+        "Evita comprar un hornillo nuevo al viajar por Latinoamérica o Asia",
+        "Los cartuchos tipo spray CP250 cuestan menos de la mitad que los EN417",
+        "Se guarda en el fondo de la olla sin ocupar apenas espacio"
+      ],
+      "cons": [
+        "Añade entre 40 g y 55 g extra a tu cocina ultraligera",
+        "Los cartuchos CP250 llevan butano puro y rinden mal bajo 0 °C"
+      ],
+      "analysis": "Cuando vuelas a otro país sin poder facturar gas en la maleta, depender únicamente de encontrar cartuchos EN417 en destino puede convertirse en un problema serio fuera de las capitales o centros alpinos. Llevar un pequeño adaptador de 42 gramos te permite conectar tu hornillo ultraligero de rosca a las latas cilíndricas de butano tipo CP250 que venden en cualquier ferretería o supermercado asiático y latinoamericano. Eso sí, conviene revisar siempre el estado de la junta tórica antes de abrir la válvula y recordar que el butano pierde presión rápidamente por debajo de los 5 °C.",
+      "queryES": "adaptador cartucho gas en417 camping",
+      "queryUS": "lindal valve butane adapter camping"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-rosca-en417-valvula-lindal",
+      "heading": "Qué es exactamente la rosca EN417 y por qué domina el trekking ligero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees que un hornillo es compatible con cartuchos EN417, en realidad se refiere a la norma europea que regula la seguridad de los recipientes desechables de gas licuado, cuya válvula estándar es la rosca macho Lindal B188 de 7/16 de pulgada. Este sistema permite enroscar y desenroscar el quemador tantas veces como quieras sin que se escape el combustible, gracias a un mecanismo interno con muelle.",
+        "Su éxito en el senderismo ultraligero se debe a dos factores: la compacidad de los cartuchos de 100 gramos (que caben dentro de ollas de titanio de 750 ml) y la mezcla de gases que suelen contener. A diferencia de los cartuchos baratos de butano puro, las bombonas EN417 de marcas técnicas combinan isobutano y propano en proporciones pensadas para mantener la presión incluso cuando el termómetro baja de cero grados."
+      ],
+      "bullets": [
+        "Mezcla habitual de verano: 80% isobutano / 20% propano (funciona bien hasta -5 °C).",
+        "Mezcla de cuatro estaciones: 70-75% isobutano / 25-30% propano (rinde hasta -15 °C).",
+        "Peso en vacío de un cartucho de 100 g: alrededor de 98 a 102 gramos de acero."
+      ],
+      "callout": {
+        "label": "Dato de báscula",
+        "text": "Un cartucho de 100 g lleno pesa cerca de 200 g reales. Si lo pesas en casa antes de salir y marca 145 g, sabes con exactitud matemática que te quedan 45 g de gas utilizable."
+      }
+    },
+    {
+      "id": "easy-clic-campingaz-vs-rosca",
+      "heading": "Easy Clic de Campingaz: la trampa habitual en España y Francia",
+      "level": 2,
+      "paragraphs": [
+        "En España, Francia, Italia y buena parte de los Pirineos es muy frecuente entrar en una tienda de deportes generalista o en el supermercado de un pueblo de montaña y encontrar únicamente cartuchos azules de Campingaz (modelos CV 300 Plus o CV 470 Plus). Aunque a simple vista tienen un tamaño parecido a los de rosca, carecen por completo de fileteado exterior.",
+        "El sistema Easy Clic funciona mediante un collarín de plástico con encaje tipo bayoneta y un cuarto de vuelta. Si llevas un hornillo EN417 estándar, no podrás enroscarlo de ninguna manera. Para salvar la travesía sin comprar otro quemador, necesitarás un adaptador específico Easy Clic a Lindal, aunque conviene tener en cuenta que añaden unos 55 gramos y elevan el centro de gravedad de la olla."
+      ],
+      "bullets": [
+        "CV 300 Plus: contiene 240 g de mezcla butano/propano (peso total lleno ~360 g).",
+        "CV 470 Plus: contiene 450 g de gas (peso total lleno ~640 g).",
+        "Mayor proporción de butano estándar: pierde potencia antes con frío intenso que un cartucho técnico de isobutano."
+      ]
+    },
+    {
+      "id": "cartuchos-perforables-y-spray-cp250",
+      "heading": "Cartuchos perforables C206 y bombonas tipo spray en Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Si planeas rutas por Sudamérica, Centroamérica o zonas rurales alejadas de centros de alpinismo, la disponibilidad cambia por completo. En muchas ferreterías locales el formato rey sigue siendo el cartucho perforable clásico (tipo C206 de 190 g) o las latas alargadas tipo aerosol de 227 g (conocidas como CP250 o MSF-1a) destinadas a cocinillas de camping portátiles.",
+        "El gran inconveniente del cartucho perforable en mochilas ligeras es que no tiene válvula de cierre: una vez que la aguja del hornillo lo pincha, no puedes separarlo hasta consumir todo el gas, lo que dificulta empaquetarlo dentro de la mochila con seguridad. Las latas tipo spray CP250 sí permiten desconectarlas, pero su contenido suele ser 100% butano, así que en altura o mañanas frías necesitarás calentar ligeramente la lata con las manos antes de encenderla."
+      ]
+    },
+    {
+      "id": "donde-comprar-gas-al-viajar-en-avion",
+      "heading": "Cómo planificar la compra de gas cuando viajas en avión",
+      "level": 2,
+      "paragraphs": [
+        "Las normativas aeronáuticas prohíben terminantemente transportar cartuchos de gas inflamable tanto en el equipaje de mano como en la bodega facturada. Esto obliga a comprar el combustible al llegar a destino, un detalle logístico que conviene resolver antes de despegar.",
+        "Antes de cerrar tu equipo, comprueba si en la ciudad de llegada hay tiendas de montaña especializadas (como Barrabés o Decathlon en Europa, o Tatoo y tiendas locales en los Andes) y verifica qué tipo de válvula tienen en stock. Si vas a recorrer senderos remotos con transporte público limitado, llevar en la mochila un adaptador ligero de 40 gramos te da margen para usar casi cualquier cartucho que encuentres en una ferretería de pueblo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu sistema de cocina sin sorpresas en ruta",
+    "paragraphs": [
+      "Si tus salidas se centran en rutas de fin de semana o travesías consolidadas en Europa, Norteamérica o zonas andinas turísticas como Bariloche, El Chaltén o Huaraz, apuesta sin dudarlo por un hornillo con rosca EN417. Encontrarás cartuchos de 100 g y 230 g con mezcla de isobutano/propano sin dificultad y mantendrás el peso del conjunto por debajo de los 100 gramos.",
+      "Solo cuando viajes a países con poca infraestructura de montaña o rutas largas donde dependas de comercios rurales merece la pena sumar un adaptador a tu bolsa de cocina. Asegúrate siempre de probar el acoplamiento con una bombona compatible antes de alejarte de la civilización y revisa que la junta de goma no esté reseca ni agrietada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cartuchos EN417 de distintas marcas son compatibles entre sí?",
+      "answer": "Sí. Siempre que el cartucho cumpla la norma EN417 con válvula Lindal (7/16\" UNEF), puedes usar bombonas de Primus, MSR, Jetboil, Optimus o marcas blancas como Decathlon en cualquier hornillo de rosca estándar sin ningún problema de compatibilidad."
+    },
+    {
+      "question": "¿Cuánto pesa un cartucho de gas de 100 g vacío y lleno?",
+      "answer": "Un cartucho pequeño de 100 gramos de gas pesa alrededor de 98 a 102 gramos vacío y entre 198 y 205 gramos cuando está completamente lleno. Pesarlo con una báscula de cocina digital te permite calcular con exactitud cuántos hervores te quedan."
+    },
+    {
+      "question": "¿Puedo usar un adaptador de Campingaz Easy Clic a rosca EN417 de forma segura?",
+      "answer": "Sí, siempre que el adaptador cuente con válvula antirretorno y juntas tóricas en buen estado. Debes enroscar primero el hornillo al adaptador (con la llave cerrada) y después fijar el conjunto al cartucho Easy Clic sobre una superficie plana y lejos de fuentes de ignición."
+    },
+    {
+      "question": "¿Por qué falla mi hornillo en invierno con cartuchos de butano barato?",
+      "answer": "El butano puro deja de vaporizarse por debajo de -0,5 °C, por lo que no sale presión del cartucho aunque esté lleno. En montaña fría debes usar cartuchos EN417 con mezcla de isobutano (punto de ebullición -11 °C) y propano (-42 °C)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornillos-gas-ultraligeros-montana",
+    "mejores-ollas-tazas-titanio-ultraligeras-camping",
+    "hornillo-brs-3000t-titanio-25g-analisis",
+    "cuanto-gas-consume-hornillo-montana-por-dia"
+  ]
+}

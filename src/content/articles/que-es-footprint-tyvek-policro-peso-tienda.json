@@ -1,0 +1,218 @@
+{
+  "id": 48,
+  "slug": "que-es-footprint-tyvek-policro-peso-tienda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Footprint de Tyvek o Policro: ¿Cuántos Gramos Ahorra?",
+  "metaDescription": "Cuándo necesitas un suelo protector adicional, cuánto pesa cada material (45 g Policro vs 150 g Tyvek) y cómo cortarlo a medida.",
+  "primaryKeyword": "footprint tyvek policro suelo tienda campana",
+  "secondaryKeywords": [
+    "footprint tyvek policro suelo tienda campana",
+    "footprint tyvek policro suelo tienda campana senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"footprint tyvek policro suelo tienda campana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "DuPont Tyvek Campamento",
+    "Naturehike Footprint"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "45 g – 230 g",
+    "idealCapacityOrRange": "Policro (45 g) vs Tyvek (150 g) vs Original (210 g)",
+    "recommendedFor": "Protección de suelos ultraligeros 15D–20D",
+    "weightRuleTip": "Cambiar el footprint de fábrica por Policro ahorra 150–180 g",
+    "keyAlert": "Nunca dejes que el footprint sobresalga del borde de la tienda o recogerá lluvia"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1256,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un footprint es una lona protectora colocada bajo la tienda para evitar pinchazos y desgaste prematuro del suelo original. Mientras los protectores de fábrica pesan entre 180 y 250 gramos, un recorte a medida de Tyvek pesa unos 140–160 gramos (muy resistente a rocas) y uno de Policro apenas 45–60 gramos, ahorrando hasta 180 gramos al instante.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso, resistencia y coste para un footprint de tienda de 2 plazas (130 x 210 cm)",
+    "headers": [
+      "Material del Footprint",
+      "Peso real (2 plazas)",
+      "Resistencia a pinchazos",
+      "Volumen plegado",
+      "Vida útil estimada"
+    ],
+    "rows": [
+      [
+        "Policro / Polycryo (film ventana)",
+        "45 – 65 g",
+        "Media (sorprendente para su grosor)",
+        "Diminuto (cabe en un bolsillo)",
+        "15 – 35 noches"
+      ],
+      [
+        "Tyvek (Homewrap o 1443R)",
+        "140 – 175 g",
+        "Muy alta (ideal roca y zarzas)",
+        "Compacto (mejora tras lavarlo)",
+        "80 – 150+ noches"
+      ],
+      [
+        "Nylon 20D/40D de marca",
+        "150 – 210 g",
+        "Alta (trae ojales para varillas)",
+        "Pequeño",
+        "100+ noches"
+      ],
+      [
+        "Poliéster 210T Oxford (básico)",
+        "230 – 340 g",
+        "Muy alta",
+        "Voluminoso",
+        "150+ noches"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lámina DuPont Tyvek para Acampada (Corte a medida)",
+      "badge": "Más Resistente a Abrasión",
+      "bestFor": "Terreno rocoso, piñas, espinas y uso intensivo de varias semanas",
+      "weightGrams": "155 g",
+      "capacityOrSpec": "Medidas habituales 150 x 220 cm · Fibra olefínica HD",
+      "materialOrTech": "Polietileno de alta densidad no tejido (DuPont Tyvek)",
+      "priceRange": "15–25 €/$",
+      "keySpecs": [
+        "155 g aproximados para tamaño de tienda 2 plazas",
+        "Resistencia excepcional al desgarro y punción por piedras",
+        "Impermeable al agua líquida pero ligeramente transpirable al vapor",
+        "Fácil de cortar con tijeras sin que se deshilache"
+      ],
+      "pros": [
+        "Protege de verdad suelos finos de 15D o 20D en terreno hostil",
+        "Se lava fácilmente con agua y jabón y dura varias temporadas",
+        "Mucho más barato que comprar el footprint oficial de marcas premium"
+      ],
+      "cons": [
+        "Hace ruido crujiente como papel al principio (se suaviza lavándolo)",
+        "Pesa el triple que el Policro aunque sigue siendo ligero"
+      ],
+      "analysis": "El Tyvek es el estándar entre senderistas de rutas largas sobre terreno abrasivo. Soporta piedras afiladas y ramas que perforarían un suelo de 15D a la primera noche, y al cortarlo a medida sin que se deshilache ahorras dinero y gramos.",
+      "queryES": "Tyvek suelo tienda campana ultraligera",
+      "queryUS": "Tyvek groundsheet camping ultralight"
+    },
+    {
+      "name": "Naturehike Footprint Impermeable 210T (Estándar)",
+      "badge": "Opción Lista para Usar",
+      "bestFor": "Quien busca ojales listos para montaje rápido sin bricolaje",
+      "weightGrams": "210 g",
+      "capacityOrSpec": "215 x 130 cm (2 plazas) · Impermeabilidad 3000 mm",
+      "materialOrTech": "Poliéster 210T Oxford con ojales metálicos",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "210 g con bolsa de transporte incluida",
+        "Ojales metálicos en las 4 esquinas para fijar piquetas o varillas",
+        "Impermeabilidad de 3000 mm en el suelo",
+        "Costuras reforzadas y cinta perimetral"
+      ],
+      "pros": [
+        "Listo para usar nada más sacarlo de la caja sin recortar nada",
+        "Permite montar el modo 'fast pitch' (solo techo exterior) en algunas tiendas",
+        "Funciona también como lona de picnic en paradas"
+      ],
+      "cons": [
+        "Añade unos 150 g extra frente a una lámina de Policro",
+        "Ocupa más volumen dentro de la mochila"
+      ],
+      "analysis": "Un footprint de poliéster 210T como el de Naturehike resulta práctico si no quieres bricolaje, gracias a sus ojales metálicos listos para piquetas. Sin embargo, cambiarlo por Policro o Tyvek recorta entre 60 y 160 gramos al instante.",
+      "queryES": "Naturehike footprint suelo tienda campana",
+      "queryUS": "Naturehike tent footprint waterproof"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-realmente-un-footprint",
+      "heading": "¿Necesitas realmente llevar footprint o es peso muerto?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu tienda tiene suelo de 40D o 70D y acampas sobre pradera limpia, basta retirar piedras y ramas con la mano: el footprint sería peso muerto.",
+        "Con suelos ultraligeros de 10D a 20D sobre roca o piñares, un protector de 50 a 150 gramos evita pinchazos por presión y alarga la vida útil de la tienda."
+      ],
+      "bullets": [
+        "Suelo 40D–70D en pradera: puedes prescindir del footprint y ahorrar 150–250 g.",
+        "Suelo 10D–20D o terreno pedregoso: muy recomendable usar Policro o Tyvek.",
+        "También evita que la base de la tienda se ensucie de barro, facilitando guardarla limpia por la mañana."
+      ],
+      "callout": {
+        "label": "Regla de oro de montaje",
+        "text": "Corta el footprint siempre entre 5 y 8 cm más pequeño que el perímetro real del suelo de tu tienda. Si sobresale por fuera, recogerá el agua de lluvia y la canalizará justo debajo de tu espalda."
+      }
+    },
+    {
+      "id": "policro-polycryo-el-rey-de-los-45-gramos",
+      "heading": "Policro (Polycryo): cómo un plástico de ventana ahorra 180 gramos",
+      "level": 2,
+      "paragraphs": [
+        "El Policro es una lámina termoretráctil para aislar ventanas que sorprende por su resistencia a la punción pese a su mínimo grosor.",
+        "Recortado para 1 o 2 plazas pesa 45–65 gramos, cabe en un bolsillo, bloquea la humedad del suelo y se repara con cinta transparente si se pincha."
+      ],
+      "bullets": [
+        "Peso mínimo absoluto: unos 45 g para tienda individual y 60 g para dos plazas.",
+        "Cero absorción de agua: basta sacudirlo por la mañana para guardarlo seco.",
+        "Busca versiones 'Heavy Duty' (1.5 mil) si buscas mayor durabilidad en rutas largas."
+      ]
+    },
+    {
+      "id": "tyvek-homewrap-vs-1443r-cual-elegir",
+      "heading": "Tyvek Homewrap vs Tyvek 1443R: diferencias clave antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando busques Tyvek, verás que existen dos variantes principales utilizadas en montaña. El Tyvek Homewrap (el que se usa en construcción bajo fachadas) es más grueso, rígido y ruidoso cuando es nuevo, con un peso aproximado de 60–68 gramos por metro cuadrado. Es prácticamente indestructible frente a rocas cortantes y zarzas.",
+        "Por su parte, el Tyvek 1443R (usado en trajes protectores y cometas) es algo más fino, suave y ligero (alrededor de 42 gramos por metro cuadrado), acercándose en tacto a una tela tradicional. Ambos pueden meterse en la lavadora con agua fría sin suavizante y secarse al aire para romper la rigidez inicial de fábrica y eliminar ese molesto sonido de papel arrugado por la noche."
+      ]
+    },
+    {
+      "id": "como-cortar-y-fijar-tu-footprint-a-medida",
+      "heading": "Cómo cortarlo a medida y evitar que vuele con el viento",
+      "level": 2,
+      "paragraphs": [
+        "Extiende tu tienda montada sobre una superficie limpia y marca el contorno con un rotulador dejando un margen interior de 5 centímetros por cada lado. Corta con tijeras afiladas siguiendo la línea recta. Si redondeas ligeramente las cuatro esquinas evitarás que se enganchen o doblen con facilidad.",
+        "En días ventosos, una lámina suelta de Policro o Tyvek puede salir volando mientras sacas las varillas. Para evitarlo sin añadir ojales metálicos pesados, pega un pequeño cuadrado de cinta americana reforzada (duct tape) en cada esquina, perfora un agujero limpio en el centro del refuerzo y pasa un lazo fino de cordino elástico para engancharlo directamente a las piquetas de la tienda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué protector elegir según tu mochila y tu ruta",
+    "paragraphs": [
+      "Si ya tienes una tienda con suelo de 20D o menos y buscas el menor peso posible para senderos limpios, bosques o praderas, corta una lámina de Policro de 50 gramos y olvídate de los 200 gramos del protector de fábrica.",
+      "Si vas a dormir sobre granito, terrenos volcánicos, desiertos con espinas o travesías de más de un mes, el Tyvek (unos 150 gramos) ofrece la mejor relación entre protección mecánica real, ligereza y precio del mercado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Tyvek es completamente impermeable si acampo sobre suelo encharcado?",
+      "answer": "El Tyvek tiene una columna de agua moderada (en torno a 1000–1500 mm), suficiente para frenar la humedad del suelo y evitar pinchazos, pero si te tumbas sobre un charco profundo puede acabar dejando pasar algo de agua bajo presión. Su función principal es proteger mecánicamente la bañera impermeable de la tienda."
+    },
+    {
+      "question": "¿Cuánto dura un footprint de Policro antes de tener que cambiarlo?",
+      "answer": "Cuidándolo mínimamente y limpiando las piedras afiladas antes de montarlo, una lámina de Policro de 1.5 mil suele durar entre 20 y 35 noches de acampada continua. Como un rollo estándar de ventana da para cortar dos o tres protectores, el coste por noche es casi nulo."
+    },
+    {
+      "question": "¿Puedo usar una manta térmica de emergencia como footprint?",
+      "answer": "No es recomendable. Las mantas térmicas de mylar de 2 euros se rasgan con enorme facilidad al mínimo roce con una piedra o al clavar una piqueta, dejando trocitos de plástico brillante esparcidos por la montaña y ofreciendo poca protección real frente a pinchazos."
+    },
+    {
+      "question": "¿Cómo se quita el ruido crujiente del Tyvek nuevo?",
+      "answer": "Mételo en la lavadora en un ciclo corto de agua fría sin detergente ni suavizante (o lávalo a mano estrujándolo varias veces en un cubo). Al secarlo al aire libre perderá la rigidez de fábrica y quedará suave como una sábana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}

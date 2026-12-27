@@ -1,0 +1,222 @@
+{
+  "id": 179,
+  "slug": "normativa-vivac-acampada-nocturna-espana-parques",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tiendas-refugios-ultraligeros",
+  "title": "Normativa de Vivac y Acampada Nocturna en Montaña en España",
+  "metaDescription": "Diferencia legal entre acampada libre y vivac al anochecer, altitudes permitidas en Pirineos, Picos y Sierra Nevada.",
+  "primaryKeyword": "donde se puede hacer vivac legalmente espana",
+  "secondaryKeywords": [
+    "donde se puede hacer vivac legalmente espana",
+    "donde se puede hacer vivac legalmente espana senderismo",
+    "peso mochila tiendas refugios ultraligeros"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa para resolver \"donde se puede hacer vivac legalmente espana\" con datos verificados y recomendaciones ligeras.",
+  "amazonBrandsModels": [
+    "SOL Escape Bivvy",
+    "Naturehike Cloud Up 2"
+  ],
+  "gearSpecBadge": {
+    "typicalWeight": "240 g (vivac) – 1.4 kg (tienda ligera)",
+    "idealCapacityOrRange": "Horario: 1h antes ocaso a 1h tras alba",
+    "recommendedFor": "Travesías de alta montaña en España",
+    "weightRuleTip": "Sin tienda ahorras 800–1,200 g de mochila",
+    "keyAlert": "La acampada libre está prohibida por defecto; consulta el PRUG de cada parque"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1608,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España la acampada libre está prohibida de forma general, pero la mayoría de Parques Nacionales y macizos de alta montaña permiten el vivac o la pernocta nocturna por encima de ciertas altitudes (entre 1,600 y 2,100 metros según el parque), montando al anochecer y recogiendo al amanecer sin exceder una o dos noches.",
+  "comparisonTable": {
+    "caption": "Regulación orientativa de vivac y pernocta en los principales Parques Nacionales de España",
+    "headers": [
+      "Parque Nacional / Zona",
+      "Cota mínima habitual",
+      "¿Permite tienda pequeña?",
+      "Horario / Límite noches",
+      "Requisito clave"
+    ],
+    "rows": [
+      [
+        "Ordesa y Monte Perdido",
+        "Según sector (ej. > 2,100 m / > 1,800 m)",
+        "Sí, solo nocturna en cota permitida",
+        "1 h antes anochecer a 1 h tras amanecer (máx. 3 noches)",
+        "Prohibido en pradera de Ordesa y fondo de valles; cupo en Góriz"
+      ],
+      [
+        "Aigüestortes i Estany de Sant Maurici",
+        "Prohibida acampada; vivac sin tienda > 2,000 m",
+        "No (solo vivac sin tienda ni doble techo)",
+        "Solo pernocta nocturna sin montaje diurno",
+        "Nunca en las inmediaciones de lagos o refugios guardados"
+      ],
+      [
+        "Picos de Europa",
+        "Por encima de 1,600 metros",
+        "Sí, máximo 1 noche en mismo lugar",
+        "Desde 1 h antes puesta sol hasta 1 h después salida",
+        "Respetar distancia mínima a refugios y vías de acceso"
+      ],
+      [
+        "Sierra Nevada",
+        "Por encima de 1,600 metros (con normas PRUG)",
+        "Sí, máximo 3 tiendas juntas y 1–2 noches",
+        "Desde 1 h antes del ocaso hasta 1 h tras el alba",
+        "Prohibido junto a lagunas de alta montaña (salvo cota/distancia)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SOL Escape Bivvy",
+      "badge": "Vivac Legal Sin Tienda",
+      "bestFor": "Zonas donde se prohíben tiendas pero se tolera vivac con saco y funda",
+      "weightGrams": "241 g",
+      "capacityOrSpec": "213 x 78 cm · Transpirable",
+      "materialOrTech": "Tejido olefínico aluminizado resistente al rocío",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "No cuenta como tienda ni estructura clavada",
+        "Refleja 70% del calor corporal",
+        "Peso mínimo de 241 g",
+        "Cremallera lateral y capucha"
+      ],
+      "pros": [
+        "Cumple con la definición estricta de vivac sin tienda en parques restrictivos como Aigüestortes",
+        "Permite ahorrar más de 1 kilo frente a llevar tienda completa",
+        "Evita la condensación excesiva de las mantas de emergencia plásticas"
+      ],
+      "cons": [
+        "No protege de tormentas fuertes continuadas sin refugio natural o toldo",
+        "Requiere buscar un emplazamiento resguardado del viento"
+      ],
+      "analysis": "En parques nacionales donde montar cualquier tienda con varillas está prohibido (como ocurre en Aigüestortes), una funda de vivac transpirable es la herramienta legal más ligera para dormir en alta montaña. La SOL Escape Bivvy pesa 241 gramos, no clava piquetas ni altera el suelo y añade varios grados de abrigo a tu saco frente al relente nocturno. Además, su montaje y recogida llevan menos de dos minutos al amanecer.",
+      "queryES": "SOL Escape Bivvy",
+      "queryUS": "SOL Escape Bivvy"
+    },
+    {
+      "name": "Naturehike Cloud Up 2",
+      "badge": "Tienda Discreta Nocturna",
+      "bestFor": "Pernocta nocturna legal en Picos, Pirineos o Sierra Nevada",
+      "weightGrams": "1,450 g (versión 20D sin footprint)",
+      "capacityOrSpec": "2 plazas · Autoportante compacta",
+      "materialOrTech": "Nylon 20D siliconado (4000 mm) y varillas aluminio 7001",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Montaje en 4 minutos al caer la tarde",
+        "Huella en suelo muy reducida",
+        "Color discreto disponible (verde/gris)",
+        "Autoportante sobre terreno pedregoso"
+      ],
+      "pros": [
+        "Al ser autoportante apenas requiere clavar piquetas en roca de alta montaña",
+        "Peso muy contenido para cargar durante travesías de varios días"
+      ],
+      "cons": [
+        "Solo una puerta frontal",
+        "En parques que prohíben explícitamente tiendas con varillas no puede usarse"
+      ],
+      "analysis": "Cuando el PRUG del parque permite montar una tienda pequeña únicamente durante las horas nocturnas por encima de 1,600 o 2,100 metros, la rapidez de montaje y el tamaño reducido de la huella son clave. La Naturehike Cloud Up 2 en versión 20D pesa alrededor de 1.45 kg, se arma en menos de cinco minutos cuando cae el sol y su formato autoportante permite apoyarla en repisas de alta montaña sin remover piedras ni excavar el suelo.",
+      "queryES": "Naturehike Cloud Up 2 20D",
+      "queryUS": "Naturehike Cloud Up 2 20D"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-acampada-libre-y-vivac",
+      "heading": "Diferencia legal entre acampada libre, pernocta nocturna y vivac",
+      "level": 2,
+      "paragraphs": [
+        "La legislación española delega las competencias de turismo y medio ambiente en las Comunidades Autónomas, lo que provoca normativas distintas según la provincia. Sin embargo, casi todas comparten una distinción práctica fundamental: la acampada libre (instalar una tienda durante el día con vocación de estancia, mesas, cuerdas o fogatas) está prohibida de forma generalizada en todo el país.",
+        "El vivac o acampada nocturna de travesía es otra cosa. Jurídicamente, vivac en sentido estricto significa dormir al raso utilizando únicamente saco de dormir, esterilla y, como mucho, una funda de vivac sin estructura rígida. Muchas normativas de montaña amplían ese margen a la 'pernocta con tienda pequeña' siempre que se monte una hora antes del ocaso y se desmonte una hora después del amanecer."
+      ],
+      "bullets": [
+        "Vivac estricto: saco + esterilla + funda (sin varillas ni piquetas).",
+        "Pernocta nocturna: tienda pequeña montada solo de noche para continuar la travesía.",
+        "Acampada libre: prohibida salvo en zonas habilitadas con permiso municipal o autonómico."
+      ]
+    },
+    {
+      "id": "normativa-por-macizos-espana",
+      "heading": "Altitudes y reglas clave en Pirineos, Picos de Europa y Sierra Nevada",
+      "level": 2,
+      "paragraphs": [
+        "Incluso dentro de los Parques Nacionales españoles no existe un criterio único. En Picos de Europa, la normativa permite la pernocta con tienda pequeña por encima de los 1,600 metros de altitud, una sola noche en el mismo emplazamiento y desde una hora antes de la puesta de sol hasta una hora después de la salida.",
+        "En Ordesa y Monte Perdido (Pirineo aragonés), la cota varía según el sector (por ejemplo, por encima de 2,100 m en el valle de Ordesa o 1,800 m en Pineta y Añisclo), con la particularidad de que alrededor del Refugio de Góriz existe un cupo limitado con reserva previa obligatoria. En Sierra Nevada también se permite por encima de 1,600 m respetando un máximo de 3 tiendas juntas y evitando las orillas inmediatas de las lagunas glaciares."
+      ],
+      "bullets": [
+        "En Aigüestortes (Cataluña) está prohibido montar tiendas; solo se tolera el vivac sin tienda por encima de los 2,000 m.",
+        "En la Sierra de Guadarrama la acampada está prohibida en todo el Parque Nacional, aunque el vivac sin tienda tiene excepciones muy concretas según vertiente y época.",
+        "Las multas por acampar fuera de cota o horario en Parques Nacionales oscilan habitualmente entre 100 y 600 euros, pudiendo superar los 1,000 euros si hay fuego o residuos."
+      ],
+      "callout": {
+        "label": "Consejo de báscula",
+        "text": "Si dudas de si el parque admite tienda pequeña o solo saco al raso, cambia la tienda de 1.5 kg por un saco adecuado y una funda de vivac de 240 g: ahorras más de 1 kilo y cumples las normas más estrictas."
+      }
+    },
+    {
+      "id": "reglas-de-oro-para-no-tener-problemas",
+      "heading": "Reglas prácticas para pernoctar sin sanciones ni impacto ambiental",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la letra del Boletín Oficial, los Agentes Medioambientales y la Guardia Civil de Montaña (GREIM) valoran siempre la actitud del montañero. Montar una tienda de colores estridentes a las cuatro de la tarde junto a un aparcamiento o un ibón turístico garantiza una sanción; hacer vivac discreto a las nueve de la noche en ruta de travesía raramente genera conflicto donde está regulado.",
+        "Nunca hagas fuego ni uses hornillos de llama libre en épocas o zonas de alto riesgo de incendio forestal (especialmente de junio a octubre). Respeta una distancia mínima de al menos 100 metros respecto a lagos de montaña y refugios guardados, y llévate absolutamente toda tu basura, incluido el papel higiénico."
+      ],
+      "bullets": [
+        "Consulta siempre el PRUG (Plan Rector de Uso y Gestión) oficial del parque la semana antes de salir.",
+        "Si pasas por terrenos privados, dehesas o fincas ganaderas fuera de parques, pide permiso al propietario.",
+        "Evita colores flúor si vas a pernoctar en alta montaña; los tonos verdes, grises o tierra reducen el impacto visual."
+      ]
+    },
+    {
+      "id": "que-equipo-llevar-segun-norma",
+      "heading": "Cómo adaptar el peso de tu mochila a la normativa del parque",
+      "level": 2,
+      "paragraphs": [
+        "La normativa influye directamente en cuántos kilos cargas en la espalda. En rutas por Aigüestortes o sierras muy vigiladas donde no puedes plantar tienda, prescindir de varillas y doble techo reduce el peso base de tu mochila en más de un kilogramo, pero te obliga a elegir un saco con margen térmico real y una buena esterilla aislante.",
+        "En travesías de varios días por Pirineos o Picos de Europa donde sí se autoriza tienda pequeña nocturna, prioriza tiendas autoportantes por debajo de 1.5 kg con colores discretos y que se monten en menos de cinco minutos cuando cae la tarde."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist legal antes de salir a hacer vivac",
+    "paragraphs": [
+      "Antes de preparar la mochila, verifica tres datos en la web oficial del Parque Nacional o Natural que vas a visitar: la cota mínima de altitud permitida, si el permiso incluye tienda pequeña o únicamente saco sin estructura, y si es necesario solicitar autorización previa por Internet (como ocurre en el entorno del Refugio de Góriz o en algunos parques naturales).",
+      "Recuerda que el derecho a hacer vivac en alta montaña depende de que siga siendo una actividad silenciosa y sin rastro. Dejar el vivac exactamente igual que lo encontraste protege tanto el entorno alpino como la continuidad de estas normativas tolerantes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es legal hacer vivac en cualquier monte de España?",
+      "answer": "No de forma automática. La acampada libre está prohibida en casi todas las comunidades autónomas, mientras que el vivac sin tienda suele tolerarse en alta montaña siguiendo las ordenanzas locales o los Planes Rectores (PRUG) de cada espacio protegido. Conviene confirmar siempre la norma de la provincia."
+    },
+    {
+      "question": "¿Qué diferencia hay entre llevar un tarp y una tienda a efectos legales?",
+      "answer": "Depende de la interpretación del agente y del PRUG de cada parque. En lugares donde solo se permite vivac sin estructura (como Aigüestortes), un toldo o tarp tensado con bastones puede considerarse estructura de acampada y ser sancionado. Lo más seguro en esos casos es usar únicamente funda de vivac."
+    },
+    {
+      "question": "¿Puedo hacer vivac cerca de un refugio de montaña?",
+      "answer": "Por norma general está prohibido acampar o hacer vivac en las inmediaciones de los refugios guardados (salvo en áreas específicamente habilitadas y pagando la tarifa correspondiente, como sucede en Góriz con reserva previa). Aléjate al menos 100–300 metros o consulta al guarda."
+    },
+    {
+      "question": "¿A qué hora debo desmontar el vivac por la mañana?",
+      "answer": "La regla estándar en los Parques Nacionales españoles establece que la tienda o el vivac debe montarse como pronto una hora antes de la puesta de sol y recogerse como tarde una hora después del amanecer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tiendas-campana-ultraligeras-trekking",
+    "naturehike-cloud-up-2-analisis-peso-lluvia",
+    "naturehike-mongar-2-analisis-doble-puerta-peso",
+    "tienda-autoportante-vs-bastones-trekking-peso-viento"
+  ]
+}
