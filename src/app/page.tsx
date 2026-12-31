@@ -12,6 +12,7 @@ import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
 import BackpackWeightCalculator from "@/components/BackpackWeightCalculator";
 import StickyBackpackScrollSection from "@/components/home/StickyBackpackScrollSection";
 import RouteWeightLineupShowcase from "@/components/home/RouteWeightLineupShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -110,6 +111,9 @@ export default function HomePage() {
 
       {/* 5. Juno 3-Profile Route Weight Showcase */}
       <RouteWeightLineupShowcase />
+
+      {/* 5b. Live Amazon ES Flagship Ultralight Gear Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 6. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

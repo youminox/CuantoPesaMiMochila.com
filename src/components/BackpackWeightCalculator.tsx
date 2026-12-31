@@ -13,6 +13,14 @@ import {
   type TripDuration,
 } from "@/lib/backpack-calculator-data";
 import { PREFILL_CALCULATOR_EVENT } from "@/lib/chat-constants";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  isLivePriceEligible,
+  pickBestSearchProduct,
+  type LiveAmazonProduct,
+} from "@/lib/amazon-creators-client";
 import AmazonButton from "@/components/AmazonButton";
 
 function formatKg(grams: number): string {
@@ -34,8 +42,20 @@ export default function BackpackWeightCalculator({
   const [newName, setNewName] = useState("");
   const [newGrams, setNewGrams] = useState("250");
   const [newCat, setNewCat] = useState<GearCategoryKey>("ropa");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveUpgradeMap, setLiveUpgradeMap] = useState<Record<string, LiveAmazonProduct>>({});
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onChange = (e: Event) => {
+      const detail = (e as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
+    window.addEventListener("cpmm-region-change", onChange);
+    return () => window.removeEventListener("cpmm-region-change", onChange);
+  }, []);
 
   const applyProfile = (d: TripDuration, c: TripClimate, r: RouteType) => {
     setDuration(d);
@@ -157,6 +177,46 @@ export default function BackpackWeightCalculator({
     () => smartUpgrades.reduce((acc, s) => acc + s.savedGrams, 0),
     [smartUpgrades]
   );
+
+  const visibleUpgradeQueriesKey = useMemo(
+    () =>
+      smartUpgrades
+        .slice(0, 5)
+        .map((u) => u.alt.queryES)
+        .join("|"),
+    [smartUpgrades]
+  );
+
+  useEffect(() => {
+    if (region !== "ES" || !visibleUpgradeQueriesKey) {
+      setLiveUpgradeMap({});
+      return;
+    }
+
+    const queries = visibleUpgradeQueriesKey.split("|").filter(Boolean);
+    let cancelled = false;
+    fetchAmazonBundle({ searchQueries: queries, country: "ES" }).then((bundle) => {
+      if (cancelled || !bundle.live) return;
+      const next: Record<string, LiveAmazonProduct> = {};
+      for (const q of queries) {
+        const best = pickBestSearchProduct(bundle.searches[q]);
+        if (best) next[q] = best;
+      }
+      setLiveUpgradeMap(next);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [region, visibleUpgradeQueriesKey]);
+
+  const upgradesFetchedAt = useMemo(() => {
+    if (region !== "ES") return "";
+    const first = Object.values(liveUpgradeMap).find(
+      (it) => isLivePriceEligible("ES", it) && Boolean(it.fetched_at)
+    );
+    return first ? formatAmazonFetchedAt(first.fetched_at) : "";
+  }, [region, liveUpgradeMap]);
 
   const toggleItem = (id: string) => {
     setItems((prev) => prev.map((it) => (it.id === id ? { ...it, enabled: !it.enabled } : it)));
@@ -557,57 +617,118 @@ export default function BackpackWeightCalculator({
                   </div>
 
                   <div className="mt-4 space-y-3.5">
-                    {smartUpgrades.slice(0, 5).map(({ itemName, currentGrams, alt, savedGrams }) => (
-                      <div
-                        key={alt.slot}
-                        className="rounded-2xl border border-[#e2d5c3] bg-[#faf5ee]/75 p-4"
-                      >
-                        <div className="flex items-start justify-between gap-2">
-                          <div>
-                            <span className="font-mono text-[10px] font-extrabold uppercase text-[#6c776b]">
-                              Sustituye: {itemName} ({currentGrams} g)
+                    {smartUpgrades.slice(0, 5).map(({ itemName, currentGrams, alt, savedGrams }) => {
+                      const live = region === "ES" ? liveUpgradeMap[alt.queryES] : undefined;
+                      const showPrice = isLivePriceEligible(region, live);
+                      const imgUrl =
+                        region === "ES"
+                          ? live?.image_medium_url || live?.image_large_url || null
+                          : null;
+
+                      return (
+                        <div
+                          key={alt.slot}
+                          className="rounded-2xl border border-[#e2d5c3] bg-[#faf5ee]/75 p-4"
+                        >
+                          <div className="flex items-start justify-between gap-2.5">
+                            {imgUrl && (
+                              <a
+                                href={live?.detail_page_url || undefined}
+                                target="_blank"
+                                rel="nofollow sponsored noopener noreferrer"
+                                className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#e2d5c3] bg-white p-1"
+                              >
+                                <img
+                                  src={imgUrl}
+                                  alt={alt.productName}
+                                  loading="lazy"
+                                  className="max-h-full max-w-full object-contain"
+                                />
+                              </a>
+                            )}
+                            <div className="min-w-0 flex-1">
+                              <span className="font-mono text-[10px] font-extrabold uppercase text-[#6c776b]">
+                                Sustituye: {itemName} ({currentGrams} g)
+                              </span>
+                              <p className="mt-0.5 font-display text-sm font-black text-[#1e271f]">
+                                {alt.productName}
+                              </p>
+                              {showPrice && live && !live.is_out_of_stock && (
+                                <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                                  <span className="font-mono text-xs font-black text-[#1e271f]">
+                                    {live.price_display}
+                                  </span>
+                                  {live.list_price_display &&
+                                    live.list_price_display !== live.price_display && (
+                                      <span className="font-mono text-[10px] text-[#6c776b] line-through">
+                                        {live.list_price_display}
+                                      </span>
+                                    )}
+                                  {live.savings_percentage && live.savings_percentage > 0 && (
+                                    <span className="rounded-full bg-emerald-700 px-1.5 py-0.5 font-mono text-[9px] font-extrabold text-white">
+                                      -{live.savings_percentage}%
+                                    </span>
+                                  )}
+                                  {live.in_stock && (
+                                    <span className="text-[10px] font-extrabold text-emerald-700">
+                                      ✓ En stock
+                                    </span>
+                                  )}
+                                </div>
+                              )}
+                              {region === "ES" && live?.is_out_of_stock && (
+                                <span className="mt-1 inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-900">
+                                  Temporalmente sin stock
+                                </span>
+                              )}
+                            </div>
+                            <span className="shrink-0 rounded-full bg-emerald-900 px-2.5 py-1 font-mono text-[11px] font-extrabold text-white">
+                              −{savedGrams} g
                             </span>
-                            <p className="mt-0.5 font-display text-sm font-black text-[#1e271f]">
-                              {alt.productName}
-                            </p>
                           </div>
-                          <span className="shrink-0 rounded-full bg-emerald-900 px-2.5 py-1 font-mono text-[11px] font-extrabold text-white">
-                            −{savedGrams} g
-                          </span>
-                        </div>
 
-                        <p className="mt-2 text-xs leading-relaxed text-[#465447]">{alt.reason}</p>
+                          <p className="mt-2 text-xs leading-relaxed text-[#465447]">{alt.reason}</p>
 
-                        <div className="mt-3 flex flex-wrap items-center gap-2">
-                          <button
-                            type="button"
-                            onClick={() =>
-                              applyUpgradeToCalculator(alt.slot, alt.weightGrams, alt.productName)
-                            }
-                            className="rounded-full border border-[#1e271f]/25 bg-white px-3 py-1.5 text-[11px] font-extrabold text-[#1e271f] hover:bg-[#e4be99] transition-colors cursor-pointer"
-                          >
-                            Simular ({alt.weightGrams} g)
-                          </button>
-
-                          {publishedSet.has(alt.relatedSlug) && (
-                            <Link
-                              href={`/${alt.relatedSlug}/`}
-                              className="rounded-full bg-[#f4ebdf] px-3 py-1.5 text-[11px] font-extrabold text-[#1e271f] hover:underline"
+                          <div className="mt-3 flex flex-wrap items-center gap-2">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                applyUpgradeToCalculator(alt.slot, alt.weightGrams, alt.productName)
+                              }
+                              className="rounded-full border border-[#1e271f]/25 bg-white px-3 py-1.5 text-[11px] font-extrabold text-[#1e271f] hover:bg-[#e4be99] transition-colors cursor-pointer"
                             >
-                              Ver análisis →
-                            </Link>
-                          )}
+                              Simular ({alt.weightGrams} g)
+                            </button>
 
-                          <AmazonButton
-                            queryES={alt.queryES}
-                            queryUS={alt.queryUS}
-                            label="Ver en Amazon"
-                            compact
-                          />
+                            {publishedSet.has(alt.relatedSlug) && (
+                              <Link
+                                href={`/${alt.relatedSlug}/`}
+                                className="rounded-full bg-[#f4ebdf] px-3 py-1.5 text-[11px] font-extrabold text-[#1e271f] hover:underline"
+                              >
+                                Ver análisis →
+                              </Link>
+                            )}
+
+                            <AmazonButton
+                              queryES={alt.queryES}
+                              queryUS={alt.queryUS}
+                              liveUrl={live?.detail_page_url}
+                              livePriceDisplay={showPrice ? live?.price_display : null}
+                              isLive={Boolean(live)}
+                              regionOverride={region}
+                              label="Ver en Amazon"
+                              compact
+                            />
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
+                  {upgradesFetchedAt && (
+                    <p className="mt-3 text-[10px] text-[#6c776b]">
+                      Precios de Amazon.es actualizados el {upgradesFetchedAt} (sujetos a cambios).
+                    </p>
+                  )}
                 </>
               ) : (
                 <div className="mt-4 rounded-2xl bg-emerald-50 border border-emerald-200 p-4 text-xs font-semibold text-emerald-950">

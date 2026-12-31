@@ -1,8 +1,22 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData, type ArticleTable } from "@/lib/types";
+
+function stripStaticPriceColumns(table: ArticleTable): ArticleTable {
+  const keepIndices = table.headers
+    .map((h, i) => (/precio/i.test(h) ? -1 : i))
+    .filter((i) => i >= 0);
+  if (keepIndices.length === table.headers.length || keepIndices.length === 0) {
+    return table;
+  }
+  return {
+    ...table,
+    headers: keepIndices.map((i) => table.headers[i]),
+    rows: table.rows.map((row) => keepIndices.map((i) => row[i] ?? "")),
+  };
+}
 
 function slugifyId(text: string, idx: number): string {
   const base = text
@@ -274,51 +288,50 @@ export default function ArticleLayout({
               </details>
             )}
 
-            {article.comparisonTable && article.comparisonTable.rows.length > 0 && (
-              <section id="tabla-comparativa" className="scroll-mt-24">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#1e271f] sm:text-3xl">
-                  {article.comparisonTable.caption || "Tabla Comparativa de Peso y Prestaciones"}
-                </h2>
-                <div className="mt-4 cpmm-table-wrap">
-                  <table className="cpmm-table">
-                    <thead>
-                      <tr>
-                        {article.comparisonTable.headers.map((h) => (
-                          <th key={h}>{h}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {article.comparisonTable.rows.map((row, rIdx) => (
-                        <tr key={rIdx}>
-                          {row.map((cell, cIdx) => (
-                            <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#1e271f]" : ""}>
-                              {cell}
-                            </td>
+            {article.comparisonTable && article.comparisonTable.rows.length > 0 && (() => {
+              const cleanCompTable = stripStaticPriceColumns(article.comparisonTable);
+              return (
+                <section id="tabla-comparativa" className="scroll-mt-24">
+                  <h2 className="font-display text-2xl font-black tracking-tight text-[#1e271f] sm:text-3xl">
+                    {cleanCompTable.caption || "Tabla Comparativa de Peso y Prestaciones"}
+                  </h2>
+                  <div className="mt-4 cpmm-table-wrap">
+                    <table className="cpmm-table">
+                      <thead>
+                        <tr>
+                          {cleanCompTable.headers.map((h) => (
+                            <th key={h}>{h}</th>
                           ))}
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-            )}
+                      </thead>
+                      <tbody>
+                        {cleanCompTable.rows.map((row, rIdx) => (
+                          <tr key={rIdx}>
+                            {row.map((cell, cIdx) => (
+                              <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#1e271f]" : ""}>
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              );
+            })()}
 
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#1e271f] sm:text-3xl">
-                  {article.type === "transactional"
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                heading={
+                  article.type === "transactional"
                     ? article.transactionalSubtype === "single-product"
                       ? "Análisis Detallado del Modelo y Alternativas en Amazon"
                       : "Modelos Analizados y Recomendados en Amazon"
-                    : "Equipamiento Ligero Recomendado en Amazon"}
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
-              </section>
+                    : "Equipamiento Ligero Recomendado en Amazon"
+                }
+              />
             )}
 
             {article.sections.map((sec, idx) => {
@@ -365,30 +378,33 @@ export default function ArticleLayout({
                     </div>
                   )}
 
-                  {sec.table && sec.table.rows.length > 0 && (
-                    <div className="cpmm-table-wrap">
-                      <table className="cpmm-table">
-                        <thead>
-                          <tr>
-                            {sec.table.headers.map((h) => (
-                              <th key={h}>{h}</th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {sec.table.rows.map((row, rIdx) => (
-                            <tr key={rIdx}>
-                              {row.map((cell, cIdx) => (
-                                <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#1e271f]" : ""}>
-                                  {cell}
-                                </td>
+                  {sec.table && sec.table.rows.length > 0 && (() => {
+                    const cleanSecTable = stripStaticPriceColumns(sec.table);
+                    return (
+                      <div className="cpmm-table-wrap">
+                        <table className="cpmm-table">
+                          <thead>
+                            <tr>
+                              {cleanSecTable.headers.map((h) => (
+                                <th key={h}>{h}</th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  )}
+                          </thead>
+                          <tbody>
+                            {cleanSecTable.rows.map((row, rIdx) => (
+                              <tr key={rIdx}>
+                                {row.map((cell, cIdx) => (
+                                  <td key={cIdx} className={cIdx === 0 ? "font-bold text-[#1e271f]" : ""}>
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    );
+                  })()}
                 </section>
               );
             })}

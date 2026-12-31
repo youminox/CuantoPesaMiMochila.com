@@ -20,7 +20,6 @@ const SCALE_PRODUCT = {
   weightGrams: "95 g",
   capacityOrSpec: "Hasta 50 kg (precisión 10 g)",
   materialOrTech: "Correa nylon + pantalla LCD retroiluminada",
-  priceRange: "10–16 €/$",
   keySpecs: ["Tara automática", "Unidades kg / lb / g", "Bloqueo de lectura", "Cabe en un bolsillo"],
   pros: [
     "Te permite comprobar el peso real con agua y comida antes de empezar la etapa",
